@@ -1,0 +1,5216 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "questions": [
+    {
+      "id": "core.crossword.e01",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Italiens (3 Buchstaben)",
+      "answer": {
+        "solution": "ROM",
+        "prefilled": [
+          null,
+          "O",
+          null
+        ]
+      },
+      "explanation": "Rom ist die Hauptstadt Italiens und liegt am Tiber."
+    },
+    {
+      "id": "core.crossword.e02",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Nebenfluss der Donau, mündet in Passau (3 Buchstaben)",
+      "answer": {
+        "solution": "INN",
+        "prefilled": [
+          null,
+          "N",
+          null
+        ]
+      },
+      "explanation": "Der Inn kommt aus der Schweiz und mündet in Passau in die Donau."
+    },
+    {
+      "id": "core.crossword.e03",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Nordisches Huftier mit Schaufelgeweih (4 Buchstaben)",
+      "answer": {
+        "solution": "ELCH",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "H"
+        ]
+      },
+      "explanation": "Der Elch ist die größte Hirschart der Welt."
+    },
+    {
+      "id": "core.crossword.e04",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von hart (5 Buchstaben)",
+      "answer": {
+        "solution": "WEICH",
+        "prefilled": [
+          null,
+          null,
+          "I",
+          null,
+          null
+        ]
+      },
+      "explanation": "Weich ist das Gegenteil von hart."
+    },
+    {
+      "id": "core.crossword.e05",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "names",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Männlicher Vorname, Kurzform von Johannes (4 Buchstaben)",
+      "answer": {
+        "solution": "HANS",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "S"
+        ]
+      },
+      "explanation": "Hans ist die bekannteste deutsche Kurzform von Johannes."
+    },
+    {
+      "id": "core.crossword.e06",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Edelgas, leuchtet rot in Reklameröhren (4 Buchstaben)",
+      "answer": {
+        "solution": "NEON",
+        "prefilled": [
+          null,
+          null,
+          "O",
+          null
+        ]
+      },
+      "explanation": "Neon ist ein Edelgas; Neonröhren leuchten rot-orange."
+    },
+    {
+      "id": "core.crossword.e07",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "riddle",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Wer bin ich? Ich habe Stacheln und rolle mich bei Gefahr zusammen (4 Buchstaben)",
+      "answer": {
+        "solution": "IGEL",
+        "prefilled": [
+          null,
+          "G",
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Igel rollt sich bei Gefahr zu einer Stachelkugel ein."
+    },
+    {
+      "id": "core.crossword.e08",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für Gefährt (5 Buchstaben)",
+      "answer": {
+        "solution": "WAGEN",
+        "prefilled": [
+          "W",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Wagen ist ein anderes Wort für Gefährt oder Fahrzeug."
+    },
+    {
+      "id": "core.crossword.e09",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Männliche Katze (5 Buchstaben)",
+      "answer": {
+        "solution": "KATER",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Kater heißt die männliche Katze – und auch der Brummschädel nach einer Feier."
+    },
+    {
+      "id": "core.crossword.e10",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Weibliches Pferd (5 Buchstaben)",
+      "answer": {
+        "solution": "STUTE",
+        "prefilled": [
+          "S",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Stute ist das weibliche Pferd, der Hengst das männliche."
+    },
+    {
+      "id": "core.crossword.e11",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Männliches Schwein (4 Buchstaben)",
+      "answer": {
+        "solution": "EBER",
+        "prefilled": [
+          null,
+          "B",
+          null,
+          null
+        ]
+      },
+      "explanation": "Eber heißt das männliche Schwein, die Sau das weibliche."
+    },
+    {
+      "id": "core.crossword.e12",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Längster Fluss Afrikas (3 Buchstaben)",
+      "answer": {
+        "solution": "NIL",
+        "prefilled": [
+          null,
+          null,
+          "L"
+        ]
+      },
+      "explanation": "Der Nil fließt durch Ägypten ins Mittelmeer."
+    },
+    {
+      "id": "core.crossword.e13",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Norwegens (4 Buchstaben)",
+      "answer": {
+        "solution": "OSLO",
+        "prefilled": [
+          null,
+          null,
+          "L",
+          null
+        ]
+      },
+      "explanation": "Oslo liegt am Ende des Oslofjords."
+    },
+    {
+      "id": "core.crossword.e14",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Bundesstadt der Schweiz (4 Buchstaben)",
+      "answer": {
+        "solution": "BERN",
+        "prefilled": [
+          null,
+          null,
+          "R",
+          null
+        ]
+      },
+      "explanation": "Bern ist Sitz von Regierung und Parlament der Schweiz."
+    },
+    {
+      "id": "core.crossword.e15",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gefrorenes Wasser (3 Buchstaben)",
+      "answer": {
+        "solution": "EIS",
+        "prefilled": [
+          null,
+          "I",
+          null
+        ]
+      },
+      "explanation": "Wasser gefriert bei 0 °C zu Eis."
+    },
+    {
+      "id": "core.crossword.e16",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Nadelbaum, beliebt als Weihnachtsbaum (5 Buchstaben)",
+      "answer": {
+        "solution": "TANNE",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Nordmanntanne ist der beliebteste Weihnachtsbaum in Deutschland (Stand: 2025)."
+    },
+    {
+      "id": "core.crossword.e17",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Blume mit Dornen, Symbol der Liebe (4 Buchstaben)",
+      "answer": {
+        "solution": "ROSE",
+        "prefilled": [
+          null,
+          "O",
+          null,
+          null
+        ]
+      },
+      "explanation": "Rote Rosen gelten als Zeichen der Liebe."
+    },
+    {
+      "id": "core.crossword.e18",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von warm (4 Buchstaben)",
+      "answer": {
+        "solution": "KALT",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "T"
+        ]
+      },
+      "explanation": "Kalt ist das Gegenteil von warm."
+    },
+    {
+      "id": "core.crossword.e19",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Schläfrig (5 Buchstaben)",
+      "answer": {
+        "solution": "MUEDE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "D",
+          null
+        ]
+      },
+      "explanation": "Wer schläfrig ist, ist müde."
+    },
+    {
+      "id": "core.crossword.e20",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Wappenvogel Deutschlands (5 Buchstaben)",
+      "answer": {
+        "solution": "ADLER",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "R"
+        ]
+      },
+      "explanation": "Der Bundesadler ist das Wappentier der Bundesrepublik."
+    },
+    {
+      "id": "core.crossword.e21",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Erdtrabant (4 Buchstaben)",
+      "answer": {
+        "solution": "MOND",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "D"
+        ]
+      },
+      "explanation": "Der Mond ist der einzige natürliche Trabant der Erde."
+    },
+    {
+      "id": "core.crossword.e22",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gestreiftes afrikanisches Wildpferd (5 Buchstaben)",
+      "answer": {
+        "solution": "ZEBRA",
+        "prefilled": [
+          "Z",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Jedes Zebra hat ein einzigartiges Streifenmuster."
+    },
+    {
+      "id": "core.crossword.e23",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "riddle",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Wer bin ich? Ich krähe morgens auf dem Misthaufen (4 Buchstaben)",
+      "answer": {
+        "solution": "HAHN",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "N"
+        ]
+      },
+      "explanation": "Der Hahn kräht schon im Morgengrauen."
+    },
+    {
+      "id": "core.crossword.e24",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Tiefstes Blechblasinstrument (4 Buchstaben)",
+      "answer": {
+        "solution": "TUBA",
+        "prefilled": [
+          null,
+          null,
+          "B",
+          null
+        ]
+      },
+      "explanation": "Die Tuba ist das tiefste Blechblasinstrument im Orchester."
+    },
+    {
+      "id": "core.crossword.e25",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Obst, das Newton auf den Kopf gefallen sein soll (5 Buchstaben)",
+      "answer": {
+        "solution": "APFEL",
+        "prefilled": [
+          null,
+          "P",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Der fallende Apfel soll Newton zur Gravitation inspiriert haben."
+    },
+    {
+      "id": "core.crossword.e26",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Bester Freund des Menschen (4 Buchstaben)",
+      "answer": {
+        "solution": "HUND",
+        "prefilled": [
+          null,
+          null,
+          "N",
+          null
+        ]
+      },
+      "explanation": "Der Hund gilt als bester Freund des Menschen."
+    },
+    {
+      "id": "core.crossword.e27",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von laut (5 Buchstaben)",
+      "answer": {
+        "solution": "LEISE",
+        "prefilled": [
+          null,
+          "E",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Leise ist das Gegenteil von laut."
+    },
+    {
+      "id": "core.crossword.e28",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Österreichs (4 Buchstaben)",
+      "answer": {
+        "solution": "WIEN",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "N"
+        ]
+      },
+      "explanation": "Wien liegt an der Donau."
+    },
+    {
+      "id": "core.crossword.e29",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "everyday",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Werkzeug mit Zähnen zum Zerteilen von Holz (5 Buchstaben)",
+      "answer": {
+        "solution": "SAEGE",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Mit der Säge wird Holz zerteilt."
+    },
+    {
+      "id": "core.crossword.e30",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Graues Lasttier mit langen Ohren (4 Buchstaben)",
+      "answer": {
+        "solution": "ESEL",
+        "prefilled": [
+          null,
+          "S",
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Esel ist ein genügsames Lasttier mit typisch langen Ohren."
+    },
+    {
+      "id": "core.crossword.e31",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Wolllieferant auf der Weide (5 Buchstaben)",
+      "answer": {
+        "solution": "SCHAF",
+        "prefilled": [
+          null,
+          null,
+          "H",
+          null,
+          null
+        ]
+      },
+      "explanation": "Schafe werden geschoren, ihre Wolle wird versponnen."
+    },
+    {
+      "id": "core.crossword.e32",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Kleiner Nager, auch Zubehör am Computer (4 Buchstaben)",
+      "answer": {
+        "solution": "MAUS",
+        "prefilled": [
+          "M",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Maus heißt der Nager – und das Eingabegerät am PC."
+    },
+    {
+      "id": "core.crossword.e33",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Organ, das das Blut durch den Körper pumpt (4 Buchstaben)",
+      "answer": {
+        "solution": "HERZ",
+        "prefilled": [
+          null,
+          "E",
+          null,
+          null
+        ]
+      },
+      "explanation": "Das Herz schlägt in Ruhe etwa 60- bis 80-mal pro Minute."
+    },
+    {
+      "id": "core.crossword.m01",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Edelgas, dritthäufigstes Gas der Luft (5 Buchstaben)",
+      "answer": {
+        "solution": "ARGON",
+        "prefilled": [
+          null,
+          "R",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Argon macht knapp ein Prozent der Luft aus."
+    },
+    {
+      "id": "core.crossword.m02",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Fluss durch Bremen (5 Buchstaben)",
+      "answer": {
+        "solution": "WESER",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "R"
+        ]
+      },
+      "explanation": "Die Weser fließt durch Bremen in die Nordsee."
+    },
+    {
+      "id": "core.crossword.m03",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Längstes Gebirge der Welt, in Südamerika (5 Buchstaben)",
+      "answer": {
+        "solution": "ANDEN",
+        "prefilled": [
+          null,
+          "N",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Anden erstrecken sich über rund 7000 km entlang der Westküste Südamerikas."
+    },
+    {
+      "id": "core.crossword.m04",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Musikalische Tempoangabe: langsam, ruhig (6 Buchstaben)",
+      "answer": {
+        "solution": "ADAGIO",
+        "prefilled": [
+          null,
+          "D",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Adagio bedeutet in der Musik langsam und ruhig."
+    },
+    {
+      "id": "core.crossword.m05",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Arabisches Fürstentum (6 Buchstaben)",
+      "answer": {
+        "solution": "EMIRAT",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "A",
+          null
+        ]
+      },
+      "explanation": "Ein Emirat wird von einem Emir regiert, z. B. Katar oder Kuwait."
+    },
+    {
+      "id": "core.crossword.m06",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hohe Männerstimme (5 Buchstaben)",
+      "answer": {
+        "solution": "TENOR",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "R"
+        ]
+      },
+      "explanation": "Der Tenor ist die hohe Männerstimme, der Bass die tiefe."
+    },
+    {
+      "id": "core.crossword.m07",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Große Hunderasse, z. B. „Deutsche …“ (5 Buchstaben)",
+      "answer": {
+        "solution": "DOGGE",
+        "prefilled": [
+          null,
+          "O",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Deutsche Dogge zählt zu den größten Hunderassen."
+    },
+    {
+      "id": "core.crossword.m08",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Ringförmige Koralleninsel (5 Buchstaben)",
+      "answer": {
+        "solution": "ATOLL",
+        "prefilled": [
+          null,
+          "T",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Ein Atoll umschließt eine Lagune, z. B. auf den Malediven."
+    },
+    {
+      "id": "core.crossword.m09",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "everyday",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Weiche Wolle von Kaninchen (6 Buchstaben)",
+      "answer": {
+        "solution": "ANGORA",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "A"
+        ]
+      },
+      "explanation": "Angorawolle stammt vom Angorakaninchen."
+    },
+    {
+      "id": "core.crossword.m10",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "everyday",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Offener Austritt an einem Obergeschoss (6 Buchstaben)",
+      "answer": {
+        "solution": "BALKON",
+        "prefilled": [
+          "B",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Ein Balkon ragt aus der Hauswand heraus und ist offen."
+    },
+    {
+      "id": "core.crossword.m11",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Baumlose Graslandschaft, z. B. in der Mongolei (6 Buchstaben)",
+      "answer": {
+        "solution": "STEPPE",
+        "prefilled": [
+          "S",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Steppen sind trockene, baumlose Grasländer."
+    },
+    {
+      "id": "core.crossword.m12",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Afrikanisches Grasland mit vereinzelten Bäumen (7 Buchstaben)",
+      "answer": {
+        "solution": "SAVANNE",
+        "prefilled": [
+          "S",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "In der Savanne leben Löwen, Zebras und Giraffen."
+    },
+    {
+      "id": "core.crossword.m13",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Heiligensage; auch Zeichenerklärung auf einer Landkarte (7 Buchstaben)",
+      "answer": {
+        "solution": "LEGENDE",
+        "prefilled": [
+          "L",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Legende bedeutet Sage – und die Erklärung der Kartensymbole."
+    },
+    {
+      "id": "core.crossword.m14",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Schicksalsgöttinnen der nordischen Mythologie (6 Buchstaben)",
+      "answer": {
+        "solution": "NORNEN",
+        "prefilled": [
+          null,
+          "O",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die drei Nornen spinnen an der Weltesche Yggdrasil das Schicksal."
+    },
+    {
+      "id": "core.crossword.m15",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Einsiedler (6 Buchstaben)",
+      "answer": {
+        "solution": "EREMIT",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "T"
+        ]
+      },
+      "explanation": "Ein Eremit lebt zurückgezogen, oft aus religiösen Gründen."
+    },
+    {
+      "id": "core.crossword.m16",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Blechblasinstrument mit drei Ventilen (8 Buchstaben)",
+      "answer": {
+        "solution": "TROMPETE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "M",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Trompete ist das höchste Blechblasinstrument im Orchester."
+    },
+    {
+      "id": "core.crossword.m17",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Blaue Alpenblume, auch ein Schnaps (6 Buchstaben)",
+      "answer": {
+        "solution": "ENZIAN",
+        "prefilled": [
+          null,
+          null,
+          "Z",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Enzian blüht leuchtend blau; aus seinen Wurzeln wird Schnaps gebrannt."
+    },
+    {
+      "id": "core.crossword.m18",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "sport",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Paddelboot der Inuit (5 Buchstaben)",
+      "answer": {
+        "solution": "KAJAK",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Das Kajak wird mit einem Doppelpaddel bewegt."
+    },
+    {
+      "id": "core.crossword.m19",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Nördlicher Nadelwaldgürtel (5 Buchstaben)",
+      "answer": {
+        "solution": "TAIGA",
+        "prefilled": [
+          "T",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Taiga ist das größte Waldgebiet der Erde."
+    },
+    {
+      "id": "core.crossword.m20",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Flussmündung mit vielen Armen; griechischer Buchstabe (5 Buchstaben)",
+      "answer": {
+        "solution": "DELTA",
+        "prefilled": [
+          "D",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Das Delta ist nach dem dreieckigen griechischen Buchstaben Δ benannt."
+    },
+    {
+      "id": "core.crossword.m21",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von Zwerg (5 Buchstaben)",
+      "answer": {
+        "solution": "RIESE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "E"
+        ]
+      },
+      "explanation": "Der Riese ist das Gegenstück zum Zwerg."
+    },
+    {
+      "id": "core.crossword.m22",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Heiteres Musiktheater, z. B. „Die Fledermaus“ (8 Buchstaben)",
+      "answer": {
+        "solution": "OPERETTE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "T",
+          null
+        ]
+      },
+      "explanation": "„Die Fledermaus“ von Johann Strauss ist eine berühmte Operette."
+    },
+    {
+      "id": "core.crossword.m23",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "everyday",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Mähgerät mit langem Stiel und gebogenem Blatt (5 Buchstaben)",
+      "answer": {
+        "solution": "SENSE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "E"
+        ]
+      },
+      "explanation": "Mit der Sense wurde früher Gras und Getreide gemäht."
+    },
+    {
+      "id": "core.crossword.m24",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Selbstsüchtiger Mensch (6 Buchstaben)",
+      "answer": {
+        "solution": "EGOIST",
+        "prefilled": [
+          "E",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Ein Egoist denkt vor allem an sich selbst."
+    },
+    {
+      "id": "core.crossword.m25",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "everyday",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hält das Schiff am Platz (5 Buchstaben)",
+      "answer": {
+        "solution": "ANKER",
+        "prefilled": [
+          null,
+          "N",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Anker greift in den Meeresgrund und hält das Schiff fest."
+    },
+    {
+      "id": "core.crossword.m26",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Stärkster Sturm, Windstärke 12 (5 Buchstaben)",
+      "answer": {
+        "solution": "ORKAN",
+        "prefilled": [
+          "O",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Ab Windstärke 12 spricht man von einem Orkan."
+    },
+    {
+      "id": "core.crossword.m27",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Seeräuber (5 Buchstaben)",
+      "answer": {
+        "solution": "PIRAT",
+        "prefilled": [
+          null,
+          null,
+          "R",
+          null,
+          null
+        ]
+      },
+      "explanation": "Ein Pirat überfällt Schiffe auf hoher See."
+    },
+    {
+      "id": "core.crossword.m28",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "food",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Würzkraut der Sauce béarnaise (8 Buchstaben)",
+      "answer": {
+        "solution": "ESTRAGON",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "G",
+          null,
+          null
+        ]
+      },
+      "explanation": "Estragon gibt der Sauce béarnaise ihr typisches Aroma."
+    },
+    {
+      "id": "core.crossword.m29",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Heiße Springquelle, z. B. auf Island (6 Buchstaben)",
+      "answer": {
+        "solution": "GEYSIR",
+        "prefilled": [
+          "G",
+          null,
+          "Y",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Name stammt vom isländischen Geysir im Haukadalur."
+    },
+    {
+      "id": "core.crossword.m30",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "everyday",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Wertpapier, Anteil an einer AG (5 Buchstaben)",
+      "answer": {
+        "solution": "AKTIE",
+        "prefilled": [
+          "A",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Eine Aktie verbrieft einen Anteil an einer Aktiengesellschaft."
+    },
+    {
+      "id": "core.crossword.m31",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Baumlose Kältesteppe im hohen Norden (6 Buchstaben)",
+      "answer": {
+        "solution": "TUNDRA",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "R",
+          null
+        ]
+      },
+      "explanation": "In der Tundra wachsen nur Moose, Flechten und Zwergsträucher."
+    },
+    {
+      "id": "core.crossword.m32",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Schweifstern (5 Buchstaben)",
+      "answer": {
+        "solution": "KOMET",
+        "prefilled": [
+          null,
+          "O",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Ein Komet bildet in Sonnennähe einen leuchtenden Schweif."
+    },
+    {
+      "id": "core.crossword.m33",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Tapfer, unerschrocken (5 Buchstaben)",
+      "answer": {
+        "solution": "MUTIG",
+        "prefilled": [
+          null,
+          null,
+          "T",
+          null,
+          null
+        ]
+      },
+      "explanation": "Mutig ist ein anderes Wort für tapfer."
+    },
+    {
+      "id": "core.crossword.h01",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Haremsdienerin (8 Buchstaben)",
+      "answer": {
+        "solution": "ODALISKE",
+        "prefilled": [
+          null,
+          null,
+          "A",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Odaliske nannte man eine Sklavin im Harem des Sultans."
+    },
+    {
+      "id": "core.crossword.h02",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Nachahmer ohne eigene Schöpferkraft (7 Buchstaben)",
+      "answer": {
+        "solution": "EPIGONE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "G",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Ein Epigone ahmt das Werk großer Vorbilder nur nach."
+    },
+    {
+      "id": "core.crossword.h03",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Rachegöttinnen der griechischen Sage (8 Buchstaben)",
+      "answer": {
+        "solution": "ERINNYEN",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "N",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Erinnyen verfolgten Frevler; die Römer nannten sie Furien."
+    },
+    {
+      "id": "core.crossword.h04",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hoher Marineoffizier; auch ein Schmetterling (7 Buchstaben)",
+      "answer": {
+        "solution": "ADMIRAL",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "L"
+        ]
+      },
+      "explanation": "Admiral ist ein Marinerang – und ein rot-schwarzer Tagfalter."
+    },
+    {
+      "id": "core.crossword.h05",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Weissagungsstätte, z. B. in Delphi (6 Buchstaben)",
+      "answer": {
+        "solution": "ORAKEL",
+        "prefilled": [
+          "O",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Das Orakel von Delphi war das berühmteste der Antike."
+    },
+    {
+      "id": "core.crossword.h06",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Mittelalterlicher Minnesänger Südfrankreichs (10 Buchstaben)",
+      "answer": {
+        "solution": "TROUBADOUR",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "U",
+          null
+        ]
+      },
+      "explanation": "Troubadoure dichteten und sangen in altokzitanischer Sprache."
+    },
+    {
+      "id": "core.crossword.h07",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Jahrbuch, Kalender mit Beiträgen (8 Buchstaben)",
+      "answer": {
+        "solution": "ALMANACH",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "H"
+        ]
+      },
+      "explanation": "Ein Almanach ist ein jährlich erscheinendes Buch mit Kalender und Texten."
+    },
+    {
+      "id": "core.crossword.h08",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Speise der griechischen Götter (8 Buchstaben)",
+      "answer": {
+        "solution": "AMBROSIA",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "S",
+          null,
+          null
+        ]
+      },
+      "explanation": "Ambrosia verlieh den Göttern Unsterblichkeit."
+    },
+    {
+      "id": "core.crossword.h09",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Trank der Götter; auch süßer Blütensaft (6 Buchstaben)",
+      "answer": {
+        "solution": "NEKTAR",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "A",
+          null
+        ]
+      },
+      "explanation": "Nektar tranken die olympischen Götter – Bienen sammeln ihn aus Blüten."
+    },
+    {
+      "id": "core.crossword.h10",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Linie gleichen Luftdrucks auf der Wetterkarte (7 Buchstaben)",
+      "answer": {
+        "solution": "ISOBARE",
+        "prefilled": [
+          null,
+          "S",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Isobaren verbinden Orte mit gleichem Luftdruck."
+    },
+    {
+      "id": "core.crossword.h11",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Ritter am Hof Karls des Großen; treuer Gefolgsmann (7 Buchstaben)",
+      "answer": {
+        "solution": "PALADIN",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die zwölf Paladine Karls des Großen sind aus dem Rolandslied bekannt."
+    },
+    {
+      "id": "core.crossword.h12",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Starres Luftschiff (8 Buchstaben)",
+      "answer": {
+        "solution": "ZEPPELIN",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Benannt nach Ferdinand Graf von Zeppelin."
+    },
+    {
+      "id": "core.crossword.h13",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Wort aus umgestellten Buchstaben eines anderen (8 Buchstaben)",
+      "answer": {
+        "solution": "ANAGRAMM",
+        "prefilled": [
+          null,
+          null,
+          "A",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Ein Anagramm entsteht durch Umstellen der Buchstaben, z. B. Lampe – Palme."
+    },
+    {
+      "id": "core.crossword.h14",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Wort, das vorwärts wie rückwärts gleich lautet (9 Buchstaben)",
+      "answer": {
+        "solution": "PALINDROM",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Ein Palindrom wie „Rentner“ liest sich in beide Richtungen gleich."
+    },
+    {
+      "id": "core.crossword.h15",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Sprachbild, bildhafter Ausdruck (8 Buchstaben)",
+      "answer": {
+        "solution": "METAPHER",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Eine Metapher überträgt ein Wort in einen anderen Zusammenhang, z. B. „Löwenmut“."
+    },
+    {
+      "id": "core.crossword.h16",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gedächtnisverlust (7 Buchstaben)",
+      "answer": {
+        "solution": "AMNESIE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Amnesie ist der medizinische Begriff für Gedächtnisverlust."
+    },
+    {
+      "id": "core.crossword.h17",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Ägyptische Steinsäule mit Pyramidenspitze (7 Buchstaben)",
+      "answer": {
+        "solution": "OBELISK",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "K"
+        ]
+      },
+      "explanation": "Obelisken standen paarweise vor ägyptischen Tempeln."
+    },
+    {
+      "id": "core.crossword.h18",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Prunksarg aus Stein (9 Buchstaben)",
+      "answer": {
+        "solution": "SARKOPHAG",
+        "prefilled": [
+          "S",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Im Sarkophag wurden z. B. Pharaonen bestattet."
+    },
+    {
+      "id": "core.crossword.h19",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Inselgruppe, Inselmeer (8 Buchstaben)",
+      "answer": {
+        "solution": "ARCHIPEL",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Ein Archipel ist eine Gruppe von Inseln, z. B. die Ägäis-Inseln."
+    },
+    {
+      "id": "core.crossword.h20",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Kalter Fallwind im Rhônetal (7 Buchstaben)",
+      "answer": {
+        "solution": "MISTRAL",
+        "prefilled": [
+          null,
+          "I",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Mistral weht aus Norden durch das Rhônetal bis zum Mittelmeer."
+    },
+    {
+      "id": "core.crossword.h21",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Musikalische Tempoangabe: lebhaft, schnell (7 Buchstaben)",
+      "answer": {
+        "solution": "ALLEGRO",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "E",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Allegro bedeutet in der Musik lebhaft und schnell."
+    },
+    {
+      "id": "core.crossword.h22",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Musikalisches Haltezeichen über einer Note (7 Buchstaben)",
+      "answer": {
+        "solution": "FERMATE",
+        "prefilled": [
+          "F",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Fermate zeigt an, dass ein Ton länger ausgehalten wird."
+    },
+    {
+      "id": "core.crossword.h23",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Leben einer Religionsgruppe in der Zerstreuung (8 Buchstaben)",
+      "answer": {
+        "solution": "DIASPORA",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "R",
+          null
+        ]
+      },
+      "explanation": "Diaspora (griechisch „Zerstreuung“) bezeichnet Gemeinschaften fern der Heimat."
+    },
+    {
+      "id": "core.crossword.h24",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Kleiner Geldbeitrag, Scherflein (6 Buchstaben)",
+      "answer": {
+        "solution": "OBOLUS",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "U",
+          null
+        ]
+      },
+      "explanation": "Der Obolus war eine kleine altgriechische Münze."
+    },
+    {
+      "id": "core.crossword.h25",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Sagenkönig, der ewig einen Stein bergauf rollt (8 Buchstaben)",
+      "answer": {
+        "solution": "SISYPHOS",
+        "prefilled": [
+          null,
+          "I",
+          null,
+          null,
+          null,
+          null,
+          "O",
+          null
+        ]
+      },
+      "explanation": "Sisyphos muss in der Unterwelt einen Felsbrocken immer wieder bergauf wälzen."
+    },
+    {
+      "id": "core.crossword.h26",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Dreiköpfiger Höllenhund der griechischen Sage (8 Buchstaben)",
+      "answer": {
+        "solution": "ZERBERUS",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "S"
+        ]
+      },
+      "explanation": "Zerberus (Kerberos) bewacht den Eingang zur Unterwelt."
+    },
+    {
+      "id": "core.crossword.h27",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Griechischer Held, nur an der Ferse verwundbar (8 Buchstaben)",
+      "answer": {
+        "solution": "ACHILLES",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "S"
+        ]
+      },
+      "explanation": "Die Achillesferse wurde dem Helden vor Troja zum Verhängnis."
+    },
+    {
+      "id": "core.crossword.h28",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Klagelied, wehmütiges Gedicht (6 Buchstaben)",
+      "answer": {
+        "solution": "ELEGIE",
+        "prefilled": [
+          null,
+          null,
+          "E",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Elegie ist ein Gedicht im Ton der Trauer oder Wehmut."
+    },
+    {
+      "id": "core.crossword.h29",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Nachwort, Schlussrede (6 Buchstaben)",
+      "answer": {
+        "solution": "EPILOG",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "G"
+        ]
+      },
+      "explanation": "Der Epilog ist das Gegenstück zum Prolog."
+    },
+    {
+      "id": "core.crossword.h30",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Heimliche Nachricht aus dem Gefängnis (8 Buchstaben)",
+      "answer": {
+        "solution": "KASSIBER",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "E",
+          null
+        ]
+      },
+      "explanation": "Kassiber werden von Häftlingen heimlich nach draußen geschmuggelt."
+    },
+    {
+      "id": "core.crossword.h31",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Landstreicher (8 Buchstaben)",
+      "answer": {
+        "solution": "VAGABUND",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "D"
+        ]
+      },
+      "explanation": "Ein Vagabund zieht ohne festen Wohnsitz umher."
+    },
+    {
+      "id": "core.crossword.h32",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Abtrünniger (7 Buchstaben)",
+      "answer": {
+        "solution": "RENEGAT",
+        "prefilled": [
+          null,
+          null,
+          "N",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Ein Renegat hat seinen Glauben oder seine Überzeugung verlassen."
+    },
+    {
+      "id": "core.crossword.h33",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Warnzeichen, nach der Schrift an der Wand bei Belsazars Gastmahl (9 Buchstaben)",
+      "answer": {
+        "solution": "MENETEKEL",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "E",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Das Menetekel kündigte im Buch Daniel den Untergang Belsazars an."
+    },
+    {
+      "id": "core.crossword.e34",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Frankreichs (5 Buchstaben)",
+      "answer": {
+        "solution": "PARIS",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Paris liegt an der Seine und ist die Hauptstadt Frankreichs."
+    },
+    {
+      "id": "core.crossword.e35",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Spaniens (6 Buchstaben)",
+      "answer": {
+        "solution": "MADRID",
+        "prefilled": [
+          null,
+          null,
+          "D",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Madrid liegt im Zentrum der Iberischen Halbinsel und ist Spaniens Hauptstadt."
+    },
+    {
+      "id": "core.crossword.e36",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Tschechiens (4 Buchstaben)",
+      "answer": {
+        "solution": "PRAG",
+        "prefilled": [
+          null,
+          null,
+          "A",
+          null
+        ]
+      },
+      "explanation": "Prag liegt an der Moldau und ist die Hauptstadt Tschechiens."
+    },
+    {
+      "id": "core.crossword.e37",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Griechenlands (5 Buchstaben)",
+      "answer": {
+        "solution": "ATHEN",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "E",
+          null
+        ]
+      },
+      "explanation": "Athen ist die Hauptstadt Griechenlands; über der Stadt thront die Akropolis."
+    },
+    {
+      "id": "core.crossword.e38",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Ägyptens (5 Buchstaben)",
+      "answer": {
+        "solution": "KAIRO",
+        "prefilled": [
+          "K",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Kairo liegt am Nil und ist die Hauptstadt Ägyptens."
+    },
+    {
+      "id": "core.crossword.e39",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Perus (4 Buchstaben)",
+      "answer": {
+        "solution": "LIMA",
+        "prefilled": [
+          null,
+          "I",
+          null,
+          null
+        ]
+      },
+      "explanation": "Lima ist die Hauptstadt Perus und liegt an der Pazifikküste."
+    },
+    {
+      "id": "core.crossword.e40",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Russlands (6 Buchstaben)",
+      "answer": {
+        "solution": "MOSKAU",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "K",
+          null,
+          null
+        ]
+      },
+      "explanation": "Moskau ist die Hauptstadt Russlands; ihr Zentrum ist der Kreml."
+    },
+    {
+      "id": "core.crossword.e41",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Ehemaliger Regierungssitz der Bundesrepublik, am Rhein (4 Buchstaben)",
+      "answer": {
+        "solution": "BONN",
+        "prefilled": [
+          null,
+          "O",
+          null,
+          null
+        ]
+      },
+      "explanation": "Bonn war von 1949 bis 1990 Hauptstadt der Bundesrepublik und bis 1999 Regierungssitz."
+    },
+    {
+      "id": "core.crossword.e42",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Fluss durch Köln und Düsseldorf (5 Buchstaben)",
+      "answer": {
+        "solution": "RHEIN",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "N"
+        ]
+      },
+      "explanation": "Der Rhein fließt durch Köln und Düsseldorf und mündet in die Nordsee."
+    },
+    {
+      "id": "core.crossword.e43",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Fluss durch Dresden und Hamburg (4 Buchstaben)",
+      "answer": {
+        "solution": "ELBE",
+        "prefilled": [
+          null,
+          "L",
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Elbe entspringt in Tschechien und fließt über Dresden und Hamburg in die Nordsee."
+    },
+    {
+      "id": "core.crossword.e44",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Grenzfluss zwischen Deutschland und Polen (4 Buchstaben)",
+      "answer": {
+        "solution": "ODER",
+        "prefilled": [
+          null,
+          null,
+          "E",
+          null
+        ]
+      },
+      "explanation": "Die Oder bildet zusammen mit der Neiße einen großen Teil der deutsch-polnischen Grenze."
+    },
+    {
+      "id": "core.crossword.e45",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Fluss durch Frankfurt und Würzburg (4 Buchstaben)",
+      "answer": {
+        "solution": "MAIN",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "N"
+        ]
+      },
+      "explanation": "Der Main fließt durch Würzburg und Frankfurt und mündet bei Mainz in den Rhein."
+    },
+    {
+      "id": "core.crossword.e46",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Fluss durch München (4 Buchstaben)",
+      "answer": {
+        "solution": "ISAR",
+        "prefilled": [
+          null,
+          null,
+          "A",
+          null
+        ]
+      },
+      "explanation": "Die Isar kommt aus Tirol, fließt durch München und mündet in die Donau."
+    },
+    {
+      "id": "core.crossword.e47",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Fluss durch Berlin, an dem der Reichstag liegt (5 Buchstaben)",
+      "answer": {
+        "solution": "SPREE",
+        "prefilled": [
+          null,
+          null,
+          "R",
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Spree fließt durch Berlin, direkt am Reichstagsgebäude vorbei."
+    },
+    {
+      "id": "core.crossword.e48",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hochgebirge mit Zugspitze und Matterhorn (5 Buchstaben)",
+      "answer": {
+        "solution": "ALPEN",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "E",
+          null
+        ]
+      },
+      "explanation": "Die Alpen sind das höchste Gebirge Mitteleuropas; dazu gehören Zugspitze und Matterhorn."
+    },
+    {
+      "id": "core.crossword.e49",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Mittelgebirge mit dem Brocken (4 Buchstaben)",
+      "answer": {
+        "solution": "HARZ",
+        "prefilled": [
+          null,
+          null,
+          "R",
+          null
+        ]
+      },
+      "explanation": "Der Brocken ist mit 1141 m der höchste Berg des Harzes."
+    },
+    {
+      "id": "core.crossword.e50",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Größter Kontinent der Erde (5 Buchstaben)",
+      "answer": {
+        "solution": "ASIEN",
+        "prefilled": [
+          null,
+          null,
+          "I",
+          null,
+          null
+        ]
+      },
+      "explanation": "Asien ist nach Fläche und Bevölkerung der größte Kontinent."
+    },
+    {
+      "id": "core.crossword.e51",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Größte Raubkatze, orange mit schwarzen Streifen (5 Buchstaben)",
+      "answer": {
+        "solution": "TIGER",
+        "prefilled": [
+          "T",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Tiger ist die größte Katzenart der Welt."
+    },
+    {
+      "id": "core.crossword.e52",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "König der Tiere (5 Buchstaben)",
+      "answer": {
+        "solution": "LOEWE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "W",
+          null
+        ]
+      },
+      "explanation": "Der Löwe gilt als „König der Tiere“; die Männchen tragen eine Mähne."
+    },
+    {
+      "id": "core.crossword.e53",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Insekt, das Honig sammelt (5 Buchstaben)",
+      "answer": {
+        "solution": "BIENE",
+        "prefilled": [
+          null,
+          "I",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Honigbienen sammeln Nektar und machen daraus Honig."
+    },
+    {
+      "id": "core.crossword.e54",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Weibliches Rind (3 Buchstaben)",
+      "answer": {
+        "solution": "KUH",
+        "prefilled": [
+          "K",
+          null,
+          null
+        ]
+      },
+      "explanation": "Ein weibliches Rind, das schon gekalbt hat, heißt Kuh."
+    },
+    {
+      "id": "core.crossword.e55",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Weibliches Huhn (5 Buchstaben)",
+      "answer": {
+        "solution": "HENNE",
+        "prefilled": [
+          null,
+          "E",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Henne ist das weibliche Huhn; das Männchen heißt Hahn."
+    },
+    {
+      "id": "core.crossword.e56",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Rotpelziges Raubtier, in Fabeln besonders schlau (5 Buchstaben)",
+      "answer": {
+        "solution": "FUCHS",
+        "prefilled": [
+          null,
+          null,
+          "C",
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Rotfuchs gilt in Fabeln als listig, etwa als „Reineke“."
+    },
+    {
+      "id": "core.crossword.e57",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Nachtvogel, Symbol der Weisheit (4 Buchstaben)",
+      "answer": {
+        "solution": "EULE",
+        "prefilled": [
+          null,
+          "U",
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Eule war schon in der Antike das Tier der Göttin Athene und Sinnbild der Weisheit."
+    },
+    {
+      "id": "core.crossword.e58",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Größtes Meeressäugetier (3 Buchstaben)",
+      "answer": {
+        "solution": "WAL",
+        "prefilled": [
+          null,
+          null,
+          "L"
+        ]
+      },
+      "explanation": "Der Blauwal ist das größte Tier, das je gelebt hat."
+    },
+    {
+      "id": "core.crossword.e59",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Raubfisch mit dreieckiger Rückenflosse (3 Buchstaben)",
+      "answer": {
+        "solution": "HAI",
+        "prefilled": [
+          null,
+          "A",
+          null
+        ]
+      },
+      "explanation": "Haie sind Knorpelfische; ihre Rückenflosse ragt oft aus dem Wasser."
+    },
+    {
+      "id": "core.crossword.e60",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Schlangenförmiger Speisefisch (3 Buchstaben)",
+      "answer": {
+        "solution": "AAL",
+        "prefilled": [
+          null,
+          "A",
+          null
+        ]
+      },
+      "explanation": "Der Aal sieht aus wie eine Schlange und wird gern geräuchert gegessen."
+    },
+    {
+      "id": "core.crossword.e61",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Quakender Wasservogel (4 Buchstaben)",
+      "answer": {
+        "solution": "ENTE",
+        "prefilled": [
+          null,
+          null,
+          "T",
+          null
+        ]
+      },
+      "explanation": "Enten sind Wasservögel mit breitem Schnabel; sie quaken."
+    },
+    {
+      "id": "core.crossword.e62",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Kletterndes Tier im Dschungel, frisst gern Bananen (4 Buchstaben)",
+      "answer": {
+        "solution": "AFFE",
+        "prefilled": [
+          null,
+          "F",
+          null,
+          null
+        ]
+      },
+      "explanation": "Affen sind Primaten und klettern geschickt durch die Bäume."
+    },
+    {
+      "id": "core.crossword.e63",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Laubbaum mit gelappten Blättern, Sinnbild der Standhaftigkeit (5 Buchstaben)",
+      "answer": {
+        "solution": "EICHE",
+        "prefilled": [
+          null,
+          "I",
+          null,
+          null,
+          "E"
+        ]
+      },
+      "explanation": "Die Eiche trägt gelappte Blätter und Eicheln; sie gilt als Symbol der Stärke."
+    },
+    {
+      "id": "core.crossword.e64",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Laubbaum mit weißer Rinde (5 Buchstaben)",
+      "answer": {
+        "solution": "BIRKE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "E"
+        ]
+      },
+      "explanation": "Die Birke erkennt man an ihrer weißen, schwarz gefleckten Rinde."
+    },
+    {
+      "id": "core.crossword.e65",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Zwiebelblume, Wahrzeichen Hollands (5 Buchstaben)",
+      "answer": {
+        "solution": "TULPE",
+        "prefilled": [
+          "T",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Tulpe ist eine Zwiebelblume und das Blumensymbol der Niederlande."
+    },
+    {
+      "id": "core.crossword.e66",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Pflanze, vierblättrig ein Glücksbringer (4 Buchstaben)",
+      "answer": {
+        "solution": "KLEE",
+        "prefilled": [
+          null,
+          "L",
+          null,
+          null
+        ]
+      },
+      "explanation": "Klee hat meist drei Blätter; ein vierblättriges Kleeblatt gilt als Glücksbringer."
+    },
+    {
+      "id": "core.crossword.e67",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Edelmetall mit dem chemischen Symbol Au (4 Buchstaben)",
+      "answer": {
+        "solution": "GOLD",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "D"
+        ]
+      },
+      "explanation": "Das Symbol Au kommt vom lateinischen „aurum“."
+    },
+    {
+      "id": "core.crossword.e68",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Metall mit dem chemischen Symbol Fe (5 Buchstaben)",
+      "answer": {
+        "solution": "EISEN",
+        "prefilled": [
+          null,
+          null,
+          "S",
+          null,
+          null
+        ]
+      },
+      "explanation": "Fe steht für lateinisch „ferrum“."
+    },
+    {
+      "id": "core.crossword.e69",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Stern im Zentrum unseres Planetensystems (5 Buchstaben)",
+      "answer": {
+        "solution": "SONNE",
+        "prefilled": [
+          "S",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Sonne ist ein Stern; alle Planeten unseres Systems kreisen um sie."
+    },
+    {
+      "id": "core.crossword.e70",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Der Rote Planet (4 Buchstaben)",
+      "answer": {
+        "solution": "MARS",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Mars erscheint rötlich, weil sein Boden viel Eisenoxid enthält."
+    },
+    {
+      "id": "core.crossword.e71",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Dritter Planet von der Sonne aus (4 Buchstaben)",
+      "answer": {
+        "solution": "ERDE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "E"
+        ]
+      },
+      "explanation": "Die Erde ist der dritte Planet und der einzige bekannte mit Leben."
+    },
+    {
+      "id": "core.crossword.e72",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von klein (5 Buchstaben)",
+      "answer": {
+        "solution": "GROSS",
+        "prefilled": [
+          null,
+          "R",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Groß ist das Gegenteil von klein."
+    },
+    {
+      "id": "core.crossword.e73",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von jung (3 Buchstaben)",
+      "answer": {
+        "solution": "ALT",
+        "prefilled": [
+          null,
+          "L",
+          null
+        ]
+      },
+      "explanation": "Alt ist das Gegenteil von jung."
+    },
+    {
+      "id": "core.crossword.e74",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von hell (6 Buchstaben)",
+      "answer": {
+        "solution": "DUNKEL",
+        "prefilled": [
+          null,
+          null,
+          "N",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Dunkel ist das Gegenteil von hell."
+    },
+    {
+      "id": "core.crossword.e75",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von reich (3 Buchstaben)",
+      "answer": {
+        "solution": "ARM",
+        "prefilled": [
+          null,
+          null,
+          "M"
+        ]
+      },
+      "explanation": "Arm ist das Gegenteil von reich."
+    },
+    {
+      "id": "core.crossword.e76",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von spät (5 Buchstaben)",
+      "answer": {
+        "solution": "FRUEH",
+        "prefilled": [
+          null,
+          null,
+          "U",
+          null,
+          null
+        ]
+      },
+      "explanation": "Früh ist das Gegenteil von spät."
+    },
+    {
+      "id": "core.crossword.e77",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von dünn (4 Buchstaben)",
+      "answer": {
+        "solution": "DICK",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "K"
+        ]
+      },
+      "explanation": "Dick ist das Gegenteil von dünn."
+    },
+    {
+      "id": "core.crossword.e78",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Farbe des wolkenlosen Himmels (4 Buchstaben)",
+      "answer": {
+        "solution": "BLAU",
+        "prefilled": [
+          "B",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Himmel erscheint blau, weil die Luft blaues Licht stärker streut."
+    },
+    {
+      "id": "core.crossword.e79",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Farbe reifer Tomaten (3 Buchstaben)",
+      "answer": {
+        "solution": "ROT",
+        "prefilled": [
+          null,
+          null,
+          "T"
+        ]
+      },
+      "explanation": "Reife Tomaten sind rot."
+    },
+    {
+      "id": "core.crossword.e80",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für Mediziner (4 Buchstaben)",
+      "answer": {
+        "solution": "ARZT",
+        "prefilled": [
+          null,
+          "R",
+          null,
+          null
+        ]
+      },
+      "explanation": "Ein Arzt ist ein Mediziner, umgangssprachlich auch „Doktor“."
+    },
+    {
+      "id": "core.crossword.e81",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für Zaster, Moneten (4 Buchstaben)",
+      "answer": {
+        "solution": "GELD",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "D"
+        ]
+      },
+      "explanation": "Zaster, Moneten und Kohle sind umgangssprachliche Wörter für Geld."
+    },
+    {
+      "id": "core.crossword.e82",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für gescheit (4 Buchstaben)",
+      "answer": {
+        "solution": "KLUG",
+        "prefilled": [
+          null,
+          null,
+          "U",
+          null
+        ]
+      },
+      "explanation": "Klug und gescheit bedeuten beide: mit Verstand begabt."
+    },
+    {
+      "id": "core.crossword.e83",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für heiter, glücklich (4 Buchstaben)",
+      "answer": {
+        "solution": "FROH",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "H"
+        ]
+      },
+      "explanation": "Froh bedeutet heiter oder glücklich."
+    },
+    {
+      "id": "core.crossword.e84",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für behände, wendig (5 Buchstaben)",
+      "answer": {
+        "solution": "FLINK",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "K"
+        ]
+      },
+      "explanation": "Flink bedeutet schnell und geschickt, also behände."
+    },
+    {
+      "id": "core.crossword.e85",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Oberbegriff für Äpfel, Birnen und Kirschen (4 Buchstaben)",
+      "answer": {
+        "solution": "OBST",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "T"
+        ]
+      },
+      "explanation": "Äpfel, Birnen und Kirschen gehören zum Obst."
+    },
+    {
+      "id": "core.crossword.e86",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Oberbegriff für Tisch, Stuhl und Schrank (6 Buchstaben)",
+      "answer": {
+        "solution": "MOEBEL",
+        "prefilled": [
+          "M",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Tisch, Stuhl und Schrank sind Möbel."
+    },
+    {
+      "id": "core.crossword.e87",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Oberbegriff für Amsel, Meise und Spatz (5 Buchstaben)",
+      "answer": {
+        "solution": "VOGEL",
+        "prefilled": [
+          "V",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Amsel, Meise und Spatz sind Singvögel."
+    },
+    {
+      "id": "core.crossword.e88",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Oberbegriff für Linde, Ahorn und Buche (4 Buchstaben)",
+      "answer": {
+        "solution": "BAUM",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "M"
+        ]
+      },
+      "explanation": "Linde, Ahorn und Buche sind Laubbäume."
+    },
+    {
+      "id": "core.crossword.e89",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Oberbegriff für Januar, Mai und Oktober (5 Buchstaben)",
+      "answer": {
+        "solution": "MONAT",
+        "prefilled": [
+          null,
+          null,
+          "N",
+          null,
+          null
+        ]
+      },
+      "explanation": "Januar, Mai und Oktober sind drei der zwölf Monate."
+    },
+    {
+      "id": "core.crossword.e90",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Oberbegriff für Gelb, Grün und Lila (5 Buchstaben)",
+      "answer": {
+        "solution": "FARBE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "E"
+        ]
+      },
+      "explanation": "Gelb, Grün und Lila sind Farben."
+    },
+    {
+      "id": "core.crossword.e91",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "riddle",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Wer bin ich? Ich habe einen Docht und werde beim Leuchten immer kürzer (5 Buchstaben)",
+      "answer": {
+        "solution": "KERZE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "E"
+        ]
+      },
+      "explanation": "Eine Kerze brennt am Docht und wird dabei Stück für Stück kürzer."
+    },
+    {
+      "id": "core.crossword.e92",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "riddle",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Wer bin ich? Ich habe Zeiger und ein Zifferblatt (3 Buchstaben)",
+      "answer": {
+        "solution": "UHR",
+        "prefilled": [
+          null,
+          "H",
+          null
+        ]
+      },
+      "explanation": "Eine Uhr zeigt mit ihren Zeigern auf dem Zifferblatt die Zeit an."
+    },
+    {
+      "id": "core.crossword.e93",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "riddle",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Wer bin ich? Ich sitze auf der Nase und helfe beim Sehen (6 Buchstaben)",
+      "answer": {
+        "solution": "BRILLE",
+        "prefilled": [
+          null,
+          null,
+          "I",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Eine Brille sitzt auf Nase und Ohren und gleicht Sehschwächen aus."
+    },
+    {
+      "id": "core.crossword.e94",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "riddle",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Wer bin ich? Ich habe zwei Klingen und schneide Papier (6 Buchstaben)",
+      "answer": {
+        "solution": "SCHERE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "E"
+        ]
+      },
+      "explanation": "Eine Schere schneidet mit zwei gegeneinander bewegten Klingen."
+    },
+    {
+      "id": "core.crossword.e95",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Weiße Flocken, die im Winter fallen (6 Buchstaben)",
+      "answer": {
+        "solution": "SCHNEE",
+        "prefilled": [
+          null,
+          null,
+          "H",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Schnee besteht aus Eiskristallen, die als Flocken fallen."
+    },
+    {
+      "id": "core.crossword.e96",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "food",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Grundnahrungsmittel vom Bäcker, z. B. aus Roggen oder Vollkorn (4 Buchstaben)",
+      "answer": {
+        "solution": "BROT",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "T"
+        ]
+      },
+      "explanation": "Brot wird aus Mehl, Wasser und einem Triebmittel gebacken."
+    },
+    {
+      "id": "core.crossword.e97",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "food",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Milchprodukt, z. B. Gouda oder Emmentaler (5 Buchstaben)",
+      "answer": {
+        "solution": "KAESE",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Gouda und Emmentaler sind bekannte Käsesorten."
+    },
+    {
+      "id": "core.crossword.e98",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für Violine (5 Buchstaben)",
+      "answer": {
+        "solution": "GEIGE",
+        "prefilled": [
+          null,
+          null,
+          "I",
+          null,
+          null
+        ]
+      },
+      "explanation": "Geige ist das deutsche Alltagswort für die Violine."
+    },
+    {
+      "id": "core.crossword.e99",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Großes Zupfinstrument mit vielen Saiten (5 Buchstaben)",
+      "answer": {
+        "solution": "HARFE",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Konzertharfe hat meist 47 Saiten, die mit den Fingern gezupft werden."
+    },
+    {
+      "id": "core.crossword.e100",
+      "difficulty": "easy",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Himmelsrichtung, Gegenteil von Süden (6 Buchstaben)",
+      "answer": {
+        "solution": "NORDEN",
+        "prefilled": [
+          null,
+          null,
+          "R",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Norden liegt Süden gegenüber; die Kompassnadel zeigt dorthin."
+    },
+    {
+      "id": "core.crossword.h34",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Listenreicher Held, der nach dem Trojanischen Krieg zehn Jahre heimirrte (8 Buchstaben)",
+      "answer": {
+        "solution": "ODYSSEUS",
+        "prefilled": [
+          "O",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Laut Homers Epos irrte Odysseus zehn Jahre umher, bevor er nach Ithaka heimkehrte."
+    },
+    {
+      "id": "core.crossword.h35",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Geflügeltes Pferd der griechischen Sage (7 Buchstaben)",
+      "answer": {
+        "solution": "PEGASUS",
+        "prefilled": [
+          null,
+          null,
+          "G",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Pegasus entsprang dem Hals der Medusa, als Perseus sie enthauptete."
+    },
+    {
+      "id": "core.crossword.h36",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Titan, der den Menschen das Feuer brachte (10 Buchstaben)",
+      "answer": {
+        "solution": "PROMETHEUS",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Zur Strafe wurde Prometheus an einen Felsen im Kaukasus geschmiedet."
+    },
+    {
+      "id": "core.crossword.h37",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Griechische Göttin der Vergeltung (7 Buchstaben)",
+      "answer": {
+        "solution": "NEMESIS",
+        "prefilled": [
+          "N",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Nemesis bestraft Hochmut; ihr Name steht heute allgemein für die gerechte Strafe."
+    },
+    {
+      "id": "core.crossword.h38",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Luftsprung; närrischer Streich (8 Buchstaben)",
+      "answer": {
+        "solution": "KAPRIOLE",
+        "prefilled": [
+          "K",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Kapriole kommt vom italienischen „capriola“, Bocksprung."
+    },
+    {
+      "id": "core.crossword.h39",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Säule oder Denkmal aus einem einzigen Steinblock (8 Buchstaben)",
+      "answer": {
+        "solution": "MONOLITH",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "I",
+          null,
+          null
+        ]
+      },
+      "explanation": "Griechisch „monos“ (allein) und „lithos“ (Stein): ein Monolith ist aus einem Stück."
+    },
+    {
+      "id": "core.crossword.h40",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Grabinschrift (7 Buchstaben)",
+      "answer": {
+        "solution": "EPITAPH",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Das Wort kommt aus dem Griechischen: „epi“ (auf) und „taphos“ (Grab)."
+    },
+    {
+      "id": "core.crossword.h41",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Kurze, pointierte Geschichte über eine bekannte Person (8 Buchstaben)",
+      "answer": {
+        "solution": "ANEKDOTE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "E"
+        ]
+      },
+      "explanation": "Eine Anekdote charakterisiert eine Person durch eine knappe, oft witzige Begebenheit."
+    },
+    {
+      "id": "core.crossword.h42",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Geistreicher, knapp formulierter Gedanke eines Autors (10 Buchstaben)",
+      "answer": {
+        "solution": "APHORISMUS",
+        "prefilled": [
+          null,
+          "P",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Aphorismen sind kurze Gedankensplitter, berühmt etwa die von Georg Christoph Lichtenberg."
+    },
+    {
+      "id": "core.crossword.h43",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Römische Wasserleitung über Bögen (9 Buchstaben)",
+      "answer": {
+        "solution": "AQUAEDUKT",
+        "prefilled": [
+          null,
+          "Q",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Aquädukte führten Wasser über Brückenbögen in römische Städte, z. B. der Pont du Gard."
+    },
+    {
+      "id": "core.crossword.h44",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Antikes zweihenkliges Gefäß für Wein oder Öl (7 Buchstaben)",
+      "answer": {
+        "solution": "AMPHORE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "E"
+        ]
+      },
+      "explanation": "Amphoren waren bauchige Tongefäße mit zwei Henkeln, die Transportbehälter der Antike."
+    },
+    {
+      "id": "core.crossword.h45",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Schwarzer Wasservogel, in Asien zum Fischfang abgerichtet (8 Buchstaben)",
+      "answer": {
+        "solution": "KORMORAN",
+        "prefilled": [
+          null,
+          null,
+          "R",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Kormorane tauchen nach Fischen; in China und Japan werden sie traditionell zum Fischen eingesetzt."
+    },
+    {
+      "id": "core.crossword.h46",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Seevogel mit der größten Flügelspannweite (8 Buchstaben)",
+      "answer": {
+        "solution": "ALBATROS",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Wanderalbatros erreicht über drei Meter Spannweite, mehr als jeder andere lebende Vogel."
+    },
+    {
+      "id": "core.crossword.h47",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Jahreszeitlicher Wind in Süd- und Südostasien (6 Buchstaben)",
+      "answer": {
+        "solution": "MONSUN",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "U",
+          null
+        ]
+      },
+      "explanation": "Der Sommermonsun bringt Indien die Regenzeit."
+    },
+    {
+      "id": "core.crossword.h48",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "everyday",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Glücksbringer, Amulett (8 Buchstaben)",
+      "answer": {
+        "solution": "TALISMAN",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "S",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Ein Talisman soll seinem Träger Glück bringen und Unheil abwehren."
+    },
+    {
+      "id": "core.crossword.h49",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "riddle",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Wer bin ich? Ich flüstere im Theater den Schauspielern den Text zu (9 Buchstaben)",
+      "answer": {
+        "solution": "SOUFFLEUR",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "L",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Souffleur hilft bei Textlücken; französisch „souffler“ heißt flüstern."
+    },
+    {
+      "id": "core.crossword.h50",
+      "difficulty": "hard",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Irrgarten; Gefängnis des Minotauros auf Kreta (9 Buchstaben)",
+      "answer": {
+        "solution": "LABYRINTH",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Daidalos baute es für König Minos; Theseus fand mit Ariadnes Faden wieder hinaus."
+    },
+    {
+      "id": "core.crossword.m34",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Portugals (8 Buchstaben)",
+      "answer": {
+        "solution": "LISSABON",
+        "prefilled": [
+          "L",
+          null,
+          null,
+          null,
+          "A",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Lissabon liegt an der Mündung des Tejo in den Atlantik."
+    },
+    {
+      "id": "core.crossword.m35",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Rumäniens (8 Buchstaben)",
+      "answer": {
+        "solution": "BUKAREST",
+        "prefilled": [
+          "B",
+          null,
+          null,
+          null,
+          "R",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Bukarest ist mit rund 1,7 Millionen Einwohnern (Stand: 2021) die größte Stadt Rumäniens."
+    },
+    {
+      "id": "core.crossword.m36",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Bulgariens (5 Buchstaben)",
+      "answer": {
+        "solution": "SOFIA",
+        "prefilled": [
+          "S",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Sofia liegt am Fuß des Witoscha-Gebirges."
+    },
+    {
+      "id": "core.crossword.m37",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Litauens (7 Buchstaben)",
+      "answer": {
+        "solution": "VILNIUS",
+        "prefilled": [
+          "V",
+          null,
+          null,
+          "N",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Vilnius besitzt eine der größten erhaltenen Altstädte Osteuropas."
+    },
+    {
+      "id": "core.crossword.m38",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Kenias (7 Buchstaben)",
+      "answer": {
+        "solution": "NAIROBI",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          "R",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Nairobi hat sogar einen Nationalpark direkt am Stadtrand."
+    },
+    {
+      "id": "core.crossword.m39",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Finnlands (8 Buchstaben)",
+      "answer": {
+        "solution": "HELSINKI",
+        "prefilled": [
+          null,
+          null,
+          "L",
+          null,
+          "I",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Helsinki liegt am Finnischen Meerbusen der Ostsee."
+    },
+    {
+      "id": "core.crossword.m40",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Australiens (8 Buchstaben)",
+      "answer": {
+        "solution": "CANBERRA",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "E",
+          null,
+          null,
+          "A"
+        ]
+      },
+      "explanation": "Canberra wurde eigens als Hauptstadt geplant – als Kompromiss zwischen Sydney und Melbourne."
+    },
+    {
+      "id": "core.crossword.m41",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt Kanadas (6 Buchstaben)",
+      "answer": {
+        "solution": "OTTAWA",
+        "prefilled": [
+          null,
+          "T",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Ottawa liegt in der Provinz Ontario – Hauptstadt ist also weder Toronto noch Montreal."
+    },
+    {
+      "id": "core.crossword.m42",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hauptstadt der Türkei (6 Buchstaben)",
+      "answer": {
+        "solution": "ANKARA",
+        "prefilled": [
+          null,
+          null,
+          "K",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Seit 1923 ist Ankara Hauptstadt – nicht das viel größere Istanbul."
+    },
+    {
+      "id": "core.crossword.m43",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Fluss durch Prag (6 Buchstaben)",
+      "answer": {
+        "solution": "MOLDAU",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "A",
+          null
+        ]
+      },
+      "explanation": "Die Moldau (tschechisch Vltava) mündet bei Mělník in die Elbe."
+    },
+    {
+      "id": "core.crossword.m44",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Fluss durch Stuttgart und Heidelberg (6 Buchstaben)",
+      "answer": {
+        "solution": "NECKAR",
+        "prefilled": [
+          null,
+          null,
+          "C",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Neckar mündet bei Mannheim in den Rhein."
+    },
+    {
+      "id": "core.crossword.m45",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Längster Fluss Polens, fließt durch Krakau und Warschau (8 Buchstaben)",
+      "answer": {
+        "solution": "WEICHSEL",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "H",
+          null,
+          "E",
+          null
+        ]
+      },
+      "explanation": "Die Weichsel mündet bei Danzig in die Ostsee."
+    },
+    {
+      "id": "core.crossword.m46",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Fluss durch Trier, mündet am Deutschen Eck (5 Buchstaben)",
+      "answer": {
+        "solution": "MOSEL",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "E",
+          null
+        ]
+      },
+      "explanation": "Am Deutschen Eck in Koblenz fließt die Mosel in den Rhein."
+    },
+    {
+      "id": "core.crossword.m47",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gebirge im Osten Europas, u. a. in Rumänien und der Slowakei (8 Buchstaben)",
+      "answer": {
+        "solution": "KARPATEN",
+        "prefilled": [
+          "K",
+          null,
+          null,
+          null,
+          "A",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Karpaten ziehen sich in einem großen Bogen über rund 1500 km."
+    },
+    {
+      "id": "core.crossword.m48",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Mittelgebirge mit der Wasserkuppe (5 Buchstaben)",
+      "answer": {
+        "solution": "RHOEN",
+        "prefilled": [
+          null,
+          null,
+          "O",
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Wasserkuppe in der Rhön gilt als Wiege des Segelflugs."
+    },
+    {
+      "id": "core.crossword.m49",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Mittelgebirge mit dem Großen Feldberg, nördlich von Frankfurt (6 Buchstaben)",
+      "answer": {
+        "solution": "TAUNUS",
+        "prefilled": [
+          "T",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Große Feldberg ist mit 879 m der höchste Gipfel des Taunus."
+    },
+    {
+      "id": "core.crossword.m50",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Größte Insel Deutschlands (6 Buchstaben)",
+      "answer": {
+        "solution": "RUEGEN",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "E",
+          null
+        ]
+      },
+      "explanation": "Rügen in der Ostsee ist bekannt für seine Kreidefelsen."
+    },
+    {
+      "id": "core.crossword.m51",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Größter See, der ganz in Deutschland liegt (7 Buchstaben)",
+      "answer": {
+        "solution": "MUERITZ",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "R",
+          null,
+          null,
+          "Z"
+        ]
+      },
+      "explanation": "Die Müritz liegt in Mecklenburg-Vorpommern; der Bodensee ist größer, gehört aber nicht nur zu Deutschland."
+    },
+    {
+      "id": "core.crossword.m52",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "geography",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Größte Wüste Afrikas (6 Buchstaben)",
+      "answer": {
+        "solution": "SAHARA",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Sahara ist die größte Trockenwüste der Erde außerhalb der Polargebiete."
+    },
+    {
+      "id": "core.crossword.m53",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Komponist der „Zauberflöte“ (6 Buchstaben)",
+      "answer": {
+        "solution": "MOZART",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "R",
+          null
+        ]
+      },
+      "explanation": "Wolfgang Amadeus Mozart schrieb „Die Zauberflöte“ 1791, in seinem Todesjahr."
+    },
+    {
+      "id": "core.crossword.m54",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Komponist des „Boléro“ (5 Buchstaben)",
+      "answer": {
+        "solution": "RAVEL",
+        "prefilled": [
+          null,
+          null,
+          "V",
+          null,
+          null
+        ]
+      },
+      "explanation": "Maurice Ravels „Boléro“ steigert ein einziges Thema in einem langen Crescendo."
+    },
+    {
+      "id": "core.crossword.m55",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Komponist der Oper „Aida“ (5 Buchstaben)",
+      "answer": {
+        "solution": "VERDI",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "I"
+        ]
+      },
+      "explanation": "Giuseppe Verdis „Aida“ wurde 1871 in Kairo uraufgeführt."
+    },
+    {
+      "id": "core.crossword.m56",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Komponist der Oper „Carmen“ (5 Buchstaben)",
+      "answer": {
+        "solution": "BIZET",
+        "prefilled": [
+          null,
+          null,
+          "Z",
+          null,
+          null
+        ]
+      },
+      "explanation": "Georges Bizet starb 1875, nur drei Monate nach der Uraufführung von „Carmen“."
+    },
+    {
+      "id": "core.crossword.m57",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Komponist der „Vier Jahreszeiten“ (7 Buchstaben)",
+      "answer": {
+        "solution": "VIVALDI",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "A",
+          null,
+          "D",
+          null
+        ]
+      },
+      "explanation": "Antonio Vivaldi war Geiger und Priester in Venedig."
+    },
+    {
+      "id": "core.crossword.m58",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Komponist des „Lohengrin“ (6 Buchstaben)",
+      "answer": {
+        "solution": "WAGNER",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Richard Wagners „Lohengrin“ enthält den berühmten Brautchor."
+    },
+    {
+      "id": "core.crossword.m59",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Komponist des Oratoriums „Der Messias“ (7 Buchstaben)",
+      "answer": {
+        "solution": "HAENDEL",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          "N",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Georg Friedrich Händel stammte aus Halle und wirkte lange in London."
+    },
+    {
+      "id": "core.crossword.m60",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Komponist der „Peer-Gynt-Suite“ (5 Buchstaben)",
+      "answer": {
+        "solution": "GRIEG",
+        "prefilled": [
+          null,
+          null,
+          "I",
+          null,
+          null
+        ]
+      },
+      "explanation": "Edvard Grieg war Norweger; „In der Halle des Bergkönigs“ ist sein bekanntestes Stück."
+    },
+    {
+      "id": "core.crossword.m61",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Komponist der Oper „Tosca“ (7 Buchstaben)",
+      "answer": {
+        "solution": "PUCCINI",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "C",
+          null,
+          "N",
+          null
+        ]
+      },
+      "explanation": "Giacomo Puccini schrieb auch „La Bohème“ und „Madama Butterfly“."
+    },
+    {
+      "id": "core.crossword.m62",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Tschechischer Komponist des Zyklus „Mein Vaterland“ (7 Buchstaben)",
+      "answer": {
+        "solution": "SMETANA",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "T",
+          null,
+          "N",
+          null
+        ]
+      },
+      "explanation": "Bedřich Smetanas „Mein Vaterland“ enthält das berühmte Stück „Die Moldau“."
+    },
+    {
+      "id": "core.crossword.m63",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Höchste Frauenstimme (6 Buchstaben)",
+      "answer": {
+        "solution": "SOPRAN",
+        "prefilled": [
+          null,
+          "O",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Die Frauenstimmen sind Sopran (hoch), Mezzosopran und Alt (tief)."
+    },
+    {
+      "id": "core.crossword.m64",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "music",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Tiefes Holzblasinstrument mit Doppelrohrblatt (6 Buchstaben)",
+      "answer": {
+        "solution": "FAGOTT",
+        "prefilled": [
+          "F",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Das Fagott ist das Bassinstrument der Holzbläser."
+    },
+    {
+      "id": "core.crossword.m65",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Germanischer Donnergott (5 Buchstaben)",
+      "answer": {
+        "solution": "DONAR",
+        "prefilled": [
+          "D",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Donar heißt im Norden Thor; nach ihm ist der Donnerstag benannt."
+    },
+    {
+      "id": "core.crossword.m66",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Griechische Göttin der Weisheit (6 Buchstaben)",
+      "answer": {
+        "solution": "ATHENE",
+        "prefilled": [
+          null,
+          null,
+          "H",
+          null,
+          null,
+          "E"
+        ]
+      },
+      "explanation": "Athene ist Schutzgöttin Athens; die Römer nannten sie Minerva."
+    },
+    {
+      "id": "core.crossword.m67",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Griechischer Gott des Meeres (8 Buchstaben)",
+      "answer": {
+        "solution": "POSEIDON",
+        "prefilled": [
+          null,
+          "O",
+          null,
+          null,
+          "I",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Poseidon führt den Dreizack; sein römisches Gegenstück ist Neptun."
+    },
+    {
+      "id": "core.crossword.m68",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Römischer Gott des Feuers und der Schmiede (6 Buchstaben)",
+      "answer": {
+        "solution": "VULKAN",
+        "prefilled": [
+          null,
+          "U",
+          null,
+          "K",
+          null,
+          null
+        ]
+      },
+      "explanation": "Von Vulcanus leitet sich das Wort für feuerspeiende Berge ab."
+    },
+    {
+      "id": "core.crossword.m69",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "myth",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Götterbote der Griechen (6 Buchstaben)",
+      "answer": {
+        "solution": "HERMES",
+        "prefilled": [
+          null,
+          null,
+          "R",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Hermes trug Flügelschuhe; bei den Römern hieß er Merkur."
+    },
+    {
+      "id": "core.crossword.m70",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Edelgas; auch Supermans Heimatplanet (7 Buchstaben)",
+      "answer": {
+        "solution": "KRYPTON",
+        "prefilled": [
+          null,
+          "R",
+          null,
+          "P",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Krypton (Kr) ist ein Edelgas; der Name kommt vom griechischen Wort für „verborgen“."
+    },
+    {
+      "id": "core.crossword.m71",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Halbmetall, Grundstoff für Computerchips (8 Buchstaben)",
+      "answer": {
+        "solution": "SILIZIUM",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "Z",
+          null,
+          "U",
+          null
+        ]
+      },
+      "explanation": "Silizium ist nach Sauerstoff das häufigste Element der Erdkruste."
+    },
+    {
+      "id": "core.crossword.m72",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Einheit der Kraft (6 Buchstaben)",
+      "answer": {
+        "solution": "NEWTON",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "T",
+          null,
+          null
+        ]
+      },
+      "explanation": "Ein Newton beschleunigt ein Kilogramm um einen Meter pro Sekunde zum Quadrat."
+    },
+    {
+      "id": "core.crossword.m73",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Größter Planet des Sonnensystems (7 Buchstaben)",
+      "answer": {
+        "solution": "JUPITER",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "I",
+          null,
+          null,
+          "R"
+        ]
+      },
+      "explanation": "Jupiter hat mehr als die doppelte Masse aller übrigen Planeten zusammen."
+    },
+    {
+      "id": "core.crossword.m74",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Hellster Stern am Nachthimmel (6 Buchstaben)",
+      "answer": {
+        "solution": "SIRIUS",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "I",
+          null,
+          null
+        ]
+      },
+      "explanation": "Sirius im Sternbild Großer Hund ist nur rund 8,6 Lichtjahre entfernt."
+    },
+    {
+      "id": "core.crossword.m75",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "science",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von Zenit, Fußpunkt (5 Buchstaben)",
+      "answer": {
+        "solution": "NADIR",
+        "prefilled": [
+          "N",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Nadir liegt senkrecht unter dem Beobachter, der Zenit senkrecht über ihm."
+    },
+    {
+      "id": "core.crossword.m76",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Erster deutscher Reichskanzler (8 Buchstaben)",
+      "answer": {
+        "solution": "BISMARCK",
+        "prefilled": [
+          null,
+          null,
+          "S",
+          null,
+          "A",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Otto von Bismarck war von 1871 bis 1890 Reichskanzler."
+    },
+    {
+      "id": "core.crossword.m77",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Römischer Feldherr, überschritt den Rubikon (6 Buchstaben)",
+      "answer": {
+        "solution": "CAESAR",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "S",
+          null,
+          null
+        ]
+      },
+      "explanation": "„Der Würfel ist gefallen“ soll Cäsar 49 v. Chr. am Rubikon gesagt haben."
+    },
+    {
+      "id": "core.crossword.m78",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Französischer Kaiser, bei Waterloo besiegt (8 Buchstaben)",
+      "answer": {
+        "solution": "NAPOLEON",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          null,
+          "L",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Napoleon Bonaparte verlor 1815 bei Waterloo und starb im Exil auf St. Helena."
+    },
+    {
+      "id": "core.crossword.m79",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Beim Vesuvausbruch 79 n. Chr. verschüttete Stadt (7 Buchstaben)",
+      "answer": {
+        "solution": "POMPEJI",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "P",
+          null,
+          "J",
+          null
+        ]
+      },
+      "explanation": "Die Asche konservierte Pompeji so gut, dass Straßen und Häuser heute begehbar sind."
+    },
+    {
+      "id": "core.crossword.m80",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "history",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Japanischer Krieger (7 Buchstaben)",
+      "answer": {
+        "solution": "SAMURAI",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "U",
+          null,
+          null,
+          "I"
+        ]
+      },
+      "explanation": "Samurai folgten dem Ehrenkodex Bushidō."
+    },
+    {
+      "id": "core.crossword.m81",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Halbaffe auf Madagaskar (5 Buchstaben)",
+      "answer": {
+        "solution": "LEMUR",
+        "prefilled": [
+          "L",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Lemuren kommen in freier Natur nur auf Madagaskar vor."
+    },
+    {
+      "id": "core.crossword.m82",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Australischer Beutelbär (5 Buchstaben)",
+      "answer": {
+        "solution": "KOALA",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "L",
+          null
+        ]
+      },
+      "explanation": "Der Koala ernährt sich fast nur von Eukalyptusblättern."
+    },
+    {
+      "id": "core.crossword.m83",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Größte Raubkatze Amerikas (6 Buchstaben)",
+      "answer": {
+        "solution": "JAGUAR",
+        "prefilled": [
+          null,
+          "A",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Der Jaguar ist nach Tiger und Löwe die drittgrößte Großkatze."
+    },
+    {
+      "id": "core.crossword.m84",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Oberbegriff für Ahorn, Eiche und Buche (8 Buchstaben)",
+      "answer": {
+        "solution": "LAUBBAUM",
+        "prefilled": [
+          null,
+          null,
+          "U",
+          null,
+          "B",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Laubbäume tragen Blätter statt Nadeln."
+    },
+    {
+      "id": "core.crossword.m85",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Oberbegriff für Frosch, Kröte und Molch (8 Buchstaben)",
+      "answer": {
+        "solution": "AMPHIBIE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "I",
+          null,
+          null,
+          "E"
+        ]
+      },
+      "explanation": "Amphibien leben teils im Wasser, teils an Land."
+    },
+    {
+      "id": "core.crossword.m86",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "nature",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Oberbegriff für Weizen, Roggen und Gerste (8 Buchstaben)",
+      "answer": {
+        "solution": "GETREIDE",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "E",
+          null,
+          null,
+          "E"
+        ]
+      },
+      "explanation": "Getreide sind Süßgräser, deren Körner als Nahrung dienen."
+    },
+    {
+      "id": "core.crossword.m87",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für Heiterkeit (8 Buchstaben)",
+      "answer": {
+        "solution": "FROHSINN",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "S",
+          null,
+          null,
+          "N"
+        ]
+      },
+      "explanation": "Frohsinn bezeichnet eine heitere, fröhliche Grundstimmung."
+    },
+    {
+      "id": "core.crossword.m88",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für Verlies, Gefängnis (6 Buchstaben)",
+      "answer": {
+        "solution": "KERKER",
+        "prefilled": [
+          null,
+          null,
+          "R",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Kerker kommt vom lateinischen „carcer“."
+    },
+    {
+      "id": "core.crossword.m89",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für Straftat (6 Buchstaben)",
+      "answer": {
+        "solution": "DELIKT",
+        "prefilled": [
+          null,
+          null,
+          "L",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Delikt stammt vom lateinischen „delictum“ (Vergehen)."
+    },
+    {
+      "id": "core.crossword.m90",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für Ausrede (7 Buchstaben)",
+      "answer": {
+        "solution": "VORWAND",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "W",
+          null,
+          null,
+          "D"
+        ]
+      },
+      "explanation": "Ein Vorwand ist ein vorgeschobener Grund."
+    },
+    {
+      "id": "core.crossword.m91",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für Wagnis (6 Buchstaben)",
+      "answer": {
+        "solution": "RISIKO",
+        "prefilled": [
+          null,
+          null,
+          null,
+          null,
+          "K",
+          null
+        ]
+      },
+      "explanation": "Risiko ist ein Lehnwort aus dem Italienischen."
+    },
+    {
+      "id": "core.crossword.m92",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für Geschwätz (6 Buchstaben)",
+      "answer": {
+        "solution": "GEREDE",
+        "prefilled": [
+          null,
+          "E",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Gerede meint leeres oder klatschhaftes Reden."
+    },
+    {
+      "id": "core.crossword.m93",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für Ergebenheit, Bescheidenheit (5 Buchstaben)",
+      "answer": {
+        "solution": "DEMUT",
+        "prefilled": [
+          null,
+          null,
+          "M",
+          null,
+          null
+        ]
+      },
+      "explanation": "Demut ist das Gegenteil von Hochmut."
+    },
+    {
+      "id": "core.crossword.m94",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von Theorie (6 Buchstaben)",
+      "answer": {
+        "solution": "PRAXIS",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "X",
+          null,
+          null
+        ]
+      },
+      "explanation": "Praxis kommt vom griechischen Wort für Handeln."
+    },
+    {
+      "id": "core.crossword.m95",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von konkret (8 Buchstaben)",
+      "answer": {
+        "solution": "ABSTRAKT",
+        "prefilled": [
+          "A",
+          null,
+          null,
+          null,
+          "R",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Abstrakt bedeutet begrifflich, nicht gegenständlich."
+    },
+    {
+      "id": "core.crossword.m96",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von Gewinn (7 Buchstaben)",
+      "answer": {
+        "solution": "VERLUST",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "L",
+          null,
+          "S",
+          null
+        ]
+      },
+      "explanation": "Gewinn und Verlust stehen in der Bilanz einander gegenüber."
+    },
+    {
+      "id": "core.crossword.m97",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Gegenteil von Mut (8 Buchstaben)",
+      "answer": {
+        "solution": "FEIGHEIT",
+        "prefilled": [
+          null,
+          null,
+          "I",
+          null,
+          "H",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Feigheit ist der Mangel an Mut."
+    },
+    {
+      "id": "core.crossword.m98",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Anderes Wort für Hochmut (8 Buchstaben)",
+      "answer": {
+        "solution": "ARROGANZ",
+        "prefilled": [
+          null,
+          "R",
+          null,
+          null,
+          "G",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Arroganz kommt vom lateinischen „arrogare“ (sich anmaßen)."
+    },
+    {
+      "id": "core.crossword.m99",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "language",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Oberbegriff für Sonett, Ballade und Ode (7 Buchstaben)",
+      "answer": {
+        "solution": "GEDICHT",
+        "prefilled": [
+          null,
+          null,
+          null,
+          "I",
+          null,
+          "H",
+          null
+        ]
+      },
+      "explanation": "Sonett, Ballade und Ode sind lyrische Formen."
+    },
+    {
+      "id": "core.crossword.m100",
+      "difficulty": "medium",
+      "category": "crossword",
+      "subcategory": "everyday",
+      "type": "crossword",
+      "timeLimitSec": 45,
+      "prompt": "Oberbegriff für Hammer, Zange und Säge (8 Buchstaben)",
+      "answer": {
+        "solution": "WERKZEUG",
+        "prefilled": [
+          null,
+          "E",
+          null,
+          null,
+          "Z",
+          null,
+          null,
+          null
+        ]
+      },
+      "explanation": "Werkzeuge sind Hilfsmittel zur Bearbeitung von Material."
+    }
+  ]
+}

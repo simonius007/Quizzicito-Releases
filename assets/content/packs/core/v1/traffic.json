@@ -1,0 +1,2658 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "questions": [
+    {
+      "id": "core.traffic.e01",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "right_of_way",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "An einer Kreuzung ohne Verkehrszeichen und ohne Ampel treffen zwei Autos aufeinander. Wer darf zuerst fahren?",
+      "options": [
+        "Das Fahrzeug, das von rechts kommt",
+        "Das Fahrzeug, das geradeaus fahren will",
+        "Das Fahrzeug, das zuerst an der Kreuzung war",
+        "Das Fahrzeug auf der breiteren Straße"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ohne Regelung gilt „rechts vor links“ (§ 8 StVO). Wer zuerst da war, wer geradeaus fährt oder welche Straße breiter ist, spielt keine Rolle."
+    },
+    {
+      "id": "core.traffic.e05",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "alcohol",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Promillegrenze gilt für eine 23-jährige Fahranfängerin, die noch in der Probezeit ist?",
+      "options": [
+        "0,0 Promille",
+        "0,2 Promille",
+        "0,3 Promille",
+        "0,5 Promille"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In der Probezeit gilt unabhängig vom Alter ein absolutes Alkoholverbot am Steuer – und zusätzlich für alle unter 21 Jahren, auch nach der Probezeit (§ 24c StVG; Stand: 2025)."
+    },
+    {
+      "id": "core.traffic.e06",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "alcohol",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Ab welchem Blutalkoholwert begeht ein erfahrener Autofahrer auch ohne Auffälligkeiten eine Ordnungswidrigkeit?",
+      "options": [
+        "0,3 Promille",
+        "0,5 Promille",
+        "0,8 Promille",
+        "1,1 Promille"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ab 0,5 Promille drohen Bußgeld, Punkte und Fahrverbot (Stand: 2025). Die frühere 0,8-Promille-Grenze gibt es seit 2001 nicht mehr."
+    },
+    {
+      "id": "core.traffic.e07",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "motorway",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf einer Autobahn mit drei Fahrstreifen stockt der Verkehr. Wo muss die Rettungsgasse gebildet werden?",
+      "options": [
+        "Zwischen dem mittleren und dem rechten Fahrstreifen",
+        "Auf dem Seitenstreifen",
+        "Zwischen dem linken und dem mittleren Fahrstreifen",
+        "Zwischen dem rechten Fahrstreifen und dem Seitenstreifen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Rettungsgasse liegt immer zwischen dem äußerst linken und dem Fahrstreifen rechts daneben: Wer ganz links fährt, weicht nach links aus, alle anderen nach rechts (§ 11 StVO)."
+    },
+    {
+      "id": "core.traffic.e08",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "motorway",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Ein Fahrstreifen endet. Wo sollen die Fahrzeuge nach dem Reißverschlussverfahren einfädeln?",
+      "options": [
+        "Sobald die Verengung angekündigt wird",
+        "Möglichst früh, an der ersten Lücke",
+        "Abwechselnd unmittelbar vor Beginn der Verengung",
+        "Erst wenn auf dem durchgehenden Fahrstreifen eine große Lücke frei ist"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Laut § 7 StVO wird erst kurz vor der Engstelle abwechselnd eingefädelt. So wird der vorhandene Platz voll genutzt."
+    },
+    {
+      "id": "core.traffic.e09",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "safety",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was gehört in Deutschland NICHT zur Pflichtausstattung eines Pkw?",
+      "options": [
+        "Warndreieck",
+        "Ersatzlampen-Set",
+        "Verbandkasten",
+        "Warnweste"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Pflicht sind Warndreieck, Verbandkasten und seit 2014 eine Warnweste. Ein Ersatzlampen-Set ist in Deutschland nur empfohlen, in manchen anderen Ländern aber vorgeschrieben."
+    },
+    {
+      "id": "core.traffic.e10",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "safety",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bis zu welchem Alter brauchen Kinder grundsätzlich einen Kindersitz, sofern sie nicht schon größer als 150 cm sind?",
+      "options": [
+        "Bis zum 10. Geburtstag",
+        "Bis zum 12. Geburtstag",
+        "Bis zum 14. Geburtstag",
+        "Bis 36 kg Körpergewicht, egal wie alt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Kinder unter 12 Jahren, die kleiner als 150 cm sind, müssen in einer geeigneten Rückhalteeinrichtung sitzen (Stand: 2025)."
+    },
+    {
+      "id": "core.traffic.m51",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "safety",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was gilt in Deutschland rechtlich für Winterreifen?",
+      "options": [
+        "Sie sind von Oktober bis Ostern Pflicht",
+        "Sie sind bei Glatteis, Schneeglätte, Schneematsch, Eis- oder Reifglätte Pflicht",
+        "Sie sind Pflicht, sobald es kälter als 7 °C ist",
+        "Sie sind vom 1. November bis 31. März Pflicht"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Deutschland hat eine situative Winterreifenpflicht (§ 2 Abs. 3a StVO): Sie gilt bei winterlichen Straßenverhältnissen, nicht nach Kalender. „Von O bis O“ und die 7-°C-Regel sind nur Faustregeln."
+    },
+    {
+      "id": "core.traffic.e17",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "light",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Licht muss man in einem Straßentunnel auch tagsüber einschalten?",
+      "options": [
+        "Abblendlicht",
+        "Standlicht",
+        "Tagfahrlicht",
+        "Nebelscheinwerfer"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In Tunneln ist Abblendlicht vorgeschrieben. Tagfahrlicht reicht dort nicht, weil dabei die Rückleuchten oft aus sind."
+    },
+    {
+      "id": "core.traffic.e18",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "safety",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Du kommst als Erste:r an eine Unfallstelle. Was tust du zuerst?",
+      "options": [
+        "Die Unfallstelle absichern (Warnblinker, Warnweste, Warndreieck)",
+        "Sofort den Notruf 112 wählen",
+        "Verletzte sofort aus den Fahrzeugen ziehen",
+        "Sofort mit der Ersten Hilfe beginnen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zuerst kommt die Sicherheit: absichern, dann Notruf und Erste Hilfe. So verhindert man Folgeunfälle. Verletzte holt man nur bei akuter Gefahr (z. B. Feuer) sofort aus dem Fahrzeug."
+    },
+    {
+      "id": "core.traffic.e19",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "right_of_way",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Ein Fußgänger möchte einen Zebrastreifen überqueren. Was gilt für Autofahrer?",
+      "options": [
+        "Sie müssen nur anhalten, wenn er den Überweg bereits betreten hat",
+        "Sie müssen ihm das Überqueren ermöglichen, sobald er erkennbar hinüber will",
+        "Sie müssen nur anhalten, wenn er ein Handzeichen gibt",
+        "Sie dürfen langsam vor ihm durchfahren, solange er noch am Bordstein steht"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Am Fußgängerüberweg muss man Fußgängern, die ihn erkennbar benutzen wollen, das Überqueren ermöglichen und notfalls warten (§ 26 StVO). Überholen ist dort verboten."
+    },
+    {
+      "id": "core.traffic.e20",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "physics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Abstand sollte man außerorts bei 100 km/h mindestens zum vorausfahrenden Auto halten?",
+      "options": [
+        "25 m",
+        "50 m",
+        "75 m",
+        "100 m"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Faustregel „halber Tacho“: die halbe Geschwindigkeitszahl in Metern, hier also 50 m. Das entspricht knapp 2 Sekunden Abstand."
+    },
+    {
+      "id": "core.traffic.m52",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "right_of_way",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wann muss man in einem Kreisverkehr blinken?",
+      "options": [
+        "Nur beim Verlassen, und zwar rechts",
+        "Beim Einfahren und beim Verlassen jeweils rechts",
+        "Beim Einfahren links, wenn man nicht die erste Ausfahrt nimmt, und beim Verlassen rechts",
+        "Gar nicht, weil der Kreisverkehr die Richtung vorgibt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Beim Einfahren in einen Kreisverkehr (Zeichen 215) ist Blinken unzulässig, beim Ausfahren muss man rechts blinken (§ 8 Abs. 1a StVO)."
+    },
+    {
+      "id": "core.traffic.e22",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "safety",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie weit sollte das Warndreieck auf einer Landstraße etwa hinter einer Panne aufgestellt werden?",
+      "options": [
+        "Etwa 50 m",
+        "Etwa 100 m",
+        "Etwa 150 m",
+        "Etwa 200 m"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Faustregel: innerorts etwa 50 m, außerorts etwa 100 m und auf der Autobahn mindestens 200 m. Die Leitpfosten stehen meist im Abstand von 50 m."
+    },
+    {
+      "id": "core.traffic.m01",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "safety",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wann muss ein fabrikneuer Pkw zum ersten Mal zur Hauptuntersuchung?",
+      "options": [
+        "Nach 1 Jahr",
+        "Nach 2 Jahren",
+        "Nach 3 Jahren",
+        "Nach 5 Jahren"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die erste HU ist nach 36 Monaten fällig, danach alle 24 Monate (Stand: 2025)."
+    },
+    {
+      "id": "core.traffic.m02",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "safety",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wann darf man als Fahrer ein Handy in die Hand nehmen?",
+      "options": [
+        "Wenn das Auto an einer roten Ampel steht",
+        "Wenn die Start-Stopp-Automatik den Motor abgeschaltet hat",
+        "Im Stau bei Schrittgeschwindigkeit",
+        "Wenn das Auto steht und der Motor vollständig ausgeschaltet ist"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "§ 23 StVO verlangt einen stehenden Wagen mit vollständig ausgeschaltetem Motor. Ein Abschalten durch die Start-Stopp-Automatik zählt nicht."
+    },
+    {
+      "id": "core.traffic.m03",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "motorway",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Fahrzeuge dürfen eine Autobahn benutzen?",
+      "options": [
+        "Kraftfahrzeuge, die bauartbedingt schneller als 60 km/h fahren können",
+        "Kraftfahrzeuge, die bauartbedingt mindestens 80 km/h fahren können",
+        "Kraftfahrzeuge, die bauartbedingt schneller als 50 km/h fahren können",
+        "Alle zugelassenen Kraftfahrzeuge außer Mofas"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Autobahnen sind Fahrzeugen vorbehalten, die bauartbedingt schneller als 60 km/h fahren können (Stand: 2025). Mofas oder viele Traktoren sind damit ausgeschlossen."
+    },
+    {
+      "id": "core.traffic.m04",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "physics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie lang ist der Reaktionsweg bei 50 km/h nach der Faustformel der Fahrschule?",
+      "options": [
+        "10 m",
+        "15 m",
+        "25 m",
+        "40 m"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Faustformel: Geschwindigkeit ÷ 10 × 3, also 50 ÷ 10 × 3 = 15 m. 25 m wäre der normale Bremsweg ((50 ÷ 10)²), 40 m der Anhalteweg."
+    },
+    {
+      "id": "core.traffic.m05",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "physics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie lang ist der normale Bremsweg bei 100 km/h nach der Faustformel der Fahrschule?",
+      "options": [
+        "30 m",
+        "50 m",
+        "100 m",
+        "130 m"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Faustformel: (Geschwindigkeit ÷ 10)², also 10² = 100 m. 30 m wäre der Reaktionsweg, 130 m der Anhalteweg und 50 m der Bremsweg einer Gefahrbremsung. Bei doppeltem Tempo vervierfacht sich der Bremsweg."
+    },
+    {
+      "id": "core.traffic.m06",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "alcohol",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ab welchem Blutalkoholwert gilt ein Autofahrer als absolut fahruntüchtig und begeht eine Straftat?",
+      "options": [
+        "0,8 Promille",
+        "1,1 Promille",
+        "1,3 Promille",
+        "1,6 Promille"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ab 1,1 Promille liegt immer eine Straftat (Trunkenheit im Verkehr) vor, auch ohne Fahrfehler (Stand: 2025). Meist folgt der Entzug der Fahrerlaubnis. 1,6 Promille ist die Grenze für Radfahrer."
+    },
+    {
+      "id": "core.traffic.m07",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "license",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf wie viele Jahre wird die Probezeit insgesamt verlängert, wenn ein Fahranfänger einen schweren Verstoß begeht?",
+      "options": [
+        "4 Jahre",
+        "3 Jahre",
+        "5 Jahre",
+        "6 Jahre"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Probezeit verlängert sich um zwei auf insgesamt vier Jahre (Stand: 2025). Dazu kommt die Pflicht zu einem Aufbauseminar."
+    },
+    {
+      "id": "core.traffic.e51",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "license",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Ab welchem Alter darf man in Deutschland im Rahmen des „begleiteten Fahrens“ selbst Auto fahren?",
+      "options": [
+        "16 Jahre",
+        "17 Jahre",
+        "16½ Jahre",
+        "18 Jahre"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Beim begleiteten Fahren ab 17 sitzt eine eingetragene Begleitperson daneben (Stand: 2025). Die Ausbildung kann schon mit 16½ beginnen."
+    },
+    {
+      "id": "core.traffic.e52",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "license",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bei wie vielen Punkten im Fahreignungsregister in Flensburg wird die Fahrerlaubnis entzogen?",
+      "options": [
+        "6 Punkte",
+        "7 Punkte",
+        "8 Punkte",
+        "10 Punkte"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Seit der Reform 2014 gilt: Bei 8 Punkten wird die Fahrerlaubnis entzogen (Stand: 2025). Bei 4 bis 5 Punkten gibt es eine Ermahnung, bei 6 bis 7 eine Verwarnung."
+    },
+    {
+      "id": "core.traffic.e53",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "license",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bis zu welcher zulässigen Gesamtmasse darf man ein Fahrzeug mit Führerscheinklasse B fahren?",
+      "options": [
+        "2,8 t",
+        "4,25 t",
+        "7,5 t",
+        "3,5 t"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Klasse B reicht bis 3,5 t zulässige Gesamtmasse (Stand: 2025). Für schwerere Fahrzeuge braucht man C1 oder C."
+    },
+    {
+      "id": "core.traffic.m11",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "license",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie schwer darf ein Anhänger (zulässige Gesamtmasse) höchstens sein, damit man ihn mit Klasse B ohne weitere Bedingungen ziehen darf?",
+      "options": [
+        "750 kg",
+        "500 kg",
+        "1.000 kg",
+        "1.500 kg"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bis 750 kg ist ein Anhänger mit Klasse B immer erlaubt (Stand: 2025). Schwerere Anhänger gehen nur, solange das Gespann höchstens 3,5 t wiegt, sonst braucht man B96 oder BE."
+    },
+    {
+      "id": "core.traffic.m12",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "right_of_way",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Du fährst auf einer abknickenden Vorfahrtstraße und folgst ihrem Verlauf. Was gilt für den Blinker?",
+      "options": [
+        "Du musst blinken",
+        "Du darfst nicht blinken, weil du die Vorfahrt behältst",
+        "Du musst nur blinken, wenn Gegenverkehr kommt",
+        "Blinken ist freigestellt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wer dem Verlauf einer abknickenden Vorfahrtstraße folgt, muss das rechtzeitig ankündigen. Für andere sieht es ja wie ein Abbiegen aus."
+    },
+    {
+      "id": "core.traffic.m13",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "overtaking",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie werden Straßenbahnen grundsätzlich überholt?",
+      "options": [
+        "Rechts",
+        "Links, wie jedes andere Fahrzeug",
+        "Gar nicht, solange sie fährt",
+        "Auf der Seite, auf der keine Haltestelle liegt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Schienenfahrzeuge sind rechts zu überholen (§ 5 StVO). Nur wenn das nicht geht, ist links erlaubt, auf Einbahnstraßen auch generell."
+    },
+    {
+      "id": "core.traffic.m14",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "overtaking",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher seitliche Mindestabstand gilt innerorts beim Überholen von Radfahrern?",
+      "options": [
+        "1 m",
+        "1,5 m",
+        "2 m",
+        "Kein fester Wert, nur „ausreichender Seitenabstand“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Seit der StVO-Novelle 2020 gilt innerorts 1,5 m und außerorts 2 m Mindestabstand (Stand: 2025)."
+    },
+    {
+      "id": "core.traffic.m15",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "parking",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Meter vor einer Kreuzung ohne baulich angelegten Radweg darf man nicht parken (gemessen ab den Schnittpunkten der Fahrbahnkanten)?",
+      "options": [
+        "5 m",
+        "3 m",
+        "10 m",
+        "15 m"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "§ 12 StVO verbietet das Parken bis zu je 5 m vor und hinter Kreuzungen und Einmündungen (Stand: 2025). Ist rechts ein Radweg baulich angelegt, sind es vor der Kreuzung sogar 8 m."
+    },
+    {
+      "id": "core.traffic.m16",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "parking",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ab wann wird aus „Halten“ rechtlich „Parken“?",
+      "options": [
+        "Wenn man länger als 1 Minute hält",
+        "Wenn man länger als 3 Minuten hält oder das Fahrzeug verlässt",
+        "Wenn man länger als 5 Minuten hält",
+        "Sobald man den Motor abstellt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Laut § 12 StVO parkt, wer sein Fahrzeug verlässt oder länger als drei Minuten hält (Stand: 2025). Ein- und Aussteigen oder Laden zählt als Halten."
+    },
+    {
+      "id": "core.traffic.e54",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "safety",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wann darf ein rückwärtsgerichteter Kindersitz auf dem Beifahrersitz verwendet werden?",
+      "options": [
+        "Nur wenn der Beifahrer-Airbag deaktiviert ist",
+        "Nur wenn der Beifahrersitz ganz nach hinten geschoben ist",
+        "Nur für Babys unter 9 kg",
+        "Immer, der Airbag ist auf Kindersitze abgestimmt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ein auslösender Frontairbag würde die Babyschale mit großer Wucht treffen. Deshalb muss er bei rückwärtsgerichteten Sitzen abgeschaltet sein."
+    },
+    {
+      "id": "core.traffic.h23",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "safety",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Kennzeichnung muss ein Winterreifen seit Oktober 2024 in Deutschland tragen?",
+      "options": [
+        "Die Buchstaben „M+S“",
+        "Das Alpine-Symbol (Bergpiktogramm mit Schneeflocke)",
+        "Eine Profiltiefe von mindestens 4 mm",
+        "Ein Herstellungsdatum (DOT), das höchstens 6 Jahre zurückliegt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Reifen nur mit „M+S“ galten noch bis 30. September 2024 als Winterreifen. Seitdem zählt allein das Alpine-Symbol (Stand: 2025)."
+    },
+    {
+      "id": "core.traffic.e55",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "safety",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie tief muss das Reifenprofil eines Pkw gesetzlich mindestens sein?",
+      "options": [
+        "1,0 mm",
+        "1,6 mm",
+        "2,0 mm",
+        "3,0 mm"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gesetzlich sind 1,6 mm vorgeschrieben (Stand: 2025). Experten empfehlen für Sommerreifen mindestens 3 mm und für Winterreifen 4 mm."
+    },
+    {
+      "id": "core.traffic.m20",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "light",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bei welcher Sichtweite darf man die Nebelschlussleuchte einschalten?",
+      "options": [
+        "Unter 50 m",
+        "Unter 100 m",
+        "Unter 150 m",
+        "Bei jedem Nebel, unabhängig von der Sichtweite"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nur bei Nebel und Sicht unter 50 m ist sie erlaubt (Stand: 2025). Dann gilt zugleich höchstens 50 km/h."
+    },
+    {
+      "id": "core.traffic.m21",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "speed",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie schnell darf ein Pkw mit Anhänger außerorts auf der Landstraße höchstens fahren?",
+      "options": [
+        "60 km/h",
+        "90 km/h",
+        "80 km/h",
+        "100 km/h"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Für Pkw mit Anhänger gilt außerorts 80 km/h (Stand: 2025). Auf Autobahnen sind mit Tempo-100-Zulassung 100 km/h erlaubt."
+    },
+    {
+      "id": "core.traffic.m22",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "safety",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Verhältnis wechseln sich bei der Wiederbelebung eines Erwachsenen Herzdruckmassage und Beatmung ab?",
+      "options": [
+        "15 : 2",
+        "30 : 5",
+        "10 : 1",
+        "30 : 2"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Empfohlen sind 30 Kompressionen und 2 Beatmungen im Wechsel. Wer nicht beatmen möchte, sollte zumindest durchgehend drücken."
+    },
+    {
+      "id": "core.traffic.m53",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "physics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie lang ist der Bremsweg bei einer Gefahrenbremsung aus 80 km/h nach der Fahrschul-Faustformel?",
+      "options": [
+        "32 m",
+        "16 m",
+        "48 m",
+        "64 m"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Faustformel Gefahrenbremsung: (Geschwindigkeit ÷ 10)² ÷ 2 = 8² ÷ 2 = 32 m – halb so lang wie der normale Bremsweg (64 m)."
+    },
+    {
+      "id": "core.traffic.h02",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "physics",
+      "type": "number_input",
+      "timeLimitSec": 30,
+      "prompt": "Wie lang ist der Anhalteweg bei 80 km/h nach den Faustformeln der Fahrschule (normale Bremsung)? Antwort in Metern.",
+      "answer": {
+        "value": 88,
+        "tolerance": 0
+      },
+      "explanation": "Reaktionsweg: 80 ÷ 10 × 3 = 24 m. Bremsweg: (80 ÷ 10)² = 64 m. Anhalteweg = Reaktionsweg + Bremsweg = 88 m."
+    },
+    {
+      "id": "core.traffic.h03",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "alcohol",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Ab welchem Blutalkoholwert gilt ein Radfahrer als absolut fahruntüchtig?",
+      "options": [
+        "1,1 Promille",
+        "1,6 Promille",
+        "1,3 Promille",
+        "2,0 Promille"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Für Radfahrer liegt die Grenze bei 1,6 Promille (Stand: 2025). Dann droht auch eine Medizinisch-Psychologische Untersuchung (MPU)."
+    },
+    {
+      "id": "core.traffic.h04",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "alcohol",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Ab welchem Blutalkoholwert kann ein Autofahrer bereits eine Straftat begehen, wenn er alkoholbedingte Ausfallerscheinungen zeigt?",
+      "options": [
+        "0,2 Promille",
+        "0,3 Promille",
+        "0,5 Promille",
+        "0,8 Promille"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ab 0,3 Promille mit Fahrfehlern oder Ausfallerscheinungen liegt relative Fahruntüchtigkeit vor (Stand: 2025). Das ist eine Straftat nach § 316 StGB."
+    },
+    {
+      "id": "core.traffic.h05",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "parking",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie weit vor und hinter einem Bushaltestellenschild ist das Parken jeweils verboten?",
+      "options": [
+        "5 m",
+        "10 m",
+        "30 m",
+        "15 m"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "§ 12 StVO verbietet das Parken je 15 m vor und hinter Haltestellenschildern (Stand: 2025). Busse brauchen Platz zum Anfahren."
+    },
+    {
+      "id": "core.traffic.h06",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "speed",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Höchstgeschwindigkeit gilt, wenn man mit Schneeketten fährt?",
+      "options": [
+        "40 km/h",
+        "50 km/h",
+        "60 km/h",
+        "80 km/h"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mit Schneeketten sind laut § 3 StVO höchstens 50 km/h erlaubt, auch auf der Autobahn (Stand: 2025)."
+    },
+    {
+      "id": "core.traffic.m54",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "license",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was führt bei einem Fahranfänger in der Probezeit zur Anordnung eines Aufbauseminars?",
+      "options": [
+        "Schon ein einziger B-Verstoß",
+        "Ein schwerwiegender (A-) oder zwei weniger schwerwiegende (B-)Verstöße",
+        "Erst drei A-Verstöße",
+        "Erst das Erreichen von 4 Punkten in Flensburg"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ein A-Verstoß oder zwei B-Verstöße lösen das Aufbauseminar aus. Zugleich verlängert sich die Probezeit auf vier Jahre (Stand: 2025)."
+    },
+    {
+      "id": "core.traffic.h08",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "license",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Nach welcher Frist wird ein einzelner Punkt für eine Ordnungswidrigkeit im Fahreignungsregister getilgt?",
+      "options": [
+        "1 Jahr",
+        "2 Jahre",
+        "2 Jahre und 6 Monate",
+        "5 Jahre"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ein-Punkt-Verstöße werden nach 2,5 Jahren getilgt. Zwei-Punkte-Verstöße bleiben 5 Jahre, Straftaten mit drei Punkten 10 Jahre (Stand: 2025)."
+    },
+    {
+      "id": "core.traffic.h09",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "license",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie lange ist ein seit 2013 ausgestellter EU-Kartenführerschein (Klasse B) als Dokument gültig?",
+      "options": [
+        "10 Jahre",
+        "20 Jahre",
+        "Unbefristet",
+        "15 Jahre"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Seit dem 19. Januar 2013 ausgestellte Kartenführerscheine sind 15 Jahre gültig (Stand: 2025). Danach muss nur das Dokument erneuert werden, ohne neue Prüfung."
+    },
+    {
+      "id": "core.traffic.h10",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "license",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Sitzplätze außer dem Fahrersitz darf ein Fahrzeug höchstens haben, um es mit Klasse B fahren zu dürfen?",
+      "options": [
+        "8",
+        "6",
+        "9",
+        "12"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Klasse B erlaubt bis zu acht Sitzplätze zusätzlich zum Fahrer (Stand: 2025). Ein „Neunsitzer“-Kleinbus geht also gerade noch."
+    },
+    {
+      "id": "core.traffic.h11",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "motorway",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Ein liegengebliebenes Auto wird auf der Autobahn abgeschleppt. Was schreibt die StVO vor?",
+      "options": [
+        "Man darf bis zum Ziel auf der Autobahn bleiben, höchstens 60 km/h",
+        "Die Autobahn muss an der nächsten Ausfahrt verlassen werden",
+        "Abschleppen ist nur auf dem Seitenstreifen erlaubt",
+        "Man muss bis zum nächsten Parkplatz fahren und dort auf den Pannendienst warten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nach § 15a StVO muss die Autobahn beim Abschleppen an der nächsten Ausfahrt verlassen werden. Verboten ist es, mit einem Pannenfahrzeug im Schlepptau auf die Autobahn aufzufahren – das Abschleppen bis zur nächsten Ausfahrt ist dagegen erlaubt."
+    },
+    {
+      "id": "core.traffic.e23",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_danger",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was kündigt dieses Gefahrzeichen an?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z101.svg"
+      },
+      "options": [
+        "Eine Baustelle",
+        "Eine allgemeine Gefahrstelle",
+        "Ein Unfallschwerpunkt",
+        "Ein Wildwechsel"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Ausrufezeichen im roten Dreieck (Zeichen 101) warnt vor einer Gefahrstelle; oft steht ein Zusatzzeichen darunter, das die Gefahr genauer beschreibt."
+    },
+    {
+      "id": "core.traffic.e24",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_danger",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was kündigt dieses Gefahrzeichen an?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z102.svg"
+      },
+      "options": [
+        "Eine Kreuzung oder Einmündung mit Vorfahrt von rechts",
+        "Eine Kreuzung, an der du Vorfahrt hast",
+        "Ein unbeschrankter Bahnübergang",
+        "Ein Kreisverkehr"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zeichen 102 zeigt ein schwarzes Kreuz: An der nächsten Kreuzung gilt „rechts vor links“. Vorfahrt an der nächsten Kreuzung hätte man dagegen bei Zeichen 301."
+    },
+    {
+      "id": "core.traffic.e25",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_danger",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z103-20.svg"
+      },
+      "options": [
+        "Kurve nach links",
+        "Doppelkurve, zunächst rechts",
+        "Kurve nach rechts",
+        "Einmündung von rechts"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zeichen 103 warnt vor einer Rechtskurve. Das Gefahrzeichen steht außerorts meist etwa 150 bis 250 m vor der Gefahrstelle."
+    },
+    {
+      "id": "core.traffic.e26",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_danger",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was kündigt dieses Gefahrzeichen an?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z131.svg"
+      },
+      "options": [
+        "Einen Bahnübergang",
+        "Eine Baustellenampel mit Gegenverkehr",
+        "Eine Ampel (Lichtzeichenanlage)",
+        "Eine Polizeikontrolle"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zeichen 131 „Lichtzeichenanlage“ warnt vor einer Ampel, mit der man an dieser Stelle nicht unbedingt rechnet."
+    },
+    {
+      "id": "core.traffic.e27",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_danger",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was kündigt dieses Gefahrzeichen an?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z138-10.svg"
+      },
+      "options": [
+        "Einen Radweg, den Radfahrende benutzen müssen",
+        "Radfahrende kreuzen oder fahren auf der Fahrbahn",
+        "Ein Verbot für Radfahrende",
+        "Eine Fahrradstraße"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Zeichen 138 „Radverkehr“ warnt vor Radfahrenden, die die Straße queren oder auf die Fahrbahn einfahren. Gebote und Verbote für Radfahrende stehen dagegen auf runden Schildern."
+    },
+    {
+      "id": "core.traffic.e28",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z201-50.svg"
+      },
+      "options": [
+        "Bahnübergang: Schienenfahrzeuge haben Vorrang",
+        "Kreuzung: rechts vor links",
+        "Unbeschrankter Bahnübergang in einigen hundert Metern",
+        "Halten verboten auf beiden Straßenseiten"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das rot-weiße Andreaskreuz (Zeichen 201) steht direkt am Bahnübergang. Züge und Bahnen haben dort immer Vorrang. Angekündigt wird ein Bahnübergang vorher mit Gefahrzeichen und Baken."
+    },
+    {
+      "id": "core.traffic.e29",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf der Straße, in die du einfahren willst, kommt weit und breit niemand. Was verlangt dieses Verkehrszeichen von dir?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z205.svg"
+      },
+      "options": [
+        "Du darfst ohne anzuhalten weiterfahren",
+        "Du musst trotzdem vollständig anhalten",
+        "Du musst auf Schrittgeschwindigkeit abbremsen",
+        "Du darfst nur abbiegen, nicht geradeaus fahren"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zeichen 205 „Vorfahrt gewähren“ verlangt nur, Vorfahrt zu gewähren. Kommt niemand, darf man ohne Halt weiterfahren – anders als am Stoppschild (Zeichen 206)."
+    },
+    {
+      "id": "core.traffic.m55",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Du kommst an dieses Verkehrszeichen. Eine Haltlinie gibt es nicht, und die Straße ist frei. Was musst du tun?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z206.svg"
+      },
+      "options": [
+        "Direkt am Schild anhalten, dann weiterfahren",
+        "Langsam heranrollen genügt, weil niemand kommt",
+        "Dort vollständig anhalten, wo die Kreuzung zu überblicken ist, dann Vorfahrt gewähren",
+        "Nur abbremsen und Vorfahrt gewähren wie bei „Vorfahrt gewähren“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Am Stoppschild (Zeichen 206) muss man auch bei freier Straße vollständig anhalten, und zwar an der Haltlinie oder, wenn keine da ist, an der Stelle mit Sicht auf die Kreuzung."
+    },
+    {
+      "id": "core.traffic.e31",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z267.svg"
+      },
+      "options": [
+        "Absolutes Haltverbot",
+        "Verbot der Einfahrt",
+        "Verbot für Fahrzeuge aller Art",
+        "Einbahnstraße"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der rote Kreis mit weißem Balken (Zeichen 267) verbietet die Einfahrt, typisch am Ende einer Einbahnstraße. Das Verbot für Fahrzeuge aller Art (Zeichen 250) ist dagegen ein weißer Kreis mit rotem Rand."
+    },
+    {
+      "id": "core.traffic.e32",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z274-50.svg"
+      },
+      "options": [
+        "Zulässige Höchstgeschwindigkeit 50 km/h",
+        "Vorgeschriebene Mindestgeschwindigkeit 50 km/h",
+        "Richtgeschwindigkeit 50 km/h",
+        "Beginn einer Tempo-50-Zone"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Eine Zahl im roten Kreis (Zeichen 274) gibt die Höchstgeschwindigkeit an. Eine Mindestgeschwindigkeit stünde auf einem blauen runden Schild (Zeichen 275), eine Richtgeschwindigkeit auf einem blauen Rechteck (Zeichen 380)."
+    },
+    {
+      "id": "core.traffic.e33",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z276.svg"
+      },
+      "options": [
+        "Überholverbot für Kraftfahrzeuge über 3,5 t",
+        "Ende des Überholverbots",
+        "Überholverbot",
+        "Verbot für Kraftfahrzeuge"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zeichen 276 verbietet das Überholen mehrspuriger Kraftfahrzeuge. Das linke, rote Auto steht für das überholende Fahrzeug. Beim Lkw-Überholverbot (Zeichen 277) ist das rote Fahrzeug ein Lkw."
+    },
+    {
+      "id": "core.traffic.e34",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z283.svg"
+      },
+      "options": [
+        "Eingeschränktes Haltverbot",
+        "Verbot für Fahrzeuge aller Art",
+        "Absolutes Haltverbot",
+        "Ende einer Parkzone"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das rote Kreuz auf blauem Grund (Zeichen 283) bedeutet absolutes Haltverbot: Auf der Fahrbahn darf man hier nicht einmal kurz halten."
+    },
+    {
+      "id": "core.traffic.e35",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_direction",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z306.svg"
+      },
+      "options": [
+        "Vorfahrt an der nächsten Kreuzung",
+        "Vorfahrtstraße",
+        "Ende der Vorfahrtstraße",
+        "Vorrang vor dem Gegenverkehr"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das gelbe Quadrat auf der Spitze (Zeichen 306) kennzeichnet eine Vorfahrtstraße. Die Vorfahrt gilt bis zum nächsten Zeichen 205, 206 oder 307. Vorfahrt nur an der nächsten Kreuzung gibt das rot umrandete Dreieck (Zeichen 301)."
+    },
+    {
+      "id": "core.traffic.m56",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_direction",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie lange darfst du auf einem Parkplatz mit diesem Verkehrszeichen parken, wenn kein Zusatzzeichen etwas anderes bestimmt?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z314.svg"
+      },
+      "options": [
+        "Höchstens 2 Stunden",
+        "Höchstens 24 Stunden",
+        "Zeitlich unbegrenzt, sofern das Auto zugelassen und betriebsbereit ist",
+        "Nur mit Parkscheibe, höchstens 3 Stunden"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zeichen 314 erlaubt das Parken. Eine Höchstparkdauer oder Parkscheibe gilt nur, wenn ein Zusatzzeichen sie anordnet. Abgemeldete Fahrzeuge dürfen im öffentlichen Verkehrsraum aber nicht abgestellt werden."
+    },
+    {
+      "id": "core.traffic.m57",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_direction",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ist ab diesem Verkehrszeichen verboten – auch auf dem Seitenstreifen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z330.1.svg"
+      },
+      "options": [
+        "Schneller als 130 km/h zu fahren",
+        "Halten, außer bei einer Panne oder in einem Notfall",
+        "Lkw zu überholen",
+        "Mit einem Anhänger zu fahren"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Zeichen 330.1 markiert den Beginn der Autobahn. Dort ist Halten verboten, auch auf den Seitenstreifen (§ 18 Abs. 8 StVO); ebenso Wenden und Rückwärtsfahren. 130 km/h sind nur eine Richtgeschwindigkeit."
+    },
+    {
+      "id": "core.traffic.e38",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_direction",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z357.svg"
+      },
+      "options": [
+        "Sackgasse",
+        "Ende einer Einbahnstraße",
+        "Durchfahrt nur für Anlieger",
+        "Einmündung in eine Vorfahrtstraße (T-Kreuzung)"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zeichen 357 „Sackgasse“: Die Straße ist am Ende für Fahrzeuge nicht durchgehend. Für Fußgänger oder Radfahrer kann es eine Durchgangsmöglichkeit geben, dann zeigt das Schild ein zusätzliches Symbol."
+    },
+    {
+      "id": "core.traffic.e39",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was schreibt dieses Verkehrszeichen vor?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z209.svg"
+      },
+      "options": [
+        "Rechts vorbeifahren",
+        "Hier musst du rechts abbiegen",
+        "Empfohlene Umleitung nach rechts",
+        "Einbahnstraße nach rechts"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ein weißer Pfeil auf blauer Scheibe ist ein Gebot: Zeichen 209 schreibt die Fahrtrichtung vor, hier rechts abbiegen. „Rechts vorbei“ (Zeichen 222) zeigt einen schrägen Pfeil nach unten, die Einbahnstraße ist ein rechteckiges Schild."
+    },
+    {
+      "id": "core.traffic.e40",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Diese rote Leuchte geht während der Fahrt an. Was zeigt sie an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M60 98 H98 L110 108 L160 90 L128 132 H60 Z' fill='none' stroke='#FF3B30' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M84 98 V86 M72 86 H96' fill='none' stroke='#FF3B30' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M60 106 L40 98 V116 L60 124' fill='none' stroke='#FF3B30' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M160 104 C155.5 112 153 116 153 120.5 A7 7 0 0 0 167 120.5 C167 116 164.5 112 160 104 Z' fill='#FF3B30'/></svg>"
+      },
+      "options": [
+        "Zu niedriger Motoröldruck – sofort anhalten und den Motor abstellen",
+        "Ölstand etwas niedrig – bei der nächsten Gelegenheit Öl nachfüllen",
+        "Der nächste Ölwechsel steht bald an",
+        "Das Motoröl ist noch kalt – nicht hochtourig fahren"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die rote Ölkanne warnt vor zu geringem Öldruck. Ohne Schmierung kann der Motor in kurzer Zeit schwer beschädigt werden. Einen nur etwas niedrigen Ölstand melden viele Autos dagegen gelb."
+    },
+    {
+      "id": "core.traffic.e41",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M100 40 V114' fill='none' stroke='#FF3B30' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/><path d='M106 54 H124 M106 72 H120 M106 90 H124' fill='none' stroke='#FF3B30' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><circle cx='100' cy='124' r='13' fill='#FF3B30'/><path d='M42 150 C48.38 144 54.95 144 61.33 150 C67.71 156 74.29 156 80.67 150 C87.05 144 93.62 144 100 150 C106.38 156 112.95 156 119.33 150 C125.71 144 132.29 144 138.67 150 C145.05 156 151.62 156 158 150' fill='none' stroke='#FF3B30' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><path d='M42 168 C48.38 162 54.95 162 61.33 168 C67.71 174 74.29 174 80.67 168 C87.05 162 93.62 162 100 168 C106.38 174 112.95 174 119.33 168 C125.71 162 132.29 162 138.67 168 C145.05 174 151.62 174 158 168' fill='none' stroke='#FF3B30' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Die Außentemperatur liegt unter 3 °C",
+        "Die Motoröltemperatur ist zu hoch",
+        "Kühlmittel zu heiß oder zu wenig Kühlmittel",
+        "Die Klimaanlage hat zu wenig Kältemittel"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Thermometer über Wellen steht für das Kühlmittel. Leuchtet es rot, sollte man anhalten und den Motor abkühlen lassen."
+    },
+    {
+      "id": "core.traffic.e42",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M140 60 L132 146' fill='none' stroke='#FF3B30' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><circle cx='112' cy='44' r='14' fill='#FF3B30'/><path d='M114 76 L104 122' fill='none' stroke='#FF3B30' stroke-width='30' stroke-linecap='round' stroke-linejoin='round'/><path d='M104 128 L64 130' fill='none' stroke='#FF3B30' stroke-width='20' stroke-linecap='round' stroke-linejoin='round'/><path d='M62 130 L54 166' fill='none' stroke='#FF3B30' stroke-width='16' stroke-linecap='round' stroke-linejoin='round'/><path d='M128 68 L84 134' fill='none' stroke='#151515' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/><path d='M128 68 L84 134' fill='none' stroke='#FF3B30' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><rect x='74' y='132' width='18' height='10' rx='2' fill='#FF3B30'/></svg>"
+      },
+      "options": [
+        "Der Beifahrer-Airbag ist abgeschaltet",
+        "Ein Sicherheitsgurt ist nicht angelegt",
+        "Der Gurtstraffer hat ausgelöst",
+        "Die Kindersicherung ist aktiv"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Gurtwarnleuchte erinnert ans Anschnallen; meist kommt nach kurzer Zeit ein Warnton hinzu."
+    },
+    {
+      "id": "core.traffic.e43",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was meldet diese Leuchte, wenn sie während der Fahrt dauerhaft leuchtet?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><circle cx='130' cy='50' r='13' fill='#FF3B30'/><path d='M128 76 L120 124' fill='none' stroke='#FF3B30' stroke-width='24' stroke-linecap='round' stroke-linejoin='round'/><path d='M120 128 L84 130' fill='none' stroke='#FF3B30' stroke-width='18' stroke-linecap='round' stroke-linejoin='round'/><path d='M82 130 L76 166' fill='none' stroke='#FF3B30' stroke-width='15' stroke-linecap='round' stroke-linejoin='round'/><circle cx='70' cy='78' r='27' fill='#FF3B30'/></svg>"
+      },
+      "options": [
+        "Der Beifahrer-Airbag ist planmäßig abgeschaltet",
+        "Eine Störung im Airbag-System",
+        "Der Beifahrer ist nicht angeschnallt",
+        "Die Sitzheizung ist defekt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Person mit dem Ball davor steht für den Airbag. Leuchtet das Symbol dauerhaft, löst der Airbag im Ernstfall womöglich nicht aus, also ab in die Werkstatt."
+    },
+    {
+      "id": "core.traffic.e44",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><rect x='60' y='44' width='52' height='112' rx='6' fill='none' stroke='#FFB000' stroke-width='8'/><rect x='70' y='56' width='32' height='28' rx='2' fill='#FFB000'/><path d='M48 160 H124' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M112 66 H122 L138 82 V136 Q138 148 130 148 Q122 148 122 136 V110 H112' fill='none' stroke='#FFB000' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Der Tank ist fast leer (Reserve)",
+        "Der Tankdeckel ist nicht geschlossen",
+        "Der Kraftstofffilter ist verstopft",
+        "Falscher Kraftstoff getankt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die gelbe Zapfsäule ist die Tankreserve-Anzeige. Der kleine Pfeil daneben zeigt bei vielen Autos, auf welcher Seite der Tankdeckel sitzt."
+    },
+    {
+      "id": "core.traffic.e45",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M110 56 C149.6 56 154 74 154 100 C154 126 149.6 144 110 144 Z' fill='none' stroke='#3D7CFF' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M40 62 H94 M40 81 H94 M40 100 H94 M40 119 H94 M40 138 H94' fill='none' stroke='#3D7CFF' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Das Abblendlicht ist eingeschaltet",
+        "Die Leuchtweitenregulierung ist verstellt",
+        "Das Fernlicht ist eingeschaltet",
+        "Die Nebelscheinwerfer sind eingeschaltet"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die blaue Leuchte mit waagerechten Strahlen zeigt das Fernlicht an. Bei Gegenverkehr oder vorausfahrenden Autos muss man abblenden."
+    },
+    {
+      "id": "core.traffic.e46",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><polygon points='28,100 68,64 68,86 92,86 92,114 68,114 68,136' fill='#2FD047'/><polygon points='172,100 132,64 132,86 108,86 108,114 132,114 132,136' fill='#2FD047'/></svg>"
+      },
+      "options": [
+        "Den Spurhalteassistenten",
+        "Die Blinker bzw. die Warnblinkanlage",
+        "Den Totwinkel-Warner",
+        "Die Navigation: Spurwechsel empfohlen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die grünen Pfeile blinken mit dem Fahrtrichtungsanzeiger mit. Blinken beide zugleich, ist die Warnblinkanlage an."
+    },
+    {
+      "id": "core.traffic.e47",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M110 56 C149.6 56 154 74 154 100 C154 126 149.6 144 110 144 Z' fill='none' stroke='#2FD047' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M94 60 L42 76 M94 80 L42 96 M94 100 L42 116 M94 120 L42 136' fill='none' stroke='#2FD047' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Das Fernlicht ist eingeschaltet",
+        "Das Abblendlicht ist eingeschaltet",
+        "Die Nebelscheinwerfer sind eingeschaltet",
+        "Das Standlicht ist eingeschaltet"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die grüne Leuchte mit schräg nach unten gerichteten Strahlen steht für das Abblendlicht. Fernlicht ist blau und hat waagerechte Strahlen."
+    },
+    {
+      "id": "core.traffic.e48",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M62 86 H84 V74 H124 V86 H136 L146 96 H154 V84 H162 V138 H154 V126 H146 L132 142 H84 L72 130 H62 Z' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M104 74 V62 M90 62 H118' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M62 98 H46 M46 88 V120 M62 118 H46' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Eine Störung an Motor oder Abgasreinigung (Motorkontrollleuchte)",
+        "Die Inspektion ist fällig",
+        "Die Batterie ist schwach",
+        "Der Motor ist noch nicht betriebswarm"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der gelbe Motorumriss ist die Motorkontrollleuchte. Sie meldet Fehler, die die Motorsteuerung oder die Abgaswerte betreffen."
+    },
+    {
+      "id": "core.traffic.e49",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Diese gelbe Leuchte bleibt während der Fahrt an. Was bedeutet das?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><circle cx='100' cy='100' r='42' fill='none' stroke='#FFB000' stroke-width='8'/><path d='M51.46 64.73 A60 60 0 0 0 51.46 135.27' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M148.54 64.73 A60 60 0 0 1 148.54 135.27' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><g transform='translate(-2 0)'><path d='M70 113 L80 87 L90 113 M74 104 H86' fill='none' stroke='#FFB000' stroke-width='6' stroke-linecap='butt' stroke-linejoin='miter' stroke-miterlimit='10'/><path d='M95 113 V87 H103 A6 6 0 0 1 103 99 H95 M103 99 A7 7 0 0 1 103 113 H95' fill='none' stroke='#FFB000' stroke-width='6' stroke-linecap='butt' stroke-linejoin='miter' stroke-miterlimit='10'/><g transform='translate(4 0)'><path d='M128 91 C126 87 122 87 119 87 C114 87 112 90 112 93 C112 102 129 98 129 107 C129 111 126 113 120 113 C116 113 113 112 111 109' fill='none' stroke='#FFB000' stroke-width='6' stroke-linecap='butt' stroke-linejoin='round'/></g></g></svg>"
+      },
+      "options": [
+        "Bremsflüssigkeit zu niedrig",
+        "Die Feststellbremse ist angezogen",
+        "Das ESP greift gerade ein",
+        "Das ABS ist gestört"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bei einer ABS-Störung bremst das Auto weiter, die Räder können bei einer Vollbremsung aber blockieren. Die Werkstatt sollte das bald prüfen."
+    },
+    {
+      "id": "core.traffic.e50",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><rect x='72' y='36' width='56' height='128' rx='18' fill='none' stroke='#FF3B30' stroke-width='8'/><path d='M76 72 H124 M76 136 H124' fill='none' stroke='#FF3B30' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M72 84 L46 104 M128 84 L154 104' fill='none' stroke='#FF3B30' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Das Auto ist nicht abgeschlossen",
+        "Die Kindersicherung ist aktiv",
+        "Eine Tür ist nicht richtig geschlossen",
+        "Die Alarmanlage ist scharf geschaltet"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Auto von oben mit abstehenden Türen warnt, dass eine Tür offen ist. Viele Autos zeigen sogar, welche."
+    },
+    {
+      "id": "core.traffic.m23",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_danger",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z105-20.svg"
+      },
+      "options": [
+        "Doppelkurve, zunächst links",
+        "Schleudergefahr bei Nässe",
+        "Doppelkurve, zunächst rechts",
+        "Kurvenreiche Strecke, nur für Pkw"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zeichen 105 warnt vor einer Doppelkurve. Die Richtung der ersten Kurve zeigt das Sinnbild: unten beginnt sie hier nach rechts."
+    },
+    {
+      "id": "core.traffic.m24",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_danger",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was kündigt dieses Gefahrzeichen an?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z112.svg"
+      },
+      "options": [
+        "Steinschlag",
+        "Unebene Fahrbahn",
+        "Gefälle",
+        "Schleudergefahr bei Nässe"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Zeichen 112 „Unebene Fahrbahn“ warnt vor Schlaglöchern, Wellen oder Bodenschwellen."
+    },
+    {
+      "id": "core.traffic.m25",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_danger",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was kündigt dieses Gefahrzeichen an?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z120.svg"
+      },
+      "options": [
+        "Verengte Fahrbahn",
+        "Gegenverkehr",
+        "Eine Brücke über einen Fluss",
+        "Ende der Autobahn"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zeichen 120 warnt vor einer beidseitig verengten Fahrbahn. Verengt sich die Fahrbahn nur auf einer Seite, gibt es die Zeichen 121-10 und 121-20."
+    },
+    {
+      "id": "core.traffic.m26",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_danger",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was kündigt dieses Gefahrzeichen an?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z125.svg"
+      },
+      "options": [
+        "Einbahnstraße",
+        "Fahrstreifenwechsel",
+        "Umleitung",
+        "Gegenverkehr"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Zeichen 125 warnt vor Gegenverkehr, etwa wenn nach einer Einbahnstraße oder einer Autobahnbaustelle wieder beide Richtungen auf einer Fahrbahn fahren."
+    },
+    {
+      "id": "core.traffic.e56",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_danger",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was kündigt dieses Gefahrzeichen an?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z133-10.svg"
+      },
+      "options": [
+        "Beginn einer Fußgängerzone",
+        "Einen Gehweg nur für Fußgänger",
+        "Fußgänger auf oder an der Fahrbahn",
+        "Das Ende des Gehwegs"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zeichen 133 warnt vor Fußgängern, die die Fahrbahn betreten oder queren. Fußgängerzonen und Gehwege werden dagegen mit blauen Schildern gekennzeichnet."
+    },
+    {
+      "id": "core.traffic.m28",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z208.svg"
+      },
+      "options": [
+        "Vorrang vor dem Gegenverkehr",
+        "Dem Gegenverkehr Vorrang gewähren",
+        "Gegenverkehr",
+        "Wenden verboten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bei Zeichen 208 zeigt der rote Pfeil in die eigene Richtung: Rot heißt warten, an der Engstelle hat der Gegenverkehr Vorrang."
+    },
+    {
+      "id": "core.traffic.m29",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeutet dieses Verkehrszeichen für Radfahrende?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z237.svg"
+      },
+      "options": [
+        "Sie müssen diesen Radweg benutzen",
+        "Sie dürfen den Radweg benutzen, müssen aber nicht",
+        "Radfahren ist hier verboten",
+        "Sie haben hier Vorfahrt vor allen anderen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ein blaues Schild mit Fahrrad (Zeichen 237) ordnet einen Sonderweg an, den Radfahrende benutzen müssen. Andere Fahrzeuge dürfen ihn nicht befahren."
+    },
+    {
+      "id": "core.traffic.e57",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z254.svg"
+      },
+      "options": [
+        "Radweg",
+        "Achtung, Radfahrende kreuzen",
+        "Fahrradstraße",
+        "Verbot für den Radverkehr"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Fahrrad im roten Kreis (Zeichen 254) verbietet das Radfahren. Schieben ist erlaubt, denn wer schiebt, ist Fußgänger."
+    },
+    {
+      "id": "core.traffic.m31",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ist hier auf der Fahrbahn erlaubt?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z286.svg"
+      },
+      "options": [
+        "Parken bis zu einer Stunde",
+        "Parken mit Parkscheibe",
+        "Halten bis zu drei Minuten (und zum Ein-/Aussteigen oder Be-/Entladen)",
+        "Gar kein Halten, auch nicht kurz"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zeichen 286 ist das eingeschränkte Haltverbot: Länger als drei Minuten darf man nur zum Ein- oder Aussteigen oder zum Be- oder Entladen halten."
+    },
+    {
+      "id": "core.traffic.m32",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_direction",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z301.svg"
+      },
+      "options": [
+        "Kreuzung mit Vorfahrt von rechts",
+        "Vorfahrt an der nächsten Kreuzung oder Einmündung",
+        "Beginn einer Vorfahrtstraße",
+        "Gefahrstelle durch Querverkehr"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Zeichen 301 gibt nur für die nächste Kreuzung oder Einmündung Vorfahrt. Das schwarze Kreuz in Zeichen 102 bedeutet dagegen „rechts vor links“."
+    },
+    {
+      "id": "core.traffic.e58",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_direction",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z307.svg"
+      },
+      "options": [
+        "Ende der Vorfahrtstraße",
+        "Ende aller Streckenverbote",
+        "Vorfahrtstraße mit Baustelle",
+        "Gesperrte Vorfahrtstraße"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zeichen 307 hebt die Vorfahrtstraße auf. Danach gilt an der nächsten Kreuzung wieder die Grundregel oder eine neue Beschilderung."
+    },
+    {
+      "id": "core.traffic.e59",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z215.svg"
+      },
+      "options": [
+        "Wendemöglichkeit",
+        "Umleitung",
+        "Vorgeschriebene Fahrtrichtung: Wenden",
+        "Kreisverkehr"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Zeichen 215 kennzeichnet einen Kreisverkehr, der gegen den Uhrzeigersinn befahren wird. Meist steht darunter „Vorfahrt gewähren“."
+    },
+    {
+      "id": "core.traffic.m35",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was schreibt dieses Verkehrszeichen vor?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z222.svg"
+      },
+      "options": [
+        "Rechts abbiegen",
+        "Auf den rechten Fahrstreifen wechseln",
+        "Rechts vorbeifahren",
+        "Rechts an der nächsten Ausfahrt abfahren"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der schräg nach rechts unten zeigende Pfeil (Zeichen 222) schreibt vor, rechts an einem Hindernis wie einer Verkehrsinsel vorbeizufahren."
+    },
+    {
+      "id": "core.traffic.m36",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie lange gilt die Geschwindigkeitsbegrenzung, die dieses Verkehrszeichen anordnet?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z274.1.svg"
+      },
+      "options": [
+        "Nur bis zur nächsten Kreuzung",
+        "Bis zum Ende der Zone",
+        "Nur nachts von 22 bis 6 Uhr",
+        "Nur an Schultagen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Zeichen 274.1 beginnt eine Tempo-30-Zone. Die Beschränkung gilt in allen Straßen der Zone, bis das Zeichen 274.2 ihr Ende anzeigt."
+    },
+    {
+      "id": "core.traffic.e60",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_direction",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z350-10.svg"
+      },
+      "options": [
+        "Fußgängerüberweg (Zebrastreifen)",
+        "Fußgängerzone",
+        "Gehweg",
+        "Verkehrsberuhigter Bereich"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das blaue Schild mit dem Fußgänger im weißen Dreieck (Zeichen 350) kennzeichnet einen Fußgängerüberweg, also einen Zebrastreifen."
+    },
+    {
+      "id": "core.traffic.h24",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z253.svg"
+      },
+      "options": [
+        "Verbot für Lkw über 3,5 t, Wohnmobile ausgenommen",
+        "Verbot für Kfz über 3,5 t, außer Pkw und Busse",
+        "Verbot für alle Kfz über 3,5 t, auch Busse",
+        "Verbot für Lkw über 3,5 t tatsächlicher Masse"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Lkw-Sinnbild im roten Kreis (Zeichen 253) sperrt die Straße für Kraftfahrzeuge über 3,5 t zulässige Gesamtmasse. Pkw und Kraftomnibusse sind ausgenommen."
+    },
+    {
+      "id": "core.traffic.e61",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z278-50.svg"
+      },
+      "options": [
+        "Höchstgeschwindigkeit 50 km/h nur bei Nässe",
+        "Ende der Tempo-50-Zone",
+        "Ende der zulässigen Höchstgeschwindigkeit 50 km/h",
+        "Mindestgeschwindigkeit 50 km/h aufgehoben"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Graue Ziffern mit schwarzen Schrägstrichen (Zeichen 278) heben eine vorher angeordnete Höchstgeschwindigkeit wieder auf."
+    },
+    {
+      "id": "core.traffic.m40",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M70 50 C50 74 48 116 66 142 L72 150 H128 L134 142 C152 116 150 74 130 50' fill='none' stroke='#FFB000' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/><path d='M80 150 V162 M95 150 V162 M110 150 V162 M125 150 V162' fill='none' stroke='#FFB000' stroke-width='7' stroke-linecap='butt' stroke-linejoin='round'/><path d='M100 72 V112' fill='none' stroke='#FFB000' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/><circle cx='100' cy='132' r='6.5' fill='#FFB000'/></svg>"
+      },
+      "options": [
+        "Die Winterreifen sind fällig",
+        "Reifendruckverlust an mindestens einem Reifen",
+        "Die Bremsen sind überhitzt",
+        "Die Anhängerkupplung ist nicht eingerastet"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das hufeisenförmige Reifenprofil mit Ausrufezeichen ist die Warnung des Reifendruck-Kontrollsystems (RDKS), das seit 2014 für alle neu zugelassenen Pkw in der EU Pflicht ist."
+    },
+    {
+      "id": "core.traffic.m41",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Diese gelbe Leuchte geht beim Dieselmotor nach dem Einschalten der Zündung an. Was bedeutet sie?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M34 116 H56.65 L59.54 115.86 L62.4 115.45 L65.19 114.76 L67.89 113.82 L70.47 112.63 L72.89 111.21 L75.13 109.58 L77.16 107.76 L78.97 105.77 L80.54 103.65 L81.86 101.43 L82.9 99.13 L83.68 96.79 L84.17 94.43 L84.39 92.1 L84.34 89.82 L84.02 87.63 L83.45 85.55 L82.65 83.62 L81.63 81.86 L80.41 80.29 L79.02 78.95 L77.48 77.84 L75.83 76.98 L74.1 76.38 L72.31 76.06 L70.49 76.02 L68.69 76.25 L66.93 76.75 L65.25 77.52 L63.67 78.55 L62.23 79.82 L60.95 81.31 L59.86 83.01 L58.98 84.89 L58.34 86.92 L57.93 89.08 L57.79 91.33 L57.92 93.65 L58.32 96 L59 98.35 L59.96 100.67 L61.18 102.92 L62.67 105.08 L64.4 107.11 L66.37 108.99 L68.54 110.69 L70.9 112.18 L73.43 113.45 L76.09 114.48 L78.86 115.25 L81.7 115.75 L84.58 115.98 L87.48 115.94 L90.35 115.62 L93.17 115.02 L95.91 114.16 L98.53 113.05 L101 111.71 L103.3 110.14 L105.41 108.38 L107.3 106.45 L108.95 104.37 L110.35 102.18 L111.49 99.9 L112.35 97.57 L112.94 95.21 L113.25 92.87 L113.29 90.57 L113.06 88.35 L112.57 86.23 L111.84 84.24 L110.89 82.42 L109.74 80.79 L108.4 79.37 L106.91 78.18 L105.3 77.24 L103.59 76.55 L101.81 76.14 L100 76 L98.19 76.14 L96.41 76.55 L94.7 77.24 L93.09 78.18 L91.6 79.37 L90.26 80.79 L89.11 82.42 L88.16 84.24 L87.43 86.23 L86.94 88.35 L86.71 90.57 L86.75 92.87 L87.06 95.21 L87.65 97.57 L88.51 99.9 L89.65 102.18 L91.05 104.37 L92.7 106.45 L94.59 108.38 L96.7 110.14 L99 111.71 L101.47 113.05 L104.09 114.16 L106.83 115.02 L109.65 115.62 L112.52 115.94 L115.42 115.98 L118.3 115.75 L121.14 115.25 L123.91 114.48 L126.57 113.45 L129.1 112.18 L131.46 110.69 L133.63 108.99 L135.6 107.11 L137.33 105.08 L138.82 102.92 L140.04 100.67 L141 98.35 L141.68 96 L142.08 93.65 L142.21 91.33 L142.07 89.08 L141.66 86.92 L141.02 84.89 L140.14 83.01 L139.05 81.31 L137.77 79.82 L136.33 78.55 L134.75 77.52 L133.07 76.75 L131.31 76.25 L129.51 76.02 L127.69 76.06 L125.9 76.38 L124.17 76.98 L122.52 77.84 L120.98 78.95 L119.59 80.29 L118.37 81.86 L117.35 83.62 L116.55 85.55 L115.98 87.63 L115.66 89.82 L115.61 92.1 L115.83 94.43 L116.32 96.79 L117.1 99.13 L118.14 101.43 L119.46 103.65 L121.03 105.77 L122.84 107.76 L124.87 109.58 L127.11 111.21 L129.53 112.63 L132.11 113.82 L134.81 114.76 L137.6 115.45 L140.46 115.86 L143.35 116 H166' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Die Glühkerzen glühen vor",
+        "Der Dieselpartikelfilter regeneriert",
+        "Wasser im Kraftstofffilter",
+        "Die Motorvorwärmung ist aktiv"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Spirale steht für die Glühkerzen, die beim Dieselmotor den Brennraum vorwärmen. Das ist vor allem bei Kälte für einen guten Start wichtig."
+    },
+    {
+      "id": "core.traffic.m42",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M88 56 C48.4 56 44 74 44 100 C44 126 48.4 144 88 144 Z' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M104 68 H162 M104 100 H162 M104 132 H162' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M132 50 C139 58.25 139 66.75 132 75 C125 83.25 125 91.75 132 100 C139 108.25 139 116.75 132 125 C125 133.25 125 141.75 132 150' fill='none' stroke='#FFB000' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Die Nebelscheinwerfer sind eingeschaltet",
+        "Die Heckscheibenheizung ist an",
+        "Das Rücklicht ist defekt",
+        "Die Nebelschlussleuchte ist eingeschaltet"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Gelb mit waagerechten Strahlen nach hinten (rechts) und Wellenlinie: die Nebelschlussleuchte. Die Nebelscheinwerfer vorn haben ein grünes Symbol."
+    },
+    {
+      "id": "core.traffic.m43",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M112 56 C151.6 56 156 74 156 100 C156 126 151.6 144 112 144 Z' fill='none' stroke='#2FD047' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M96 62 L40 74 M96 96 L40 108 M96 130 L40 142' fill='none' stroke='#2FD047' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M68 50 C75 58.58 75 67.42 68 76 C61 84.58 61 93.42 68 102 C75 110.58 75 119.42 68 128 C61 136.58 61 145.42 68 154' fill='none' stroke='#2FD047' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Die Nebelschlussleuchte ist eingeschaltet",
+        "Die Scheinwerferreinigung läuft",
+        "Die Nebelscheinwerfer sind eingeschaltet",
+        "Die Scheinwerfer sind falsch eingestellt"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die grüne Leuchte mit nach unten gerichteten Strahlen und Wellenlinie steht für die Nebelscheinwerfer vorn."
+    },
+    {
+      "id": "core.traffic.m44",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><circle cx='100' cy='100' r='40' fill='none' stroke='#FFB000' stroke-width='8'/><path d='M54.04 61.43 A60 60 0 0 0 46.54 72.76' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/><path d='M42.62 82.46 A60 60 0 0 0 40.15 95.81' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/><path d='M40.33 106.27 A60 60 0 0 0 43.27 119.53' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/><path d='M47.52 129.09 A60 60 0 0 0 55.41 140.15' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/><path d='M145.96 61.43 A60 60 0 0 1 153.46 72.76' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/><path d='M157.38 82.46 A60 60 0 0 1 159.85 95.81' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/><path d='M159.67 106.27 A60 60 0 0 1 156.73 119.53' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/><path d='M152.48 129.09 A60 60 0 0 1 144.59 140.15' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Die Bremsflüssigkeit ist zu heiß",
+        "Die Bremsbeläge sind abgenutzt",
+        "Ein Rad hat eine Unwucht",
+        "Die Lenkung ist verriegelt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Kreis mit gestrichelten Bögen zeigt eine Bremsscheibe mit verschlissenen Belägen. Die Beläge sollten bald gewechselt werden."
+    },
+    {
+      "id": "core.traffic.e62",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M40 62 Q100 44 160 62 L150 140 Q100 130 50 140 Z' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M100 148 V118' fill='none' stroke='#FFB000' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><rect x='90' y='146' width='20' height='12' rx='3' fill='#FFB000'/><path d='M97.56 109.2 L93.75 102.75' fill='none' stroke='#FFB000' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M89.99 98.43 L84.03 93.65' fill='none' stroke='#FFB000' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M78.61 90.62 L70.49 87.51' fill='none' stroke='#FFB000' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M63.42 85.77 L53.15 84.34' fill='none' stroke='#FFB000' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M102.44 109.2 L106.25 102.75' fill='none' stroke='#FFB000' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M110.01 98.43 L115.97 93.65' fill='none' stroke='#FFB000' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M121.39 90.62 L129.51 87.51' fill='none' stroke='#FFB000' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M136.58 85.77 L146.85 84.34' fill='none' stroke='#FFB000' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Das Scheibenwaschwasser ist fast leer",
+        "Die Frontscheibe hat einen Steinschlag",
+        "Der Regensensor ist aktiviert",
+        "Die Scheibenheizung ist eingeschaltet"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Scheibe mit Wasserfontäne meldet einen niedrigen Füllstand im Behälter für Scheibenwaschwasser."
+    },
+    {
+      "id": "core.traffic.m46",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><circle cx='80' cy='100' r='46' fill='none' stroke='#FFB000' stroke-width='9'/><circle cx='80' cy='104' r='12' fill='#FFB000'/><path d='M36 98 H70 M90 98 H124' fill='none' stroke='#FFB000' stroke-width='9' stroke-linecap='butt' stroke-linejoin='round'/><path d='M80 114 V144' fill='none' stroke='#FFB000' stroke-width='9' stroke-linecap='butt' stroke-linejoin='round'/><path d='M154 66 V112' fill='none' stroke='#FFB000' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/><circle cx='154' cy='134' r='6.5' fill='#FFB000'/></svg>"
+      },
+      "options": [
+        "Das Lenkrad ist nicht gerade ausgerichtet",
+        "Die Lenkradheizung ist an",
+        "Der Fahrer soll eine Pause einlegen",
+        "Eine Störung der Lenkung bzw. Servolenkung"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Lenkrad mit Ausrufezeichen: Die Lenkunterstützung kann ausgefallen sein. Das Auto bleibt lenkbar, braucht aber deutlich mehr Kraft."
+    },
+    {
+      "id": "core.traffic.m47",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Diese rote Leuchte bleibt an, obwohl die Feststellbremse gelöst ist. Was solltest du tun?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><circle cx='100' cy='100' r='42' fill='none' stroke='#FF3B30' stroke-width='8'/><path d='M51.46 64.73 A60 60 0 0 0 51.46 135.27' fill='none' stroke='#FF3B30' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M148.54 64.73 A60 60 0 0 1 148.54 135.27' fill='none' stroke='#FF3B30' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M100 76 V106' fill='none' stroke='#FF3B30' stroke-width='10' stroke-linecap='round' stroke-linejoin='round'/><circle cx='100' cy='124' r='6' fill='#FF3B30'/></svg>"
+      },
+      "options": [
+        "Weiterfahren – sie zeigt nur an, dass die Feststellbremse kürzlich benutzt wurde",
+        "Anhalten und Bremsflüssigkeit bzw. Bremsanlage prüfen lassen",
+        "Die Bremsbeläge bei der nächsten Inspektion wechseln lassen",
+        "Die Feststellbremse einmal anziehen und lösen, dann ist alles in Ordnung"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Ausrufezeichen im Kreis mit Klammern ist die Bremswarnleuchte. Bei gelöster Feststellbremse deutet sie z. B. auf zu wenig Bremsflüssigkeit hin."
+    },
+    {
+      "id": "core.traffic.e63",
+      "difficulty": "easy",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><circle cx='100' cy='100' r='42' fill='none' stroke='#FF3B30' stroke-width='8'/><path d='M51.46 64.73 A60 60 0 0 0 51.46 135.27' fill='none' stroke='#FF3B30' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M148.54 64.73 A60 60 0 0 1 148.54 135.27' fill='none' stroke='#FF3B30' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M91 122 V82 H102 A9 9 0 0 1 102 100 H91' fill='none' stroke='#FF3B30' stroke-width='8' stroke-linecap='butt' stroke-linejoin='miter' stroke-miterlimit='10'/></svg>"
+      },
+      "options": [
+        "Das Auto steht im Halteverbot",
+        "Die Feststellbremse ist angezogen",
+        "Die Einparkhilfe ist aktiv",
+        "Der Parkplatz ist gebührenpflichtig"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ein „P“ im Kreis mit Klammern zeigt die angezogene (oft elektrische) Feststellbremse an."
+    },
+    {
+      "id": "core.traffic.m49",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M72 74 C94 74 98 88 98 100 C98 112 94 126 72 126 Z' fill='none' stroke='#2FD047' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><path d='M60 100 H34 M60 82 L38 70 M60 118 L38 130' fill='none' stroke='#2FD047' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><path d='M128 74 C106 74 102 88 102 100 C102 112 106 126 128 126 Z' fill='none' stroke='#2FD047' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><path d='M140 100 H166 M140 82 L162 70 M140 118 L162 130' fill='none' stroke='#2FD047' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Das Standlicht ist eingeschaltet",
+        "Das Fernlicht ist eingeschaltet",
+        "Die Warnblinkanlage ist an",
+        "Das Kurvenlicht ist defekt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zwei voneinander abgewandte Lampen mit kurzen Strahlen stehen für das Standlicht."
+    },
+    {
+      "id": "core.traffic.m50",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><rect x='46' y='66' width='108' height='84' rx='4' fill='none' stroke='#FF3B30' stroke-width='8'/><rect x='60' y='52' width='22' height='14' fill='#FF3B30'/><rect x='118' y='52' width='22' height='14' fill='#FF3B30'/><path d='M62 104 H86 M114 104 H138 M126 92 V116' fill='none' stroke='#FF3B30' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Die Batterie ist vollständig geladen",
+        "Das Elektroauto lädt gerade",
+        "Die Zündkerzen sind verschlissen",
+        "Die Batterie wird nicht geladen (Ladekontrolle)"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die rote Batterie ist die Ladekontrollleuchte. Leuchtet sie während der Fahrt, lädt die Lichtmaschine nicht mehr, und das Auto läuft nur noch auf Batteriereserve."
+    },
+    {
+      "id": "core.traffic.h12",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer darf diese Straße trotz dieses Verkehrszeichens benutzen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z250.svg"
+      },
+      "options": [
+        "Radfahrende mit Schrittgeschwindigkeit",
+        "Wer sein Fahrrad schiebt",
+        "Mofas, solange nur mit Pedalen gefahren wird",
+        "E-Scooter mit Schrittgeschwindigkeit"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Zeichen 250 verbietet Fahrzeuge aller Art. Krafträder und Fahrräder dürfen aber geschoben werden, auch Handfahrzeuge sind ausgenommen."
+    },
+    {
+      "id": "core.traffic.m58",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z282.svg"
+      },
+      "options": [
+        "Ende sämtlicher durch Zeichen angeordneter Streckenverbote",
+        "Ende der Autobahn",
+        "Ende des absoluten Haltverbots",
+        "Ende einer verkehrsberuhigten Zone"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zeichen 282 hebt alle vorher durch Verkehrszeichen angeordneten Streckenverbote auf, etwa Geschwindigkeitsbeschränkungen und Überholverbote."
+    },
+    {
+      "id": "core.traffic.m59",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_direction",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z308.svg"
+      },
+      "options": [
+        "Dem Gegenverkehr Vorrang gewähren",
+        "Einbahnstraße mit Gegenverkehr für Radfahrer",
+        "Fahrstreifenwechsel nach links verboten",
+        "Vorrang vor dem Gegenverkehr"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Beim blauen Zeichen 308 hat man an der Engstelle Vorrang; der rote Pfeil gilt dem Gegenverkehr, der warten muss."
+    },
+    {
+      "id": "core.traffic.h15",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "sign_direction",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was ist auf einer Straße mit diesem Verkehrszeichen außerhalb geschlossener Ortschaften verboten?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z306.svg"
+      },
+      "options": [
+        "Überholen",
+        "Fahren schneller als 80 km/h",
+        "Parken auf der Fahrbahn",
+        "Benutzen des Fernlichts"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zeichen 306 bestimmt in seinen Erläuterungen: Außerhalb geschlossener Ortschaften ist auf der Fahrbahn einer Vorfahrtstraße das Parken verboten."
+    },
+    {
+      "id": "core.traffic.h16",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wen darfst du trotz dieses Verkehrszeichens überholen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z276.svg"
+      },
+      "options": [
+        "Einen langsamen Traktor",
+        "Ein Motorrad ohne Beiwagen",
+        "Einen Pkw, der langsamer als 60 km/h fährt",
+        "Einen Lkw bei freier Sicht"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Zeichen 276 verbietet nur das Überholen mehrspuriger Kraftfahrzeuge und von Krafträdern mit Beiwagen. Einspurige Fahrzeuge wie Motorräder oder Fahrräder dürfen überholt werden."
+    },
+    {
+      "id": "core.traffic.m60",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_extra",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was zeigt das Zusatzzeichen unter der Vorfahrtstraße an?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z306_1002-10.svg"
+      },
+      "options": [
+        "Den Verlauf der Vorfahrtstraße an der Kreuzung",
+        "Eine Umleitung nach links",
+        "Eine Sackgasse geradeaus",
+        "Einen Radweg, der die Straße kreuzt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die dicke Linie zeigt, wie die Vorfahrtstraße verläuft – hier knickt sie nach links ab. Die dünnen Linien sind die untergeordneten Straßen."
+    },
+    {
+      "id": "core.traffic.m61",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_direction",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie schnell darfst du in einem Bereich mit diesem Verkehrszeichen höchstens fahren?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z325.1.svg"
+      },
+      "options": [
+        "Höchstens 20 km/h",
+        "Höchstens 30 km/h",
+        "Höchstens 50 km/h",
+        "Schrittgeschwindigkeit"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Zeichen 325.1 kennzeichnet einen verkehrsberuhigten Bereich („Spielstraße“). Dort gilt Schrittgeschwindigkeit, und Fußgänger dürfen die ganze Straße nutzen."
+    },
+    {
+      "id": "core.traffic.m62",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "sign_rule",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeutet dieses Verkehrszeichen?",
+      "figure": {
+        "kind": "asset",
+        "path": "signs/z240.svg"
+      },
+      "options": [
+        "Getrennter Rad- und Gehweg",
+        "Fußgängerzone, Radfahrer frei",
+        "Gemeinsamer Geh- und Radweg",
+        "Radweg endet, Fußgänger kreuzen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bei Zeichen 240 trennt eine waagerechte Linie die Sinnbilder: Fußgänger und Radfahrer teilen sich den Weg. Beim getrennten Weg (Zeichen 241) stehen die Sinnbilder nebeneinander mit senkrechter Linie."
+    },
+    {
+      "id": "core.traffic.h20",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Diese Kontrollleuchte blinkt plötzlich etwa doppelt so schnell wie gewohnt. Was ist die wahrscheinlichste Ursache?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><polygon points='28,100 68,64 68,86 92,86 92,114 68,114 68,136' fill='#2FD047'/><polygon points='172,100 132,64 132,86 108,86 108,114 132,114 132,136' fill='#2FD047'/></svg>"
+      },
+      "options": [
+        "Die Warnblinkanlage ist eingeschaltet",
+        "Eine Blinkerlampe ist ausgefallen",
+        "Das Blinkrelais ist wegen Kälte noch träge",
+        "Der Anhänger-Blinker ist ohne Anhänger aktiv"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Fällt eine Blinkerlampe aus, ändert sich der Stromfluss, und das Blinkrelais bzw. die Elektronik zeigt dies mit doppelt so schnellem Blinken an."
+    },
+    {
+      "id": "core.traffic.h21",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Diese gelbe Leuchte blinkt während der Fahrt. Was bedeutet das typischerweise?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M62 86 H84 V74 H124 V86 H136 L146 96 H154 V84 H162 V138 H154 V126 H146 L132 142 H84 L72 130 H62 Z' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M104 74 V62 M90 62 H118' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M62 98 H46 M46 88 V120 M62 118 H46' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Zündaussetzer – Katalysator kann Schaden nehmen",
+        "Ölstand zu niedrig – Motor kann Schaden nehmen",
+        "Partikelfilter voll – bald regenerieren lassen",
+        "AdBlue-Reserve erreicht – bald nachfüllen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Leuchtet die Motorkontrollleuchte dauerhaft, liegt ein Fehler vor; blinkt sie, erkennt das System starke Verbrennungsaussetzer. Unverbrannter Kraftstoff kann den Katalysator überhitzen."
+    },
+    {
+      "id": "core.traffic.h22",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Du hast nach dieser Warnung alle Reifen richtig aufgepumpt. Was musst du bei vielen Autos mit indirektem System danach tun?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M70 50 C50 74 48 116 66 142 L72 150 H128 L134 142 C152 116 150 74 130 50' fill='none' stroke='#FFB000' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/><path d='M80 150 V162 M95 150 V162 M110 150 V162 M125 150 V162' fill='none' stroke='#FFB000' stroke-width='7' stroke-linecap='butt' stroke-linejoin='round'/><path d='M100 72 V112' fill='none' stroke='#FFB000' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/><circle cx='100' cy='132' r='6.5' fill='#FFB000'/></svg>"
+      },
+      "options": [
+        "Die Leuchte erlischt von selbst nach etwa 10 km Fahrt",
+        "Die Reifendruckwerte in der Werkstatt auslesen lassen",
+        "Die Ventile der Reifen einmal kurz entlüften",
+        "Das Reifendruck-Kontrollsystem neu anlernen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Indirekte Systeme erkennen Druckverlust über die ABS-Raddrehzahlen. Nach dem Korrigieren des Drucks muss man den neuen Sollzustand meist per Taste oder Menü bestätigen."
+    },
+    {
+      "id": "core.traffic.m63",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Diese gelbe Leuchte blinkt während der Fahrt kurz auf. Was bedeutet das?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M68 84 L80 58 H120 L132 84 Z' fill='#FFB000'/><path d='M78 80 L86 64 H114 L122 80 Z' fill='#151515'/><rect x='54' y='82' width='92' height='32' rx='9' fill='#FFB000'/><circle cx='74' cy='98' r='6' fill='#151515'/><circle cx='126' cy='98' r='6' fill='#151515'/><rect x='60' y='110' width='18' height='14' rx='3' fill='#FFB000'/><rect x='122' y='110' width='18' height='14' rx='3' fill='#FFB000'/><path d='M76 134 C64 144 88 152 76 166 M124 134 C112 144 136 152 124 166' fill='none' stroke='#FFB000' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Das ESP ist ausgeschaltet",
+        "Die Reifen sind abgefahren",
+        "Das ESP greift gerade ein, weil das Auto zu schleudern droht",
+        "Das Auto ist zu schwer beladen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ein blinkendes ESP-Symbol zeigt einen Regeleingriff, etwa auf glatter Fahrbahn. Leuchtet es dauerhaft, ist das System gestört oder abgeschaltet."
+    },
+    {
+      "id": "core.traffic.m64",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M82 122 C68 110 62 98 62 86 A38 38 0 0 1 138 86 C138 98 132 110 118 122 V132 H82 Z' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M84 146 H116 M88 160 H112' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M100 66 V98' fill='none' stroke='#FFB000' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/><circle cx='100' cy='114' r='5.5' fill='#FFB000'/><path d='M40 82 H52 M148 82 H160 M50 46 L60 54 M150 46 L140 54' fill='none' stroke='#FFB000' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Das Licht im Innenraum ist noch an",
+        "Eine Lampe der Außenbeleuchtung ist ausgefallen",
+        "Die Lichtautomatik ist aktiv",
+        "Die Glühkerzen glühen vor"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Glühlampe mit Ausrufezeichen meldet den Ausfall einer Außenleuchte, etwa eines Bremslichts oder Scheinwerfers."
+    },
+    {
+      "id": "core.traffic.m65",
+      "difficulty": "medium",
+      "category": "traffic",
+      "subcategory": "dashboard",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Diese rote Leuchte brennt bei eingeschalteter Zündung, solange der Motor noch nicht läuft. Was bedeutet das?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><rect x='46' y='66' width='108' height='84' rx='4' fill='none' stroke='#FF3B30' stroke-width='8'/><rect x='60' y='52' width='22' height='14' fill='#FF3B30'/><rect x='118' y='52' width='22' height='14' fill='#FF3B30'/><path d='M62 104 H86 M114 104 H138 M126 92 V116' fill='none' stroke='#FF3B30' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/></svg>"
+      },
+      "options": [
+        "Normal – die Lichtmaschine lädt erst bei laufendem Motor",
+        "Batterie zu schwach – Starthilfe nötig",
+        "Ladekabel zur Batterie gelöst",
+        "Wegfahrsperre aktiv – Schlüssel neu anlernen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Ladekontrollleuchte geht erst aus, wenn die vom Motor angetriebene Lichtmaschine Strom liefert. Bleibt sie danach an, wird die Batterie nicht geladen."
+    },
+    {
+      "id": "core.traffic.h25",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "parking",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Du stellst dein Auto um 10:05 Uhr auf einem Parkplatz mit Parkscheibenpflicht ab. Welche Ankunftszeit stellst du ein?",
+      "options": [
+        "10:00 Uhr",
+        "10:05 Uhr",
+        "10:15 Uhr",
+        "10:30 Uhr"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Auf der Parkscheibe wird der Strich der halben Stunde eingestellt, die auf das Anhalten folgt (§ 13 Abs. 2 StVO). Bei Ankunft um 10:05 Uhr ist das 10:30 Uhr."
+    },
+    {
+      "id": "core.traffic.h26",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "speed",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Außerorts, keine Autobahn: Die beiden Richtungsfahrbahnen sind durch einen Mittelstreifen baulich getrennt, ein Tempolimit ist nicht ausgeschildert. Wie schnell darf ein Pkw höchstens fahren?",
+      "options": [
+        "80 km/h",
+        "100 km/h",
+        "120 km/h",
+        "Es gibt keine allgemeine Höchstgeschwindigkeit"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Außerorts-Limit von 100 km/h gilt nicht auf Straßen mit baulich getrennten Richtungsfahrbahnen oder mit mindestens zwei markierten Fahrstreifen je Richtung (§ 3 Abs. 3 StVO). Dort gilt wie auf der Autobahn nur die Richtgeschwindigkeit von 130 km/h (Stand: 2025)."
+    },
+    {
+      "id": "core.traffic.h27",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "light",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Dichter Nebel: Du hast zwei Nebelscheinwerfer eingeschaltet. Welches Licht darfst du dann statt des Abblendlichts verwenden?",
+      "options": [
+        "Tagfahrlicht",
+        "Nur die Nebelschlussleuchte",
+        "Standlicht (Begrenzungsleuchten)",
+        "Keines – Abblendlicht bleibt immer Pflicht"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "§ 17 Abs. 3 StVO: Bei zwei Nebelscheinwerfern genügt statt des Abblendlichts die zusätzliche Benutzung der Begrenzungsleuchten. Nebelscheinwerfer dürfen nur bei erheblicher Sichtbehinderung durch Nebel, Schneefall oder Regen an sein."
+    },
+    {
+      "id": "core.traffic.h28",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "speed",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Ein Linienbus hält mit eingeschaltetem Warnblinklicht an einer Haltestelle. Was gilt für dich, wenn du ihm auf derselben Fahrbahn entgegenkommst?",
+      "options": [
+        "Normal weiterfahren – die Regel betrifft nur den nachfolgenden Verkehr",
+        "Höchstens 30 km/h fahren",
+        "Nur mit Schrittgeschwindigkeit vorbeifahren und notfalls warten",
+        "Anhalten, bis der Bus wieder losfährt"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "§ 20 Abs. 4 StVO: An haltenden Linien- und Schulbussen mit Warnblinklicht darf nur mit Schrittgeschwindigkeit und mit so viel Abstand vorbeigefahren werden, dass Fahrgäste nicht gefährdet werden. Das gilt auch für den Gegenverkehr auf derselben Fahrbahn; wenn nötig, muss man warten."
+    },
+    {
+      "id": "core.traffic.h29",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "alcohol",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher THC-Grenzwert im Blutserum gilt seit August 2024 für Autofahrer, die nicht mehr in der Probezeit und mindestens 21 Jahre alt sind?",
+      "options": [
+        "1,0 ng/ml",
+        "3,5 ng/ml",
+        "5,0 ng/ml",
+        "10 ng/ml"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Seit August 2024 liegt der Grenzwert bei 3,5 ng/ml THC (§ 24a StVG; Stand: 2025); vorher galt in der Praxis 1,0 ng/ml. Für Fahranfänger in der Probezeit und unter 21-Jährige gilt ein absolutes Cannabisverbot, und Mischkonsum mit Alkohol ist generell verboten."
+    },
+    {
+      "id": "core.traffic.h30",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "license",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie alt muss eine Begleitperson beim „begleiteten Fahren ab 17“ mindestens sein?",
+      "options": [
+        "21 Jahre",
+        "25 Jahre",
+        "30 Jahre",
+        "35 Jahre"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Begleitpersonen müssen mindestens 30 Jahre alt sein, seit mindestens 5 Jahren die Klasse B besitzen und dürfen höchstens 1 Punkt im Fahreignungsregister haben (§ 48a FeV; Stand: 2025)."
+    },
+    {
+      "id": "core.traffic.h31",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "motorway",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Auf der Autobahn steht der Verkehr auf dem linken Fahrstreifen fast still, auf dem rechten rollt er langsam. Was gilt für dich auf dem rechten Fahrstreifen?",
+      "options": [
+        "Rechts vorbeifahren ist auf der Autobahn ausnahmslos verboten",
+        "Du darfst mit geringfügig höherer Geschwindigkeit und äußerster Vorsicht rechts vorbeifahren",
+        "Du darfst mit beliebiger Geschwindigkeit vorbeifahren, solange du den Fahrstreifen nicht wechselst",
+        "Du musst dein Tempo genau dem linken Fahrstreifen anpassen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "§ 7 Abs. 2a StVO erlaubt, an einer stehenden oder langsam fahrenden Kolonne auf dem linken Fahrstreifen mit geringfügig höherer Geschwindigkeit und äußerster Vorsicht rechts vorbeizufahren. Als „geringfügig“ gelten in der Praxis höchstens etwa 20 km/h Unterschied."
+    },
+    {
+      "id": "core.traffic.h32",
+      "difficulty": "hard",
+      "category": "traffic",
+      "subcategory": "safety",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Warum muss die Bremsflüssigkeit regelmäßig (meist alle zwei Jahre) gewechselt werden?",
+      "options": [
+        "Weil sie mit der Zeit verdunstet und der Pegel sinkt",
+        "Weil sie Wasser aufnimmt und dadurch ihr Siedepunkt sinkt",
+        "Weil sie mit der Zeit zäh wird und das Pedal schwergängig macht",
+        "Weil sie die Bremsbeläge chemisch angreift"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bremsflüssigkeit ist hygroskopisch: Sie zieht Feuchtigkeit aus der Luft. Mit steigendem Wassergehalt sinkt der Siedepunkt. Bei starker Belastung, etwa bergab, können sich Dampfblasen bilden, und die Bremswirkung lässt plötzlich nach."
+    }
+  ]
+}

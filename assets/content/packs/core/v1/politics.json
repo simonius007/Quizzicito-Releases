@@ -1,0 +1,2383 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "questions": [
+    {
+      "id": "core.politics.e01",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer wurde 2005 als erste Frau Bundeskanzlerin der Bundesrepublik Deutschland?",
+      "options": [
+        "Angela Merkel",
+        "Ursula von der Leyen",
+        "Annette Schavan",
+        "Heide Simonis"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Angela Merkel (CDU) wurde im November 2005 gewählt und blieb bis Dezember 2021 im Amt – 16 Jahre lang."
+    },
+    {
+      "id": "core.politics.e02",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "terrorism",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt wurden am 11. September 2001 die Türme des World Trade Centers zerstört?",
+      "options": [
+        "Washington",
+        "Chicago",
+        "Boston",
+        "New York"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Zwei entführte Flugzeuge trafen die Zwillingstürme in Manhattan; ein weiteres stürzte ins Pentagon bei Washington, ein viertes in Pennsylvania ab."
+    },
+    {
+      "id": "core.politics.e03",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "eu",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Jahr wurde der Euro als Bargeld eingeführt?",
+      "options": [
+        "1999",
+        "2001",
+        "2002",
+        "2004"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Am 1. Januar 2002 kamen Euro-Münzen und -Scheine in Umlauf. Als Buchgeld gab es den Euro bereits seit 1999."
+    },
+    {
+      "id": "core.politics.e04",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "usa",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer wurde 2008 als erster Afroamerikaner zum Präsidenten der USA gewählt?",
+      "options": [
+        "Colin Powell",
+        "Barack Obama",
+        "Jesse Jackson",
+        "Joe Biden"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Barack Obama gewann die Wahl im November 2008 gegen John McCain und trat sein Amt im Januar 2009 an."
+    },
+    {
+      "id": "core.politics.e05",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "usa",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer war Präsident der USA, als am 11. September 2001 die Anschläge verübt wurden?",
+      "options": [
+        "Bill Clinton",
+        "George W. Bush",
+        "Barack Obama",
+        "George H. W. Bush"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "George W. Bush war seit Januar 2001 im Amt. Sein Vater George H. W. Bush regierte von 1989 bis 1993."
+    },
+    {
+      "id": "core.politics.e06",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land ereignete sich im März 2011 die Reaktorkatastrophe von Fukushima?",
+      "options": [
+        "Japan",
+        "Südkorea",
+        "China",
+        "Taiwan"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ein schweres Erdbeben und ein Tsunami beschädigten das Kernkraftwerk Fukushima Daiichi; in mehreren Reaktoren kam es zu Kernschmelzen."
+    },
+    {
+      "id": "core.politics.e07",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "conflicts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Machthaber wurde durch den 2003 begonnenen Irakkrieg gestürzt?",
+      "options": [
+        "Hafis al-Assad",
+        "Ajatollah Chomeini",
+        "Jassir Arafat",
+        "Saddam Hussein"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Saddam Hussein regierte den Irak seit 1979. Er wurde im Dezember 2003 gefasst und 2006 hingerichtet."
+    },
+    {
+      "id": "core.politics.e08",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "conflicts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land wurde Osama bin Laden im Mai 2011 von einer US-Spezialeinheit getötet?",
+      "options": [
+        "Afghanistan",
+        "Iran",
+        "Pakistan",
+        "Jemen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bin Laden hielt sich in einem Anwesen in der pakistanischen Stadt Abbottabad auf, wo ihn US-Navy-SEALs am 2. Mai 2011 töteten."
+    },
+    {
+      "id": "core.politics.e09",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "economy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche US-Investmentbank ging im September 2008 pleite und verschärfte damit die weltweite Finanzkrise?",
+      "options": [
+        "Goldman Sachs",
+        "JPMorgan Chase",
+        "Lehman Brothers",
+        "Morgan Stanley"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Lehman Brothers meldete am 15. September 2008 Insolvenz an – die bis dahin größte Firmenpleite der US-Geschichte."
+    },
+    {
+      "id": "core.politics.e10",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "conflicts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wenige Wochen nach den Anschlägen vom 11. September 2001 begann eine US-geführte Militärintervention. In welchem Land?",
+      "options": [
+        "Irak",
+        "Afghanistan",
+        "Iran",
+        "Pakistan"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Im Oktober 2001 begann der Einsatz gegen die Taliban-Regierung und al-Qaida in Afghanistan. Der Irakkrieg folgte erst 2003."
+    },
+    {
+      "id": "core.politics.e11",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher langjährige Machthaber wurde 2011 in Libyen gestürzt?",
+      "options": [
+        "Muammar al-Gaddafi",
+        "Hosni Mubarak",
+        "Abd al-Aziz Bouteflika",
+        "Zine el-Abidine Ben Ali"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gaddafi regierte Libyen seit 1969. Nach einem Aufstand und einem NATO-Einsatz wurde er im Oktober 2011 getötet."
+    },
+    {
+      "id": "core.politics.e12",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "economy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Euroland erhielt im Mai 2010 als erstes ein internationales Hilfspaket von Euroländern und IWF?",
+      "options": [
+        "Irland",
+        "Portugal",
+        "Spanien",
+        "Griechenland"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Griechenland bekam im Mai 2010 Hilfskredite von 110 Milliarden Euro. Irland folgte im November 2010, Portugal 2011."
+    },
+    {
+      "id": "core.politics.e13",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer war britischer Premierminister, als Großbritannien sich 2003 am Irakkrieg beteiligte?",
+      "options": [
+        "Gordon Brown",
+        "David Cameron",
+        "John Major",
+        "Tony Blair"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Tony Blair (Labour) regierte von 1997 bis 2007; sein Nachfolger wurde Gordon Brown."
+    },
+    {
+      "id": "core.politics.e14",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "elections",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer wurde 2007 zum Präsidenten Frankreichs gewählt?",
+      "options": [
+        "Jacques Chirac",
+        "Ségolène Royal",
+        "Nicolas Sarkozy",
+        "François Hollande"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sarkozy setzte sich in der Stichwahl gegen die Sozialistin Ségolène Royal durch und folgte auf Jacques Chirac."
+    },
+    {
+      "id": "core.politics.e15",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "elections",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer wurde im März 2000 erstmals zum Präsidenten Russlands gewählt?",
+      "options": [
+        "Boris Jelzin",
+        "Wladimir Putin",
+        "Dmitri Medwedew",
+        "Michail Gorbatschow"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Putin war bereits seit Jelzins Rücktritt Ende 1999 amtierender Präsident und gewann die Wahl im März 2000 im ersten Wahlgang."
+    },
+    {
+      "id": "core.politics.e16",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Enthüllungsplattform veröffentlichte 2010 Hunderttausende vertrauliche US-Diplomatendepeschen?",
+      "options": [
+        "WikiLeaks",
+        "Anonymous",
+        "Bellingcat",
+        "The Pirate Bay"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "WikiLeaks wurde von Julian Assange gegründet; die Depeschen erschienen ab November 2010 in Zusammenarbeit mit großen Zeitungen."
+    },
+    {
+      "id": "core.politics.e17",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "usa",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welcher Insel liegt das 2002 eröffnete US-Gefangenenlager Guantánamo?",
+      "options": [
+        "Kuba",
+        "Puerto Rico",
+        "Jamaika",
+        "Hispaniola"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Lager liegt auf dem US-Marinestützpunkt Guantánamo Bay im Südosten Kubas, den die USA seit 1903 gepachtet haben."
+    },
+    {
+      "id": "core.politics.e18",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "terrorism",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt kamen am 11. März 2004 bei Bombenanschlägen auf Pendlerzüge rund 190 Menschen ums Leben?",
+      "options": [
+        "Barcelona",
+        "Lissabon",
+        "Rom",
+        "Madrid"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Anschläge trafen mehrere Vorortzüge im Berufsverkehr – es war der schwerste Terroranschlag in der Geschichte Spaniens."
+    },
+    {
+      "id": "core.politics.e19",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "terrorism",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Hauptstadt verübten Attentäter am 7. Juli 2005 Anschläge auf U-Bahn-Züge und einen Bus?",
+      "options": [
+        "Paris",
+        "Brüssel",
+        "London",
+        "Dublin"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bei den Anschlägen in London starben 52 Menschen. Drei Bomben explodierten in der Tube, eine in einem Doppeldeckerbus."
+    },
+    {
+      "id": "core.politics.e20",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "terrorism",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land liegt die Insel Utøya, auf der am 22. Juli 2011 ein Attentäter ein Jugendlager angriff?",
+      "options": [
+        "Schweden",
+        "Norwegen",
+        "Dänemark",
+        "Finnland"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Am selben Tag explodierte zuvor eine Bombe im Regierungsviertel von Oslo. Insgesamt starben 77 Menschen."
+    },
+    {
+      "id": "core.politics.e21",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Gegen welchen Präsidenten richteten sich die 2011 beginnenden Massenproteste in Syrien?",
+      "options": [
+        "Hosni Mubarak",
+        "Baschar al-Assad",
+        "Zine el-Abidine Ben Ali",
+        "Ali Abdullah Saleh"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Baschar al-Assad regierte seit 2000 als Nachfolger seines Vaters Hafiz. Aus den Protesten entwickelte sich ein langer Bürgerkrieg."
+    },
+    {
+      "id": "core.politics.e22",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "economy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Protestbewegung besetzte ab September 2011 einen Park im New Yorker Finanzviertel?",
+      "options": [
+        "Occupy Wall Street",
+        "Tea Party",
+        "Fridays for Future",
+        "Black Lives Matter"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Bewegung kampierte im Zuccotti Park nahe der Wall Street; ihr Slogan lautete „We are the 99 %“."
+    },
+    {
+      "id": "core.politics.e23",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "usa",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Amt übernahm Hillary Clinton 2009 in der Regierung von Barack Obama?",
+      "options": [
+        "Vizepräsidentin",
+        "Verteidigungsministerin",
+        "Justizministerin",
+        "Außenministerin"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Hillary Clinton war von 2009 bis 2013 Secretary of State. Vizepräsident unter Obama war Joe Biden."
+    },
+    {
+      "id": "core.politics.e24",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "usa",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Hollywood-Schauspieler wurde 2003 Gouverneur von Kalifornien?",
+      "options": [
+        "Clint Eastwood",
+        "Sylvester Stallone",
+        "Arnold Schwarzenegger",
+        "Bruce Willis"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der gebürtige Österreicher gewann 2003 eine Abwahl-Wahl gegen Gouverneur Gray Davis und regierte bis Anfang 2011."
+    },
+    {
+      "id": "core.politics.e25",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer übernahm nach dem Tod von Kim Jong-il im Dezember 2011 die Führung Nordkoreas?",
+      "options": [
+        "Kim Il-sung",
+        "Kim Yo-jong",
+        "Kim Jong-un",
+        "Kim Jong-nam"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Kim Jong-un ist der jüngste Sohn Kim Jong-ils und Enkel des Staatsgründers Kim Il-sung."
+    },
+    {
+      "id": "core.politics.m01",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land begann Ende 2010 der „Arabische Frühling“?",
+      "options": [
+        "Ägypten",
+        "Tunesien",
+        "Libyen",
+        "Marokko"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Auslöser war die Selbstverbrennung eines Gemüsehändlers in Sidi Bouzid. Präsident Ben Ali floh im Januar 2011 ins Ausland."
+    },
+    {
+      "id": "core.politics.m02",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Platz in Kairo wurde 2011 zum Zentrum der Proteste gegen Präsident Hosni Mubarak?",
+      "options": [
+        "Tahrir-Platz",
+        "Taksim-Platz",
+        "Maidan",
+        "Platz des Himmlischen Friedens"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nach 18 Tagen Protest trat Mubarak am 11. Februar 2011 zurück. „Tahrir“ bedeutet „Befreiung“."
+    },
+    {
+      "id": "core.politics.m03",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bis Ende welchen Jahres sollten laut dem Atomausstiegsbeschluss von 2011 alle deutschen Kernkraftwerke vom Netz gehen?",
+      "options": [
+        "2015",
+        "2020",
+        "2030",
+        "2022"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Bundestag beschloss den Ausstieg nach Fukushima im Juni 2011. Wegen der Energiekrise liefen die letzten drei Meiler schließlich bis April 2023."
+    },
+    {
+      "id": "core.politics.m04",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "eu",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Staaten traten am 1. Mai 2004 der Europäischen Union bei?",
+      "options": [
+        "5",
+        "8",
+        "12",
+        "10"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Es war die größte Erweiterung der EU-Geschichte, u. a. mit Polen, Tschechien, Ungarn, den baltischen Staaten, Malta und Zypern."
+    },
+    {
+      "id": "core.politics.m05",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "eu",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche beiden Länder traten 2007 der Europäischen Union bei?",
+      "options": [
+        "Kroatien und Slowenien",
+        "Polen und Ungarn",
+        "Bulgarien und Rumänien",
+        "Serbien und Albanien"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bulgarien und Rumänien kamen am 1. Januar 2007 dazu. Slowenien war 2004 beigetreten, Kroatien folgte erst 2013."
+    },
+    {
+      "id": "core.politics.m06",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "treaties",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Jahr trat der Vertrag von Lissabon in Kraft?",
+      "options": [
+        "2005",
+        "2009",
+        "2007",
+        "2011"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Vertrag wurde 2007 in Lissabon unterzeichnet und trat nach langen Ratifizierungen am 1. Dezember 2009 in Kraft."
+    },
+    {
+      "id": "core.politics.m07",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "treaties",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt fand 2009 die UN-Klimakonferenz statt, die ohne verbindliches Nachfolgeabkommen zum Kyoto-Protokoll endete?",
+      "options": [
+        "Kopenhagen",
+        "Cancún",
+        "Bali",
+        "Kyoto"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Konferenz COP15 im Dezember 2009 endete nur mit einer unverbindlichen „Kopenhagener Vereinbarung“."
+    },
+    {
+      "id": "core.politics.m08",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "nobel",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer erhielt 2007 gemeinsam mit dem Weltklimarat IPCC den Friedensnobelpreis?",
+      "options": [
+        "Al Gore",
+        "Barack Obama",
+        "Jimmy Carter",
+        "Kofi Annan"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der frühere US-Vizepräsident wurde für seinen Einsatz zur Aufklärung über den Klimawandel geehrt, u. a. mit dem Film „Eine unbequeme Wahrheit“."
+    },
+    {
+      "id": "core.politics.m09",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "nobel",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher UN-Generalsekretär erhielt 2001 zusammen mit den Vereinten Nationen den Friedensnobelpreis?",
+      "options": [
+        "Ban Ki-moon",
+        "Boutros Boutros-Ghali",
+        "Javier Pérez de Cuéllar",
+        "Kofi Annan"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Ghanaer Kofi Annan war von 1997 bis 2006 UN-Generalsekretär. Sein Nachfolger wurde Ban Ki-moon."
+    },
+    {
+      "id": "core.politics.m10",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "usa",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Bundesstaat entschied im Jahr 2000 nach einer umstrittenen Nachzählung die US-Präsidentschaftswahl?",
+      "options": [
+        "Ohio",
+        "Pennsylvania",
+        "Florida",
+        "Texas"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bush lag in Florida nur 537 Stimmen vor Al Gore. Der Oberste Gerichtshof stoppte im Dezember 2000 die Nachzählung."
+    },
+    {
+      "id": "core.politics.m11",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "usa",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Gegen wen gewann George W. Bush die US-Präsidentschaftswahl 2004?",
+      "options": [
+        "Al Gore",
+        "John Kerry",
+        "John McCain",
+        "Howard Dean"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der demokratische Senator aus Massachusetts unterlag knapp. Später war Kerry von 2013 bis 2017 US-Außenminister."
+    },
+    {
+      "id": "core.politics.m12",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land fand 2004 die „Orange Revolution“ statt?",
+      "options": [
+        "Georgien",
+        "Ukraine",
+        "Belarus",
+        "Kirgisistan"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nach Protesten gegen die Stichwahl wurde die Wahl wiederholt und Wiktor Juschtschenko Präsident. In Georgien gab es 2003 die „Rosenrevolution“."
+    },
+    {
+      "id": "core.politics.m13",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "conflicts",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zwischen Russland und welchem Land kam es im August 2008 zu einem fünftägigen Krieg um Südossetien?",
+      "options": [
+        "Georgien",
+        "Ukraine",
+        "Moldau",
+        "Armenien"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nach dem Krieg erkannte Russland Südossetien und Abchasien als unabhängige Staaten an."
+    },
+    {
+      "id": "core.politics.m14",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Bundespräsident trat 2010 überraschend von seinem Amt zurück?",
+      "options": [
+        "Christian Wulff",
+        "Johannes Rau",
+        "Joachim Gauck",
+        "Horst Köhler"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Köhler trat im Mai 2010 nach Kritik an Äußerungen zu Bundeswehreinsätzen zurück. Sein Nachfolger wurde Christian Wulff."
+    },
+    {
+      "id": "core.politics.m15",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Bundesverteidigungsminister trat 2011 nach einer Plagiatsaffäre um seine Doktorarbeit zurück?",
+      "options": [
+        "Thomas de Maizière",
+        "Franz Josef Jung",
+        "Karl-Theodor zu Guttenberg",
+        "Peter Struck"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Universität Bayreuth erkannte ihm den Doktortitel ab. Nachfolger im Ministerium wurde Thomas de Maizière."
+    },
+    {
+      "id": "core.politics.m16",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Bundeskanzler stellte 2003 das Reformprogramm „Agenda 2010“ vor?",
+      "options": [
+        "Helmut Kohl",
+        "Angela Merkel",
+        "Gerhard Schröder",
+        "Helmut Schmidt"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zur Agenda 2010 gehörten die Hartz-Reformen am Arbeitsmarkt, etwa die Zusammenlegung von Arbeitslosen- und Sozialhilfe (Hartz IV)."
+    },
+    {
+      "id": "core.politics.m17",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Von welchem Staat erklärte sich das Kosovo im Februar 2008 unabhängig?",
+      "options": [
+        "Albanien",
+        "Serbien",
+        "Montenegro",
+        "Nordmazedonien"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Parlament in Priština rief am 17. Februar 2008 die Unabhängigkeit aus; Serbien erkennt sie bis heute nicht an (Stand: 2025)."
+    },
+    {
+      "id": "core.politics.m18",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "elections",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer wurde 2005 zum Präsidenten des Iran gewählt?",
+      "options": [
+        "Mahmud Ahmadinedschad",
+        "Mohammad Chatami",
+        "Hassan Rohani",
+        "Ali Chamenei"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der frühere Bürgermeister von Teheran folgte auf Mohammad Chatami und wurde 2009 wiedergewählt."
+    },
+    {
+      "id": "core.politics.m19",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land führte im Oktober 2006 seinen ersten Atomwaffentest durch?",
+      "options": [
+        "Iran",
+        "Pakistan",
+        "Indien",
+        "Nordkorea"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der unterirdische Test löste Sanktionen des UN-Sicherheitsrats aus. Indien und Pakistan hatten ihre ersten Tests deutlich früher."
+    },
+    {
+      "id": "core.politics.m20",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "elections",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher frühere Gewerkschaftsführer wurde 2002 zum Präsidenten Brasiliens gewählt?",
+      "options": [
+        "Fernando Henrique Cardoso",
+        "Dilma Rousseff",
+        "Jair Bolsonaro",
+        "Luiz Inácio Lula da Silva"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Lula regierte von 2003 bis 2010. Seine Nachfolgerin Dilma Rousseff wurde die erste Präsidentin Brasiliens."
+    },
+    {
+      "id": "core.politics.m21",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "economy",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land trat im Dezember 2001 der Welthandelsorganisation WTO bei?",
+      "options": [
+        "Russland",
+        "Vietnam",
+        "China",
+        "Saudi-Arabien"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der WTO-Beitritt am 11. Dezember 2001 gilt als Meilenstein für Chinas Aufstieg im Welthandel. Russland folgte erst 2012."
+    },
+    {
+      "id": "core.politics.m22",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "summits",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Ostseebad fand 2007 der G8-Gipfel unter deutscher Präsidentschaft statt?",
+      "options": [
+        "Binz",
+        "Heiligendamm",
+        "Warnemünde",
+        "Travemünde"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Gipfel im Juni 2007 in Mecklenburg-Vorpommern wurde von großen Protesten begleitet; ein Thema war der Klimaschutz."
+    },
+    {
+      "id": "core.politics.m23",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "terrorism",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche indische Metropole wurde im November 2008 Ziel einer Serie von Terroranschlägen auf Hotels und einen Bahnhof?",
+      "options": [
+        "Mumbai",
+        "Delhi",
+        "Kalkutta",
+        "Chennai"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Angreifer hielten die Stadt mehrere Tage in Atem; unter anderem wurde das Hotel Taj Mahal Palace besetzt."
+    },
+    {
+      "id": "core.politics.m24",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche frühere Premierministerin wurde im Dezember 2007 im Wahlkampf in Pakistan bei einem Anschlag getötet?",
+      "options": [
+        "Benazir Bhutto",
+        "Sheikh Hasina",
+        "Khaleda Zia",
+        "Sirimavo Bandaranaike"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Benazir Bhutto war 1988 die erste Regierungschefin eines mehrheitlich muslimischen Landes. Sie starb nach einer Kundgebung in Rawalpindi."
+    },
+    {
+      "id": "core.politics.m25",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "elections",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer wurde 2008 Nachfolger von Wladimir Putin als Präsident Russlands?",
+      "options": [
+        "Sergei Lawrow",
+        "Sergei Schoigu",
+        "Michail Mischustin",
+        "Dmitri Medwedew"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Medwedew war Präsident von 2008 bis 2012; Putin wechselte in dieser Zeit ins Amt des Ministerpräsidenten."
+    },
+    {
+      "id": "core.politics.h01",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "treaties",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher EU-Vertrag wurde 2001 unterzeichnet, um die Institutionen auf die Osterweiterung vorzubereiten?",
+      "options": [
+        "Vertrag von Amsterdam",
+        "Vertrag von Maastricht",
+        "Vertrag von Nizza",
+        "Vertrag von Lissabon"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Vertrag von Nizza regelte u. a. die Stimmgewichtung im Rat neu und trat 2003 in Kraft."
+    },
+    {
+      "id": "core.politics.h02",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "eu",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche beiden Länder lehnten 2005 in Volksabstimmungen den Vertrag über eine Verfassung für Europa ab?",
+      "options": [
+        "Irland und Dänemark",
+        "Frankreich und die Niederlande",
+        "Großbritannien und Schweden",
+        "Polen und Tschechien"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nach den Nein-Voten im Mai und Juni 2005 wurde die Verfassung aufgegeben; viele Inhalte gingen später in den Vertrag von Lissabon ein."
+    },
+    {
+      "id": "core.politics.h03",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "eu",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land führte am 1. Januar 2011 als 17. Mitglied der Eurozone den Euro ein?",
+      "options": [
+        "Slowakei",
+        "Estland",
+        "Lettland",
+        "Litauen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Estland war das erste ehemalige Sowjet-Land mit Euro. Die Slowakei folgte 2009, Lettland 2014 und Litauen 2015."
+    },
+    {
+      "id": "core.politics.h04",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "treaties",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Jahr trat das Kyoto-Protokoll in Kraft?",
+      "options": [
+        "2005",
+        "1997",
+        "2001",
+        "2008"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Protokoll wurde 1997 beschlossen, trat aber erst am 16. Februar 2005 in Kraft, nachdem Russland es ratifiziert hatte."
+    },
+    {
+      "id": "core.politics.h05",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "nobel",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Der Friedensnobelpreis 2010 ging an einen in China inhaftierten Schriftsteller und Bürgerrechtler. Wie hieß er?",
+      "options": [
+        "Ai Weiwei",
+        "Wei Jingsheng",
+        "Chen Guangcheng",
+        "Liu Xiaobo"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Liu Xiaobo konnte den Preis nicht persönlich entgegennehmen; bei der Verleihung in Oslo blieb sein Stuhl leer. Er starb 2017."
+    },
+    {
+      "id": "core.politics.h06",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "nobel",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Ellen Johnson Sirleaf erhielt 2011 den Friedensnobelpreis. Präsidentin welches Landes war sie?",
+      "options": [
+        "Sierra Leone",
+        "Ghana",
+        "Liberia",
+        "Nigeria"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sirleaf wurde 2005 gewählt und war damit das erste gewählte weibliche Staatsoberhaupt Afrikas."
+    },
+    {
+      "id": "core.politics.h07",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "conflicts",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie stimmte Deutschland im März 2011 im UN-Sicherheitsrat über die Resolution 1973 zum Flugverbot über Libyen ab?",
+      "options": [
+        "Zustimmung",
+        "Ablehnung",
+        "Enthaltung",
+        "Nicht teilgenommen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Deutschland enthielt sich ebenso wie China, Russland, Brasilien und Indien. Die Resolution wurde mit zehn Ja-Stimmen angenommen."
+    },
+    {
+      "id": "core.politics.h08",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land schaffte 2008 seine Monarchie ab und wurde zur Republik?",
+      "options": [
+        "Bhutan",
+        "Nepal",
+        "Thailand",
+        "Tonga"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die verfassunggebende Versammlung setzte im Mai 2008 König Gyanendra ab und beendete die rund 240 Jahre alte Monarchie."
+    },
+    {
+      "id": "core.politics.h09",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Staat löste sich 2006 nach einem Referendum aus dem Staatenbund mit Serbien?",
+      "options": [
+        "Montenegro",
+        "Kosovo",
+        "Mazedonien",
+        "Bosnien und Herzegowina"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Beim Referendum im Mai 2006 stimmten rund 55,5 % für die Unabhängigkeit – knapp über der geforderten 55-%-Schwelle."
+    },
+    {
+      "id": "core.politics.h10",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches europäische Land trat 2002 nach einer Volksabstimmung den Vereinten Nationen bei?",
+      "options": [
+        "Österreich",
+        "Liechtenstein",
+        "Norwegen",
+        "Schweiz"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Schweiz wurde im September 2002 190. UN-Mitglied. Ein erster Beitrittsversuch war 1986 an der Urne gescheitert."
+    },
+    {
+      "id": "core.politics.h11",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "eu",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer wurde nach Inkrafttreten des Vertrags von Lissabon der erste ständige Präsident des Europäischen Rates?",
+      "options": [
+        "José Manuel Barroso",
+        "Jean-Claude Juncker",
+        "Donald Tusk",
+        "Herman Van Rompuy"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der frühere belgische Premierminister trat das Amt am 1. Dezember 2009 an; Donald Tusk folgte ihm 2014."
+    },
+    {
+      "id": "core.politics.h12",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "elections",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer folgte im November 2011 auf Silvio Berlusconi als Ministerpräsident Italiens?",
+      "options": [
+        "Romano Prodi",
+        "Enrico Letta",
+        "Mario Monti",
+        "Matteo Renzi"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Wirtschaftsprofessor und frühere EU-Kommissar führte eine Expertenregierung mitten in der Euro-Schuldenkrise."
+    },
+    {
+      "id": "core.politics.h13",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Aus dem Zusammenschluss welcher beiden Parteien entstand 2007 die Partei „Die Linke“?",
+      "options": [
+        "PDS und DKP",
+        "Linkspartei.PDS und WASG",
+        "WASG und MLPD",
+        "DKP und SPD-Linke"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Linkspartei.PDS und die westdeutsch geprägte WASG fusionierten im Juni 2007. Erste Vorsitzende waren Lothar Bisky und Oskar Lafontaine."
+    },
+    {
+      "id": "core.politics.e26",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "eu",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Jahr stimmten die Briten im Referendum für den Austritt aus der EU?",
+      "options": [
+        "2014",
+        "2016",
+        "2018",
+        "2020"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Am 23. Juni 2016 stimmten rund 52 % für den „Brexit“. Der formelle Austritt folgte erst 2020."
+    },
+    {
+      "id": "core.politics.e27",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "conflicts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Halbinsel annektierte Russland im Jahr 2014?",
+      "options": [
+        "Kola",
+        "Kamtschatka",
+        "Jamal",
+        "Krim"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Russland annektierte die ukrainische Krim im März 2014. International wird die Annexion überwiegend nicht anerkannt (Stand: 2025)."
+    },
+    {
+      "id": "core.politics.e28",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "conflicts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Jahr begann Russland seinen großangelegten Angriff auf die gesamte Ukraine?",
+      "options": [
+        "2022",
+        "2014",
+        "2020",
+        "2023"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Angriff begann am 24. Februar 2022. Bereits seit 2014 gab es Kämpfe im Osten der Ukraine."
+    },
+    {
+      "id": "core.politics.e29",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "elections",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer wurde 2019 zum Präsidenten der Ukraine gewählt?",
+      "options": [
+        "Petro Poroschenko",
+        "Vitali Klitschko",
+        "Wolodymyr Selenskyj",
+        "Julija Timoschenko"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Selenskyj gewann die Stichwahl 2019 deutlich. Zuvor war er als Schauspieler und Komiker bekannt."
+    },
+    {
+      "id": "core.politics.e30",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "usa",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer gewann 2016 die Präsidentschaftswahl in den USA?",
+      "options": [
+        "Hillary Clinton",
+        "Donald Trump",
+        "Bernie Sanders",
+        "Mitt Romney"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Trump gewann die Mehrheit der Wahlleute, obwohl Hillary Clinton landesweit mehr Stimmen erhielt."
+    },
+    {
+      "id": "core.politics.e31",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "usa",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer gewann 2020 die Präsidentschaftswahl in den USA?",
+      "options": [
+        "Donald Trump",
+        "Bernie Sanders",
+        "Kamala Harris",
+        "Joe Biden"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Joe Biden wurde im Januar 2021 vereidigt. Er war zuvor acht Jahre Vizepräsident unter Barack Obama."
+    },
+    {
+      "id": "core.politics.e32",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer wurde im Dezember 2021 Nachfolger von Angela Merkel als Bundeskanzler?",
+      "options": [
+        "Olaf Scholz",
+        "Armin Laschet",
+        "Friedrich Merz",
+        "Markus Söder"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Olaf Scholz (SPD) führte eine Koalition aus SPD, Grünen und FDP. Zuvor war er Finanzminister unter Merkel."
+    },
+    {
+      "id": "core.politics.e33",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt wurde 2015 das Weltklimaabkommen beschlossen, das die Erderwärmung auf deutlich unter 2 °C begrenzen soll?",
+      "options": [
+        "Kyoto",
+        "Kopenhagen",
+        "Paris",
+        "Glasgow"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Pariser Abkommen wurde im Dezember 2015 auf der Klimakonferenz COP21 verabschiedet. Fast alle Staaten der Welt sind ihm beigetreten (Stand: 2025)."
+    },
+    {
+      "id": "core.politics.e34",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welches Thema bezog sich Angela Merkels Satz „Wir schaffen das“ im Jahr 2015?",
+      "options": [
+        "Eurokrise",
+        "Aufnahme von Geflüchteten",
+        "Atomausstieg",
+        "Corona-Pandemie"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Merkel sagte den Satz im August 2015, als besonders viele Geflüchtete nach Deutschland kamen. 2015 wurden rund 890.000 Asylsuchende registriert."
+    },
+    {
+      "id": "core.politics.e35",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Organisation erklärte im März 2020 Covid-19 offiziell zur Pandemie?",
+      "options": [
+        "UNICEF",
+        "Welthandelsorganisation (WTO)",
+        "Internationaler Währungsfonds (IWF)",
+        "Weltgesundheitsorganisation (WHO)"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die WHO stufte die Ausbreitung am 11. März 2020 als Pandemie ein. Ihr Sitz ist in Genf."
+    },
+    {
+      "id": "core.politics.e36",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "usa",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher US-Präsident wurde 2012 für eine zweite Amtszeit wiedergewählt?",
+      "options": [
+        "Barack Obama",
+        "George W. Bush",
+        "Bill Clinton",
+        "Joe Biden"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Obama setzte sich 2012 gegen den Republikaner Mitt Romney durch und regierte bis Januar 2017."
+    },
+    {
+      "id": "core.politics.e37",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer wurde 2013 zum Papst gewählt?",
+      "options": [
+        "Benedikt XVI.",
+        "Johannes Paul II.",
+        "Franziskus",
+        "Leo XIV."
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Argentinier Jorge Mario Bergoglio wählte den Namen Franziskus. Er war der erste Papst aus Lateinamerika."
+    },
+    {
+      "id": "core.politics.e38",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer wurde 2022 nach dem Tod von Elisabeth II. König des Vereinigten Königreichs?",
+      "options": [
+        "William V.",
+        "Charles III.",
+        "Edward VII.",
+        "George VII."
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Elisabeth II. starb im September 2022 nach rund 70 Jahren auf dem Thron. Ihr ältester Sohn Charles folgte ihr nach."
+    },
+    {
+      "id": "core.politics.e39",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "conflicts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Terrororganisation rief 2014 in Teilen Syriens und des Irak ein „Kalifat“ aus?",
+      "options": [
+        "Al-Qaida",
+        "Taliban",
+        "Hisbollah",
+        "Islamischer Staat (IS)"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der IS rief im Juni 2014 das Kalifat aus. Eine internationale Koalition bekämpfte die Miliz in den folgenden Jahren."
+    },
+    {
+      "id": "core.politics.e40",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "conflicts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welches Land floh der syrische Machthaber nach seinem Sturz im Dezember 2024?",
+      "options": [
+        "Russland",
+        "Iran",
+        "Türkei",
+        "Vereinigte Arabische Emirate"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nach einer schnellen Offensive von Rebellen fiel Damaskus am 8. Dezember 2024. Damit endete die mehr als 50-jährige Herrschaft der Familie Assad."
+    },
+    {
+      "id": "core.politics.e41",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "conflicts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Organisation verübte am 7. Oktober 2023 einen Großangriff auf Israel?",
+      "options": [
+        "Hisbollah",
+        "Islamischer Staat (IS)",
+        "Hamas",
+        "Fatah"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bei dem Angriff aus dem Gazastreifen wurden rund 1.200 Menschen getötet und etwa 250 Geiseln verschleppt. Darauf folgte der Krieg im Gazastreifen."
+    },
+    {
+      "id": "core.politics.e42",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "conflicts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Gruppe übernahm im August 2021 nach dem Abzug der westlichen Truppen die Macht in Afghanistan?",
+      "options": [
+        "Al-Qaida",
+        "Taliban",
+        "Islamischer Staat (IS)",
+        "Nordallianz"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Taliban nahmen Kabul am 15. August 2021 ein. Sie hatten Afghanistan bereits von 1996 bis 2001 beherrscht."
+    },
+    {
+      "id": "core.politics.e43",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Parteien bildeten ab 2021 die sogenannte Ampelkoalition im Bund?",
+      "options": [
+        "CDU, Grüne und FDP",
+        "SPD, Grüne und Linke",
+        "CDU, CSU und SPD",
+        "SPD, Grüne und FDP"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Name leitet sich von den Parteifarben Rot, Gelb und Grün ab. Die Koalition zerbrach im November 2024."
+    },
+    {
+      "id": "core.politics.e44",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer wurde im Mai 2025 zum Bundeskanzler gewählt?",
+      "options": [
+        "Friedrich Merz",
+        "Markus Söder",
+        "Boris Pistorius",
+        "Hendrik Wüst"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Friedrich Merz (CDU) führt eine Koalition aus CDU/CSU und SPD (Stand: 2025). Vorausgegangen war die vorgezogene Bundestagswahl im Februar 2025."
+    },
+    {
+      "id": "core.politics.e45",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "usa",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Gegen wen setzte sich Donald Trump bei der US-Präsidentschaftswahl 2024 durch?",
+      "options": [
+        "Joe Biden",
+        "Hillary Clinton",
+        "Kamala Harris",
+        "Pete Buttigieg"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Harris trat an, nachdem Joe Biden im Juli 2024 seine Kandidatur zurückgezogen hatte. Trump wurde damit zum zweiten Mal Präsident."
+    },
+    {
+      "id": "core.politics.e46",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "nobel",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche junge Pakistanerin erhielt 2014 den Friedensnobelpreis?",
+      "options": [
+        "Benazir Bhutto",
+        "Malala Yousafzai",
+        "Greta Thunberg",
+        "Nadia Murad"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Malala setzte sich für das Recht von Mädchen auf Bildung ein. Mit 17 Jahren ist sie die jüngste Preisträgerin aller Zeiten (Stand: 2025)."
+    },
+    {
+      "id": "core.politics.e47",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land begann Greta Thunberg 2018 ihren „Schulstreik für das Klima“?",
+      "options": [
+        "Norwegen",
+        "Dänemark",
+        "Finnland",
+        "Schweden"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sie protestierte im August 2018 vor dem Reichstag in Stockholm. Daraus entstand die weltweite Bewegung „Fridays for Future“."
+    },
+    {
+      "id": "core.politics.e48",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "elections",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer wurde 2017 zum Präsidenten Frankreichs gewählt?",
+      "options": [
+        "Emmanuel Macron",
+        "François Hollande",
+        "Nicolas Sarkozy",
+        "Marine Le Pen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Macron besiegte in der Stichwahl Marine Le Pen. Mit 39 Jahren war er der jüngste Präsident der Fünften Republik."
+    },
+    {
+      "id": "core.politics.e49",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "eu",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche deutsche Politikerin wurde 2019 zur Präsidentin der EU-Kommission gewählt?",
+      "options": [
+        "Annegret Kramp-Karrenbauer",
+        "Katarina Barley",
+        "Ursula von der Leyen",
+        "Angela Merkel"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Von der Leyen war zuvor Verteidigungsministerin. Sie ist die erste Frau an der Spitze der EU-Kommission."
+    },
+    {
+      "id": "core.politics.e50",
+      "difficulty": "easy",
+      "category": "politics",
+      "subcategory": "elections",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer kehrte 2012 in das Amt des russischen Präsidenten zurück?",
+      "options": [
+        "Dmitri Medwedew",
+        "Wladimir Putin",
+        "Sergei Lawrow",
+        "Sergei Schoigu"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Putin war bereits von 2000 bis 2008 Präsident und danach Ministerpräsident. 2012 tauschten er und Medwedew wieder die Ämter."
+    },
+    {
+      "id": "core.politics.m26",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "eu",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher britische Premierminister setzte das Referendum über die EU-Mitgliedschaft an?",
+      "options": [
+        "Theresa May",
+        "Boris Johnson",
+        "David Cameron",
+        "Gordon Brown"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Cameron hatte das Referendum versprochen und warb selbst für den Verbleib. Nach dem Ergebnis trat er zurück."
+    },
+    {
+      "id": "core.politics.m27",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "eu",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Premierminister gewann die britische Unterhauswahl 2019 mit dem Slogan „Get Brexit done“?",
+      "options": [
+        "Boris Johnson",
+        "Theresa May",
+        "David Cameron",
+        "Rishi Sunak"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Johnsons Konservative errangen im Dezember 2019 eine klare Mehrheit. Kurz darauf trat Großbritannien aus der EU aus."
+    },
+    {
+      "id": "core.politics.m28",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "elections",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Partei gewann die britische Unterhauswahl im Juli 2024?",
+      "options": [
+        "Konservative",
+        "Liberaldemokraten",
+        "Reform UK",
+        "Labour"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Labour beendete 14 Jahre konservativer Regierung. Keir Starmer wurde Premierminister."
+    },
+    {
+      "id": "core.politics.m29",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land trat 2023 der NATO bei?",
+      "options": [
+        "Österreich",
+        "Finnland",
+        "Irland",
+        "Schweiz"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Finnland gab nach dem russischen Angriff auf die Ukraine seine langjährige Bündnisfreiheit auf. Es teilt eine rund 1.300 km lange Grenze mit Russland."
+    },
+    {
+      "id": "core.politics.m30",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "usa",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welchem Land nahmen die USA 2015 wieder diplomatische Beziehungen auf und eröffneten ihre Botschaft neu?",
+      "options": [
+        "Iran",
+        "Nordkorea",
+        "Kuba",
+        "Venezuela"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Beziehungen waren seit 1961 abgebrochen. 2016 besuchte Barack Obama als erster US-Präsident seit fast 90 Jahren Havanna."
+    },
+    {
+      "id": "core.politics.m31",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "treaties",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welchem Land wurde 2015 in Wien ein Abkommen über dessen Atomprogramm geschlossen?",
+      "options": [
+        "Iran",
+        "Nordkorea",
+        "Pakistan",
+        "Irak"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Abkommen (JCPOA) schlossen die fünf UN-Vetomächte, Deutschland und die EU mit Iran. Sanktionen sollten im Gegenzug für Beschränkungen des Atomprogramms gelockert werden."
+    },
+    {
+      "id": "core.politics.m32",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt trafen sich Donald Trump und der nordkoreanische Machthaber 2018 zu ihrem ersten Gipfel?",
+      "options": [
+        "Hanoi",
+        "Seoul",
+        "Peking",
+        "Singapur"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Es war das erste Treffen eines amtierenden US-Präsidenten mit einem nordkoreanischen Machthaber. Das zweite Treffen fand 2019 in Hanoi statt."
+    },
+    {
+      "id": "core.politics.m33",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer übernahm 2012 die Führung der Kommunistischen Partei Chinas?",
+      "options": [
+        "Hu Jintao",
+        "Xi Jinping",
+        "Li Keqiang",
+        "Wen Jiabao"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Xi wurde im November 2012 Generalsekretär und im März 2013 Staatspräsident. Sein Vorgänger war Hu Jintao."
+    },
+    {
+      "id": "core.politics.m34",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Jahre war Angela Merkel insgesamt Bundeskanzlerin, als ihre Amtszeit 2021 endete?",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Merkel regierte von 2005 bis 2021. Nur Helmut Kohl war ähnlich lange Kanzler."
+    },
+    {
+      "id": "core.politics.m35",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Land kam 2015 die größte Gruppe der Asylsuchenden in Deutschland?",
+      "options": [
+        "Syrien",
+        "Afghanistan",
+        "Irak",
+        "Eritrea"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Viele Menschen flohen vor dem Bürgerkrieg in Syrien, oft über die Türkei und die Balkanroute."
+    },
+    {
+      "id": "core.politics.m36",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "eu",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welchem Land schloss die EU 2016 eine Vereinbarung, um irreguläre Überfahrten über die Ägäis einzudämmen?",
+      "options": [
+        "Griechenland",
+        "Libyen",
+        "Marokko",
+        "Türkei"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Türkei sagte zu, Migranten von den griechischen Inseln zurückzunehmen. Die EU sagte Milliardenhilfen für die Versorgung von Geflüchteten zu."
+    },
+    {
+      "id": "core.politics.m37",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "treaties",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche beiden Staaten unterzeichneten im September 2020 in Washington die Abraham-Abkommen mit Israel?",
+      "options": [
+        "Ägypten und Jordanien",
+        "Vereinigte Arabische Emirate und Bahrain",
+        "Saudi-Arabien und Katar",
+        "Oman und Kuwait"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Abkommen normalisierten die Beziehungen zu Israel. Ägypten und Jordanien hatten bereits 1979 bzw. 1994 Frieden mit Israel geschlossen."
+    },
+    {
+      "id": "core.politics.m38",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "nobel",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für den Friedensprozess mit der FARC-Guerilla erhielt 2016 der Präsident welches Landes den Friedensnobelpreis?",
+      "options": [
+        "Venezuela",
+        "Peru",
+        "Kolumbien",
+        "Mexiko"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Juan Manuel Santos wurde für seine Bemühungen ausgezeichnet, den jahrzehntelangen Konflikt zu beenden."
+    },
+    {
+      "id": "core.politics.m39",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "nobel",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer erhielt 2012 den Friedensnobelpreis?",
+      "options": [
+        "Die Europäische Union",
+        "Die Vereinten Nationen",
+        "Die NATO",
+        "Die OSZE"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gewürdigt wurde der Beitrag der EU zu Frieden, Versöhnung und Demokratie in Europa über sechs Jahrzehnte."
+    },
+    {
+      "id": "core.politics.m40",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "nobel",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Organisation erhielt 2020 den Friedensnobelpreis?",
+      "options": [
+        "Weltgesundheitsorganisation (WHO)",
+        "UN-Flüchtlingshilfswerk (UNHCR)",
+        "Ärzte ohne Grenzen",
+        "Welternährungsprogramm (WFP)"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das WFP wurde für seinen Kampf gegen den Hunger ausgezeichnet. Es ist die größte humanitäre Organisation der Welt (Stand: 2025)."
+    },
+    {
+      "id": "core.politics.m41",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Partei zog 2017 erstmals in den Bundestag ein?",
+      "options": [
+        "Piratenpartei",
+        "AfD",
+        "Freie Wähler",
+        "BSW"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die AfD erreichte 2017 rund 12,6 % und wurde drittstärkste Kraft. Gegründet wurde sie 2013."
+    },
+    {
+      "id": "core.politics.m42",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer wurde 2017 zum Bundespräsidenten gewählt?",
+      "options": [
+        "Joachim Gauck",
+        "Christian Wulff",
+        "Frank-Walter Steinmeier",
+        "Wolfgang Schäuble"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Steinmeier war zuvor Außenminister. 2022 wurde er für eine zweite Amtszeit wiedergewählt."
+    },
+    {
+      "id": "core.politics.m43",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Jahr gingen die letzten drei Atomkraftwerke in Deutschland vom Netz?",
+      "options": [
+        "2023",
+        "2021",
+        "2022",
+        "2024"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Am 15. April 2023 wurden Isar 2, Emsland und Neckarwestheim 2 abgeschaltet. Der Termin war wegen der Energiekrise um einige Monate verschoben worden."
+    },
+    {
+      "id": "core.politics.m44",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "conflicts",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher ukrainische Präsident wurde im Februar 2014 nach den Maidan-Protesten abgesetzt?",
+      "options": [
+        "Wiktor Juschtschenko",
+        "Petro Poroschenko",
+        "Leonid Kutschma",
+        "Wiktor Janukowytsch"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Proteste begannen, nachdem Janukowytsch ein Assoziierungsabkommen mit der EU nicht unterzeichnet hatte. Er floh nach Russland."
+    },
+    {
+      "id": "core.politics.m45",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "usa",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welches Gebäude in Washington drangen am 6. Januar 2021 Anhänger von Donald Trump ein?",
+      "options": [
+        "Weißes Haus",
+        "Kapitol",
+        "Pentagon",
+        "Oberster Gerichtshof"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Im Kapitol sollte an diesem Tag das Ergebnis der Präsidentschaftswahl 2020 bestätigt werden. Die Sitzung wurde stundenlang unterbrochen."
+    },
+    {
+      "id": "core.politics.m46",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land übernahm im Februar 2021 das Militär die Macht und setzte Aung San Suu Kyi fest?",
+      "options": [
+        "Thailand",
+        "Kambodscha",
+        "Myanmar",
+        "Bangladesch"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Militär putschte am 1. Februar 2021. Aung San Suu Kyi hatte 1991 den Friedensnobelpreis erhalten."
+    },
+    {
+      "id": "core.politics.m47",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "elections",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer wurde 2022 als erste Frau Ministerpräsidentin Italiens?",
+      "options": [
+        "Giorgia Meloni",
+        "Elly Schlein",
+        "Laura Boldrini",
+        "Mara Carfagna"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Meloni führt die Partei Fratelli d’Italia (Stand: 2025), die bei der Parlamentswahl 2022 stärkste Kraft wurde."
+    },
+    {
+      "id": "core.politics.m48",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "elections",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann 2022 die Präsidentschaftswahl in Brasilien?",
+      "options": [
+        "Jair Bolsonaro",
+        "Dilma Rousseff",
+        "Michel Temer",
+        "Luiz Inácio Lula da Silva"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Lula setzte sich knapp gegen Amtsinhaber Bolsonaro durch. Er war bereits von 2003 bis 2010 Präsident."
+    },
+    {
+      "id": "core.politics.m49",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer trat im Januar 2017 das Amt des UN-Generalsekretärs an?",
+      "options": [
+        "Ban Ki-moon",
+        "António Guterres",
+        "Kofi Annan",
+        "Javier Solana"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Portugiese Guterres war zuvor Ministerpräsident Portugals und UN-Flüchtlingskommissar."
+    },
+    {
+      "id": "core.politics.m50",
+      "difficulty": "medium",
+      "category": "politics",
+      "subcategory": "eu",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher griechische Ministerpräsident ließ 2015 per Referendum über die Sparauflagen der Gläubiger abstimmen?",
+      "options": [
+        "Yanis Varoufakis",
+        "Giorgos Papandreou",
+        "Alexis Tsipras",
+        "Kyriakos Mitsotakis"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Eine Mehrheit stimmte mit Nein. Kurz darauf einigte sich Griechenland dennoch auf ein drittes Hilfspaket."
+    },
+    {
+      "id": "core.politics.h14",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "eu",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "An welchem Datum trat das Vereinigte Königreich formell aus der EU aus?",
+      "options": [
+        "29. März 2019",
+        "31. Januar 2020",
+        "31. Oktober 2019",
+        "1. Januar 2021"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der ursprünglich geplante Termin im März 2019 wurde mehrfach verschoben. Bis Ende 2020 galt noch eine Übergangsphase."
+    },
+    {
+      "id": "core.politics.h15",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "nobel",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Der Friedensnobelpreis 2019 ging an den Regierungschef welches Landes, der den Grenzkonflikt mit Eritrea beendete?",
+      "options": [
+        "Sudan",
+        "Somalia",
+        "Kenia",
+        "Äthiopien"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ministerpräsident Abiy Ahmed schloss 2018 Frieden mit dem Nachbarland Eritrea."
+    },
+    {
+      "id": "core.politics.h16",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "nobel",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche russische Menschenrechtsorganisation erhielt 2022 gemeinsam mit Ales Bjaljazki und einer ukrainischen Organisation den Friedensnobelpreis?",
+      "options": [
+        "Memorial",
+        "Golos",
+        "Fonds zur Korruptionsbekämpfung",
+        "Komitee der Soldatenmütter"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Memorial dokumentierte seit 1989 politische Verfolgung. Ein Gericht hatte die Organisation Ende 2021 aufgelöst."
+    },
+    {
+      "id": "core.politics.h17",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Stadt fand 2021 die Weltklimakonferenz COP26 statt?",
+      "options": [
+        "Madrid",
+        "Scharm el-Scheich",
+        "Glasgow",
+        "Dubai"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Konferenz war wegen der Corona-Pandemie um ein Jahr verschoben worden. Madrid war 2019, Scharm el-Scheich 2022 und Dubai 2023 Gastgeber."
+    },
+    {
+      "id": "core.politics.h18",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land wurde im März 2024 als 32. Mitglied in die NATO aufgenommen?",
+      "options": [
+        "Montenegro",
+        "Schweden",
+        "Nordmazedonien",
+        "Finnland"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Schwedens Beitritt verzögerte sich vor allem wegen Einwänden der Türkei und Ungarns. Finnland war bereits 2023 das 31. Mitglied geworden."
+    },
+    {
+      "id": "core.politics.h19",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "conflicts",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Hauptstadt wurde im Februar 2015 im sogenannten Normandie-Format ein Maßnahmenpaket für einen Waffenstillstand in der Ostukraine vereinbart?",
+      "options": [
+        "Kiew",
+        "Moskau",
+        "Berlin",
+        "Minsk"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "An den Verhandlungen in Belarus nahmen Merkel, Hollande, Putin und Poroschenko teil. Der Waffenstillstand wurde nie dauerhaft eingehalten."
+    },
+    {
+      "id": "core.politics.h20",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer wurde 2012 als erster frei gewählter Präsident Ägyptens vereidigt?",
+      "options": [
+        "Mohammed Mursi",
+        "Abd al-Fattah as-Sisi",
+        "Hosni Mubarak",
+        "Mohammed el-Baradei"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Mursi kam aus der Muslimbruderschaft. Bereits im Juli 2013 wurde er vom Militär abgesetzt."
+    },
+    {
+      "id": "core.politics.h21",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Auf welchem bayerischen Schloss tagten die G7-Staats- und Regierungschefs in den Jahren 2015 und 2022?",
+      "options": [
+        "Schloss Neuschwanstein",
+        "Schloss Herrenchiemsee",
+        "Schloss Elmau",
+        "Schloss Linderhof"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Hotel Schloss Elmau liegt bei Garmisch-Partenkirchen. 2015 lud Angela Merkel, 2022 Olaf Scholz dorthin ein."
+    },
+    {
+      "id": "core.politics.h22",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "treaties",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Jahr kündigten die USA unter Donald Trump das 2015 in Wien geschlossene Atomabkommen (JCPOA)?",
+      "options": [
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Trump gab den Ausstieg im Mai 2018 bekannt und setzte die Sanktionen wieder in Kraft."
+    },
+    {
+      "id": "core.politics.h23",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer übernahm im Oktober 2024 das Amt des NATO-Generalsekretärs?",
+      "options": [
+        "Jens Stoltenberg",
+        "Anders Fogh Rasmussen",
+        "Kaja Kallas",
+        "Mark Rutte"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Niederländer Rutte war zuvor fast 14 Jahre Ministerpräsident seines Landes. Er folgte auf Jens Stoltenberg."
+    },
+    {
+      "id": "core.politics.h24",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welchen Minister entließ Olaf Scholz im November 2024, woraufhin die Ampelkoalition zerbrach?",
+      "options": [
+        "Christian Lindner",
+        "Robert Habeck",
+        "Marco Buschmann",
+        "Volker Wissing"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nach der Entlassung des Finanzministers verließ die FDP die Regierung. Es folgte eine vorgezogene Bundestagswahl im Februar 2025."
+    },
+    {
+      "id": "core.politics.h25",
+      "difficulty": "hard",
+      "category": "politics",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was geschah bei der Kanzlerwahl im Mai 2025 erstmals in der Geschichte der Bundesrepublik?",
+      "options": [
+        "Er wurde ohne Gegenstimme gewählt",
+        "Die Wahl wurde wegen Formfehlern wiederholt",
+        "Er verfehlte im ersten Wahlgang die nötige Mehrheit",
+        "Der Bundespräsident schlug zwei Kandidaten vor"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Im ersten Wahlgang fehlten Merz sechs Stimmen zur Kanzlermehrheit. Noch am selben Tag wurde er im zweiten Wahlgang gewählt."
+    }
+  ]
+}

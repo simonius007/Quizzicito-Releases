@@ -1,0 +1,4758 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "questions": [
+    {
+      "id": "core.ladygaga.e01",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lautet der bürgerliche Vor- und Nachname von Popikone Lady Gaga?",
+      "options": [
+        "Stefani Germanotta",
+        "Katy Hudson",
+        "Robyn Fenty",
+        "Alecia Moore"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Stefani Joanne Angelina Germanotta wurde 1986 in New York geboren. Katy Hudson ist Katy Perry, Robyn Fenty Rihanna und Alecia Moore P!nk."
+    },
+    {
+      "id": "core.ladygaga.e02",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welcher clubtauglichen Debütsingle stürmte Lady Gaga 2008 weltweit erstmals an die Spitze der Charts?",
+      "options": [
+        "Poker Face",
+        "Just Dance",
+        "Paparazzi",
+        "LoveGame"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Just Dance“ (feat. Colby O'Donis) war Lady Gagas weltweiter Durchbruchshit und die erste Single ihres Debütalbums The Fame."
+    },
+    {
+      "id": "core.ladygaga.e03",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welchen Song gewann Lady Gaga 2010 den Grammy für die beste Dance-Aufnahme?",
+      "options": [
+        "Alejandro",
+        "Poker Face",
+        "Bad Romance",
+        "Judas"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Poker Face“ wurde zu einer der meistverkauften Singles aller Zeiten (Stand: 2025) und gewann 2010 den Grammy für die beste Dance-Aufnahme."
+    },
+    {
+      "id": "core.ladygaga.e04",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Welthit von 2009 beginnt mit dem berühmten Refrain „Ra-ra-ah-ah-ah, Roma-roma-ma, Gaga, ooh-la-la“?",
+      "options": [
+        "Bad Romance",
+        "Telephone",
+        "Applause",
+        "Born This Way"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Bad Romance“ leitete die Ära The Fame Monster ein und gilt als einer der prägendsten Popsongs des 21. Jahrhunderts."
+    },
+    {
+      "id": "core.ladygaga.e05",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "fandom",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt Lady Gaga ihre weltweite, loyale Fangemeinde liebevoll?",
+      "options": [
+        "Swifties",
+        "Little Monsters",
+        "Beyhive",
+        "Arianators"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gaga bezeichnet ihre Fans als „Little Monsters“ und sich selbst als „Mother Monster“."
+    },
+    {
+      "id": "core.ladygaga.e06",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welcher R&B-Ikone sang Lady Gaga das berühmte Duett „Telephone“ (2010) mit fast zehnminütigem Gefängnis-Kurzfilm?",
+      "options": [
+        "Rihanna",
+        "Beyoncé",
+        "Britney Spears",
+        "Madonna"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Beyoncé kollaborierte mit Gaga auf „Telephone“, nachdem Gaga zuvor auf Beyoncés Track „Video Phone“ mitgewirkt hatte."
+    },
+    {
+      "id": "core.ladygaga.e07",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem unkonventionellen Material bestand Lady Gagas weltweit diskutiertes Outfit bei den MTV Video Music Awards 2010?",
+      "options": [
+        "Zeitungspapier",
+        "Rohem Rindfleisch",
+        "Plastikflaschen",
+        "Echten Rosenblüten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das „Meat Dress“ aus rohem Rindersteak sollte ein politisches Statement für Bürgerrechte und gegen staatliche Bevormundung setzen."
+    },
+    {
+      "id": "core.ladygaga.e08",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Song von 2011 wurde zur weltweiten Selbstliebe- und Gleichberechtigungshymne für die LGBTQ+-Gemeinschaft?",
+      "options": [
+        "Born This Way",
+        "Marry the Night",
+        "Hair",
+        "The Edge of Glory"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Born This Way“ erreichte Platz 1 in über 25 Ländern und feiert Vielfalt, Selbstwert und Toleranz."
+    },
+    {
+      "id": "core.ladygaga.e09",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "awards",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche berührende Ballade aus dem Musikfilm „A Star Is Born“ gewann Lady Gaga 2019 den Oscar für den besten Filmsong?",
+      "options": [
+        "Always Remember Us This Way",
+        "Shallow",
+        "I'll Never Love Again",
+        "Hold My Hand"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Shallow“ gewann 2019 den Oscar und machte Lady Gaga zur ersten Person, die im selben Jahr Oscar, Grammy, BAFTA und Golden Globe gewann."
+    },
+    {
+      "id": "core.ladygaga.e10",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Hollywood-Schauspieler und Regisseur spielte Lady Gaga in „A Star Is Born“ das Liebespaar Jackson und Ally?",
+      "options": [
+        "Christian Bale",
+        "Bradley Cooper",
+        "Leonardo DiCaprio",
+        "Ryan Gosling"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bradley Cooper führte Regie, sang mit Gaga und verkörperte den alkoholkranken Country-Rockstar Jackson Maine."
+    },
+    {
+      "id": "core.ladygaga.e11",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "origin",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Von welchem berühmten Song der britischen Rockband Queen leitete Stefani Germanotta ihren Künstlernamen „Lady Gaga“ ab?",
+      "options": [
+        "Bohemian Rhapsody",
+        "Radio Ga Ga",
+        "We Will Rock You",
+        "Killer Queen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ihr früher Produzent Rob Fusari begrüßte sie wegen ihrer theatralischen Gesangsstimme oft mit dem Queen-Song „Radio Ga Ga“."
+    },
+    {
+      "id": "core.ladygaga.e12",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bei welchem mega-populären US-Sportereignis sprang Lady Gaga 2017 zur Halbzeitshow scheinbar vom Stadiondach?",
+      "options": [
+        "Super Bowl LI",
+        "NBA Finals",
+        "World Series",
+        "Wimbledon Finale"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ihre Super Bowl Halbzeitshow 2017 in Houston begeisterte über 150 Millionen Fernsehzuschauer weltweit."
+    },
+    {
+      "id": "core.ladygaga.e13",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Single aus „The Fame Monster“ (2010) erwähnt in ihrem Text die Männernamen Fernando und Roberto?",
+      "options": [
+        "Alejandro",
+        "Monster",
+        "Teeth",
+        "Donatella"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Alejandro“ war die dritte erfolgreiche Singleauskopplung aus The Fame Monster."
+    },
+    {
+      "id": "core.ladygaga.e14",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "albums",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt Lady Gagas legendäres Debütalbum aus dem Jahr 2008?",
+      "options": [
+        "The Fame",
+        "Artpop",
+        "Chromatica",
+        "Joanne"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "The Fame erschien im August 2008 und behandelte das Konzept, dass sich jeder Mensch wie ein berühmter Star fühlen kann."
+    },
+    {
+      "id": "core.ladygaga.e15",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Pop-Superstar sang Lady Gaga den Grammy-prämierten Dance-Hit „Rain on Me“ (2020)?",
+      "options": [
+        "Taylor Swift",
+        "Ariana Grande",
+        "Dua Lipa",
+        "Selena Gomez"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Rain on Me“ mit Ariana Grande debütierte direkt an der Spitze der Billboard Hot 100 und gewann einen Grammy."
+    },
+    {
+      "id": "core.ladygaga.e16",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher theatralische Popsong war 2013 die Leadsingle ihres experimentellen Dance-Albums „Artpop“?",
+      "options": [
+        "Applause",
+        "G.U.Y.",
+        "Venus",
+        "Dope"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Applause“ zelebriert die Zuneigung des Publikums: „I live for the applause, applause, applause“."
+    },
+    {
+      "id": "core.ladygaga.e17",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welcher hochbetagten Jazz-Legende nahm Lady Gaga zwei erfolgreiche gemeinsame Duett-Alben auf?",
+      "options": [
+        "Tony Bennett",
+        "Frank Sinatra",
+        "Louis Armstrong",
+        "B.B. King"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die innige Freundschaft mit Tony Bennett (1926–2023) brachte die preisgekrönten Jazz-Alben „Cheek to Cheek“ und „Love for Sale“ hervor."
+    },
+    {
+      "id": "core.ladygaga.e18",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher pulsierenden US-Ostküsten-Metropole wurde Lady Gaga geboren und wuchs auf?",
+      "options": [
+        "Los Angeles",
+        "Chicago",
+        "New York City",
+        "Miami"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Lady Gaga ist stolze New Yorkerin und wuchs in Manhattans Upper West Side auf."
+    },
+    {
+      "id": "core.ladygaga.e19",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "albums",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Nach wem benannte Lady Gaga ihr intimes Country-Pop-Album „Joanne“ aus dem Jahr 2016?",
+      "options": [
+        "Nach ihrer Großmutter",
+        "Nach ihrer früh verstorbenen Tante",
+        "Nach ihrer besten Freundin",
+        "Nach ihrer Musiklehrerin"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Joanne Stefani Germanotta starb 1974 mit nur 19 Jahren an Lupus und prägte die Familie Germanotta zutiefst."
+    },
+    {
+      "id": "core.ladygaga.e20",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Rolle in der Gruselserie „American Horror Story: Hotel“ gewann Lady Gaga 2016 einen Golden Globe?",
+      "options": [
+        "Die Gräfin (The Countess)",
+        "Hexe Cordelia",
+        "Schwester Jude",
+        "Geisterkönigin"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Als blutdürstige Hotelbesitzerin The Countess (Elizabeth Johnson) überzeugte sie Kritik und Fans."
+    },
+    {
+      "id": "core.ladygaga.e21",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Single sorgte 2011 kurz vor Ostern wegen ihrer biblischen Anspielungen für religiöse Debatten?",
+      "options": [
+        "Judas",
+        "Bloody Mary",
+        "Electric Chapel",
+        "Government Hooker"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Judas“ sorgte vor Ostern 2011 für religiöse Debatten, war aber eine Metapher für Vergebung und schlechte Entscheidungen."
+    },
+    {
+      "id": "core.ladygaga.e22",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "activism",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die Stiftung für mentale Jugendgesundheit, die Gaga 2012 zusammen mit ihrer Mutter Cynthia ins Leben rief?",
+      "options": [
+        "Little Monster Aid",
+        "Born This Way Foundation",
+        "Mental Health Heroes",
+        "Kindness Over Cruelty"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Born This Way Foundation fördert das Wohlbefinden junger Menschen und bekämpft Mobbing."
+    },
+    {
+      "id": "core.ladygaga.e23",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche italienische Millionärin spielte Lady Gaga 2021 im Filmdrama „House of Gucci“ an der Seite von Adam Driver?",
+      "options": [
+        "Donatella Versace",
+        "Patrizia Reggiani",
+        "Sophia Loren",
+        "Miuccia Prada"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gaga verkörperte Patrizia Reggiani, die 1995 die Ermordung ihres Ex-Mannes Maurizio Gucci in Auftrag gab."
+    },
+    {
+      "id": "core.ladygaga.e24",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Hit von The Fame thematisiert die Jagd von Boulevardfotografen auf Prominente?",
+      "options": [
+        "Paparazzi",
+        "Starstruck",
+        "Money Honey",
+        "Beautiful, Dirty, Rich"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Paparazzi“ handelt von der verführerischen, aber auch zerstörerischen Liebesbeziehung zwischen Ruhm und Medien."
+    },
+    {
+      "id": "core.ladygaga.e25",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "business",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Unter welchem Markennamen vertreibt Lady Gaga ihre eigene tierversuchsfreie Kosmetik- und Make-up-Linie?",
+      "options": [
+        "Fenty Beauty",
+        "Haus Labs (Haus Laboratories)",
+        "Rare Beauty",
+        "Kylie Cosmetics"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Haus Labs by Lady Gaga wurde 2019 gelauncht und steht für innovative, hautfreundliche Make-up-Produkte."
+    },
+    {
+      "id": "core.ladygaga.e26",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen emotionalen Titelsong steuerte Lady Gaga zum Blockbuster „Top Gun: Maverick“ (2022) bei?",
+      "options": [
+        "Hold My Hand",
+        "Take My Breath Away",
+        "Danger Zone",
+        "Fly With Me"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Hold My Hand“ war das musikalische Herzstück des Films von Tom Cruise und wurde für einen Oscar nominiert."
+    },
+    {
+      "id": "core.ladygaga.e27",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "skills",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "An welchem Tasteninstrument komponiert Lady Gaga ihre Lieder traditionell seit ihrer frühesten Kindheit?",
+      "options": [
+        "Akkordeon",
+        "Klavier",
+        "Synthesizer",
+        "Orgel"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Lady Gaga ist eine ausgebildete klassische Pianistin und beginnt fast jeden Songentwurf am Klavier."
+    },
+    {
+      "id": "core.ladygaga.e28",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "fandom",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Handbewegung dient Fans und Lady Gaga bei Konzerten als Erkennungszeichen („Paws Up“)?",
+      "options": [
+        "Eine gereckte Monsterkralle / Pfote",
+        "Ein Peace-Zeichen",
+        "Ein Herz mit zwei Händen",
+        "Ein Daumen nach oben"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Paws up, Little Monsters!“ ist der bekannte Gruß, bei dem die Hand wie die Pranke eines Monsters geformt wird."
+    },
+    {
+      "id": "core.ladygaga.e29",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "albums",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches bahnbrechende Konzept-Minialbum erschien 2009 mit acht Songs, die jeweils ein persönliches Monster thematisieren?",
+      "options": [
+        "The Fame Monster",
+        "Monster Ball",
+        "Artpop",
+        "Cheek to Cheek"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "The Fame Monster enthielt Klassiker wie Bad Romance, Telephone, Alejandro und Dance in the Dark."
+    },
+    {
+      "id": "core.ladygaga.e30",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche DC-Figur verkörperte Lady Gaga 2024 an der Seite von Joaquin Phoenix in „Joker: Folie à Deux“?",
+      "options": [
+        "Catwoman",
+        "Harley Quinn (Lee Quinzel)",
+        "Poison Ivy",
+        "Batgirl"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Lady Gaga spielte eine neue, geerdete Version von Harleen Quinzel / Harley Quinn im Musical-Psychothriller."
+    },
+    {
+      "id": "core.ladygaga.e31",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Rock-Hymne von 2011 enthält ein legendäres Saxofon-Solo des E-Street-Band-Musikers Clarence Clemons?",
+      "options": [
+        "The Edge of Glory",
+        "Born This Way",
+        "Yoü and I",
+        "Marry the Night"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Solo auf „The Edge of Glory“ war eine der letzten Tonaufnahmen von Clarence Clemons vor seinem Tod 2011."
+    },
+    {
+      "id": "core.ladygaga.e32",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "production",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher schwedisch-marokkanische Hit-Produzent prägte maßgeblich den Eurodance-Sound ihrer ersten beiden Alben?",
+      "options": [
+        "Max Martin",
+        "RedOne (Nadir Khayat)",
+        "David Guetta",
+        "Calvin Harris"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "RedOne produzierte Meilensteine wie Just Dance, Poker Face, LoveGame, Bad Romance und Judas."
+    },
+    {
+      "id": "core.ladygaga.e33",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "politics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bei welcher US-Präsidentschafts-Vereidigung sang Lady Gaga im Januar 2021 mit goldener Friedenstaube die Nationalhymne?",
+      "options": [
+        "Barack Obama",
+        "Joe Biden",
+        "Donald Trump",
+        "Bill Clinton"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gagas kraftvolle Interpretation von „The Star-Spangled Banner“ am US-Kapitol vor Joe Biden ging um die Welt."
+    },
+    {
+      "id": "core.ladygaga.m01",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche renommierte New Yorker Universitätsschule für Kunst besuchte Stefani Germanotta, bevor sie abbrach, um Vollzeit Musikerin zu werden?",
+      "options": [
+        "Juilliard School",
+        "Tisch School of the Arts (NYU)",
+        "Berklee College",
+        "Columbia University"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Sie wurde mit 17 Jahren an der angesehenen Tisch School of the Arts aufgenommen, verließ das College jedoch im zweiten Jahr."
+    },
+    {
+      "id": "core.ladygaga.m02",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher berühmte Queen-Gitarrist spielte das rockige Gitarrensolo auf Lady Gagas Track „Yoü and I“ (2011) ein?",
+      "options": [
+        "Brian May",
+        "Slash",
+        "Eric Clapton",
+        "Jimmy Page"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Brian May steuerte das Solo bei; der Song samplet zudem Queens Beat-Klassiker „We Will Rock You“."
+    },
+    {
+      "id": "core.ladygaga.m03",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die aufstrebende Sängerin und Kellnerin, die Lady Gaga in „A Star Is Born“ verkörpert?",
+      "options": [
+        "Ally Campana (Maine)",
+        "Daisy Jones",
+        "Roxie Hart",
+        "Lola Albright"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ally arbeitet anfangs als Küchenhilfe und singt abends in einer Drag-Bar „La Vie en rose“, wo Jackson Maine sie entdeckt."
+    },
+    {
+      "id": "core.ladygaga.m04",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem bizarren Behältnis ließ sich Lady Gaga auf dem roten Teppich der Grammy Awards 2011 zur Premiere von „Born This Way“ tragen?",
+      "options": [
+        "In einem gläsernen Sarg",
+        "In einem riesigen Ei / Kokon",
+        "Auf einem eisernen Thron",
+        "In einem Käfig aus Perlen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gaga verbrachte Stunden in dem durchscheinenden Ei von Hussein Chalayan, um ihre symbolische „Wiedergeburt“ auf der Bühne darzustellen."
+    },
+    {
+      "id": "core.ladygaga.m05",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "awards",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zu welchem Musical-Klassiker sang Lady Gaga bei den Oscars 2015 ein sensationelles Medley zum 50. Jubiläum vor Julie Andrews?",
+      "options": [
+        "The Sound of Music (Meine Lieder – meine Träume)",
+        "Mary Poppins",
+        "My Fair Lady",
+        "West Side Story"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ihr fehlerfreies „The Sound of Music“-Medley brachte stehende Ovationen und bewies weltweit ihre klassische Stimmgewalt."
+    },
+    {
+      "id": "core.ladygaga.m06",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Musikvideo von 2010 schluckt Lady Gaga im Habit einer Nonne provokant einen Rosenkranz?",
+      "options": [
+        "Judas",
+        "Alejandro",
+        "Paparazzi",
+        "LoveGame"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das von Steven Klein inszenierte Video zu „Alejandro“ kombinierte militärische und religiöse Symbole."
+    },
+    {
+      "id": "core.ladygaga.m07",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "tours",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie hieß Lady Gagas erste gigantische Welttournee (2009–2011), die über 200 Konzerte umfasste und als „Pop-Electro-Oper“ konzipiert war?",
+      "options": [
+        "The Fame Ball",
+        "The Monster Ball Tour",
+        "Born This Way Ball",
+        "ArtRave"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "The Monster Ball Tour spielte über 227 Millionen Dollar ein und setzte neue Maßstäbe für theatralische Stadion-Popkonzerte."
+    },
+    {
+      "id": "core.ladygaga.m08",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "songwriting",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Popikone schrieb Lady Gaga vor ihrem eigenen Durchbruch den Bonustrack „Quicksand“ für das Album „Circus“ (2008)?",
+      "options": [
+        "Britney Spears",
+        "Christina Aguilera",
+        "Kylie Minogue",
+        "Avril Lavigne"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Lady Gaga arbeitete als Songwriterin bei Sony/ATV und schrieb u.a. Songs für Britney Spears, New Kids on the Block und die Pussycat Dolls."
+    },
+    {
+      "id": "core.ladygaga.m09",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher visionäre britische Modeschöpfer entwarf die futuristischen 30-Zentimeter-Armadillo-Schuhe aus dem „Bad Romance“-Video?",
+      "options": [
+        "John Galliano",
+        "Alexander McQueen",
+        "Vivienne Westwood",
+        "Jean Paul Gaultier"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Alexander McQueen war ein enger Freund und Seelenverwandter von Gaga; die Schuhe stammten aus seiner letzten Kollektion „Plato's Atlantis“."
+    },
+    {
+      "id": "core.ladygaga.m10",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "production",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher US-Produzent und DJ war Executive Producer ihres sechsten Studioalbums „Chromatica“ (2020)?",
+      "options": [
+        "Mark Ronson",
+        "BloodPop (Michael Tucker)",
+        "Diplo",
+        "Zedd"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "BloodPop arbeitete eng mit Gaga an der Vision eines futuristischen Dance-Pop-Planeten Chromatica."
+    },
+    {
+      "id": "core.ladygaga.m11",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "team",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt Lady Gaga ihr kreatives In-House-Kollektiv aus Stylisten, Modeschöpfern, Technikern und Bühnenbildnern?",
+      "options": [
+        "Haus of Gaga",
+        "Team Monster",
+        "Gaga Atelier",
+        "The Factory"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das „Haus of Gaga“ (in Anlehnung an Andy Warhols Factory und Bauhaus) kreiert die meisten ihrer Kostüme und Requisiten."
+    },
+    {
+      "id": "core.ladygaga.m12",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "albums",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchem legendären Broadway- und Jazz-Komponisten widmeten Tony Bennett und Lady Gaga ihr gemeinsames Album „Love for Sale“ (2021)?",
+      "options": [
+        "George Gershwin",
+        "Cole Porter",
+        "Irving Berlin",
+        "Richard Rodgers"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Love for Sale enthält ausschließlich Kompositionen von Cole Porter und war Tony Bennetts letztes Studioalbum vor seinem Rückzug."
+    },
+    {
+      "id": "core.ladygaga.m13",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchem Lady-Gaga-Song vom Album „Artpop“ rappen T.I., Too $hort und Twista gemeinsam?",
+      "options": [
+        "Aura",
+        "Jewels N' Drugs",
+        "Sexxx Dreams",
+        "MANiCURE"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Jewels N' Drugs“ war Lady Gagas erster offizieller Ausflug in den Trap- und Hip-Hop-Bereich."
+    },
+    {
+      "id": "core.ladygaga.m14",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem erstaunlich jungen Alter begann die kleine Stefani Germanotta nach Gehör Klavier zu spielen?",
+      "options": [
+        "Mit 4 Jahren",
+        "Mit 8 Jahren",
+        "Mit 12 Jahren",
+        "Mit 15 Jahren"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ihre Mutter setzte sie mit vier Jahren ans Klavier, um ihr Disziplin beizubringen; Stefani lernte schnell nach Gehör."
+    },
+    {
+      "id": "core.ladygaga.m15",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welcher vierköpfigen K-Pop-Girlgroup nahm Lady Gaga den Song „Sour Candy“ für ihr Album „Chromatica“ auf?",
+      "options": [
+        "TWICE",
+        "BLACKPINK",
+        "Red Velvet",
+        "aespa"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "BLACKPINK (Jisoo, Jennie, Rosé, Lisa) sangen mit Gaga auf Englisch und Koreanisch auf „Sour Candy“."
+    },
+    {
+      "id": "core.ladygaga.m16",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchem epischen Gospelsong der Rolling Stones aus dem Album „Hackney Diamonds“ (2023) sang Lady Gaga die Vocals neben Mick Jagger?",
+      "options": [
+        "Sweet Sounds of Heaven",
+        "Angry",
+        "Living in a Ghost Town",
+        "Bite My Head Off"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Sweet Sounds of Heaven“ features auch Stevie Wonder an den Tasten und wurde von Kritikern als stimmliche Meisterleistung gefeiert."
+    },
+    {
+      "id": "core.ladygaga.m17",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher schwedische Starregisseur inszenierte die epischen Musikvideos zu „Paparazzi“ und „Telephone“?",
+      "options": [
+        "David Fincher",
+        "Jonas Åkerlund",
+        "Francis Lawrence",
+        "Michel Gondry"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Jonas Åkerlund verband beide Musikvideos zu einer zusammenhängenden, von Quentin Tarantino inspirierten Crime-Story."
+    },
+    {
+      "id": "core.ladygaga.m18",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welcher Popikone performte Lady Gaga 2013 eine gefeierte Duett-Version von „Do What U Want“ im Finale von The Voice?",
+      "options": [
+        "Christina Aguilera",
+        "P!nk",
+        "Cher",
+        "Celine Dion"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nachdem R. Kelly aus dem Track entfernt wurde, veröffentlichte Gaga eine umjubelte Studio- und Live-Version mit Christina Aguilera."
+    },
+    {
+      "id": "core.ladygaga.m19",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche exklusive katholische Mädchenschule an der Upper East Side besuchte Stefani Germanotta in ihrer Jugend?",
+      "options": [
+        "Convent of the Sacred Heart",
+        "St. Ann's School",
+        "Chapin School",
+        "Spence School"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Convent of the Sacred Heart in Manhattan besuchten u.a. auch Paris und Nicky Hilton sowie Caroline Kennedy."
+    },
+    {
+      "id": "core.ladygaga.m20",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Song-Medley spielten Lady Gaga und Elton John bei den Grammys 2010 an zwei gegenüberstehenden Flügeln?",
+      "options": [
+        "Speechless / Your Song",
+        "Bad Romance / Rocket Man",
+        "Paparazzi / Tiny Dancer",
+        "Telephone / Candle in the Wind"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Mit rußverschmierten Gesichtern saßen sich Gaga und Elton John an zwei verbundenen Klavieren gegenüber."
+    },
+    {
+      "id": "core.ladygaga.m21",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "production",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher britische Star-Produzent („Uptown Funk“) war Executive Producer und Co-Autor auf ihrem Album „Joanne“?",
+      "options": [
+        "Calvin Harris",
+        "Mark Ronson",
+        "Jack Antonoff",
+        "Paul Epworth"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mark Ronson half Lady Gaga, ihren Sound zu entschlacken und akustische Gitarren sowie Rockelemente ins Zentrum zu rücken."
+    },
+    {
+      "id": "core.ladygaga.m22",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher hochemotionale Schlusssong von „A Star Is Born“ wird im Film von Ally bei der Gedenkfeier für Jackson gesungen?",
+      "options": [
+        "I'll Never Love Again",
+        "Is That Alright?",
+        "Look What I Found",
+        "Before I Cry"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„I'll Never Love Again“ wurde am selben Tag gedreht, an dem Lady Gagas enge Jugendfreundin Sonja Durham an Krebs verstarb."
+    },
+    {
+      "id": "core.ladygaga.m23",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Unter welcher chronischen Schmerzkrankheit leidet Lady Gaga, wie sie 2017 in ihrer Netflix-Doku „Five Foot Two“ offenlegte?",
+      "options": [
+        "Multiple Sklerose",
+        "Fibromyalgie",
+        "Rheumatoide Arthritis",
+        "Morbus Crohn"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Fibromyalgie verursacht schwere Muskelschmerzen und Erschöpfung und zwang Gaga 2017/2018 zur Absage von Tourneedaten."
+    },
+    {
+      "id": "core.ladygaga.m24",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches technische Wunderkleid namens „Volantis“ präsentierte Lady Gaga 2013 auf der Artpop-Releaseparty im Hangar?",
+      "options": [
+        "Ein fliegendes Kleid mit sechs Drohnenrotoren",
+        "Ein Kleid aus flüssigem Stickstoff",
+        "Ein Kleid aus optischen Glasfaserkabeln",
+        "Ein Kleid mit integriertem 3D-Drucker"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Volantis hob Lady Gaga dank eines Kohlefaser-Hexacopters einige Meter in die Luft und wurde als erstes fliegendes Kleid gefeiert."
+    },
+    {
+      "id": "core.ladygaga.m25",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "awards",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher 2016 verstorbenen Rock- und Stilikone widmete Lady Gaga bei den Grammys 2016 ein aufwendiges Zehn-Song-Tribute mit Gesichtsprojektionen?",
+      "options": [
+        "Prince",
+        "David Bowie",
+        "George Michael",
+        "Lemmy Kilmister"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mit orangeroter Perücke und digital projiziertem Aladdin-Sane-Blitz auf dem Gesicht ehrte sie ihr größtes Idol David Bowie."
+    },
+    {
+      "id": "core.ladygaga.m26",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Unter welchem Namen lief Lady Gagas intime Jazz- und Akustik-Residenz im Park MGM Theater in Las Vegas?",
+      "options": [
+        "Enigma",
+        "Jazz & Piano",
+        "Sinatra & Me",
+        "The Great American Songbook"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gaga spielte in Vegas abwechselnd die futuristische Popshow „Enigma“ und die stilvolle Akustik-Gala „Jazz & Piano“."
+    },
+    {
+      "id": "core.ladygaga.m27",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Klavierballade auf „The Fame Monster“ schrieb Lady Gaga, um ihren Vater Joe von einer lebensrettenden Herzoperation zu überzeugen?",
+      "options": [
+        "Speechless",
+        "Dope",
+        "Brown Eyes",
+        "Angel Down"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Joe Germanotta weigerte sich lange, sich operieren zu lassen; „Speechless“ rüttelte ihn wach und er willigte in den Eingriff ein."
+    },
+    {
+      "id": "core.ladygaga.m28",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches berühmte französische Varieté-Chanson sang Lady Gaga an einer Treppe an der Seine bei der Olympia-Eröffnung 2024 in Paris?",
+      "options": [
+        "La Vie en rose",
+        "Non, je ne regrette rien",
+        "Mon truc en plumes",
+        "Sous le ciel de Paris"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Umringt von pinkfarbenen Federfächern ehrte sie die französische Varieté-Tänzerin Zizi Jeanmaire mit „Mon truc en plumes“."
+    },
+    {
+      "id": "core.ladygaga.m29",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "albums",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie lautet der Titel des Überraschungs-Begleitalbums mit Jazz- und Swing-Klassikern, das Gaga 2024 passend zum Film „Joker 2“ herausbrachte?",
+      "options": [
+        "Harlequin",
+        "Folie à Deux",
+        "Gotham Nights",
+        "Smile"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Harlequin erschien im September 2024 und interpretierte Songs wie „Get Happy“, „That's Life“ und „Smile“ aus Sicht von Harley Quinn."
+    },
+    {
+      "id": "core.ladygaga.m30",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Country-Ballade vom Album „Joanne“ (2016) wurde zu einem ihrer größten Radio-Hits?",
+      "options": [
+        "Million Reasons",
+        "Diamond Heart",
+        "Grigio Girls",
+        "Sinner's Prayer"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Million Reasons“ war eine der meistverkauften Balladen des Jahres 2016 und wurde für einen Grammy nominiert."
+    },
+    {
+      "id": "core.ladygaga.m31",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welcher düsteren Electro-Pop-Single kündigte Lady Gaga im Oktober 2024 die Rückkehr zu ihren Dark-Pop-Wurzeln an?",
+      "options": [
+        "Disease",
+        "Poison",
+        "Infection",
+        "Antidote"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Disease“ erinnerte Fans sofort an die Ären The Fame Monster und Born This Way."
+    },
+    {
+      "id": "core.ladygaga.m32",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welchem Weltstar landete Lady Gaga im Spätsommer 2024 mit der Retro-Soul-Ballade „Die With A Smile“ einen weltweiten Megahit?",
+      "options": [
+        "Bruno Mars",
+        "Justin Bieber",
+        "The Weeknd",
+        "Ed Sheeran"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Die With A Smile“ stand wochenlang an der Spitze der weltweiten Spotify- und Billboard-Global-200-Charts."
+    },
+    {
+      "id": "core.ladygaga.m33",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "art",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher weltberühmte US-Künstler schuf die blaue Glaskugel-Skulptur und die Skulptur von Gaga für das Albumcover von „Artpop“ (2013)?",
+      "options": [
+        "Jeff Koons",
+        "Damien Hirst",
+        "Takashi Murakami",
+        "Ai Weiwei"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Jeff Koons baute eine lebensgroße Skulptur von Lady Gaga mit seiner berühmten blauen „Gazing Ball“ zwischen ihren Beinen."
+    },
+    {
+      "id": "core.ladygaga.h01",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "early_career",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie hieß die fünfköpfige Rockband, mit der die 19-jährige Stefani Germanotta 2005 in New Yorker Clubs auftrat und EPs aufnahm?",
+      "options": [
+        "Stefani Germanotta Band (SGBand)",
+        "The Bitter Enders",
+        "Lower East Side Dolls",
+        "Downtown Queens"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die SGBand spielte bluesigen Rock und veröffentlichte 2005 die Minialben „Words“ und „Red and Blue“."
+    },
+    {
+      "id": "core.ladygaga.h02",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "alter_ego",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Unter welchem Namen trat Lady Gaga 2011 als ihr männliches Alter Ego aus New Jersey mit Koteletten und Zigarette auf?",
+      "options": [
+        "Jo Calderone",
+        "Tony Starlight",
+        "Frankie Germanotta",
+        "Vito Valentino"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Als Mechaniker Jo Calderone zierte sie das Cover der japanischen Vogue Hommes und eröffnete die MTV VMAs 2011."
+    },
+    {
+      "id": "core.ladygaga.h03",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "early_career",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Produzent arbeitete ab 2006 mit Stefani Germanotta an ihren ersten Demos und gilt als Mitschöpfer des Namens „Lady Gaga“?",
+      "options": [
+        "Rob Fusari",
+        "Jimmy Iovine",
+        "L.A. Reid",
+        "Vincent Herbert"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Sängerin Wendy Starland entdeckte Stefani im Club „The Bitter End“ und vermittelte sie an Rob Fusari. Mit ihm entstanden frühe Demos wie „Beautiful, Dirty, Rich“."
+    },
+    {
+      "id": "core.ladygaga.h04",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "songwriting",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welche Girlgroup schrieb Stefani Germanotta 2008 als Co-Autorin den Song „Elevator“?",
+      "options": [
+        "Pussycat Dolls",
+        "Girls Aloud",
+        "Sugababes",
+        "Destiny's Child"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Elevator“ (feat. Flo Rida) erschien auf dem Pussycat-Dolls-Album „Doll Domination“. Vor ihrem Durchbruch schrieb Gaga Songs für andere Künstler."
+    },
+    {
+      "id": "core.ladygaga.h05",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "early_career",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Mit welcher Go-Go-Tänzerin und DJane trat Gaga 2007 in Clubs und beim Lollapalooza als Underground-Revue auf?",
+      "options": [
+        "Lady Starlight (Colleen Martin)",
+        "Dita Von Teese",
+        "Wendy O. Williams",
+        "Amanda Lepore"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Lady Gaga and the Starlight Revue“ traten in Bikinis und mit Haarspray-Flammenwerfern auf und legten 1970er-Rock auf."
+    },
+    {
+      "id": "core.ladygaga.h06",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "unreleased",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche traurige Klavierballade über Prinzessin Diana und Paparazzi spielte Gaga 2012 auf Tournee, nahm sie aber nie auf ein Album?",
+      "options": [
+        "Princess Die",
+        "Brooklyn Nights",
+        "No Way",
+        "Out of Control"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Princess Die“ befasste sich mit der zerstörerischen Sensationsgier der Medien nach dem Vorbild von Lady Di."
+    },
+    {
+      "id": "core.ladygaga.h07",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "television",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher berühmten HBO-Mafiaserie hatte die 15-jährige Stefani Germanotta 2001 ihren allerersten TV-Auftritt als ungezogene Schülerin?",
+      "options": [
+        "Die Sopranos",
+        "Boardwalk Empire",
+        "The Wire",
+        "Sex and the City"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In „The Telltale Moozadell“ sitzt sie kichernd und rauchend auf den Tribünen des Schulschwimmbads neben A.J. Soprano."
+    },
+    {
+      "id": "core.ladygaga.h08",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "lore",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Farbe bildet laut Lady Gagas mythologischem Konzept die herrschende Hauptfarbe des Planeten „Chromatica“?",
+      "options": [
+        "Pink / Magenta",
+        "Neongrün",
+        "Königsblau",
+        "Silberweiß"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Auf Chromatica symbolisiert Pink die Farbe der Heilung, des Mitgefühls und der bedingungslosen Liebe."
+    },
+    {
+      "id": "core.ladygaga.h09",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher argentinisch-amerikanische Designer schneiderte das berühmte Fleischkleid für die MTV VMAs 2010 aus echtem Rindfleisch?",
+      "options": [
+        "Franc Fernandez",
+        "Nicola Formichetti",
+        "Jeremy Scott",
+        "Brandon Maxwell"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Franc Fernandez kaufte das Fleisch bei seinem Stammmetzger; gestylt wurde der Look von Nicola Formichetti."
+    },
+    {
+      "id": "core.ladygaga.h10",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher legendäre Hip-Hop-Labelchef nahm Gaga 2006 bei Def Jam unter Vertrag, kündigte sie aber nach nur drei Monaten wieder?",
+      "options": [
+        "L.A. Reid",
+        "Russell Simmons",
+        "Rick Rubin",
+        "Suge Knight"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "L.A. Reid nannte die Entlassung von Lady Gaga später die größte Fehlentscheidung und das größte Versäumnis seiner Karriere."
+    },
+    {
+      "id": "core.ladygaga.h11",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher R&B-Künstler entdeckte Gaga 2007 bei Interscope und nahm sie auf seinem Joint-Venture-Label KonLive Distribution unter Vertrag?",
+      "options": [
+        "Akon",
+        "Usher",
+        "Ne-Yo",
+        "Pharrell Williams"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Akon hörte sie Demos einsingen und sagte zu Jimmy Iovine: „Lass sie nicht gehen, sie ist ein Weltstar!“"
+    },
+    {
+      "id": "core.ladygaga.h12",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Mit welcher Metal-Band stand Lady Gaga bei den Grammys 2017 auf der Bühne, als James Hetfields Mikrofon ausfiel?",
+      "options": [
+        "Metallica",
+        "Iron Maiden",
+        "Black Sabbath",
+        "Judas Priest"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sie sangen „Moth into Flame“; als Hetfields Mikrofon streikte, teilte er sich kurzerhand Gagas Mikrofon im Stage-Diving-Fieber."
+    },
+    {
+      "id": "core.ladygaga.h13",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "An welchem Ort gab Lady Gaga im Mai 2025 ein Gratiskonzert vor über zwei Millionen Menschen?",
+      "options": [
+        "Copacabana in Rio de Janeiro",
+        "Zócalo in Mexiko-Stadt",
+        "Champ de Mars in Paris",
+        "Santa Monica Pier in Los Angeles"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Konzert am Strand der Copacabana gilt mit rund 2,1 Millionen Menschen als größtes Konzert ihrer Karriere (Stand: 2025)."
+    },
+    {
+      "id": "core.ladygaga.h14",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Auf welchem Track des Albums „Born This Way“ singt Lady Gaga Strophen in phonetisch erfundenem Pseudodeutsch?",
+      "options": [
+        "Scheiße",
+        "Government Hooker",
+        "Heavy Metal Lover",
+        "Electric Chapel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Scheiße“ entstand nach einer durchtanzten Nacht in einem Berliner Club: „Ich schleiban austa be carborn zwi...“."
+    },
+    {
+      "id": "core.ladygaga.h15",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welchen Welthit schrieb Gaga am Tag des Todes ihres geliebten Großvaters Giuseppe Germanotta am Klavier mit ihrem Vater?",
+      "options": [
+        "The Edge of Glory",
+        "Born This Way",
+        "Marry the Night",
+        "Million Reasons"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sie feierte damit den Moment, in dem ein Mensch das Leben verlässt und die Schwelle zur Unendlichkeit („Edge of Glory“) überschreitet."
+    },
+    {
+      "id": "core.ladygaga.h16",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche historische New Yorker Konzerthalle schloss im April 2014 für immer mit einer legendären Sieben-Konzerte-Residenz von Lady Gaga?",
+      "options": [
+        "Roseland Ballroom",
+        "CBGB",
+        "Radio City Music Hall",
+        "Webster Hall"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der historische Roseland Ballroom schloss nach 95 Jahren Geschichte mit Gagas triumphalen Abschiedskonzerten."
+    },
+    {
+      "id": "core.ladygaga.h17",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Song vom Album „Chromatica“ zitiert rhythmisch und stilistisch das legendäre House-Arrangement von „Vogue“ und „Deep in Vogue“?",
+      "options": [
+        "Babylon",
+        "Sine from Above",
+        "Replay",
+        "Plastic Doll"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Babylon“ feiert die Kultur des 1990er-Vogueing und schließt das reguläre Album Chromatica ab."
+    },
+    {
+      "id": "core.ladygaga.h18",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welches weltberühmte italienische Luxus-Modehaus war Lady Gaga im Frühjahr 2014 die offizielle weltweite Werbeikone?",
+      "options": [
+        "Versace",
+        "Gucci",
+        "Prada",
+        "Armani"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sie wurde von Mert & Marcus fotografiert und sah ihrer engen Freundin Donatella Versace zum Verwechseln ähnlich."
+    },
+    {
+      "id": "core.ladygaga.h19",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Track auf dem Album „Artpop“ ist eine humorvolle und zugleich bewundernde Hommage an eine italienische Designerin?",
+      "options": [
+        "Donatella",
+        "Fashion!",
+        "Mary Jane Holland",
+        "Venus"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Donatella“ feiert Donatella Versace mit Zeilen wie: „I am so fab, check out I'm blonde, I'm skinny, I'm rich and a little bit out of my mind“."
+    },
+    {
+      "id": "core.ladygaga.h20",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Frontmann der Queens of the Stone Age wirkte als Gitarrist und Co-Autor am Album „Joanne“ (2016) mit?",
+      "options": [
+        "Josh Homme",
+        "Dave Grohl",
+        "Jack White",
+        "Dan Auerbach"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Josh Homme spielte unter anderem auf „Perfect Illusion“, „John Wayne“ und „Diamond Heart“ mit."
+    },
+    {
+      "id": "core.ladygaga.h21",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "law",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher unbekannte Songwriter drohte 2019 erfolglos mit einer Millionenklage, weil „Shallow“ angeblich von seinem Song „Almost“ geklaut sei?",
+      "options": [
+        "Steve Ronsen",
+        "Robin Thicke",
+        "David Hodges",
+        "Guy Chambers"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Steve Ronsen behauptete, die Notenfolge G-A-B sei sein geistiges Eigentum; Gagas Anwälte wiesen die absurde Klage sofort ab."
+    },
+    {
+      "id": "core.ladygaga.h22",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "early_career",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Club in Greenwich Village wurde Stefani Germanotta 2006 bei einem Auftritt entdeckt?",
+      "options": [
+        "The Bitter End",
+        "Studio 54",
+        "The Roxy",
+        "Limelight"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Im „The Bitter End“ spielte sie oft vor nur wenigen Zuschauern. Dort wurde die Sängerin Wendy Starland auf sie aufmerksam."
+    },
+    {
+      "id": "core.ladygaga.h23",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "songwriting",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Auf welchen Rock-Klassiker von Mötley Crüe antwortet Lady Gagas Song „Boys Boys Boys“?",
+      "options": [
+        "Girls, Girls, Girls",
+        "Kickstart My Heart",
+        "Dr. Feelgood",
+        "Home Sweet Home"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gaga schrieb „Boys Boys Boys“ als weibliches Gegenstück zu Mötley Crües „Girls, Girls, Girls“ – er erschien auf „The Fame“."
+    },
+    {
+      "id": "core.ladygaga.h24",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche legendäre US-Fotografin fotografierte Lady Gaga 2011 nackt beim Zeichnen für die Titelgeschichte der Vanity Fair?",
+      "options": [
+        "Annie Leibovitz",
+        "Cindy Sherman",
+        "Nan Goldin",
+        "Ellen von Unwerth"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Annie Leibovitz porträtierte Gaga im Studio; Tony Bennett zeichnete sie währenddessen für eine Skizze."
+    },
+    {
+      "id": "core.ladygaga.h25",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "family",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Aus welchem sizilianischen Bergdorf stammt Lady Gagas väterliche Familie Germanotta ursprünglich?",
+      "options": [
+        "Naso",
+        "Corleone",
+        "Taormina",
+        "Cefalù"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gagas Urgroßvater Antonino Germanotta wanderte 1904 aus dem kleinen sizilianischen Ort Naso in die USA aus."
+    },
+    {
+      "id": "core.ladygaga.h26",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "business",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt das italienische Restaurant in New Yorks Upper West Side, das Gagas Eltern Joe und Cynthia Germanotta gehört?",
+      "options": [
+        "Joanne Trattoria",
+        "Stefani's Kitchen",
+        "Little Italy Café",
+        "Gaga Ristorante"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Joanne Trattoria serviert traditionelle Familienrezepte der Familie Germanotta; Gaga half sogar beim Kochbuch mit."
+    },
+    {
+      "id": "core.ladygaga.h27",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt Lady Gagas Album von 2025 mit der Single „Abracadabra“?",
+      "options": [
+        "Mayhem",
+        "Chromatica II",
+        "Harlequin",
+        "Joanne"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Mayhem“ erschien im März 2025 und knüpfte mit dunklem Synth-Pop an ihre frühen Alben an."
+    },
+    {
+      "id": "core.ladygaga.h28",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher berühmte irische Hutmacher schuf für Lady Gaga exzentrische Kunstwerke wie den beweglichen Blitz-Hut oder den Telefon-Hut?",
+      "options": [
+        "Philip Treacy",
+        "Stephen Jones",
+        "David Shilling",
+        "Albertus Swanepoel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Philip Treacys avantgardistische Haute-Couture-Hüte prägten viele ihrer spektakulärsten öffentlichen Auftritte."
+    },
+    {
+      "id": "core.ladygaga.h29",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie lautete der Titel des allerersten Klavierliedes, das Stefani Germanotta im Alter von nur 13 Jahren selbst komponierte?",
+      "options": [
+        "To Love Again",
+        "Dollar Bills",
+        "Ribbons",
+        "Falling Free"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„To Love Again“ war ihre erste eigene Komposition; ihre Mutter bewahrte die Notenblätter auf Kassette auf."
+    },
+    {
+      "id": "core.ladygaga.h30",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "art",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche serbische Performance-Pionierin unterzog Lady Gaga 2013 einem dreitägigen mentalen und körperlichen Fasten- und Meditationstraining?",
+      "options": [
+        "Marina Abramović",
+        "Yoko Ono",
+        "Laurie Anderson",
+        "Valie Export"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die „Abramović Method“ beinhaltete stundenlanges Gehen mit verbundenen Augen und das Zählen von Reiskörnern im Wald."
+    },
+    {
+      "id": "core.ladygaga.h31",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche gewaltige futuristische Riesenpuppe bildete das bedrohliche Monster im Finale der Show „The Monster Ball“?",
+      "options": [
+        "The Fame Kills Beast",
+        "The Living Dress",
+        "The Anglerfish (Tiefsee-Anglerfisch)",
+        "The Mechanical Unicorn"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ein riesiger Tiefsee-Anglerfisch mit leuchtender Angel und beweglichen Tentakeln „verschlang“ die Tänzer auf der Bühne."
+    },
+    {
+      "id": "core.ladygaga.h32",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Broadway-Rolle spielte Stefani Germanotta an ihrer High School in einem Musical von Frank Loesser?",
+      "options": [
+        "Adelaide in „Guys and Dolls“",
+        "Sandy in „Grease“",
+        "Maria in „West Side Story“",
+        "Roxie in „Chicago“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ihre komödiantische und stimmgewaltige Darstellung der burschikosen Miss Adelaide in „Guys and Dolls“ wurde legendär an ihrer Schule."
+    },
+    {
+      "id": "core.ladygaga.h33",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Jazz-Standard war die allererste gemeinsame Aufnahme von Lady Gaga und Tony Bennett für sein Album „Duets II“ (2011)?",
+      "options": [
+        "The Lady Is a Tramp",
+        "I've Got You Under My Skin",
+        "Cheek to Cheek",
+        "Anything Goes"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die ausgelassene Chemie bei „The Lady Is a Tramp“ war der Startschuss für ihre zehnjährige Zusammenarbeit."
+    },
+    {
+      "id": "core.ladygaga.e34",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Jahr wurde Lady Gaga geboren?",
+      "options": [
+        "1983",
+        "1986",
+        "1989",
+        "1991"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Lady Gaga kam am 28. März 1986 in New York zur Welt."
+    },
+    {
+      "id": "core.ladygaga.e35",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "albums",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt Lady Gagas Album von 2020, das nach einem erfundenen Planeten benannt ist?",
+      "options": [
+        "Artpop",
+        "Mayhem",
+        "Chromatica",
+        "Joanne"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Chromatica“ erschien im Mai 2020 und ist eine Rückkehr zum Dance-Pop; der Planet ist Gagas Fantasiewelt für das Album."
+    },
+    {
+      "id": "core.ladygaga.e36",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "awards",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Lady-Gaga-Video wurde 2010 bei den MTV Video Music Awards als „Video des Jahres“ ausgezeichnet?",
+      "options": [
+        "Telephone",
+        "Alejandro",
+        "Paparazzi",
+        "Bad Romance"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Bad Romance“ gewann 2010 den Hauptpreis der VMAs. Gaga nahm an diesem Abend insgesamt acht Trophäen mit nach Hause."
+    },
+    {
+      "id": "core.ladygaga.e37",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "awards",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Kategorie gewann Lady Gagas Debütalbum „The Fame“ 2010 einen Grammy?",
+      "options": [
+        "Bestes Dance-/Electronic-Album",
+        "Album des Jahres",
+        "Bestes Rockalbum",
+        "Bestes R&B-Album"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„The Fame“ wurde 2010 als bestes Dance-/Electronic-Album ausgezeichnet. Im selben Jahr gewann „Poker Face“ den Grammy für die beste Dance-Aufnahme."
+    },
+    {
+      "id": "core.ladygaga.e38",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Jahr kam „A Star Is Born“ mit Lady Gaga in die Kinos?",
+      "options": [
+        "2015",
+        "2018",
+        "2020",
+        "2022"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Film startete im Herbst 2018 und war Gagas erste große Kinohauptrolle."
+    },
+    {
+      "id": "core.ladygaga.e39",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "„A Star Is Born“ mit Lady Gaga ist eine Neuverfilmung. Welche Sängerin spielte die Hauptrolle in der Version von 1976?",
+      "options": [
+        "Diana Ross",
+        "Cher",
+        "Barbra Streisand",
+        "Liza Minnelli"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "1976 spielte Barbra Streisand an der Seite von Kris Kristofferson. Davor gab es Versionen von 1937 und 1954 (mit Judy Garland)."
+    },
+    {
+      "id": "core.ladygaga.e40",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "awards",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welchen Oscar war Lady Gaga 2019 zusätzlich zum Filmsong nominiert?",
+      "options": [
+        "Beste Regie",
+        "Bestes Drehbuch",
+        "Bestes Kostümdesign",
+        "Beste Hauptdarstellerin"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Für ihre Rolle als Ally in „A Star Is Born“ war sie als beste Hauptdarstellerin nominiert. Den Preis gewann Olivia Colman."
+    },
+    {
+      "id": "core.ladygaga.e41",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Regisseur drehte 2021 das Filmdrama „House of Gucci“ mit Lady Gaga?",
+      "options": [
+        "Ridley Scott",
+        "Steven Spielberg",
+        "Martin Scorsese",
+        "Christopher Nolan"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ridley Scott („Gladiator“, „Alien“) inszenierte die Geschichte der Modefamilie Gucci."
+    },
+    {
+      "id": "core.ladygaga.e42",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Netflix-Serie, bei der Tim Burton Regie führt, hatte Lady Gaga 2025 einen Gastauftritt als Lehrerin?",
+      "options": [
+        "Stranger Things",
+        "Wednesday",
+        "Sandman",
+        "Bridgerton"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In der zweiten Staffel von „Wednesday“ spielte sie Rosaline Rotwood, eine legendäre ehemalige Lehrerin der Nevermore-Akademie."
+    },
+    {
+      "id": "core.ladygaga.e43",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was formte in den Bildern zu Beginn von Lady Gagas Super-Bowl-Halbzeitshow 2017 eine US-Flagge am Nachthimmel?",
+      "options": [
+        "Ein Feuerwerk",
+        "Laserstrahlen",
+        "Hunderte leuchtende Drohnen",
+        "Heißluftballons"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Rund 300 Intel-Drohnen formten die Flagge. Die Sequenz war vorab aufgezeichnet worden."
+    },
+    {
+      "id": "core.ladygaga.e44",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was tat Lady Gaga beim Super Bowl 50 im Februar 2016?",
+      "options": [
+        "Sie gestaltete die Halbzeitshow",
+        "Sie warf den Münzwurf",
+        "Sie überreichte die Siegertrophäe",
+        "Sie sang die US-Nationalhymne"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ein Jahr vor ihrer eigenen Halbzeitshow sang sie „The Star-Spangled Banner“ im Levi's Stadium in Santa Clara."
+    },
+    {
+      "id": "core.ladygaga.e45",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Song beendete Lady Gaga ihre Super-Bowl-Halbzeitshow 2017?",
+      "options": [
+        "Bad Romance",
+        "Shallow",
+        "Just Dance",
+        "Million Reasons"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nach „Bad Romance“ sprang sie mit einem Football in der Hand von der Bühne."
+    },
+    {
+      "id": "core.ladygaga.e46",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Unternehmer stellte Lady Gaga im Sommer 2024 bei den Olympischen Spielen in Paris öffentlich als ihren Verlobten vor?",
+      "options": [
+        "Taylor Kinney",
+        "Michael Polansky",
+        "Christian Carino",
+        "Bradley Cooper"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ein Video zeigte, wie sie Michael Polansky dem französischen Premierminister Gabriel Attal als „my fiancé“ vorstellte."
+    },
+    {
+      "id": "core.ladygaga.e47",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "tours",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie hieß Lady Gagas Stadiontour, die wegen der Corona-Pandemie von 2020 auf 2022 verschoben wurde?",
+      "options": [
+        "The Joanne World Tour",
+        "ArtRave",
+        "The Chromatica Ball",
+        "The Enigma Tour"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "The Chromatica Ball fand im Sommer 2022 in Europa, Nordamerika und Asien statt."
+    },
+    {
+      "id": "core.ladygaga.e48",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Single kündigte 2016 Lady Gagas Album „Joanne“ als erste an?",
+      "options": [
+        "Million Reasons",
+        "John Wayne",
+        "Diamond Heart",
+        "Perfect Illusion"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Perfect Illusion“ erschien im September 2016 als Leadsingle, rund sechs Wochen vor dem Album."
+    },
+    {
+      "id": "core.ladygaga.e49",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Single war 2020 die erste Auskopplung aus „Chromatica“?",
+      "options": [
+        "Stupid Love",
+        "Rain on Me",
+        "911",
+        "Sour Candy"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Stupid Love“ erschien im Februar 2020 und stimmte auf den Dance-Pop-Sound des Albums ein."
+    },
+    {
+      "id": "core.ladygaga.e50",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Song aus „The Fame“ spielt ein sogenannter „Disco Stick“ eine Rolle?",
+      "options": [
+        "Just Dance",
+        "LoveGame",
+        "Starstruck",
+        "Eh, Eh (Nothing Else I Can Say)"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„LoveGame“ war 2009 eine Single aus dem Debütalbum."
+    },
+    {
+      "id": "core.ladygaga.e51",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "television",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchen berühmten Puppenfiguren drehte Lady Gaga 2013 ein Weihnachtsspecial fürs US-Fernsehen?",
+      "options": [
+        "Der Sesamstraße-Bande",
+        "Den Thunderbirds",
+        "Den Muppets",
+        "Den Fraggles"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Lady Gaga & the Muppets Holiday Spectacular“ lief im November 2013 auf ABC, mit Kermit und Miss Piggy."
+    },
+    {
+      "id": "core.ladygaga.e52",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Sängerin sprang Lady Gaga 2017 als Headlinerin beim Coachella-Festival ein?",
+      "options": [
+        "Adele",
+        "Rihanna",
+        "Taylor Swift",
+        "Beyoncé"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Beyoncé sagte ihren Auftritt wegen ihrer Zwillingsschwangerschaft ab. Sie holte ihn 2018 nach."
+    },
+    {
+      "id": "core.ladygaga.e53",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Von wessen Söhnen ist Lady Gaga die Patentante?",
+      "options": [
+        "Elton John",
+        "Bradley Cooper",
+        "Tony Bennett",
+        "Mark Ronson"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gaga ist Patin von Zachary und Elijah, den Söhnen von Elton John und David Furnish."
+    },
+    {
+      "id": "core.ladygaga.e54",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welcher britischen Sängerin nahm Lady Gaga den Song „Hey Girl“ für das Album „Joanne“ auf?",
+      "options": [
+        "Lorde",
+        "Florence Welch",
+        "Adele",
+        "Lana Del Rey"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Hey Girl“ ist ein Duett über Zusammenhalt zwischen Frauen."
+    },
+    {
+      "id": "core.ladygaga.e55",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Nach welchem Westernstar ist ein Song auf Lady Gagas Album „Joanne“ benannt?",
+      "options": [
+        "Clint Eastwood",
+        "Gary Cooper",
+        "John Wayne",
+        "James Stewart"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„John Wayne“ ist ein rockiger Song über die Anziehung von Cowboy-Typen."
+    },
+    {
+      "id": "core.ladygaga.e56",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "albums",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was trägt Lady Gaga auf dem Cover ihres Albums „Joanne“ (2016)?",
+      "options": [
+        "Eine Krone aus Dornen",
+        "Eine verspiegelte Sonnenbrille",
+        "Einen Cowboyhut aus Leder",
+        "Einen rosa Hut mit breiter Krempe"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Coverfoto zeigt sie im Profil vor blauem Hintergrund. Der rosa Hut wurde zum Markenzeichen der Joanne-Ära."
+    },
+    {
+      "id": "core.ladygaga.e57",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "albums",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Als was ist Lady Gaga auf dem Cover von „Born This Way“ (2011) dargestellt?",
+      "options": [
+        "Als Mischwesen aus Frau und Motorrad",
+        "Als Statue aus Marmor",
+        "Als Meerjungfrau",
+        "Als Roboter"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Schwarz-Weiß-Cover von Nick Knight verschmilzt ihren Oberkörper mit einem Motorrad."
+    },
+    {
+      "id": "core.ladygaga.e58",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "business",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie hieß Lady Gagas erstes Parfüm von 2012, das als schwarze Flüssigkeit beim Aufsprühen unsichtbar wird?",
+      "options": [
+        "Monster",
+        "Fame",
+        "Applause",
+        "Mother"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Fame“ wurde als erstes schwarzes Eau de Parfum beworben."
+    },
+    {
+      "id": "core.ladygaga.e59",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "business",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bei welchem Kamerahersteller wurde Lady Gaga 2010 „Creative Director“?",
+      "options": [
+        "Canon",
+        "Leica",
+        "Polaroid",
+        "Kodak"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Für Polaroid entwarf sie unter anderem eine Sonnenbrille mit eingebauter Kamera und Bildschirm."
+    },
+    {
+      "id": "core.ladygaga.e60",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Hunderasse gehören Lady Gagas Hunde Koji, Gustav und Asia an?",
+      "options": [
+        "Mops",
+        "Chihuahua",
+        "Dackel",
+        "Französische Bulldogge"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Gaga zeigt ihre Französischen Bulldoggen oft in sozialen Medien."
+    },
+    {
+      "id": "core.ladygaga.e61",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welcher Songwriterin schrieb Lady Gaga den Oscar-nominierten Song „Til It Happens to You“ (2015)?",
+      "options": [
+        "Diane Warren",
+        "Sia",
+        "Linda Perry",
+        "Carole King"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Song entstand für die Dokumentation „The Hunting Ground“ über sexuelle Gewalt an US-Universitäten."
+    },
+    {
+      "id": "core.ladygaga.e62",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Accessoire wechselte Lady Gaga bei den MTV Video Music Awards 2020 ständig?",
+      "options": [
+        "Perücken",
+        "Gesichtsmasken",
+        "Handschuhe",
+        "Sonnenbrillen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mitten in der Corona-Pandemie trug sie zu jedem Auftritt eine andere, aufwendig gestaltete Maske."
+    },
+    {
+      "id": "core.ladygaga.e63",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Outfits enthüllte Lady Gaga nacheinander auf dem Teppich der Met Gala 2019?",
+      "options": [
+        "Zwei",
+        "Sechs",
+        "Vier",
+        "Zehn"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Als Gastgeberin der Gala zum Motto „Camp“ legte sie eine Schicht nach der anderen ab, vom pinken Mantelkleid bis zur Unterwäsche."
+    },
+    {
+      "id": "core.ladygaga.e64",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Frisur machte Lady Gaga 2009 und 2010 berühmt?",
+      "options": [
+        "Einen Irokesenschnitt",
+        "Eine Glatze",
+        "Lange Rastazöpfe",
+        "Eine Schleife aus ihren eigenen Haaren"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die „Hair Bow“ aus platinblondem Haar wurde zu einem Markenzeichen ihrer frühen Jahre."
+    },
+    {
+      "id": "core.ladygaga.e65",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Von welchem deutschsprachigen Dichter trägt Lady Gaga ein Zitat als Tattoo auf dem Arm?",
+      "options": [
+        "Rainer Maria Rilke",
+        "Johann Wolfgang von Goethe",
+        "Friedrich Schiller",
+        "Heinrich Heine"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Zitat auf Deutsch stammt aus Rilkes „Briefe an einen jungen Dichter“, ihrem Lieblingsbuch."
+    },
+    {
+      "id": "core.ladygaga.e66",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "activism",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches weltweit übertragene Benefizkonzert stellte Lady Gaga im April 2020 mit Global Citizen auf die Beine?",
+      "options": [
+        "Live Aid",
+        "One World: Together at Home",
+        "Concert for Bangladesh",
+        "Live 8"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Konzert unterstützte die WHO und Helfer im Kampf gegen die Corona-Pandemie. Die Stars traten von zu Hause aus auf."
+    },
+    {
+      "id": "core.ladygaga.e67",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "activism",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem religiösen Oberhaupt sprach Lady Gaga 2016 in Indianapolis öffentlich über Freundlichkeit und Achtsamkeit?",
+      "options": [
+        "Papst Franziskus",
+        "Desmond Tutu",
+        "Dem Dalai Lama",
+        "Thich Nhat Hanh"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Gespräch fand bei einer Konferenz von US-Bürgermeistern statt. China kritisierte das Treffen."
+    },
+    {
+      "id": "core.ladygaga.e68",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Worauf spielt der Titel der Netflix-Doku „Gaga: Five Foot Two“ an?",
+      "options": [
+        "Auf ihr Alter",
+        "Auf die Zahl ihrer Alben",
+        "Auf ihre Hausnummer",
+        "Auf ihre Körpergröße"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Five Foot Two (gut 1,57 m) entspricht ungefähr ihrer Körpergröße."
+    },
+    {
+      "id": "core.ladygaga.e69",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "tours",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum musste Lady Gaga 2013 ihre „Born This Way Ball“-Tour vorzeitig abbrechen?",
+      "options": [
+        "Wegen einer Hüftverletzung",
+        "Wegen eines Stimmbandrisses",
+        "Wegen eines Bühnenbrandes",
+        "Wegen eines Rechtsstreits"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Eine Verletzung an der Hüftgelenkslippe machte eine Operation nötig. Die restlichen Konzerte wurden abgesagt."
+    },
+    {
+      "id": "core.ladygaga.e70",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Lady-Gaga-Song von 2011 wurde Ende 2022 durch einen viralen TikTok-Tanztrend erneut zum Hit?",
+      "options": [
+        "Marry the Night",
+        "Bloody Mary",
+        "Hair",
+        "Scheiße"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Fans unterlegten Wednesdays Tanz aus der Netflix-Serie mit einer beschleunigten Version von „Bloody Mary“."
+    },
+    {
+      "id": "core.ladygaga.e71",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "television",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Zeichentrickserie lieh Lady Gaga 2012 in einer eigenen Folge sich selbst die Stimme?",
+      "options": [
+        "Family Guy",
+        "South Park",
+        "Die Simpsons",
+        "Futurama"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In der Folge „Lisa Goes Gaga“ hilft sie Lisa aus einem Stimmungstief."
+    },
+    {
+      "id": "core.ladygaga.e72",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher New Yorker Konzerthalle gaben Tony Bennett und Lady Gaga im August 2021 ihre letzten gemeinsamen Konzerte?",
+      "options": [
+        "Carnegie Hall",
+        "Madison Square Garden",
+        "Apollo Theater",
+        "Radio City Music Hall"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Shows „One Last Time“ waren Tony Bennetts letzte große Auftritte vor seinem Rückzug."
+    },
+    {
+      "id": "core.ladygaga.e73",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wen traf Lady Gaga 2009 nach ihrem Auftritt bei der Royal Variety Performance in Blackpool?",
+      "options": [
+        "Queen Elizabeth II.",
+        "Prinzessin Diana",
+        "Margaret Thatcher",
+        "Prinz William"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zum Treffen mit der Queen trug Gaga ein auffälliges rotes Latexkleid."
+    },
+    {
+      "id": "core.ladygaga.e74",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "activism",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Womit sammelte Lady Gaga nach dem Erdbeben und Tsunami in Japan 2011 Spenden?",
+      "options": [
+        "Mit einer Kunstauktion",
+        "Mit „We Pray for Japan“-Armbändern",
+        "Mit einem Gratisalbum",
+        "Mit einem Spendenlauf"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Armbänder brachten Millionenbeträge ein. Im Juni 2011 besuchte sie Japan."
+    },
+    {
+      "id": "core.ladygaga.e75",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "activism",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt das Buch mit Geschichten über Freundlichkeit, das Lady Gaga 2020 mit ihrer Stiftung herausgab?",
+      "options": [
+        "Born Brave",
+        "Paws Up",
+        "Channel Kindness",
+        "Little Monsters United"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Channel Kindness“ versammelt Erfahrungsberichte junger Menschen aus dem gleichnamigen Projekt der Born This Way Foundation."
+    },
+    {
+      "id": "core.ladygaga.e76",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Regisseur drehte „Joker: Folie à Deux“ (2024) mit Lady Gaga?",
+      "options": [
+        "Zack Snyder",
+        "Matt Reeves",
+        "James Gunn",
+        "Todd Phillips"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Todd Phillips hatte auch den ersten „Joker“ (2019) inszeniert, der den Goldenen Löwen in Venedig gewann."
+    },
+    {
+      "id": "core.ladygaga.e77",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen berühmten Diamanten trug Lady Gaga bei der Oscarverleihung 2019?",
+      "options": [
+        "Den Tiffany Yellow Diamond",
+        "Den Hope-Diamanten",
+        "Den Koh-i-Noor",
+        "Den Cullinan"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Den gelben Tiffany-Diamanten mit über 128 Karat hatte zuvor schon Audrey Hepburn für Werbefotos getragen."
+    },
+    {
+      "id": "core.ladygaga.e78",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Musical-Serie gab es 2010 eine Folge, in der die Figuren Lady-Gaga-Songs und -Kostüme aufführten?",
+      "options": [
+        "Smash",
+        "Glee",
+        "Nashville",
+        "High School Musical"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In der Folge „Theatricality“ treten die Schüler in Gaga-Outfits auf und singen unter anderem „Bad Romance“."
+    },
+    {
+      "id": "core.ladygaga.e79",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "television",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Doppelfunktion trat Lady Gaga im März 2025 bei „Saturday Night Live“ auf?",
+      "options": [
+        "Als Jurorin und Moderatorin",
+        "Als Regisseurin und Autorin",
+        "Als Gastgeberin und Musikgast",
+        "Als Stand-up-Komikerin und Tänzerin"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sie moderierte die Show und spielte als Musikgast Songs aus ihrem Album „Mayhem“."
+    },
+    {
+      "id": "core.ladygaga.e80",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "business",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Champagnerhaus brachte Lady Gaga 2021 eine limitierte Sonderedition heraus?",
+      "options": [
+        "Moët & Chandon",
+        "Veuve Clicquot",
+        "Taittinger",
+        "Dom Pérignon"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Zur Kollaboration gehörte auch eine streng limitierte Skulptur-Edition."
+    },
+    {
+      "id": "core.ladygaga.e81",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "business",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Kekse gab es 2021 in einer pinkfarbenen „Chromatica“-Sonderedition?",
+      "options": [
+        "Oreo",
+        "Pringles",
+        "Haribo",
+        "Leibniz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Chromatica-Oreos hatten pinke Kekse mit grüner Creme und Motiven aus dem Album."
+    },
+    {
+      "id": "core.ladygaga.e82",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welcher Popsängerin der 1980er war Lady Gaga 2010 Gesicht der „Viva Glam“-Kampagne von MAC?",
+      "options": [
+        "Madonna",
+        "Cyndi Lauper",
+        "Debbie Harry",
+        "Annie Lennox"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Erlöse der Lippenstifte gingen an den MAC AIDS Fund."
+    },
+    {
+      "id": "core.ladygaga.e83",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Serienmacher holte Lady Gaga 2015 für „American Horror Story“ vor die Kamera?",
+      "options": [
+        "Shonda Rhimes",
+        "Vince Gilligan",
+        "Ryan Murphy",
+        "J. J. Abrams"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ryan Murphy hat „American Horror Story“ zusammen mit Brad Falchuk erfunden; er hatte zuvor auch „Glee“ geschaffen."
+    },
+    {
+      "id": "core.ladygaga.e84",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welchem Filmfestival feierte „A Star Is Born“ 2018 Weltpremiere?",
+      "options": [
+        "Filmfestspiele von Cannes",
+        "Berlinale",
+        "Sundance Film Festival",
+        "Filmfestspiele von Venedig"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Film lief im August 2018 außer Konkurrenz am Lido und wurde mit langem Applaus gefeiert."
+    },
+    {
+      "id": "core.ladygaga.e85",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was regnet es im Musikvideo zu „Rain on Me“ (2020) unter anderem?",
+      "options": [
+        "Messer",
+        "Rosenblätter",
+        "Goldmünzen",
+        "Konfetti"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Im Video tanzen Gaga und Ariana Grande in einem Schauer aus Messern – ein Bild für Schmerz, den man durchsteht."
+    },
+    {
+      "id": "core.ladygaga.e86",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "awards",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Preis gewann Lady Gaga 2009 bei den MTV Video Music Awards?",
+      "options": [
+        "Video des Jahres",
+        "Bester neuer Künstler",
+        "Bestes Rockvideo",
+        "Lebenswerk"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bei derselben Show führte sie „Paparazzi“ als blutige Theaterszene auf."
+    },
+    {
+      "id": "core.ladygaga.e87",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Song auf „Artpop“ (2013) ist nach einem Planeten benannt?",
+      "options": [
+        "Aura",
+        "Dope",
+        "Venus",
+        "Gypsy"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Venus“ verbindet Weltraumbilder mit der römischen Liebesgöttin und war eine Promo-Single des Albums."
+    },
+    {
+      "id": "core.ladygaga.e88",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher schwedische Schauspieler spielt im Musikvideo zu „Paparazzi“ (2009) Lady Gagas Freund?",
+      "options": [
+        "Joel Kinnaman",
+        "Mikael Persbrandt",
+        "Bill Skarsgård",
+        "Alexander Skarsgård"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Alexander Skarsgård, bekannt aus „True Blood“, stößt Gaga im Video vom Balkon; später rächt sie sich mit Gift."
+    },
+    {
+      "id": "core.ladygaga.e89",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher „The Walking Dead“-Darsteller spielt im Musikvideo zu „Judas“ (2011) die Titelfigur?",
+      "options": [
+        "Norman Reedus",
+        "Andrew Lincoln",
+        "Jeffrey Dean Morgan",
+        "Steven Yeun"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Norman Reedus fährt im Video mit Gaga auf Motorrädern als Teil einer Bikergang durchs Bild."
+    },
+    {
+      "id": "core.ladygaga.e90",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Woraus bestand Lady Gagas berühmtes „Bubble Dress“, das sie 2009 bei Auftritten trug?",
+      "options": [
+        "Aus Luftballons",
+        "Aus durchsichtigen Plastikkugeln",
+        "Aus Glühbirnen",
+        "Aus Glasperlen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Kleid aus transparenten Kunststoffkugeln wurde zu einem der bekanntesten Looks ihrer frühen Karriere."
+    },
+    {
+      "id": "core.ladygaga.e91",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Anstalt lernt Lady Gagas Figur Lee in „Joker: Folie à Deux“ den Joker kennen?",
+      "options": [
+        "Blackgate",
+        "Belle Reve",
+        "Arkham",
+        "Iron Heights"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Lee und Arthur Fleck begegnen sich in einer Musiktherapie-Gruppe im Arkham State Hospital."
+    },
+    {
+      "id": "core.ladygaga.e92",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schauspieler spielte in „House of Gucci“ unter dicker Maske den glücklosen Paolo Gucci?",
+      "options": [
+        "Al Pacino",
+        "Jeremy Irons",
+        "Adam Driver",
+        "Jared Leto"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Jared Leto war kaum wiederzuerkennen. Al Pacino spielte Paolos Vater Aldo, Jeremy Irons Rodolfo Gucci."
+    },
+    {
+      "id": "core.ladygaga.e93",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schauspieler spielt in „A Star Is Born“ (2018) Bobby, den älteren Bruder von Jackson Maine?",
+      "options": [
+        "Sam Elliott",
+        "Kris Kristofferson",
+        "Jeff Bridges",
+        "Tommy Lee Jones"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sam Elliott wurde für die Rolle für den Oscar als bester Nebendarsteller nominiert."
+    },
+    {
+      "id": "core.ladygaga.e94",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt das Hotel in „American Horror Story: Hotel“, in dem Lady Gaga die Gräfin spielt?",
+      "options": [
+        "Hotel Overlook",
+        "Hotel Cortez",
+        "Hotel Roosevelt",
+        "Hotel Chelsea"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Hotel Cortez in Los Angeles ist von Geistern und Serienmördern bevölkert."
+    },
+    {
+      "id": "core.ladygaga.e95",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Tiere sind im Musikvideo zu „Poker Face“ (2008) neben Lady Gaga am Swimmingpool zu sehen?",
+      "options": [
+        "Zwei Pfauen",
+        "Zwei Leoparden",
+        "Zwei Doggen",
+        "Zwei Flamingos"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zu Beginn steigt Gaga aus dem Pool, flankiert von zwei Deutschen Doggen."
+    },
+    {
+      "id": "core.ladygaga.e96",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wo singt Ally in „A Star Is Born“ den Song „Shallow“ zum ersten Mal vor Publikum?",
+      "options": [
+        "In einer Drag-Bar",
+        "In der Show „Saturday Night Live“",
+        "Bei den Grammys",
+        "Bei einem Konzert von Jackson Maine"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Jackson holt die zögernde Ally bei seinem Konzert auf die Bühne – der Durchbruch ihrer Figur."
+    },
+    {
+      "id": "core.ladygaga.e97",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Schauspielerin spielt in „House of Gucci“ die Wahrsagerin Pina, Vertraute von Gagas Figur Patrizia?",
+      "options": [
+        "Salma Hayek",
+        "Penélope Cruz",
+        "Monica Bellucci",
+        "Sophia Loren"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Salma Hayek, im echten Leben mit dem Kering-Chef François-Henri Pinault verheiratet, dessen Konzern Gucci besitzt."
+    },
+    {
+      "id": "core.ladygaga.e98",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "activism",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Gegen welches Gesetz des US-Militärs kämpfte Lady Gaga 2010 öffentlich?",
+      "options": [
+        "Die allgemeine Wehrpflicht",
+        "„Don't Ask, Don't Tell“",
+        "Das Waffenexportgesetz",
+        "Den Patriot Act"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Gesetz verbot offen homosexuellen Menschen den Dienst in der Armee. Gaga brachte 2010 entlassene Soldaten zu den VMAs mit; Ende 2010 wurde es aufgehoben."
+    },
+    {
+      "id": "core.ladygaga.e99",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "television",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Castingshow hatte Lady Gaga 2017 einen Gastauftritt als Jurorin in der Premierenfolge der neunten Staffel?",
+      "options": [
+        "American Idol",
+        "The Voice",
+        "RuPaul's Drag Race",
+        "Germany's Next Topmodel"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Gaga kam zunächst verkleidet als Teilnehmerin herein, bevor sie sich zu erkennen gab."
+    },
+    {
+      "id": "core.ladygaga.e100",
+      "difficulty": "easy",
+      "category": "ladygaga",
+      "subcategory": "awards",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Grammy gewann „Die With A Smile“ 2025?",
+      "options": [
+        "Album des Jahres",
+        "Bester neuer Künstler",
+        "Beste Rap-Kollaboration",
+        "Beste Pop-Darbietung eines Duos/einer Gruppe"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Gaga und Bruno Mars gewannen den Preis im Februar 2025. Lady Gaga hatte ihn zuvor schon für „Shallow“ und „Rain on Me“ erhalten."
+    },
+    {
+      "id": "core.ladygaga.h34",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Song auf „Chromatica“ handelt nach Lady Gagas eigenen Worten von einem Antipsychotikum, das sie einnimmt?",
+      "options": [
+        "Alice",
+        "Plastic Doll",
+        "911",
+        "Fun Tonight"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Gaga erklärte, „911“ beziehe sich auf das Medikament Olanzapin, mit dem sie ihre psychische Gesundheit stabilisiert."
+    },
+    {
+      "id": "core.ladygaga.h35",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Song auf „Chromatica“ ist ein Duett mit Elton John?",
+      "options": [
+        "Enigma",
+        "Replay",
+        "Free Woman",
+        "Sine from Above"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Sine from Above“ verbindet Elton Johns Stimme mit Gagas Dance-Sound und endet in einem Drum-and-Bass-Ausbruch."
+    },
+    {
+      "id": "core.ladygaga.h36",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "albums",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele orchestrale Zwischenspiele mit dem Titel „Chromatica“ und römischer Ziffer enthält das Album „Chromatica“?",
+      "options": [
+        "Drei",
+        "Zwei",
+        "Vier",
+        "Fünf"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Chromatica I“, „II“ und „III“ teilen das Album in drei Abschnitte und leiten jeweils zum nächsten Song über."
+    },
+    {
+      "id": "core.ladygaga.h37",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Song auf „Joanne“ wurde nach Lady Gagas Aussage vom Tod des Schülers Trayvon Martin inspiriert?",
+      "options": [
+        "Grigio Girls",
+        "Angel Down",
+        "Just Another Day",
+        "Come to Mama"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gaga schrieb „Angel Down“ über die Erschießung des 17-Jährigen 2012 und die Frage, wo die Verantwortlichen waren."
+    },
+    {
+      "id": "core.ladygaga.h38",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer entwarf den rosa Hut, der zum Markenzeichen von Lady Gagas „Joanne“-Ära wurde?",
+      "options": [
+        "Stephen Jones",
+        "Maison Michel",
+        "Gladys Tamez",
+        "Eugenia Kim"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Hutmacherin Gladys Tamez aus Los Angeles fertigte den Hut, der auch auf dem Albumcover zu sehen ist."
+    },
+    {
+      "id": "core.ladygaga.h39",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Teenie-Serie trat Lady Gaga 2009 als sie selbst auf und sang „Bad Romance“?",
+      "options": [
+        "One Tree Hill",
+        "90210",
+        "The O.C.",
+        "Gossip Girl"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sie spielte in der dritten Staffel von „Gossip Girl“ in der Folge „The Last Days of Disco Stick“."
+    },
+    {
+      "id": "core.ladygaga.h40",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Actionfilm von 2013 mit Danny Trejo spielte Lady Gaga die Auftragskillerin „La Chameleón“?",
+      "options": [
+        "Machete Kills",
+        "The Expendables 3",
+        "Spy Kids 4",
+        "From Dusk Till Dawn 2"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gaga war eine von mehreren Darstellerinnen der wandelbaren Killerin – im Film wechselt die Figur mehrfach ihr Aussehen."
+    },
+    {
+      "id": "core.ladygaga.h41",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Rolle spielte Lady Gaga 2014 in „Sin City: A Dame to Kill For“?",
+      "options": [
+        "Die Tänzerin Nancy",
+        "Die Kellnerin Bertha",
+        "Die Killerin Miho",
+        "Die Femme fatale Ava"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In ihrem Kurzauftritt bedient sie den Spieler Johnny (Joseph Gordon-Levitt) in einem Diner."
+    },
+    {
+      "id": "core.ladygaga.h42",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Figur spielte Lady Gaga 2016 in „American Horror Story: Roanoke“?",
+      "options": [
+        "Die Krankenschwester Mildred",
+        "Die Geisterbraut Lavinia",
+        "Die Hexe Scáthach",
+        "Die Wahrsagerin Myrtle"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Scáthach ist eine uralte, mächtige Hexe – Gagas zweite AHS-Rolle nach der Gräfin in „Hotel“."
+    },
+    {
+      "id": "core.ladygaga.h43",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher spätere „Die Tribute von Panem“-Regisseur inszenierte das Musikvideo zu „Bad Romance“?",
+      "options": [
+        "Michael Bay",
+        "David Fincher",
+        "Spike Jonze",
+        "Francis Lawrence"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Francis Lawrence drehte das Video im Stil eines weißen Badehauses; 2011 gewann es den Grammy als bestes Kurzvideo."
+    },
+    {
+      "id": "core.ladygaga.h44",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Filmregisseur drehte 2020 das Musikvideo zu „Rain on Me“?",
+      "options": [
+        "Robert Rodriguez",
+        "Quentin Tarantino",
+        "Guillermo del Toro",
+        "Baz Luhrmann"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Robert Rodriguez („Sin City“, „From Dusk Till Dawn“) inszenierte das Video im futuristischen Chromatica-Look."
+    },
+    {
+      "id": "core.ladygaga.h45",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches niederländische Fotografenduo führte Regie beim Musikvideo zu „Applause“ (2013)?",
+      "options": [
+        "Mert & Marcus",
+        "Inez & Vinoodh",
+        "Anton Corbijn & Rankin",
+        "Viviane Sassen & Erwin Olaf"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Inez van Lamsweerde und Vinoodh Matadin inszenierten das Video als Folge kunstvoller Pop-Art-Tableaus."
+    },
+    {
+      "id": "core.ladygaga.h46",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "production",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Kopf der australischen Band Tame Impala war Co-Produzent von „Perfect Illusion“ (2016)?",
+      "options": [
+        "Dominic Simper",
+        "Jay Watson",
+        "Kevin Parker",
+        "Cam Avery"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Kevin Parker produzierte den Song zusammen mit Mark Ronson und BloodPop."
+    },
+    {
+      "id": "core.ladygaga.h47",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Komiker spielt in „A Star Is Born“ (2018) Lorenzo, den Vater von Ally?",
+      "options": [
+        "Jerry Seinfeld",
+        "Chris Rock",
+        "Billy Crystal",
+        "Andrew Dice Clay"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Andrew Dice Clay spielt einen Chauffeur, der mit seinen Freunden über Frank Sinatra fachsimpelt."
+    },
+    {
+      "id": "core.ladygaga.h48",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "awards",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Mit welcher Schauspielerin teilte sich Lady Gaga 2019 den Critics' Choice Award als beste Hauptdarstellerin?",
+      "options": [
+        "Glenn Close",
+        "Olivia Colman",
+        "Meryl Streep",
+        "Nicole Kidman"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Es kam zu einem seltenen Gleichstand: Glenn Close wurde für „Die Frau des Nobelpreisträgers“ geehrt, Gaga für „A Star Is Born“."
+    },
+    {
+      "id": "core.ladygaga.h49",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "tours",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher deutschen Stadt startete Lady Gaga im Juli 2022 ihre „Chromatica Ball“-Tour?",
+      "options": [
+        "Berlin",
+        "Düsseldorf",
+        "München",
+        "Hamburg"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Auftaktkonzert fand am 17. Juli 2022 in der Düsseldorfer Merkur Spiel-Arena statt."
+    },
+    {
+      "id": "core.ladygaga.h50",
+      "difficulty": "hard",
+      "category": "ladygaga",
+      "subcategory": "albums",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt das Remix-Album von 2021 zu Lady Gagas sechstem Studioalbum?",
+      "options": [
+        "Chromatica Remixed",
+        "Chromatica Reloaded",
+        "Dawn of Chromatica",
+        "Planet Chromatica"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Auf „Dawn of Chromatica“ interpretieren u. a. Arca, Rina Sawayama und Pabllo Vittar die Songs neu."
+    },
+    {
+      "id": "core.ladygaga.m34",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "albums",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt das erste gemeinsame Duett-Album von Lady Gaga und Tony Bennett aus dem Jahr 2014?",
+      "options": [
+        "Cheek to Cheek",
+        "Duets III",
+        "Swing Forever",
+        "The Lady and the Gentleman"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Cheek to Cheek“ ist nach dem Irving-Berlin-Klassiker benannt und gewann 2015 den Grammy als bestes traditionelles Pop-Gesangsalbum."
+    },
+    {
+      "id": "core.ladygaga.m36",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Womit wurde das Musikvideo zu „Stupid Love“ (2020) komplett gedreht?",
+      "options": [
+        "Mit einer 35-mm-Filmkamera",
+        "Mit einer Drohnenkamera",
+        "Mit einem iPhone 11 Pro",
+        "Mit einer Super-8-Kamera"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das bunte Wüstenvideo von Regisseur Daniel Askill entstand vollständig mit einem iPhone 11 Pro – eine Kooperation mit Apple."
+    },
+    {
+      "id": "core.ladygaga.m43",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "tours",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie hieß die Welttournee zum Album „Artpop“ im Jahr 2014?",
+      "options": [
+        "ArtRave: The Artpop Ball",
+        "The Monster Ball",
+        "Joanne World Tour",
+        "The Fame Ball"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die „ArtRave“-Tour lief 2014 und machte das Album zum bunten Rave-Spektakel."
+    },
+    {
+      "id": "core.ladygaga.m44",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie hieß Lady Gagas Pop-Show-Residenz, die Ende 2018 im Park MGM in Las Vegas startete?",
+      "options": [
+        "Mayhem Nights",
+        "Chromatica Live",
+        "Gaga Galaxy",
+        "Enigma"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Parallel zur Pop-Show „Enigma“ lief dort die Jazz-Residenz „Jazz & Piano“."
+    },
+    {
+      "id": "core.ladygaga.m45",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "tours",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Boyband trat Lady Gaga 2008 als Vorgruppe auf Tournee auf?",
+      "options": [
+        "Backstreet Boys",
+        "Jonas Brothers",
+        "New Kids on the Block",
+        "Take That"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Vor ihrem Durchbruch eröffnete Gaga Konzerte der New Kids on the Block, 2009 dann für die Pussycat Dolls."
+    },
+    {
+      "id": "core.ladygaga.m48",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "fashion",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Muppets-Figur bedeckte in Dutzenden Plüschexemplaren ein Outfit, das Lady Gaga 2009 trug?",
+      "options": [
+        "Kermit der Frosch",
+        "Miss Piggy",
+        "Krümelmonster",
+        "Gonzo"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das „Kermit-Kleid“ stammte vom französischen Designer Jean-Charles de Castelbajac; Gaga trug es 2009 im deutschen Fernsehen."
+    },
+    {
+      "id": "core.ladygaga.m49",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie endete Lady Gagas Auftritt mit „Paparazzi“ bei den MTV Video Music Awards 2009?",
+      "options": [
+        "Sie verschwand in einer Falltür voller Konfetti",
+        "Sie wurde von Fotografen von der Bühne getragen",
+        "Sie zertrümmerte einen Flügel",
+        "Sie hing scheinbar blutüberströmt in der Luft"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Performance spielte auf Ruhm und Tod an: Gaga „blutete“ und wurde am Ende wie eine Leiche hochgezogen."
+    },
+    {
+      "id": "core.ladygaga.m50",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "awards",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele MTV Video Music Awards gewann Lady Gaga allein im Jahr 2010?",
+      "options": [
+        "Drei",
+        "Fünf",
+        "Acht",
+        "Zwölf"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "2010 räumte sie acht VMAs ab, darunter „Video of the Year“ für „Bad Romance“."
+    },
+    {
+      "id": "core.ladygaga.m52",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "awards",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Album brachte Lady Gaga 2011 den Grammy für das beste Pop-Gesangsalbum ein?",
+      "options": [
+        "The Fame",
+        "The Fame Monster",
+        "Born This Way",
+        "Artpop"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bei derselben Verleihung gewann „Bad Romance“ zwei weitere Grammys, u. a. für das beste Kurz-Musikvideo."
+    },
+    {
+      "id": "core.ladygaga.m53",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchem Beyoncé-Song war Lady Gaga 2009 in einer Remix-Version zu hören?",
+      "options": [
+        "Video Phone",
+        "Single Ladies",
+        "Halo",
+        "Sweet Dreams"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zum Remix von „Video Phone“ drehten beide ein gemeinsames Video; im Gegenzug war Beyoncé auf „Telephone“ zu Gast."
+    },
+    {
+      "id": "core.ladygaga.m54",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Sängerin war „Telephone“ ursprünglich geschrieben worden?",
+      "options": [
+        "Christina Aguilera",
+        "Kylie Minogue",
+        "Madonna",
+        "Britney Spears"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Gaga schrieb den Song zunächst für Britney Spears, die eine Demoversion aufnahm, ihn aber nicht veröffentlichte."
+    },
+    {
+      "id": "core.ladygaga.m55",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "An wen wird Lady Gaga im Musikvideo zu „Bad Romance“ verkauft?",
+      "options": [
+        "An einen Zirkusdirektor",
+        "An einen Ölscheich",
+        "An eine Plattenfirma",
+        "An die russische Mafia"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Im „Bath Haus of Gaga“ wird sie entführt und versteigert; am Ende liegt der Käufer verkohlt neben ihr im Bett."
+    },
+    {
+      "id": "core.ladygaga.m56",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Die Handlung welches früheren Musikvideos setzt das Video zu „Telephone“ fort?",
+      "options": [
+        "Just Dance",
+        "LoveGame",
+        "Paparazzi",
+        "Eh, Eh (Nothing Else I Can Say)"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Telephone“ beginnt im Gefängnis, in dem Gaga nach dem Giftmord aus „Paparazzi“ sitzt."
+    },
+    {
+      "id": "core.ladygaga.m57",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Quentin-Tarantino-Film stammt der gelbe Pick-up, mit dem Gaga und Beyoncé im „Telephone“-Video fahren?",
+      "options": [
+        "Pulp Fiction",
+        "Kill Bill",
+        "Death Proof",
+        "Jackie Brown"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Wagen ist das Originalfahrzeug aus „Kill Bill – Volume 1“, das Tarantino für den Dreh auslieh."
+    },
+    {
+      "id": "core.ladygaga.m58",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches am ganzen Körper tätowierte Model trat im Musikvideo zu „Born This Way“ auf?",
+      "options": [
+        "Rick Genest („Zombie Boy“)",
+        "Tom Leppard",
+        "Lucky Diamond Rich",
+        "Dennis Avner"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Rick Genest, bekannt als „Zombie Boy“, war als Skelett tätowiert; Gaga ließ sich im Video entsprechend schminken."
+    },
+    {
+      "id": "core.ladygaga.m59",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer führte beim knapp 14-minütigen Musikvideo zu „Marry the Night“ (2011) Regie?",
+      "options": [
+        "Lady Gaga selbst",
+        "Jonas Åkerlund",
+        "Steven Klein",
+        "David LaChapelle"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gaga inszenierte das autobiografische Kurzfilm-Video selbst – ein Rückblick auf die Zeit vor ihrem Durchbruch."
+    },
+    {
+      "id": "core.ladygaga.m60",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Fabelwesen namens „Yüyi“ verkörpert Lady Gaga im Musikvideo zu „Yoü and I“?",
+      "options": [
+        "Eine Fee",
+        "Ein Einhorn",
+        "Eine Sphinx",
+        "Eine Meerjungfrau"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Im Video spielt sie unter anderem die Meerjungfrau Yüyi in einer Badewanne – und ihr männliches Alter Ego."
+    },
+    {
+      "id": "core.ladygaga.m61",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchem kalifornischen Prunkanwesen drehte Lady Gaga 2014 das Musikvideo zu „G.U.Y.“?",
+      "options": [
+        "Neverland Ranch",
+        "Playboy Mansion",
+        "Hearst Castle",
+        "Getty Villa"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Video entstand am Hearst Castle, dem Schloss des Verlegers William Randolph Hearst; Gaga erscheint darin als gefallener Engel."
+    },
+    {
+      "id": "core.ladygaga.m65",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt Lady Gagas jüngere Schwester, die als Modedesignerin arbeitet?",
+      "options": [
+        "Francesca",
+        "Gianna",
+        "Natali",
+        "Lucia"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Natali Germanotta ist sechs Jahre jünger und hat Modedesign studiert."
+    },
+    {
+      "id": "core.ladygaga.m66",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "An welchem Tag hat Lady Gaga Geburtstag?",
+      "options": [
+        "14. Februar",
+        "4. Juli",
+        "28. März",
+        "31. Oktober"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Stefani Germanotta wurde am 28. März 1986 in New York geboren."
+    },
+    {
+      "id": "core.ladygaga.m68",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen „Chicago Fire“-Schauspieler lernte Lady Gaga am Set eines ihrer Musikvideos kennen und war später mit ihm verlobt?",
+      "options": [
+        "Taylor Kinney",
+        "Jesse Spencer",
+        "Chris Pratt",
+        "Jake Gyllenhaal"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Kinney spielte 2011 im Video zu „Yoü and I“ mit; die beiden verlobten sich 2015 und trennten sich 2016."
+    },
+    {
+      "id": "core.ladygaga.m70",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "business",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Über welche Plattform wurde Gagas Kosmetiklinie Haus Laboratories 2019 zunächst exklusiv verkauft?",
+      "options": [
+        "Sephora",
+        "Douglas",
+        "Instagram Shop",
+        "Amazon"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Haus Laboratories startete im September 2019 exklusiv bei Amazon; später relaunchte Gaga die Marke als Haus Labs."
+    },
+    {
+      "id": "core.ladygaga.m73",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "albums",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zu welchem Kampfpreis bot Amazon das Album „Born This Way“ in der Erscheinungswoche 2011 als Download an?",
+      "options": [
+        "99 Cent",
+        "1 Cent",
+        "5 Dollar",
+        "Gratis gegen Anmeldung"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die 99-Cent-Aktion überlastete Amazons Server; das Album verkaufte sich in der ersten US-Woche über eine Million Mal."
+    },
+    {
+      "id": "core.ladygaga.m75",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "albums",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Modedesigner und Fotograf schoss die Coverfotos für „The Fame Monster“?",
+      "options": [
+        "Mario Testino",
+        "Hedi Slimane",
+        "Terry Richardson",
+        "Helmut Newton"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Hedi Slimane, vor allem als Designer bekannt, fotografierte die beiden Cover-Varianten des Albums."
+    },
+    {
+      "id": "core.ladygaga.m76",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "music_videos",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Modefotograf führte beim Musikvideo zu „Alejandro“ (2010) Regie?",
+      "options": [
+        "Nick Knight",
+        "Steven Klein",
+        "Mario Testino",
+        "David LaChapelle"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Steven Klein drehte das militärisch-düstere Video; er arbeitete auch später noch mehrfach mit Gaga zusammen."
+    },
+    {
+      "id": "core.ladygaga.m82",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Jahre liegen zwischen den Geburtsjahren von Lady Gaga und Tony Bennett?",
+      "options": [
+        "60",
+        "40",
+        "50",
+        "70"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Tony Bennett wurde 1926 geboren, Gaga 1986 – trotz 60 Jahren Unterschied nahmen sie zwei Alben auf."
+    },
+    {
+      "id": "core.ladygaga.m83",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen John-Lennon-Klassiker sang Lady Gaga 2015 bei der Eröffnung der Europaspiele in Baku?",
+      "options": [
+        "Give Peace a Chance",
+        "Woman",
+        "Jealous Guy",
+        "Imagine"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ihr Auftritt mit „Imagine“ war ein Höhepunkt der ersten Europaspiele in Aserbaidschan."
+    },
+    {
+      "id": "core.ladygaga.m84",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "tours",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Bühnenbild prägte die „Born This Way Ball“-Tour (2012–2013)?",
+      "options": [
+        "Ein Raumschiff",
+        "Ein U-Bahn-Tunnel",
+        "Eine riesige gotische Burg",
+        "Ein Unterwasser-Riff"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die mehrstöckige Burg diente als Kulisse für Gagas Erzählung von Geburt und Wiedergeburt."
+    },
+    {
+      "id": "core.ladygaga.m85",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "An welcher Krankheit starb Gagas Tante Joanne, nach der sie ihr Album von 2016 benannte?",
+      "options": [
+        "Leukämie",
+        "Lupus",
+        "Tuberkulose",
+        "Mukoviszidose"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Joanne Germanotta starb 1974 mit 19 Jahren an den Folgen von Lupus, lange vor Gagas Geburt."
+    },
+    {
+      "id": "core.ladygaga.m87",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "movies",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Animationsfilm sangen Lady Gaga und Elton John 2011 gemeinsam den Song „Hello Hello“?",
+      "options": [
+        "Gnomeo & Julia",
+        "Rio",
+        "Kung Fu Panda 2",
+        "Ich – Einfach unverbesserlich"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Elton John produzierte den Gartenzwerg-Film mit, der viele seiner Songs verwendet."
+    },
+    {
+      "id": "core.ladygaga.m89",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "fandom",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Unter welchem Spitznamen ist Lady Gaga als Anführerin ihrer Fangemeinde bekannt?",
+      "options": [
+        "Queen G",
+        "Lady Mayhem",
+        "Mother Monster",
+        "The Countess"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Als „Mother Monster“ steht sie an der Spitze ihrer „Little Monsters“; den Begriff prägte sie u. a. im „Born This Way“-Manifest."
+    },
+    {
+      "id": "core.ladygaga.m90",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "songs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Song auf ihrem Minialbum von 2009 zählt tragische Ikonen wie Marilyn Monroe, Sylvia Plath und Prinzessin Diana namentlich auf?",
+      "options": [
+        "Dance in the Dark",
+        "Teeth",
+        "Monster",
+        "So Happy I Could Die"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In „Dance in the Dark“ nennt Gaga berühmte Frauen, die unter öffentlichem Druck litten – der Song handelt von einer Frau, die sich nur im Dunkeln schön fühlt."
+    },
+    {
+      "id": "core.ladygaga.m91",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher R&B-Sänger ist als Gaststimme auf Lady Gagas allererster Single von 2008 zu hören?",
+      "options": [
+        "Sean Kingston",
+        "Colby O'Donis",
+        "Jason Derulo",
+        "Ne-Yo"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Colby O'Donis singt auf „Just Dance“ mit; Akon, der Gaga unter Vertrag nahm, wirkte als Co-Autor mit."
+    },
+    {
+      "id": "core.ladygaga.m92",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Rapper ist neben Space Cowboy auf dem Track „Starstruck“ ihres Debütalbums zu hören?",
+      "options": [
+        "Pitbull",
+        "Lil Wayne",
+        "Flo Rida",
+        "T-Pain"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Starstruck“ auf „The Fame“ (2008) entstand mit Space Cowboy und Flo Rida, der damals mit „Low“ einen Welthit hatte."
+    },
+    {
+      "id": "core.ladygaga.m93",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "songs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Song ihres zweiten Studioalbums (2011) verbindet Elektro-Beats mit Mariachi-Klängen und spanischen Textzeilen?",
+      "options": [
+        "Government Hooker",
+        "Electric Chapel",
+        "Highway Unicorn (Road to Love)",
+        "Americano"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Americano“ greift Themen wie Einwanderung und gleichgeschlechtliche Liebe auf und setzt dafür auf mexikanisch inspirierte Klänge."
+    },
+    {
+      "id": "core.ladygaga.m94",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "songs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Bonustrack der Special Edition ihres Albums von 2011 widmete Gaga dem 2010 verstorbenen britischen Modeschöpfer, der ihr Freund war?",
+      "options": [
+        "Fashion of His Love",
+        "Black Jesus † Amen Fashion",
+        "Heavy Metal Lover",
+        "Bad Kids"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Fashion of His Love“ ist eine Hommage an Alexander McQueen, der im Februar 2010 starb."
+    },
+    {
+      "id": "core.ladygaga.m95",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "songs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welchem Song beginnt Lady Gagas Album „Joanne“ (2016)?",
+      "options": [
+        "A-Yo",
+        "Diamond Heart",
+        "Dancin' in Circles",
+        "Sinner's Prayer"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Diamond Heart“ ist der rockige Auftakt von „Joanne“; das Album wurde u. a. mit Mark Ronson und Josh Homme aufgenommen."
+    },
+    {
+      "id": "core.ladygaga.m96",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "awards",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Aufnahme gewann Lady Gaga bei den Grammys 2019 die Kategorie „Beste Pop-Solo-Darbietung“?",
+      "options": [
+        "Million Reasons",
+        "Always Remember Us This Way",
+        "Joanne (Where Do You Think You're Goin'?) – Klavierversion",
+        "Perfect Illusion"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die reduzierte Klavierfassung des Titelsongs ihres Albums von 2016 brachte ihr den Grammy ein – im selben Jahr gewann sie weitere Grammys für „Shallow“."
+    },
+    {
+      "id": "core.ladygaga.m98",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "collaborations",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher französische Elektro-Produzent ist auf dem Track „Killah“ ihres Albums von 2025 als Gast vertreten?",
+      "options": [
+        "Gesaffelstein",
+        "DJ Snake",
+        "David Guetta",
+        "Kavinsky"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gesaffelstein, bekannt für düsteren Techno und Arbeiten mit The Weeknd, steuerte „Killah“ seinen Sound bei."
+    },
+    {
+      "id": "core.ladygaga.m99",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "producers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher US-Produzent, der u. a. mit Ozzy Osbourne und Pearl Jam arbeitete, produzierte zusammen mit Gaga und Cirkut ihr Album von 2025?",
+      "options": [
+        "Jack Antonoff",
+        "Andrew Watt",
+        "Max Martin",
+        "Finneas"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Andrew Watt war gemeinsam mit Cirkut Hauptproduzent des Albums; er zählt zu den gefragtesten Rock- und Popproduzenten seiner Generation."
+    },
+    {
+      "id": "core.ladygaga.m100",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "producers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher in Kaiserslautern aufgewachsene DJ und Produzent arbeitete 2013 an mehreren Tracks des Albums „Artpop“, etwa „G.U.Y.“ und „Aura“?",
+      "options": [
+        "Robin Schulz",
+        "Felix Jaehn",
+        "Zedd",
+        "Paul Kalkbrenner"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zedd (Anton Zaslavski) produzierte für „Artpop“ u. a. „Aura“, „G.U.Y.“ und „Donatella“ mit."
+    },
+    {
+      "id": "core.ladygaga.m101",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "producers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Unter welchem Künstlernamen arbeitete der Chicagoer Produzent Paul Blair an Gagas Alben von 2011 und 2013 mit?",
+      "options": [
+        "DJ Premier",
+        "DJ Khaled",
+        "DJ Mustard",
+        "DJ White Shadow"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "DJ White Shadow war einer von Gagas engsten Studiopartnern dieser Zeit und Co-Executive-Producer von „Artpop“."
+    },
+    {
+      "id": "core.ladygaga.m102",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "videos",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Regisseurin, die später auch Rihannas Video „We Found Love“ drehte, inszenierte 2008 das Musikvideo zu Lady Gagas erster Single?",
+      "options": [
+        "Melina Matsoukas",
+        "Sophie Muller",
+        "Floria Sigismondi",
+        "Hannah Lux Davis"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Melina Matsoukas drehte das Partyvideo zu „Just Dance“ und gewann später zwei Grammys für Musikvideos."
+    },
+    {
+      "id": "core.ladygaga.m103",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "videos",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche neuseeländische Choreografin inszenierte und choreografierte 2025 das Musikvideo zu „Abracadabra“?",
+      "options": [
+        "JaQuel Knight",
+        "Parris Goebel",
+        "Fatima Robinson",
+        "Charm La'Donna"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Parris Goebel, bekannt für Arbeiten mit Rihanna und Justin Bieber, prägte die rot-weiße Tanzschlacht im Video."
+    },
+    {
+      "id": "core.ladygaga.m104",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "film",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Song veröffentlichte Lady Gaga 2025 zur zweiten Staffel jener Netflix-Serie, in der sie auch eine Gastrolle hatte – das Video drehte Tim Burton?",
+      "options": [
+        "Vanish into You",
+        "Zombieboy",
+        "The Dead Dance",
+        "Garden of Eden"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„The Dead Dance“ ist in der Serie zu hören; Tim Burton inszenierte dazu ein Musikvideo im Gruselstil."
+    },
+    {
+      "id": "core.ladygaga.m105",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Klassiker sang Lady Gaga bei den Grammys 2025 im Duett als Tribut an die von Waldbränden getroffene Stadt Los Angeles?",
+      "options": [
+        "Hotel California",
+        "L.A. Woman",
+        "Under the Bridge",
+        "California Dreamin'"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die beiden interpretierten den Hit von The Mamas & the Papas; die Show rief zu Spenden für die Brandopfer auf."
+    },
+    {
+      "id": "core.ladygaga.m106",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer stand 2016 bei Gagas Oscar-Auftritt mit „Til It Happens to You“ gemeinsam mit ihr auf der Bühne?",
+      "options": [
+        "Dutzende Überlebende sexueller Gewalt",
+        "Ein Chor aus Kriegsveteranen",
+        "Ein großer Kinderchor",
+        "Die Mitglieder der Band Metallica"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zum Ende des Songs traten rund 50 Betroffene neben Gaga, viele mit Botschaften auf den Armen – ein vielbeachtetes Statement."
+    },
+    {
+      "id": "core.ladygaga.m107",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie trat Lady Gaga bei der Oscarverleihung 2023 mit ihrem Song zu „Top Gun: Maverick“ auf?",
+      "options": [
+        "In einem Pilotenanzug auf einer Kampfjet-Attrappe",
+        "Ungeschminkt in zerrissenen Jeans und T-Shirt",
+        "Im goldenen Abendkleid an einem schwebenden Flügel",
+        "In Militäruniform vor einem Orchester"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gaga verzichtete auf Glamour und sang den Song ganz zurückgenommen – zuvor hieß es, sie werde wegen Dreharbeiten gar nicht auftreten."
+    },
+    {
+      "id": "core.ladygaga.m108",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "awards",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen neu geschaffenen Preis erhielt Lady Gaga als Erste überhaupt bei den MTV Video Music Awards 2020?",
+      "options": [
+        "Den Video Vanguard Award",
+        "Den Global Icon Award",
+        "Den Tricon Award",
+        "Den Michael Jackson Award"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Tricon Award ehrt Künstler, die in drei Bereichen erfolgreich sind – bei Gaga etwa Musik, Schauspiel und Mode."
+    },
+    {
+      "id": "core.ladygaga.m109",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Hollywoodstar wurde zum Internet-Meme, weil er Gaga bei den Golden Globes 2016 verdutzt ansah, als sie sich auf dem Weg zur Bühne an ihm vorbeidrängte?",
+      "options": [
+        "Brad Pitt",
+        "Matt Damon",
+        "Ryan Gosling",
+        "Leonardo DiCaprio"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Gaga holte gerade ihren Golden Globe ab; DiCaprios irritierter Blick ging um die Welt."
+    },
+    {
+      "id": "core.ladygaga.m110",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "live",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Performance-Künstlerin erbrach bei Gagas umstrittenem Auftritt beim SXSW-Festival 2014 farbige Flüssigkeit über die Sängerin?",
+      "options": [
+        "Millie Brown",
+        "Marina Abramović",
+        "Yoko Ono",
+        "Lady Starlight"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Millie Brown ist für „Vomit Paintings“ bekannt; die Aktion während des Songs „Swine“ löste heftige Debatten aus."
+    },
+    {
+      "id": "core.ladygaga.m111",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "songs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Single veröffentlichte Lady Gaga 2017 direkt nach ihrem ersten Coachella-Auftritt, bei dem sie sie live vorgestellt hatte?",
+      "options": [
+        "Hold On Tight",
+        "The Cure",
+        "Look What I Found",
+        "Is That Alright?"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„The Cure“ war eine Einzelsingle ohne Album; Gaga stellte sie beim Coachella-Festival erstmals live vor."
+    },
+    {
+      "id": "core.ladygaga.m112",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "tours",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welchem Rapper plante Lady Gaga 2009 die gemeinsame „Fame Kills“-Tour, die kurz nach der Ankündigung abgesagt wurde?",
+      "options": [
+        "Jay-Z",
+        "Eminem",
+        "Kanye West",
+        "Lil Wayne"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Tour wurde gestrichen, nachdem Kanye West bei den MTV Video Music Awards 2009 Taylor Swifts Dankesrede unterbrochen hatte."
+    },
+    {
+      "id": "core.ladygaga.m113",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "charity",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für die Opfer welcher Katastrophe spendete Lady Gaga im Januar 2010 die kompletten Einnahmen eines Konzerts in New York?",
+      "options": [
+        "Den Tsunami im Indischen Ozean",
+        "Den Hurrikan Katrina",
+        "Das Erdbeben in Chile",
+        "Das Erdbeben in Haiti"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Gaga spendete den Erlös des Konzerts und ihres Merch-Verkaufs an jenem Tag für die Erdbebenhilfe in Haiti."
+    },
+    {
+      "id": "core.ladygaga.m114",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "tours",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land wurde 2012 ein ausverkauftes Lady-Gaga-Konzert ihrer damaligen Welttournee nach Protesten religiöser Hardliner abgesagt?",
+      "options": [
+        "Indonesien",
+        "Malaysia",
+        "Ägypten",
+        "Pakistan"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Konzert in Jakarta wurde nach Drohungen islamistischer Gruppen und fehlender Genehmigung durch die Polizei gestrichen."
+    },
+    {
+      "id": "core.ladygaga.m115",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "tours",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welcher Biermarke tourte Lady Gaga 2016 bei ihrer „Dive Bar Tour“ durch kleine Kneipen?",
+      "options": [
+        "Heineken",
+        "Bud Light",
+        "Corona",
+        "Coors Light"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Kneipenkonzerte wurden live gestreamt und dienten als Promotion für das Album „Joanne“."
+    },
+    {
+      "id": "core.ladygaga.m116",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "tours",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher New Yorker Arena wurde das HBO-Konzertspecial zu ihrer ersten großen Welttournee aufgezeichnet, das 2011 ausgestrahlt wurde?",
+      "options": [
+        "Barclays Center",
+        "Beacon Theatre",
+        "Madison Square Garden",
+        "Carnegie Hall"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Special „Lady Gaga Presents the Monster Ball Tour: At Madison Square Garden“ zeigt eines ihrer Heimspiele in New York."
+    },
+    {
+      "id": "core.ladygaga.m117",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "haus_of_gaga",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Stylist mit italienisch-japanischen Wurzeln prägte als Modedirektor Gagas frühe Looks und wurde 2010 Kreativdirektor bei Mugler?",
+      "options": [
+        "Riccardo Tisci",
+        "Jeremy Scott",
+        "Olivier Rousteing",
+        "Nicola Formichetti"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Nicola Formichetti stylte viele ikonische Outfits ihrer frühen Karriere und gehörte zum Kern ihres Kreativteams."
+    },
+    {
+      "id": "core.ladygaga.m118",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "haus_of_gaga",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche kanadische Choreografin entwarf die Tanzschritte vieler früher Gaga-Videos und war bis 2011 ihre Kreativdirektorin?",
+      "options": [
+        "Laurieann Gibson",
+        "Charm La'Donna",
+        "Fatima Robinson",
+        "Paula Abdul"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Laurieann Gibson aus Toronto choreografierte u. a. die Videos zu „Just Dance“ und „Poker Face“."
+    },
+    {
+      "id": "core.ladygaga.m119",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "biography",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem US-Bundesstaat stammt Lady Gagas Mutter Cynthia Germanotta?",
+      "options": [
+        "New Jersey",
+        "West Virginia",
+        "Pennsylvania",
+        "Ohio"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Cynthia Germanotta wuchs in West Virginia auf; Gaga erwähnt die Herkunft ihrer Mutter immer wieder in Interviews."
+    },
+    {
+      "id": "core.ladygaga.m120",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "film",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches französische Chanson singt Ally in „A Star Is Born“ in der Drag-Bar, in der Jackson Maine sie zum ersten Mal hört?",
+      "options": [
+        "Non, je ne regrette rien",
+        "Ne me quitte pas",
+        "La Vie en rose",
+        "Les Champs-Élysées"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ally singt Édith Piafs „La Vie en rose“ und legt sich dabei rücklings auf die Bar – der Beginn der Liebesgeschichte."
+    },
+    {
+      "id": "core.ladygaga.m121",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "film",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Der Sohn welcher Country-Legende schrieb an Songs für „A Star Is Born“ mit und spielte mit seiner Band als Jacksons Begleitband?",
+      "options": [
+        "Johnny Cash",
+        "Kris Kristofferson",
+        "Waylon Jennings",
+        "Willie Nelson"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Lukas Nelson und seine Band Promise of the Real spielen im Film Jacksons Band; er arbeitete eng mit Bradley Cooper zusammen."
+    },
+    {
+      "id": "core.ladygaga.m122",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "film",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was tat ihr Regisseur und Filmpartner bei Lady Gagas Probeaufnahmen zu „A Star Is Born“, um sie natürlicher zu zeigen?",
+      "options": [
+        "Er wischte ihr das Make-up ab",
+        "Er ließ sie barfuß singen",
+        "Er schnitt ihr eine Haarsträhne ab",
+        "Er nahm ihr das Mikrofon weg"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Cooper entfernte ihr Make-up mit einem Tuch, weil er Gaga ungeschminkt sehen wollte – Ally sollte ohne Kunstfigur auskommen."
+    },
+    {
+      "id": "core.ladygaga.m123",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "film",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Unter welchem körperlichen Leiden, das ihn auf der Bühne zusätzlich plagt, leidet Jackson Maine in „A Star Is Born“ (2018)?",
+      "options": [
+        "Grauer Star",
+        "Tinnitus und fortschreitender Hörverlust",
+        "Chronische Rückenschmerzen nach einem Sturz",
+        "Lähmung der Stimmbänder"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der von Bradley Cooper gespielte Rockstar leidet an Tinnitus und Hörverlust – eine von mehreren Lasten neben seiner Alkoholsucht."
+    },
+    {
+      "id": "core.ladygaga.m124",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "film",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wen ließ die reale Frau, die Lady Gaga in „House of Gucci“ spielt, im Jahr 1995 ermorden?",
+      "options": [
+        "Ihren Schwiegervater Rodolfo Gucci",
+        "Den Onkel Aldo Gucci",
+        "Ihren Ex-Mann Maurizio Gucci",
+        "Ihren Anwalt"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Maurizio Gucci, im Film von Adam Driver gespielt, wurde in Mailand erschossen; Reggiani wurde als Auftraggeberin verurteilt."
+    },
+    {
+      "id": "core.ladygaga.m125",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "film",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Regisseur drehte die Netflix-Dokumentation „Gaga: Five Foot Two“ (2017)?",
+      "options": [
+        "D. A. Pennebaker",
+        "Alek Keshishian",
+        "Morgan Neville",
+        "Chris Moukarbel"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Chris Moukarbel begleitete Gaga bei der Arbeit an „Joanne“ und den Proben für den Super Bowl."
+    },
+    {
+      "id": "core.ladygaga.m126",
+      "difficulty": "medium",
+      "category": "ladygaga",
+      "subcategory": "songs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welchem Madonna-Hit wurde der Titelsong ihres zweiten Studioalbums (2011) wegen der ähnlichen Melodie oft verglichen?",
+      "options": [
+        "Express Yourself",
+        "Like a Prayer",
+        "Vogue",
+        "Material Girl"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Kritiker und auch Madonna selbst wiesen auf die Ähnlichkeit hin; Gaga bestritt, abgekupfert zu haben."
+    }
+  ]
+}

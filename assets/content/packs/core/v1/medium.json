@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "core.logic.m01",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "5 Maschinen brauchen 5 Minuten, um 5 Teile herzustellen.\nWie viele Minuten brauchen 100 Maschinen für 100 Teile?",
+      "answer": { "value": 5, "tolerance": 0 },
+      "explanation": "Jede Maschine braucht 5 Minuten für ein Teil. 100 Maschinen schaffen 100 Teile parallel in 5 Minuten."
+    },
+    {
+      "id": "core.logic.m02",
+      "category": "logic",
+      "subcategory": "trick",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Ein Schläger und ein Ball kosten zusammen 1,10 €.\nDer Schläger kostet 1,00 € mehr als der Ball.\nWie viel kostet der Ball?",
+      "options": ["0,10 €", "0,05 €", "0,01 €", "0,15 €"],
+      "answer": { "correctIndex": 1 },
+      "explanation": "Ball = x, Schläger = x + 1,00 → 2x + 1,00 = 1,10 → x = 0,05 €."
+    },
+    {
+      "id": "core.logic.m03",
+      "category": "logic",
+      "subcategory": "growth",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Seerosen auf einem See verdoppeln jeden Tag ihre Fläche. Nach 48 Tagen ist der ganze See bedeckt.\nNach wie vielen Tagen war der See halb bedeckt?",
+      "answer": { "value": 47, "tolerance": 0 },
+      "explanation": "Einen Tag vor der vollen Bedeckung war es genau die Hälfte: Tag 47."
+    },
+    {
+      "id": "core.logic.m04",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Welche Zahl setzt die Folge fort?\n3, 6, 11, 18, 27, ?",
+      "answer": { "value": 38, "tolerance": 0 },
+      "explanation": "Die Abstände wachsen um 2: +3, +5, +7, +9, +11 → 27 + 11 = 38."
+    },
+    {
+      "id": "core.logic.m05",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Wie viele Dreiecke enthält die Figur?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linejoin='round'><polygon points='100,15 10,185 190,185'/><line x1='100' y1='15' x2='70' y2='185'/><line x1='100' y1='15' x2='130' y2='185'/></g></svg>"
+      },
+      "options": ["3", "4", "5", "6"],
+      "answer": { "correctIndex": 3 },
+      "explanation": "Die Grundseite ist in 3 Stücke geteilt. Jede zusammenhängende Auswahl von Stücken ergibt ein Dreieck: 3 einzelne + 2 doppelte + 1 ganzes = 6."
+    },
+    {
+      "id": "core.logic.m06",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Ein Würfel aus 3 × 3 × 3 kleinen Würfeln wird außen komplett rot angemalt.\nWie viele kleine Würfel haben genau 2 rote Seiten?",
+      "answer": { "value": 12, "tolerance": 0 },
+      "explanation": "Genau zwei rote Seiten haben die mittleren Würfel jeder Kante. Ein Würfel hat 12 Kanten, also 12."
+    },
+    {
+      "id": "core.logic.m07",
+      "category": "logic",
+      "subcategory": "liars",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Jede Person lügt entweder immer oder sagt immer die Wahrheit.\nA sagt: „B lügt.“\nB sagt: „A und ich lügen beide.“\nWer sagt die Wahrheit?",
+      "options": ["Nur A", "Nur B", "Beide", "Keiner"],
+      "answer": { "correctIndex": 0 },
+      "explanation": "Wäre B ehrlich, wäre B laut eigener Aussage ein Lügner – Widerspruch. Also lügt B, und damit stimmt nicht, dass beide lügen: A ist ehrlich (und A sagt ja korrekt, dass B lügt)."
+    },
+    {
+      "id": "core.logic.m08",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Welchen Winkel schließen die Zeiger einer Uhr um 3:15 Uhr ein?",
+      "options": ["0°", "7,5°", "15°", "22,5°"],
+      "answer": { "correctIndex": 1 },
+      "explanation": "Der Minutenzeiger steht bei 90°. Der Stundenzeiger ist um ein Viertel von 30° weitergewandert: 90° + 7,5° = 97,5°. Differenz: 7,5°."
+    },
+    {
+      "id": "core.physics.m01",
+      "category": "physics",
+      "subcategory": "particles",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches dieser Teilchen ist elektrisch neutral?",
+      "options": ["Proton", "Elektron", "Neutron", "Positron"],
+      "answer": { "correctIndex": 2 },
+      "explanation": "Das Neutron trägt keine Ladung – daher der Name."
+    },
+    {
+      "id": "core.physics.m02",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie lange braucht das Licht der Sonne ungefähr bis zur Erde?",
+      "options": ["8 Sekunden", "8 Minuten", "8 Stunden", "1 Sekunde"],
+      "answer": { "correctIndex": 1 },
+      "explanation": "150 Mio. km ÷ 300.000 km/s ≈ 500 s ≈ 8 Minuten 20 Sekunden."
+    },
+    {
+      "id": "core.physics.m03",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie lautet die Formel für die kinetische Energie?",
+      "options": ["E = mgh", "E = ½ m v²", "E = m v", "E = m c²"],
+      "answer": { "correctIndex": 1 },
+      "explanation": "E_kin = ½ m v². m·g·h ist potentielle Energie, m·v der Impuls."
+    },
+    {
+      "id": "core.physics.m04",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bei wie viel Grad Celsius liegt der absolute Nullpunkt?",
+      "options": ["−100 °C", "−196 °C", "−273,15 °C", "−459,67 °C"],
+      "answer": { "correctIndex": 2 },
+      "explanation": "0 K = −273,15 °C. (−459,67 ist der Wert in °F, −196 °C siedet Stickstoff.)"
+    },
+    {
+      "id": "core.physics.m05",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der Zusammenhang U = R · I?",
+      "options": ["Ohmsches Gesetz", "Coulombsches Gesetz", "Faradaysches Gesetz", "Kirchhoffsche Regel"],
+      "answer": { "correctIndex": 0 },
+      "explanation": "Das Ohmsche Gesetz verknüpft Spannung, Widerstand und Stromstärke."
+    },
+    {
+      "id": "core.physics.m06",
+      "category": "physics",
+      "subcategory": "waves",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein Krankenwagen fährt auf dich zu: Das Martinshorn klingt höher, danach tiefer. Wie heißt dieser Effekt?",
+      "options": ["Tyndall-Effekt", "Doppler-Effekt", "Compton-Effekt", "Hall-Effekt"],
+      "answer": { "correctIndex": 1 },
+      "explanation": "Beim Doppler-Effekt verschiebt sich die wahrgenommene Frequenz durch die Relativbewegung von Quelle und Beobachter."
+    },
+    {
+      "id": "core.physics.m07",
+      "category": "physics",
+      "subcategory": "waves",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie schnell breitet sich Schall in Luft bei 20 °C ungefähr aus?",
+      "options": ["143 m/s", "343 m/s", "1.480 m/s", "3.430 m/s"],
+      "answer": { "correctIndex": 1 },
+      "explanation": "Etwa 343 m/s. 1.480 m/s gilt ungefähr in Wasser."
+    },
+    {
+      "id": "core.physics.m08",
+      "category": "physics",
+      "subcategory": "fundamentals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele fundamentale Wechselwirkungen (Grundkräfte) kennt die Physik?",
+      "options": ["2", "3", "4", "6"],
+      "answer": { "correctIndex": 2 },
+      "explanation": "Gravitation, Elektromagnetismus, schwache und starke Wechselwirkung."
+    },
+    {
+      "id": "core.search.m01",
+      "category": "search",
+      "subcategory": "person",
+      "type": "find_object",
+      "timeLimitSec": 60,
+      "prompt": "Am Bahnhof: Finde die Frau mit dem roten Koffer und tippe auf sie!",
+      "scene": {
+        "generator": "wimmel",
+        "theme": "station",
+        "crowd": 35,
+        "props": 30,
+        "target": { "kind": "character", "attrs": { "body": "woman", "holding": "suitcase", "holdingColor": "red" } },
+        "decoys": { "nearMiss": 4 },
+        "minVisiblePct": 80,
+        "zoom": false
+      },
+      "answer": { "toleranceDp": 8, "maxMisses": 3, "missPenaltySec": 4 },
+      "explanation": "Vorsicht: Auch ein Mann hatte einen roten Koffer, und andere Frauen hatten Koffer in anderen Farben."
+    },
+    {
+      "id": "core.search.m02",
+      "category": "search",
+      "subcategory": "person",
+      "type": "find_object",
+      "timeLimitSec": 60,
+      "prompt": "Im Park: Finde das Kind mit dem blauen Luftballon und tippe darauf!",
+      "scene": {
+        "generator": "wimmel",
+        "theme": "park",
+        "crowd": 35,
+        "props": 30,
+        "target": { "kind": "character", "attrs": { "body": "child", "holding": "balloon", "holdingColor": "blue" } },
+        "decoys": { "nearMiss": 4 },
+        "minVisiblePct": 80,
+        "zoom": false
+      },
+      "answer": { "toleranceDp": 8, "maxMisses": 3, "missPenaltySec": 4 },
+      "explanation": "Mehrere Kinder hatten Luftballons – aber nur eines einen blauen."
+    },
+    {
+      "id": "core.search.m03",
+      "category": "search",
+      "subcategory": "object",
+      "type": "find_object",
+      "timeLimitSec": 60,
+      "prompt": "Auf dem Markt: Finde die Ananas und tippe darauf!",
+      "scene": {
+        "generator": "wimmel",
+        "theme": "market",
+        "crowd": 25,
+        "props": 60,
+        "target": { "kind": "object", "sprite": "pineapple" },
+        "decoys": { "nearMiss": 0, "similarSprites": ["mango", "papaya", "melon"] },
+        "minVisiblePct": 70,
+        "zoom": false
+      },
+      "answer": { "toleranceDp": 8, "maxMisses": 3, "missPenaltySec": 4 },
+      "explanation": "Versteckt zwischen anderen exotischen Früchten am Obststand."
+    },
+    {
+      "id": "core.search.m04",
+      "category": "search",
+      "subcategory": "object",
+      "type": "find_object",
+      "timeLimitSec": 60,
+      "prompt": "Am Strand: Finde den Sonnenschirm mit Sternenmuster und tippe darauf!",
+      "scene": {
+        "generator": "wimmel",
+        "theme": "beach",
+        "crowd": 30,
+        "props": 35,
+        "target": { "kind": "object", "sprite": "parasol", "attrs": { "pattern": "stars" } },
+        "decoys": { "nearMiss": 6 },
+        "minVisiblePct": 80,
+        "zoom": false
+      },
+      "answer": { "toleranceDp": 8, "maxMisses": 3, "missPenaltySec": 4 },
+      "explanation": "Streifen, Punkte, Karos – und genau ein Schirm mit Sternen."
+    },
+    {
+      "id": "core.estimate.m01",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie weit ist der Mond im Mittel von der Erde entfernt?",
+      "unit": "km",
+      "input": { "mode": "number", "min": 0, "max": 10000000, "decimals": 0 },
+      "answer": { "value": 384400 },
+      "scoring": { "mode": "relative", "fullWithinPct": 5, "zeroBeyondPct": 60 },
+      "explanation": "Rund 384.400 km – etwa 30 Erddurchmesser."
+    },
+    {
+      "id": "core.estimate.m02",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie hoch ist die Zugspitze, Deutschlands höchster Berg?",
+      "unit": "m",
+      "input": { "mode": "number", "min": 0, "max": 10000, "decimals": 0 },
+      "answer": { "value": 2962 },
+      "scoring": { "mode": "relative", "fullWithinPct": 3, "zeroBeyondPct": 40 },
+      "explanation": "2.962 m über dem Meeresspiegel."
+    },
+    {
+      "id": "core.estimate.m03",
+      "category": "estimate",
+      "subcategory": "society",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Einwohner hat Deutschland ungefähr?",
+      "unit": "Mio.",
+      "input": { "mode": "number", "min": 0, "max": 1000, "decimals": 1 },
+      "answer": { "value": 83.5 },
+      "scoring": { "mode": "relative", "fullWithinPct": 3, "zeroBeyondPct": 40 },
+      "explanation": "Rund 83,5 Millionen Menschen (Stand: 2024)."
+    },
+    {
+      "id": "core.estimate.m04",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viel wiegt 1 Liter Luft bei 20 °C und Normaldruck?",
+      "unit": "g",
+      "input": { "mode": "log_slider", "min": 0.001, "max": 1000 },
+      "answer": { "value": 1.2 },
+      "scoring": { "mode": "log", "fullWithinFactor": 1.15, "zeroBeyondFactor": 5 },
+      "explanation": "Etwa 1,2 g – ein Wohnzimmer voller Luft wiegt schnell 50 kg und mehr."
+    }
+  ]
+}

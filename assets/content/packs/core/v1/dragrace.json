@@ -1,0 +1,4738 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "questions": [
+    {
+      "id": "core.dragrace.e01",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "host",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer ist Gastgeber und Namensgeber von „RuPaul's Drag Race“?",
+      "options": [
+        "Michelle Visage",
+        "RuPaul",
+        "Ross Mathews",
+        "Bianca Del Rio"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "RuPaul moderiert die Show seit 2009 und ist zugleich Juror (Stand: 2025). Bei der Hauptjury sitzt er als „Mama Ru“ in der Mitte."
+    },
+    {
+      "id": "core.dragrace.e02",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Satz schickt RuPaul die Verliererin des Lip Syncs nach Hause?",
+      "options": [
+        "„Shantay, you stay.“",
+        "„Condragulations!“",
+        "„Sashay away.“",
+        "„The library is open!“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Sashay away“ bedeutet das Aus; die Gewinnerin des Lip Syncs hört dagegen „Shantay, you stay“."
+    },
+    {
+      "id": "core.dragrace.e03",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Worum geht es beim „Lip Sync for Your Life“?",
+      "options": [
+        "Die zwei schwächsten Queens playbacken um den Verbleib",
+        "Alle Queens singen live im Chor",
+        "Die Siegerin der Woche wählt einen Song aus",
+        "Die Jury singt für die Kandidatinnen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die beiden schwächsten Queens der Woche performen zu einem Song im Playback. RuPaul entscheidet, wer bleibt und wer geht."
+    },
+    {
+      "id": "core.dragrace.e04",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie endet RuPauls Startsatz „Gentlemen, start your engines, and may the best …“?",
+      "options": [
+        "„… queen win!“",
+        "„… drag win!“",
+        "„… girl win!“",
+        "„… woman win!“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„… and may the best woman win!“ – der Satz spielt wie der Showtitel auf Autorennen an."
+    },
+    {
+      "id": "core.dragrace.e05",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was fragt RuPaul am Ende jeder Folge nach „If you can't love yourself, how in the hell you gonna love somebody else?“",
+      "options": [
+        "„Can I get an amen?“",
+        "„Are you ready?“",
+        "„Who's the queen?“",
+        "„Shall we dance?“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Auf „Can I get an amen?“ antworten alle Queens mit „Amen!“. Ein festes Ritual zum Ende der Folgen."
+    },
+    {
+      "id": "core.dragrace.e06",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bei welcher Mini-Challenge ruft RuPaul „The library is open!“?",
+      "options": [
+        "Snatch Game",
+        "Reading Challenge",
+        "Ball Challenge",
+        "Rusical"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In der Reading Challenge machen sich die Queens mit spitzen, witzigen Bemerkungen übereinander lustig. Motto: „Reading is fundamental“."
+    },
+    {
+      "id": "core.dragrace.e07",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was müssen die Queens im „Snatch Game“ tun?",
+      "options": [
+        "Ein Kleid aus Fundstücken nähen",
+        "Einen Song selbst schreiben",
+        "Prominente als Comedy-Figur imitieren",
+        "Eine Choreografie auswendig lernen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Im Snatch Game spielen die Queens Prominente in einer Rateshow-Parodie. Gefragt sind Improvisation und Humor."
+    },
+    {
+      "id": "core.dragrace.e08",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer gewann die allererste Staffel von „RuPaul's Drag Race“ (2009)?",
+      "options": [
+        "Nina Flowers",
+        "Tyra Sanchez",
+        "Raja",
+        "BeBe Zahara Benet"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "BeBe Zahara Benet, die aus Kamerun stammt, setzte sich gegen Nina Flowers und Rebecca Glasscock durch."
+    },
+    {
+      "id": "core.dragrace.e09",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche für ihre Insult-Comedy bekannte Queen gewann Staffel 6?",
+      "options": [
+        "Bianca Del Rio",
+        "Adore Delano",
+        "Courtney Act",
+        "BenDeLaCreme"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bianca Del Rio gewann Staffel 6 vor Adore Delano und Courtney Act. Später spielte sie die Hauptrolle im Film „Hurricane Bianca“."
+    },
+    {
+      "id": "core.dragrace.e10",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer gewann Staffel 5 von „RuPaul's Drag Race“?",
+      "options": [
+        "Alaska",
+        "Jinkx Monsoon",
+        "Roxxxy Andrews",
+        "Alyssa Edwards"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Jinkx Monsoon aus Seattle gewann Staffel 5 und später auch All Stars 7 – die Staffel nur mit Siegerinnen."
+    },
+    {
+      "id": "core.dragrace.e11",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "allstars",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer gewann „RuPaul's Drag Race All Stars“ Staffel 2?",
+      "options": [
+        "Katya",
+        "Detox",
+        "Alaska",
+        "Roxxxy Andrews"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Alaska war in Staffel 5 Zweite und holte sich in All Stars 2 die Krone vor Katya und Detox."
+    },
+    {
+      "id": "core.dragrace.e12",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "allstars",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Queen gewann „All Stars 3“ und ist auch als Country-Musikerin bekannt?",
+      "options": [
+        "Shangela",
+        "Kennedy Davenport",
+        "BeBe Zahara Benet",
+        "Trixie Mattel"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Trixie Mattel gewann All Stars 3. Neben Drag macht sie Folk- und Country-Musik und betreibt eine eigene Kosmetikmarke (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.e13",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "judges",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer sitzt seit Staffel 3 als feste Jurorin neben RuPaul?",
+      "options": [
+        "Michelle Visage",
+        "Merle Ginsberg",
+        "Lady Gaga",
+        "Courtney Act"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Michelle Visage ersetzte ab Staffel 3 Merle Ginsberg und sitzt seitdem fest in der Jury (Stand: 2025). Sie ist RuPauls langjährige Freundin und Co-Host seines Podcasts."
+    },
+    {
+      "id": "core.dragrace.e14",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer oder was ist die „Pit Crew“?",
+      "options": [
+        "Die Visagisten hinter der Bühne",
+        "Durchtrainierte Männer, die bei Challenges assistieren",
+        "Die Band der Show",
+        "Die ausgeschiedenen Queens"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Pit Crew – meist nur in knapper Unterwäsche – hilft bei Challenges und bringt Requisiten. Der Name passt zum Rennsport-Motto."
+    },
+    {
+      "id": "core.dragrace.e15",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt der Raum, in dem sich die Queens vorbereiten, schminken und Kostüme nähen?",
+      "options": [
+        "Main Stage",
+        "Interior Lounge",
+        "Werk Room",
+        "Green Room"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Im Werk Room (Werkraum) mit seinen Schminkspiegeln entstehen die Looks. Auf der Main Stage wird dann bewertet."
+    },
+    {
+      "id": "core.dragrace.e16",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "rupaul",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer landete Anfang der 1990er den Hit „Supermodel (You Better Work)“?",
+      "options": [
+        "Madonna",
+        "Grace Jones",
+        "Michelle Visage",
+        "RuPaul"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Song machte RuPaul weltweit bekannt. Er stammt vom Debütalbum „Supermodel of the World“."
+    },
+    {
+      "id": "core.dragrace.e17",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Von wem stammt das berühmte Zitat „You're born naked and the rest is drag“?",
+      "options": [
+        "RuPaul",
+        "Bianca Del Rio",
+        "Michelle Visage",
+        "Trixie Mattel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "RuPaul meint damit: Jede Kleidung ist eine Art Kostüm. „Born Naked“ heißt auch eines seiner Alben (2014)."
+    },
+    {
+      "id": "core.dragrace.e18",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet der Drag-Begriff „Tuck“?",
+      "options": [
+        "Eine Perücke festkleben",
+        "Die Genitalien so verstecken, dass eine glatte Silhouette entsteht",
+        "Ein Kleid enger nähen",
+        "Eine Verbeugung am Ende der Show"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ein guter Tuck sorgt für eine glatte Linie im Schritt. Trinity „The Tuck“ Taylor trägt den Begriff sogar im Namen."
+    },
+    {
+      "id": "core.dragrace.e19",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was versteht man in der Drag-Szene unter „Shade“?",
+      "options": [
+        "Einen dunklen Lidschatten",
+        "Eine Lichtstimmung auf der Bühne",
+        "Eine subtile, indirekte Spitze gegen jemanden",
+        "Ein schattiges Plätzchen hinter der Bühne"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Shade ist die feine, versteckte Beleidigung – im Gegensatz zum offenen Read. Der Begriff stammt aus der New Yorker Ballroom-Szene."
+    },
+    {
+      "id": "core.dragrace.e20",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist ein „Death Drop“?",
+      "options": [
+        "Ein spektakulärer Fall rückwärts auf den Boden, ein Bein angewinkelt",
+        "Das Ausscheiden in der ersten Folge",
+        "Ein plötzlicher Perückenwechsel",
+        "Ein besonders tiefer Ausschnitt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Death Drop (auch „Dip“) stammt aus dem Vogueing und ist ein Highlight vieler Lip Syncs."
+    },
+    {
+      "id": "core.dragrace.e21",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wozu dient „Padding“ im Drag?",
+      "options": [
+        "Um die Stimme höher klingen zu lassen",
+        "Um Schuhe bequemer zu machen",
+        "Um Make-up zu fixieren",
+        "Um mit Polstern an Hüften und Po weibliche Kurven zu formen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Hip Pads aus Schaumstoff formen eine Sanduhr-Silhouette. Viele Queens schnitzen sie sich selbst zurecht."
+    },
+    {
+      "id": "core.dragrace.e22",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was sagt RuPaul zur Gewinnerin einer Challenge?",
+      "options": [
+        "„Sashay away!“",
+        "„Condragulations!“",
+        "„Hieeee!“",
+        "„Back rolls!“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Condragulations“ ist ein Wortspiel aus „Congratulations“ und „Drag“. Es gibt eine ganze Reihe solcher Ru-Wortspiele."
+    },
+    {
+      "id": "core.dragrace.e23",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Gruß betritt RuPaul (in Männerkleidung) den Werk Room?",
+      "options": [
+        "„Halleloo!“",
+        "„Purse first!“",
+        "„Hello, hello, hello!“",
+        "„Hieeee!“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Hello, hello, hello!“ kündigt RuPauls Besuch im Werk Room an. Die anderen Rufe sind Catchphrases bekannter Kandidatinnen."
+    },
+    {
+      "id": "core.dragrace.e24",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Queen machte „Not today, Satan!“ berühmt?",
+      "options": [
+        "Alyssa Edwards",
+        "Shangela",
+        "Latrice Royale",
+        "Bianca Del Rio"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bianca Del Rio sagte den Satz in Staffel 6. Er wurde zu einem der meistzitierten Sprüche der Show."
+    },
+    {
+      "id": "core.dragrace.e25",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Queen ist für den Ausruf „Halleloo!“ bekannt?",
+      "options": [
+        "Shangela",
+        "Jujubee",
+        "Raven",
+        "Tatianna"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Shangela trat in Staffel 2, Staffel 3 und All Stars 3 an. Im Film „A Star Is Born“ (2018) hatte sie eine Nebenrolle."
+    },
+    {
+      "id": "core.dragrace.e26",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt das Begleitformat „Untucked“?",
+      "options": [
+        "Die Proben für das Finale",
+        "Gespräche der Queens hinter der Bühne, während die Jury berät",
+        "Interviews mit der Jury",
+        "Die Auditions für die nächste Staffel"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In Untucked warten die Queens auf das Urteil der Jury. Dort gibt es oft mehr Drama als auf der Main Stage."
+    },
+    {
+      "id": "core.dragrace.e27",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet „Reading“ in der Drag-Sprache?",
+      "options": [
+        "Laut aus einem Buch vorlesen",
+        "Eine Choreografie analysieren",
+        "Jemanden mit witzigen Worten treffsicher auf die Schippe nehmen",
+        "Die Songtexte auswendig lernen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Beim Reading werden Schwächen gekonnt aufgespießt. „Reading is fundamental“ spielt auf eine US-Leseförderkampagne an."
+    },
+    {
+      "id": "core.dragrace.e28",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt der Ableger, in dem frühere Kandidatinnen erneut antreten?",
+      "options": [
+        "All Stars",
+        "Untucked",
+        "Drag U",
+        "Snatch Game"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„RuPaul's Drag Race All Stars“ startete 2012. Die Siegerinnen kommen in die „Drag Race Hall of Fame“."
+    },
+    {
+      "id": "core.dragrace.e29",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "number_input",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Queens treten in einem regulären „Lip Sync for Your Life“ gegeneinander an?",
+      "answer": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "Normalerweise müssen die beiden schwächsten Queens (die „Bottom Two“) ran. Nur in Ausnahmefällen gibt es Lip Syncs zu dritt."
+    },
+    {
+      "id": "core.dragrace.e30",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Queen gewann Staffel 9 mit einem legendären Rosenblätter-Reveal?",
+      "options": [
+        "Peppermint",
+        "Shea Couleé",
+        "Trinity Taylor",
+        "Sasha Velour"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sasha Velour ließ beim Lip Sync aus ihrer Perücke Rosenblätter regnen. Sie ist für ihren Glatzkopf-Look bekannt."
+    },
+    {
+      "id": "core.dragrace.e31",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer gewann Staffel 8 von „RuPaul's Drag Race“?",
+      "options": [
+        "Kim Chi",
+        "Bob the Drag Queen",
+        "Naomi Smalls",
+        "Chi Chi DeVayne"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bob the Drag Queen gewann vor Kim Chi und Naomi Smalls. Später moderierte Bob die HBO-Doku-Serie „We're Here“ mit."
+    },
+    {
+      "id": "core.dragrace.e32",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "judges",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Durch welche Makeover-Show wurde Juror Carson Kressley bekannt?",
+      "options": [
+        "Project Runway",
+        "Germany's Next Topmodel",
+        "Queer Eye for the Straight Guy",
+        "America's Next Top Model"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Carson Kressley war der Mode-Experte im Original-„Queer Eye“ (ab 2003). Bei Drag Race wechselt er sich mit Ross Mathews ab (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.e33",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was drückt man mit dem Zuruf „Werk!“ aus?",
+      "options": [
+        "Anerkennung für eine starke Leistung",
+        "Aufforderung, schneller zu arbeiten",
+        "Kritik an einem Kostüm",
+        "Den Beginn einer Werbepause"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Werk!“ (von „work“) ist ein Lob à la „Großartig, weiter so!“. Auch RuPauls „You better work“ spielt darauf an."
+    },
+    {
+      "id": "core.dragrace.e34",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Eigenschaft fehlt in RuPauls Kriterien „Charisma, Uniqueness, … and Talent“?",
+      "options": [
+        "Nobility",
+        "Naturalness",
+        "Nonchalance",
+        "Nerve"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Charisma, Uniqueness, Nerve and Talent – die Anfangsbuchstaben ergeben ein bewusst frech gewähltes Akronym."
+    },
+    {
+      "id": "core.dragrace.e35",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In „All Stars“ tritt die beste Queen der Woche teils gegen eine „Lip Sync Assassin“ an. Wer ist das?",
+      "options": [
+        "Ein Jurymitglied in Drag",
+        "Die Queen mit den meisten Fan-Stimmen",
+        "Eine bekannte frühere Kandidatin, die nicht im Wettbewerb steht",
+        "Ein Mitglied der Pit Crew"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Lip-Sync-Assassinen sind ehemalige Kandidatinnen, die für ihre Playback-Künste berühmt sind. Sie kehren nur für dieses eine Duell zurück."
+    },
+    {
+      "id": "core.dragrace.e36",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist ein „Reveal“ bei einem Lip Sync?",
+      "options": [
+        "Das Verkünden der Siegerin durch RuPaul",
+        "Ein überraschend enthülltes zweites Outfit unter dem ersten",
+        "Das Abnehmen der Perücke am Ende der Folge",
+        "Die Bekanntgabe des Songs"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Beim Reveal reißt die Queen z. B. ein Kleid ab und steht plötzlich in einem ganz anderen Look da. Ein gelungener Reveal kann einen Lip Sync entscheiden."
+    },
+    {
+      "id": "core.dragrace.e37",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche akrobatische Figur, bei der die Beine auf dem Boden weit auseinandergehen, gehört zu den Klassikern vieler Lip Syncs?",
+      "options": [
+        "Die Brücke",
+        "Die Pirouette",
+        "Der Handstand",
+        "Der Spagat"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Spagat („Split“) – oft aus dem Sprung heraus – sorgt regelmäßig für Jubel. Zusammen mit dem Death Drop gehört er zu den bekanntesten Lip-Sync-Moves."
+    },
+    {
+      "id": "core.dragrace.e38",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was sagt RuPaul, wenn nach einem Lip Sync beide Queens bleiben dürfen?",
+      "options": [
+        "„Shantay, you both stay.“",
+        "„Sashay, you both stay.“",
+        "„Condragulations, ladies.“",
+        "„Back to the Werk Room.“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der sogenannte „Double Shantay“ ist selten. RuPaul vergibt ihn, wenn beide Queens herausragend performt haben."
+    },
+    {
+      "id": "core.dragrace.e39",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was passiert bei einem „Double Sashay“?",
+      "options": [
+        "Beide Queens dürfen bleiben",
+        "Die Siegerin darf eine Queen nach Hause schicken",
+        "Beide Queens des Lip Syncs scheiden aus",
+        "Der Lip Sync wird wiederholt"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Beim Double Sashay überzeugt keine der beiden Queens. RuPaul schickt dann beide auf einmal nach Hause."
+    },
+    {
+      "id": "core.dragrace.e40",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt der Lip Sync im Finale, bei dem es um den Sieg der Staffel geht?",
+      "options": [
+        "„Lip Sync for Your Legacy“",
+        "„Lip Sync for the Crown“",
+        "„Lip Sync for the Title“",
+        "„Lip Sync for Your Life“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Beim „Lip Sync for the Crown“ kämpfen die Finalistinnen um die Krone. Die Siegerin wird „America's Next Drag Superstar“."
+    },
+    {
+      "id": "core.dragrace.m01",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann Staffel 2 von „RuPaul's Drag Race“?",
+      "options": [
+        "Raven",
+        "Jujubee",
+        "Tyra Sanchez",
+        "Tatianna"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Tyra Sanchez setzte sich im Finale gegen Raven und Jujubee durch. Raven und Jujubee kehrten später bei All Stars zurück."
+    },
+    {
+      "id": "core.dragrace.m02",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann Staffel 3 von „RuPaul's Drag Race“?",
+      "options": [
+        "Raja",
+        "Manila Luzon",
+        "Alexis Mateo",
+        "Yara Sofia"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Raja gewann vor Manila Luzon und Alexis Mateo. Sie arbeitete zuvor als Make-up-Artistin, u. a. für „America's Next Top Model“."
+    },
+    {
+      "id": "core.dragrace.m03",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen aus Pittsburgh gewann Staffel 4?",
+      "options": [
+        "Chad Michaels",
+        "Phi Phi O'Hara",
+        "Latrice Royale",
+        "Sharon Needles"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sharon Needles brachte einen düsteren, gruseligen Drag-Stil auf die Bühne. Chad Michaels und Phi Phi O'Hara wurden Zweite."
+    },
+    {
+      "id": "core.dragrace.m04",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann Staffel 10 von „RuPaul's Drag Race“?",
+      "options": [
+        "Eureka",
+        "Aquaria",
+        "Kameron Michaels",
+        "Asia O'Hara"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Aquaria gewann im Finale gegen Eureka und Kameron Michaels. Sie gehört zu den jüngsten Siegerinnen der US-Hauptshow (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.m05",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann Staffel 11 von „RuPaul's Drag Race“?",
+      "options": [
+        "Brooke Lynn Hytes",
+        "Silky Nutmeg Ganache",
+        "Yvie Oddly",
+        "A'keria C. Davenport"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Yvie Oddly aus Denver überzeugte mit extrem kreativen, schrägen Looks. Brooke Lynn Hytes wurde Zweite."
+    },
+    {
+      "id": "core.dragrace.m06",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann Staffel 12, deren Finale wegen der Corona-Pandemie per Video stattfand?",
+      "options": [
+        "Jaida Essence Hall",
+        "Gigi Goode",
+        "Crystal Methyd",
+        "Heidi N Closet"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Jaida Essence Hall gewann 2020 das erste virtuelle Finale – alle Queens performten von zu Hause aus."
+    },
+    {
+      "id": "core.dragrace.m07",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann Staffel 13 von „RuPaul's Drag Race“?",
+      "options": [
+        "Gottmik",
+        "Kandy Muse",
+        "Rosé",
+        "Symone"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Symone aus Arkansas gewann 2021 vor Kandy Muse. Sie wurde für ihre ausdrucksstarken Runway-Looks gefeiert."
+    },
+    {
+      "id": "core.dragrace.m08",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen, ehemals Miss Continental, gewann Staffel 15 (2023)?",
+      "options": [
+        "Anetra",
+        "Sasha Colby",
+        "Luxx Noir London",
+        "Mistress Isabelle Brooks"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Sasha Colby aus Hawaii war schon vor der Show eine Legende der Pageant-Szene. Anetra wurde Zweite."
+    },
+    {
+      "id": "core.dragrace.m09",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen aus Taiwan gewann 2024 Staffel 16?",
+      "options": [
+        "Sapphira Cristál",
+        "Plane Jane",
+        "Nymphia Wind",
+        "Kim Chi"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Nymphia Wind ist die erste Siegerin ostasiatischer Herkunft. Ihr Markenzeichen: Bananen und die Farbe Gelb."
+    },
+    {
+      "id": "core.dragrace.m10",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "allstars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann die erste „All Stars“-Staffel (2012)?",
+      "options": [
+        "Raven",
+        "Chad Michaels",
+        "Shannel",
+        "Jujubee"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Chad Michaels, berühmt für ihre Cher-Imitation, gewann vor Raven. In All Stars 1 traten die Queens in Zweierteams an."
+    },
+    {
+      "id": "core.dragrace.m11",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "allstars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche zwei Queens teilten sich den Sieg bei „All Stars 4“?",
+      "options": [
+        "Monét X Change und Trinity the Tuck",
+        "Naomi Smalls und Monique Heart",
+        "Manila Luzon und Latrice Royale",
+        "Valentina und Monét X Change"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Es war der erste Gleichstand in der Geschichte der Show. Beide kamen so in die Hall of Fame."
+    },
+    {
+      "id": "core.dragrace.m12",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "allstars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann „All Stars 5“ (2020)?",
+      "options": [
+        "Jujubee",
+        "Miz Cracker",
+        "India Ferrah",
+        "Shea Couleé"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Shea Couleé, Finalistin in Staffel 9, gewann All Stars 5 vor Jujubee und Miz Cracker. Später trat sie in All Stars 7 an."
+    },
+    {
+      "id": "core.dragrace.m13",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "allstars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was war das Besondere an „All Stars 7“ (2022)?",
+      "options": [
+        "Nur Queens aus Kanada traten an",
+        "Es gab keine Jury",
+        "Es traten ausschließlich frühere Siegerinnen an",
+        "Die Show lief live"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Acht Siegerinnen kämpften um den Titel „Queen of All Queens“. Jinkx Monsoon gewann."
+    },
+    {
+      "id": "core.dragrace.m14",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "miss_congeniality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer wurde in Staffel 7 zur „Miss Congeniality“ gewählt?",
+      "options": [
+        "Katya",
+        "Trixie Mattel",
+        "Pearl",
+        "Ginger Minj"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Mitstreiterinnen wählen die sympathischste Queen. Katya wurde später mit Trixie Mattel durch „UNHhhh“ berühmt."
+    },
+    {
+      "id": "core.dragrace.m15",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "miss_congeniality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen wurde in Staffel 4 „Miss Congeniality“?",
+      "options": [
+        "Willam",
+        "Jiggly Caliente",
+        "Latrice Royale",
+        "Dida Ritz"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Latrice Royale – „Large and in charge“ – war der Publikumsliebling der Staffel und kehrte bei All Stars 1 und 4 zurück."
+    },
+    {
+      "id": "core.dragrace.m16",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "judges",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Late-Night-Show wurde Juror Ross Mathews als „Ross the Intern“ bekannt?",
+      "options": [
+        "Late Show with David Letterman",
+        "The Tonight Show with Jay Leno",
+        "Conan",
+        "Jimmy Kimmel Live!"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Als Praktikant berichtete Ross Mathews für Jay Leno von roten Teppichen. Bei Drag Race ist er seit Staffel 7 regelmäßig Juror (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.m17",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchem US-Sender lief „RuPaul's Drag Race“ ab 2009 zuerst?",
+      "options": [
+        "VH1",
+        "MTV",
+        "Bravo",
+        "Logo"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Logo TV zeigte die ersten acht Staffeln. Ab Staffel 9 lief die Show auf VH1, später auf MTV."
+    },
+    {
+      "id": "core.dragrace.m18",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche klassische US-Spielshow parodiert das „Snatch Game“?",
+      "options": [
+        "Match Game",
+        "Jeopardy!",
+        "Family Feud",
+        "Wheel of Fortune"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wie bei „Match Game“ sitzen Prominente in zwei Reihen. RuPaul spielt den Moderator, die Queens die Promis."
+    },
+    {
+      "id": "core.dragrace.m19",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen sorgte mit dem Ausruf „Back rolls?!“ für einen Kultmoment?",
+      "options": [
+        "Coco Montrese",
+        "Detox",
+        "Alyssa Edwards",
+        "Roxxxy Andrews"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Alyssa Edwards ist Tanzlehrerin mit eigener Tanzschule in Texas. Ihr Alltag wurde in der Netflix-Serie „Dancing Queen“ gezeigt."
+    },
+    {
+      "id": "core.dragrace.m20",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen ist für ihre Begrüßung „Hieeee!“ bekannt?",
+      "options": [
+        "Jinkx Monsoon",
+        "Alaska",
+        "Katya",
+        "Detox"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Alaska war in Staffel 5 Zweite und gewann später All Stars 2."
+    },
+    {
+      "id": "core.dragrace.m21",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wessen Catchphrase ist „Purse first!“ – mit der Handtasche voran den Raum betreten?",
+      "options": [
+        "Naomi Smalls",
+        "Kim Chi",
+        "Thorgy Thor",
+        "Bob the Drag Queen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bob the Drag Queen betrat den Werk Room in Staffel 8 „purse first“. Die Geste wurde zum Running Gag."
+    },
+    {
+      "id": "core.dragrace.m22",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was hinterlässt eine ausgeschiedene Queen traditionell im Werk Room?",
+      "options": [
+        "Eine Nachricht mit Lippenstift auf dem Spiegel",
+        "Ihre Perücke auf dem Stuhl",
+        "Einen Brief an RuPaul",
+        "Ein Foto an der Wand"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Lippenstift-Botschaft am Spiegel ist ein festes Ritual. Die verbliebenen Queens lesen sie beim Zurückkommen."
+    },
+    {
+      "id": "core.dragrace.m23",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann 2019 die erste Staffel von „RuPaul's Drag Race UK“?",
+      "options": [
+        "Baga Chipz",
+        "Divina de Campo",
+        "The Vivienne",
+        "Lawrence Chaney"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "The Vivienne aus Liverpool gewann vor Baga Chipz und Divina de Campo. Die Staffel lief bei BBC Three."
+    },
+    {
+      "id": "core.dragrace.m24",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann 2020 die erste Staffel von „Canada's Drag Race“?",
+      "options": [
+        "Rita Baga",
+        "Jimbo",
+        "Brooke Lynn Hytes",
+        "Priyanka"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Priyanka war vor der Show Moderatorin im kanadischen Kinderfernsehen. Rita Baga wurde Zweite."
+    },
+    {
+      "id": "core.dragrace.m25",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "allstars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie funktionierte der in All Stars 2 eingeführte „Lip Sync for Your Legacy“?",
+      "options": [
+        "Die zwei Schlechtesten entscheiden per Münzwurf",
+        "Die zwei Besten lip-syncen, die Siegerin wählt, wer geht",
+        "Das Publikum stimmt per App ab",
+        "Alle Queens treten gleichzeitig an"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Top-Queens kämpften um die Macht, eine der schwächsten Queens nach Hause zu schicken – samt Geld als Preis."
+    },
+    {
+      "id": "core.dragrace.m26",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "queens",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Kult-Webserie von Trixie Mattel und Katya?",
+      "options": [
+        "UNHhhh",
+        "Hey Qween!",
+        "Fashion Photo RuView",
+        "Painted with Raven"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„UNHhhh“ erscheint bei WOW Presents. Das Duo bekam danach auch eigene TV-Shows wie „The Trixie & Katya Show“."
+    },
+    {
+      "id": "core.dragrace.m27",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "rupaul",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welchem Song nahm RuPaul in den 1990ern ein Duett mit Elton John auf?",
+      "options": [
+        "„Your Song“",
+        "„I'm Still Standing“",
+        "„Don't Go Breaking My Heart“",
+        "„Rocket Man“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Elton John hatte den Song 1976 mit Kiki Dee aufgenommen. Die Neuauflage mit RuPaul kam 1993/94 heraus."
+    },
+    {
+      "id": "core.dragrace.m28",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "rupaul",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Ehrung erhielt RuPaul 2018 als erste Drag Queen überhaupt?",
+      "options": [
+        "Einen Oscar",
+        "Den Ritterschlag",
+        "Einen Grammy für das Lebenswerk",
+        "Einen Stern auf dem Hollywood Walk of Fame"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Stern liegt auf dem Hollywood Boulevard in Los Angeles. RuPaul hat zudem zahlreiche Emmys gewonnen (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.m29",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "rupaul",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Emmy-Kategorie hat RuPaul mehrfach gewonnen?",
+      "options": [
+        "Bester Hauptdarsteller in einer Comedyserie",
+        "Beste Moderation einer Reality- oder Wettbewerbsshow",
+        "Beste Filmmusik",
+        "Bestes Drehbuch"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "RuPaul gewann den Emmy als „Outstanding Host for a Reality or Competition Program“ erstmals 2016 und danach noch viele weitere Male (Stand: 2025). Auch die Show selbst gewann mehrfach als beste Wettbewerbssendung."
+    },
+    {
+      "id": "core.dragrace.m30",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "judges",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "An welcher britischen Tanzshow nahm Jurorin Michelle Visage 2019 teil?",
+      "options": [
+        "Strictly Come Dancing",
+        "Dancing on Ice",
+        "The Masked Singer UK",
+        "Britain's Got Talent"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Michelle Visage tanzte mit Giovanni Pernice. Sie ist auch Jurorin bei „Drag Race UK“ (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.m31",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Produktionsfirma steht hinter „RuPaul's Drag Race“?",
+      "options": [
+        "Endemol",
+        "Bunim/Murray",
+        "World of Wonder",
+        "FremantleMedia"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "World of Wonder wurde von Fenton Bailey und Randy Barbato gegründet. Die Firma betreibt auch den Streamingdienst WOW Presents Plus (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.m32",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "allstars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann „All Stars 6“ (2021) und war damit die erste offen trans Siegerin einer US-Staffel?",
+      "options": [
+        "Eureka",
+        "Ginger Minj",
+        "Ra'Jah O'Hara",
+        "Kylie Sonique Love"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Kylie Sonique Love war schon in Staffel 2 dabei. In All Stars 6 setzte sie sich gegen Eureka, Ginger Minj und Ra'Jah O'Hara durch."
+    },
+    {
+      "id": "core.dragrace.m33",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Dokumentarfilm über die New Yorker Ballroom-Szene machte Drag-Begriffe wie „Reading“ und „Shade“ bekannt?",
+      "options": [
+        "Paris Is Burning",
+        "Pose",
+        "Hedwig and the Angry Inch",
+        "To Wong Foo"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Paris Is Burning“ (1990) von Jennie Livingston zeigt die Ball-Kultur im Harlem der 1980er. Dorian Corey erklärt darin, was Shade ist."
+    },
+    {
+      "id": "core.dragrace.m34",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher „All Stars“-Staffel wurden die „Lip Sync Assassins“ eingeführt?",
+      "options": [
+        "All Stars 2",
+        "All Stars 3",
+        "All Stars 4",
+        "All Stars 5"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In All Stars 5 (2020) musste die beste Queen der Woche gegen eine zurückkehrende Lip-Sync-Legende antreten. Das Format wurde in späteren All-Stars-Staffeln wieder aufgegriffen."
+    },
+    {
+      "id": "core.dragrace.m35",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ab welcher Staffel der US-Hauptshow wurde die Siegerin in einem Lip-Sync-Turnier, dem „Lip Sync for the Crown“, ermittelt?",
+      "options": [
+        "Staffel 5",
+        "Staffel 7",
+        "Staffel 9",
+        "Staffel 11"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Im Finale von Staffel 9 (2017) entschieden erstmals Lip-Sync-Duelle über die Krone. Sasha Velour setzte sich dabei durch."
+    },
+    {
+      "id": "core.dragrace.m36",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Worum lip-syncten die beiden besten Queens jeder Woche in „All Stars 7“, in der niemand ausschied?",
+      "options": [
+        "Um „Legendary Legend Stars“",
+        "Um Immunität für die nächste Folge",
+        "Um einen Platz in der Jury",
+        "Um eine zweite Perücke"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Da nur Siegerinnen antraten, gab es keine Eliminierungen. Wer die meisten Sterne sammelte, kam ins Finale – am Ende gewann Jinkx Monsoon."
+    },
+    {
+      "id": "core.dragrace.m37",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen hob in Staffel 3 ihre Gegnerin India Ferrah während des Lip Syncs hoch und flog danach raus?",
+      "options": [
+        "Mimi Imfurst",
+        "Venus D-Lite",
+        "Delta Work",
+        "Phoenix"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Mimi Imfurst trug India Ferrah kurzerhand über die Bühne. RuPaul stellte klar, dass es um einen Lip Sync gehe – Mimi musste gehen."
+    },
+    {
+      "id": "core.dragrace.m38",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ist ein „Lip Sync Lalaparuza Smackdown“?",
+      "options": [
+        "Ein Lip Sync, bei dem die Jury mitmacht",
+        "Ein Lip-Sync-Turnier, in dem Queens Runde für Runde paarweise gegeneinander antreten",
+        "Ein Lip Sync ohne Musik",
+        "Ein Lip Sync, bei dem das Publikum den Song wählt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Beim Lalaparuza treten die Queens im K.-o.-System in mehreren Runden gegeneinander an. Wer ein Duell gewinnt, ist sicher oder kommt weiter."
+    },
+    {
+      "id": "core.dragrace.m39",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viel Geld bekam in „All Stars 2“ die Siegerin eines „Lip Sync for Your Legacy“?",
+      "options": [
+        "1.000 US-Dollar",
+        "5.000 US-Dollar",
+        "10.000 US-Dollar",
+        "25.000 US-Dollar"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Neben dem Preisgeld durfte die Siegerin eine der schwächsten Queens nach Hause schicken. Das Prinzip „die besten zwei lip-syncen“ wurde in All Stars 2 eingeführt."
+    },
+    {
+      "id": "core.dragrace.h01",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer schied als allererste Queen in Staffel 1 aus?",
+      "options": [
+        "Akashia",
+        "Tammie Brown",
+        "Victoria „Porkchop“ Parker",
+        "Ongina"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Porkchop verlor den allerersten Lip Sync der Show-Geschichte gegen Akashia."
+    },
+    {
+      "id": "core.dragrace.h02",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "history",
+      "type": "number_input",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Queens traten in der ersten Staffel (2009) an?",
+      "answer": {
+        "value": 9,
+        "tolerance": 0
+      },
+      "explanation": "Neun Queens starteten, BeBe Zahara Benet gewann. Spätere Staffeln hatten meist 12 bis 16 Teilnehmerinnen (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.h03",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche spätere Fan-Favoritin schied in Staffel 2 als Erste aus?",
+      "options": [
+        "Shangela",
+        "Sahara Davenport",
+        "Mystique Summers Madison",
+        "Nicole Paige Brooks"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Shangela flog in Folge 1 raus, kehrte aber in Staffel 3 zurück. In All Stars 3 schaffte sie es später ins Finale."
+    },
+    {
+      "id": "core.dragrace.h04",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "iconic_moments",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Queen verabschiedete sich in der ersten Folge von Staffel 10 mit dem Kultsatz „Miss Vanjie … Miss Vanjie … Miss … Vanjie“?",
+      "options": [
+        "Kalorie Karbdashian Williams",
+        "Vanessa Vanjie Mateo",
+        "Dusty Ray Bottoms",
+        "Mayhem Miller"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der rückwärts gesprochene Abgang ging viral. In Staffel 11 kehrte Vanessa Vanjie Mateo zurück."
+    },
+    {
+      "id": "core.dragrace.h05",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "iconic_moments",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Zu welchem Whitney-Houston-Song ließ Sasha Velour im Finale von Staffel 9 Rosenblätter regnen?",
+      "options": [
+        "„I Wanna Dance with Somebody“",
+        "„It's Not Right but It's Okay“",
+        "„Greatest Love of All“",
+        "„So Emotional“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Rosen-Reveal gegen Shea Couleé gilt als einer der größten Lip-Sync-Momente. Den Titel holte Sasha danach gegen Peppermint zu „It's Not Right but It's Okay“."
+    },
+    {
+      "id": "core.dragrace.h06",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "iconic_moments",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Zu welchem Paula-Abdul-Song lip-syncten Coco Montrese und Alyssa Edwards in Staffel 5?",
+      "options": [
+        "„Straight Up“",
+        "„Opposites Attract“",
+        "„Cold Hearted“",
+        "„Forever Your Girl“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die beiden kannten sich aus der Pageant-Szene und galten als Rivalinnen. Coco Montrese gewann, Alyssa Edwards musste gehen."
+    },
+    {
+      "id": "core.dragrace.h07",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "iconic_moments",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Bei welchem Janet-Jackson-Song setzte Asia O'Hara im Finale von Staffel 10 Schmetterlinge frei?",
+      "options": [
+        "„Nasty“",
+        "„Rhythm Nation“",
+        "„All for You“",
+        "„If“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der geplante Reveal gegen Kameron Michaels lief nicht wie erhofft. Asia schied im Lip-Sync-Turnier aus."
+    },
+    {
+      "id": "core.dragrace.h08",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "snatch_game",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Mit welcher Figur gewann Jinkx Monsoon das Snatch Game in Staffel 5?",
+      "options": [
+        "Judy Garland",
+        "Little Edie (aus „Grey Gardens“)",
+        "Natasha Lyonne",
+        "Liza Minnelli"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Jinkx' Little Edie gilt als eine der besten Snatch-Game-Leistungen überhaupt. In All Stars 7 glänzte sie im Snatch Game als Judy Garland."
+    },
+    {
+      "id": "core.dragrace.h09",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "snatch_game",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche zwei Figuren spielte Bob the Drag Queen im Snatch Game von Staffel 8 abwechselnd?",
+      "options": [
+        "Whoopi Goldberg und Cher",
+        "Oprah Winfrey und Joan Rivers",
+        "Tina Turner und Liza Minnelli",
+        "Uzo Aduba und Carol Channing"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bob wechselte blitzschnell zwischen den beiden Promis hin und her und gewann damit die Challenge."
+    },
+    {
+      "id": "core.dragrace.h10",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "allstars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Queen schickte sich in „All Stars 3“ selbst nach Hause, obwohl sie zu den Besten der Woche gehörte?",
+      "options": [
+        "Thorgy Thor",
+        "Aja",
+        "BenDeLaCreme",
+        "Morgan McMichaels"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "BenDeLaCreme schrieb ihren eigenen Namen auf den Lippenstift. Sie war in Staffel 6 bereits Miss Congeniality."
+    },
+    {
+      "id": "core.dragrace.h11",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "allstars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer bestimmte im Finale von „All Stars 3“ die beiden Queens für den letzten Lip Sync?",
+      "options": [
+        "Eine Jury aus den ausgeschiedenen Queens",
+        "Die Zuschauer per Online-Abstimmung",
+        "Michelle Visage allein",
+        "Die Pit Crew"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die zuvor ausgeschiedenen Queens kehrten als Jury zurück. Am Ende siegte Trixie Mattel gegen Kennedy Davenport."
+    },
+    {
+      "id": "core.dragrace.h12",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "judges",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer saß in den Staffeln 1 und 2 als Jurorin neben RuPaul, bevor Michelle Visage kam?",
+      "options": [
+        "Carson Kressley",
+        "Merle Ginsberg",
+        "Ross Mathews",
+        "Lady Bunny"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Modejournalistin Merle Ginsberg jurierte die ersten beiden Staffeln. Ab Staffel 3 übernahm Michelle Visage."
+    },
+    {
+      "id": "core.dragrace.h13",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "judges",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher frühere „Project Runway“-Kandidat war in den Staffeln 1 bis 6 fester Juror?",
+      "options": [
+        "Tim Gunn",
+        "Christian Siriano",
+        "Michael Kors",
+        "Santino Rice"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Santino Rice saß sechs Staffeln lang in der Jury. Danach übernahmen Ross Mathews und Carson Kressley im Wechsel."
+    },
+    {
+      "id": "core.dragrace.h14",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "miss_congeniality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer war die allererste „Miss Congeniality“ (Staffel 1)?",
+      "options": [
+        "Ongina",
+        "BeBe Zahara Benet",
+        "Nina Flowers",
+        "Shannel"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Nina Flowers aus Puerto Rico wurde zudem Zweite der Staffel. Später trat sie in All Stars 1 an."
+    },
+    {
+      "id": "core.dragrace.h15",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "miss_congeniality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer wurde in Staffel 9 „Miss Congeniality“?",
+      "options": [
+        "Valentina",
+        "Nina Bo'nina Brown",
+        "Peppermint",
+        "Farrah Moan"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Valentina war ein riesiger Fan-Liebling. Später moderierte sie gemeinsam mit Lolita Banana „Drag Race México“."
+    },
+    {
+      "id": "core.dragrace.h16",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "miss_congeniality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer wurde in Staffel 11 „Miss Congeniality“?",
+      "options": [
+        "Nina West",
+        "Vanessa Vanjie Mateo",
+        "Silky Nutmeg Ganache",
+        "Plastique Tiara"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nina West aus Columbus (Ohio) ist für ihr soziales Engagement bekannt. Später brachte sie Kinder-Musikalben heraus."
+    },
+    {
+      "id": "core.dragrace.h17",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "miss_congeniality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Queen wurde in Staffel 10 „Miss Congeniality“?",
+      "options": [
+        "Asia O'Hara",
+        "Miz Cracker",
+        "Blair St. Clair",
+        "Monét X Change"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Monét X Change, bekannt für ihr Schwamm-Kleid, gewann später All Stars 4 gemeinsam mit Trinity the Tuck."
+    },
+    {
+      "id": "core.dragrace.h18",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "allstars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Queen aus „Canada's Drag Race“ gewann 2023 „All Stars 8“?",
+      "options": [
+        "Priyanka",
+        "Jimbo",
+        "Rita Baga",
+        "Kimora Blac"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Jimbo, ein Clown aus Kanada, überzeugte mit bizarren Comedy-Looks. Bekannt wurde sie in der ersten Staffel von „Canada's Drag Race“."
+    },
+    {
+      "id": "core.dragrace.h19",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "allstars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann 2024 „All Stars 9“, in der die Queens für wohltätige Zwecke antraten?",
+      "options": [
+        "Plastique Tiara",
+        "Roxxxy Andrews",
+        "Vanessa Vanjie Mateo",
+        "Angeria Paris VanMicheals"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In All Stars 9 schied niemand aus; das Preisgeld ging an gemeinnützige Organisationen. Angeria Paris VanMicheals war zuvor Finalistin in Staffel 14."
+    },
+    {
+      "id": "core.dragrace.h20",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann 2022 die erste Staffel von „RuPaul's Drag Race UK vs the World“?",
+      "options": [
+        "Blu Hydrangea",
+        "Mo Heart",
+        "Janey Jacké",
+        "Baga Chipz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Blu Hydrangea aus Nordirland siegte. Mo Heart gewann dann 2024 die zweite Staffel."
+    },
+    {
+      "id": "core.dragrace.h21",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann 2022 die erste Staffel von „Canada's Drag Race: Canada vs the World“?",
+      "options": [
+        "Silky Nutmeg Ganache",
+        "Anita Wigl'it",
+        "Ra'Jah O'Hara",
+        "Jimbo"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ra'Jah O'Hara, bekannt aus US-Staffel 11 und All Stars 6, holte sich hier endlich eine Krone."
+    },
+    {
+      "id": "core.dragrace.h22",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann die erste Staffel von „RuPaul's Drag Race Down Under“ (2021)?",
+      "options": [
+        "Spankie Jackzon",
+        "Kita Mean",
+        "Isis Avis Loren",
+        "Courtney Act"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Kita Mean aus Neuseeland gewann die erste Staffel. Neben RuPaul und Michelle Visage saß Comedian Rhys Nicholson in der Jury."
+    },
+    {
+      "id": "core.dragrace.h23",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann die erste Staffel von „Drag Race Holland“ (2020)?",
+      "options": [
+        "Envy Peru",
+        "Paloma",
+        "Carmen Farala",
+        "Elecktra Bionic"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Envy Peru gewann den niederländischen Ableger, moderiert von Fred van Leer. Envy Peru stammt ursprünglich aus Peru."
+    },
+    {
+      "id": "core.dragrace.h24",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer moderiert „Drag Race España“?",
+      "options": [
+        "Nicky Doll",
+        "Pangina Heals",
+        "Priscilla",
+        "Supremme de Luxe"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Supremme de Luxe ist eine Größe der spanischen Drag-Szene und moderiert die Show seit der ersten Staffel (Stand: 2025). Die erste Staffel (2021) gewann Carmen Farala."
+    },
+    {
+      "id": "core.dragrace.h25",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche ehemalige US-Kandidatin moderiert „Drag Race France“?",
+      "options": [
+        "Gigi Goode",
+        "Nicky Doll",
+        "Jan",
+        "Brita"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nicky Doll trat in US-Staffel 12 an und moderiert „Drag Race France“ seit der ersten Staffel (Stand: 2025). Die erste Staffel von Drag Race France (2022) gewann Paloma."
+    },
+    {
+      "id": "core.dragrace.h26",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer moderierte „Drag Race Thailand“ gemeinsam mit Art Arya?",
+      "options": [
+        "Kim Chi",
+        "Supremme de Luxe",
+        "Pangina Heals",
+        "Priyanka"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Pangina Heals war später selbst Kandidatin in „UK vs the World“. Die erste Thailand-Staffel gewann Natalia Pliacam."
+    },
+    {
+      "id": "core.dragrace.h27",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann 2022 die erste Staffel von „Drag Race Philippines“?",
+      "options": [
+        "Precious Paula Nicole",
+        "Natalia Pliacam",
+        "Kita Mean",
+        "Icesis Couture"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Precious Paula Nicole holte die Krone; moderiert wurde die Staffel von Paolo Ballesteros, bekannt für spektakuläre Make-up-Verwandlungen."
+    },
+    {
+      "id": "core.dragrace.h28",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Queen gewann mit 19 Jahren die dritte Staffel von „Drag Race UK“?",
+      "options": [
+        "Danny Beard",
+        "Lawrence Chaney",
+        "Ginger Johnson",
+        "Krystal Versace"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Krystal Versace ist die jüngste Siegerin von Drag Race UK (Stand: 2025). Lawrence Chaney gewann Staffel 2, Danny Beard Staffel 4."
+    },
+    {
+      "id": "core.dragrace.h29",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Queen war in Staffel 13 der erste trans Mann im US-Hauptformat?",
+      "options": [
+        "Kandy Muse",
+        "Gottmik",
+        "Utica Queen",
+        "Olivia Lux"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gottmik ist Make-up-Artist in Los Angeles und erreichte das Finale. Er wurde für seine monochromen, kunstvollen Looks bekannt."
+    },
+    {
+      "id": "core.dragrace.h30",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "queens",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Ballerina war die erste Kanadierin in der US-Hauptstaffel und wurde später Jurorin bei „Canada's Drag Race“?",
+      "options": [
+        "Priyanka",
+        "Jimbo",
+        "Brooke Lynn Hytes",
+        "Lady Camden"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Brooke Lynn Hytes wurde in Staffel 11 Zweite. Bei „Canada's Drag Race“ sitzt sie seit der ersten Staffel in der Jury (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.h31",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "rupaul",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt RuPauls erste Autobiografie aus dem Jahr 1995?",
+      "options": [
+        "„GuRu“",
+        "„The House of Hidden Meanings“",
+        "„Workin' It!“",
+        "„Lettin It All Hang Out“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Lettin It All Hang Out“ erschien auf dem Höhepunkt seines Popruhms. 2024 folgten die Memoiren „The House of Hidden Meanings“."
+    },
+    {
+      "id": "core.dragrace.h32",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "history",
+      "type": "number_input",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Staffeln der US-Hauptshow „RuPaul's Drag Race“ waren bis Ende 2024 ausgestrahlt?",
+      "answer": {
+        "value": 16,
+        "tolerance": 0
+      },
+      "explanation": "Staffel 16 mit Siegerin Nymphia Wind lief 2024. Die All-Stars-Staffeln zählen separat."
+    },
+    {
+      "id": "core.dragrace.h33",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "snatch_game",
+      "type": "number_input",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Staffel der US-Hauptshow gab es das allererste Snatch Game?",
+      "answer": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "Das Snatch Game wurde in Staffel 2 eingeführt und ist seitdem fester Bestandteil fast jeder Staffel (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.h34",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Zu welchem Ariana-Grande-Song verlor Valentina in Staffel 9 den Lip Sync, den sie mit einer Maske begonnen hatte?",
+      "options": [
+        "„Into You“",
+        "„Greedy“",
+        "„Problem“",
+        "„Side to Side“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Valentina kannte den Text nicht sicher und verbarg den Mund hinter einer Maske. RuPaul bat sie, sie abzunehmen – danach schickte er sie gegen Nina Bo'nina Brown nach Hause."
+    },
+    {
+      "id": "core.dragrace.h35",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie hieß in Staffel 13 der Raum, in den die Verliererinnen der Auftakt-Lip-Syncs geschickt wurden?",
+      "options": [
+        "Bottom Lounge",
+        "Sashay Suite",
+        "Shantay Salon",
+        "Porkchop Parlor"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Name erinnert an Victoria „Porkchop“ Parker, die erste ausgeschiedene Queen der Show. In der Premiere von Staffel 13 lip-syncten alle Queens paarweise gegeneinander."
+    },
+    {
+      "id": "core.dragrace.h36",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche zwei Queens schickte RuPaul in Staffel 8 per „Double Sashay“ gleichzeitig nach Hause?",
+      "options": [
+        "Laila McQueen und Dax ExclamationPoint",
+        "Naysha Lopez und Cynthia Lee Fontaine",
+        "Acid Betty und Robbie Turner",
+        "Thorgy Thor und Derrick Barry"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Beide hatten RuPaul im Lip Sync nicht überzeugt. Ein Double Sashay ist in der Geschichte der Show eine Seltenheit (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.h37",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "„All Stars 5“: Wer musste gehen, wenn die Lip Sync Assassin das Duell gewann?",
+      "options": [
+        "Die Queen, die die Siegerin der Woche ausgewählt hatte",
+        "Die Siegerin der Woche selbst",
+        "Die Queen mit den meisten Stimmen der übrigen Queens",
+        "Beide Queens aus der Bottom Two"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Siegte die Top-Queen, ging die von ihr gewählte Queen. Siegte die Assassin, entschied die Gruppenwahl der anderen Queens."
+    },
+    {
+      "id": "core.dragrace.h38",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Queens traten im Lip-Sync-Turnier des Staffel-9-Finales an?",
+      "options": [
+        "Drei",
+        "Vier",
+        "Fünf",
+        "Sechs"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Sasha Velour, Shea Couleé, Peppermint und Trinity Taylor duellierten sich paarweise. Die beiden Siegerinnen lip-syncten dann um die Krone."
+    },
+    {
+      "id": "core.dragrace.h39",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Queen verblüffte in Staffel 5 bei einem Lip Sync mit einer Perücke unter der Perücke?",
+      "options": [
+        "Detox",
+        "Jade Jolie",
+        "Roxxxy Andrews",
+        "Coco Montrese"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Roxxxy Andrews zog ihre Perücke ab – darunter kam eine zweite zum Vorschein. Der Wig Reveal gilt als Klassiker; Roxxxy erreichte später das Finale."
+    },
+    {
+      "id": "core.dragrace.e41",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man in der Drag-Szene die erfahrene Queen, die eine Anfängerin anleitet und ihr oft ihren Nachnamen weitergibt?",
+      "options": [
+        "Drag Mother",
+        "Pit Mother",
+        "Werk Mother",
+        "Queen Bee"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die „Drag Mother“ bringt ihren „Drag Daughters“ Schminken, Auftreten und Showbusiness bei. So entstehen ganze Drag-Familien."
+    },
+    {
+      "id": "core.dragrace.e42",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum tragen mehrere Queens denselben Nachnamen, etwa „Davenport“ oder „O'Hara“?",
+      "options": [
+        "Sie sind leibliche Geschwister",
+        "Sie gehören zur selben Drag-Familie",
+        "Die Produktion vergibt die Namen",
+        "Sie kommen aus derselben Stadt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Drag-Töchter übernehmen häufig den Nachnamen ihrer Drag-Mutter. So gehören zum Beispiel Kennedy Davenport und Sahara Davenport zur selben Familie."
+    },
+    {
+      "id": "core.dragrace.e43",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet es, wenn ein Drag-Look als „fishy“ bezeichnet wird?",
+      "options": [
+        "Er ist mit Pailletten wie Fischschuppen besetzt",
+        "Er ist misslungen und riecht nach Kleber",
+        "Er wirkt sehr feminin und täuschend echt weiblich",
+        "Er ist im Meerjungfrauen-Stil gehalten"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Fishy“ ist ein Kompliment für besonders weiblich wirkendes Drag. Der Begriff ist allerdings umstritten und wird heute seltener benutzt."
+    },
+    {
+      "id": "core.dragrace.e44",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist mit einem „Kiki“ gemeint?",
+      "options": [
+        "Ein schneller Kostümwechsel",
+        "Ein kreischender Jubelschrei",
+        "Ein spezieller Schminkpinsel",
+        "Ein lockeres Treffen zum Plaudern und Tratschen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ein „Kiki“ ist ein entspanntes Beisammensein unter Freundinnen. Bekannt wurde der Ausdruck auch durch den Song „Let's Have a Kiki“ der Scissor Sisters."
+    },
+    {
+      "id": "core.dragrace.e45",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was heißt es, wenn eine Queen sagt, ihr Gesicht sei „beat“?",
+      "options": [
+        "Ihr Make-up ist perfekt geschminkt",
+        "Sie ist erschöpft",
+        "Sie hat sich verletzt",
+        "Sie hat sich abgeschminkt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Beat“ oder „beat face“ steht für ein makelloses, kunstvoll aufgetragenes Make-up. Man sagt auch „to beat your mug“."
+    },
+    {
+      "id": "core.dragrace.e46",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was meinen Queens, wenn sie von ihrem „Mug“ sprechen?",
+      "options": [
+        "Ihre Kaffeetasse",
+        "Ihr (geschminktes) Gesicht",
+        "Ihre Perücke",
+        "Ihre High Heels"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Mug“ ist Slang für das Gesicht. „Mug is beat“ bedeutet also: Das Make-up sitzt perfekt."
+    },
+    {
+      "id": "core.dragrace.e47",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet „I'm gagging!“ im Drag-Slang?",
+      "options": [
+        "Mir ist schlecht",
+        "Ich muss gleich lachen",
+        "Ich bin völlig hingerissen und sprachlos",
+        "Ich habe Lampenfieber"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Gagging“ beschreibt, dass einem vor Begeisterung die Luft wegbleibt – etwa bei einem spektakulären Look."
+    },
+    {
+      "id": "core.dragrace.e48",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was tut jemand, der „the tea“ verschüttet („spill the tea“)?",
+      "options": [
+        "Er macht sich lächerlich",
+        "Er gibt eine Party aus",
+        "Er verliert einen Wettbewerb",
+        "Er erzählt den neuesten Klatsch"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Tea“ steht für Klatsch und Neuigkeiten. Wer „the tea“ verschüttet, packt also aus."
+    },
+    {
+      "id": "core.dragrace.e49",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet es, wenn man etwas „clockt“ (to clock)?",
+      "options": [
+        "Man bemerkt etwas, das eigentlich verborgen bleiben sollte",
+        "Man stoppt die Zeit",
+        "Man lobt jemanden überschwänglich",
+        "Man schickt jemanden nach Hause"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„To clock“ heißt erkennen oder durchschauen. Eine Queen „clockt“ zum Beispiel einen Makel im Make-up der Konkurrenz."
+    },
+    {
+      "id": "core.dragrace.e50",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie ist es gemeint, wenn ein Outfit im Drag-Slang „sickening“ genannt wird?",
+      "options": [
+        "Als Kritik: Es ist geschmacklos",
+        "Als großes Kompliment: Es ist umwerfend",
+        "Es ist zu warm für die Bühne",
+        "Es wurde schon einmal getragen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Wie viele Ausdrücke aus der Ballroom-Szene dreht „sickening“ die Wortbedeutung um. Gemeint ist: so gut, dass es fast wehtut."
+    },
+    {
+      "id": "core.dragrace.e51",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist eine „Pageant Queen“?",
+      "options": [
+        "Eine Queen, die nur Comedy macht",
+        "Eine Queen, die nur online auftritt",
+        "Eine Queen aus der Welt der Drag-Schönheitswettbewerbe",
+        "Die Siegerin einer Drag-Race-Staffel"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Pageant Queens treten bei Wettbewerben wie „Miss Continental“ an und gelten als besonders elegant und poliert."
+    },
+    {
+      "id": "core.dragrace.e52",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man Künstlerinnen und Künstler, die auf der Bühne eine übertrieben männliche Figur verkörpern?",
+      "options": [
+        "Drag Princes",
+        "Drag Lords",
+        "Drag Barons",
+        "Drag Kings"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Drag Kings sind das Gegenstück zu Drag Queens. Sie spielen mit Bart, Anzug und männlichen Posen."
+    },
+    {
+      "id": "core.dragrace.e53",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bezeichnet „Camp“?",
+      "options": [
+        "Einen bewusst übertriebenen, ironisch-theatralischen Stil",
+        "Das Zeltlager der Queens während der Dreharbeiten",
+        "Einen schlichten, minimalistischen Look",
+        "Eine bestimmte Perückenfarbe"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Camp feiert das Künstliche und Überzogene. 2019 war „Camp: Notes on Fashion“ sogar das Motto der Met Gala."
+    },
+    {
+      "id": "core.dragrace.e54",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist eine „Lace Front“?",
+      "options": [
+        "Ein Korsett mit Spitzenbesatz",
+        "Eine Perücke mit feinem Spitzenansatz für einen natürlichen Haaransatz",
+        "Ein Kleid mit Schleppe",
+        "Ein Paar besonders hoher Stiefel"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bei einer Lace-Front-Perücke sind die Haare vorn in eine dünne Spitze geknüpft. Sie wird festgeklebt und ist dann kaum zu erkennen."
+    },
+    {
+      "id": "core.dragrace.e55",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welcher Make-up-Technik verändern Queens durch helle und dunkle Schattierungen die Form ihres Gesichts?",
+      "options": [
+        "Baking",
+        "Stippling",
+        "Contouring",
+        "Blending"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Beim Contouring werden Wangenknochen, Nase und Kinn mit dunklen Tönen modelliert und mit hellen hervorgehoben."
+    },
+    {
+      "id": "core.dragrace.e56",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum reiben viele Queens ihre Augenbrauen mit einem Klebestift ein?",
+      "options": [
+        "Damit sie nicht ausfallen",
+        "Damit falsche Wimpern besser halten",
+        "Damit sie im Scheinwerferlicht glänzen",
+        "Um sie flach zu verdecken und höher neu aufzumalen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die mit Kleber angelegten Brauen werden überschminkt. Darüber malen die Queens eine neue, höher gewölbte Braue."
+    },
+    {
+      "id": "core.dragrace.e57",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet es im Drag-Slang, wenn jemand etwas „slayed“?",
+      "options": [
+        "Er hat es grandios gemeistert",
+        "Er hat es ruiniert",
+        "Er hat es verschlafen",
+        "Er hat es abgeschrieben"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Slay“ heißt wörtlich „töten“. Im Slang bedeutet es, etwas mit Bravour zu erledigen."
+    },
+    {
+      "id": "core.dragrace.e58",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Tanzstil aus der New Yorker Ballroom-Szene wurde 1990 durch einen Madonna-Hit weltberühmt?",
+      "options": [
+        "Twerking",
+        "Voguing",
+        "Breakdance",
+        "Krumping"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Voguing imitiert Model-Posen wie aus der Zeitschrift „Vogue“. Madonnas Song „Vogue“ brachte den Tanz in den Mainstream."
+    },
+    {
+      "id": "core.dragrace.e59",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Voguing-Bewegung ist nach einem Tier benannt, weil man dabei in tiefer Hocke vorwärts hüpft?",
+      "options": [
+        "Frog Jump",
+        "Cat Crawl",
+        "Duckwalk",
+        "Bunny Hop"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Duckwalk gehört neben Catwalk, Hand Performance, Floor Performance und Spins und Dips zu den fünf Elementen des Vogue Femme."
+    },
+    {
+      "id": "core.dragrace.e60",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißen die familienähnlichen Gruppen der Ballroom-Szene, die von einer „Mother“ geführt werden?",
+      "options": [
+        "Clans",
+        "Crews",
+        "Lodges",
+        "Houses"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bekannte Houses sind etwa LaBeija, Xtravaganza oder Ninja. Sie bieten vielen jungen queeren Menschen ein Zuhause."
+    },
+    {
+      "id": "core.dragrace.e61",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet der Ballroom-Ausruf „Tens across the board!“?",
+      "options": [
+        "Alle Juroren geben die Höchstwertung",
+        "Alle Teilnehmenden sind ausgeschieden",
+        "Es gibt zehn Gewinnerinnen",
+        "Die Show dauert zehn Minuten länger"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bei Balls bewerten Juroren mit Zahlen von eins bis zehn. „Tens across the board“ ist die bestmögliche Bewertung."
+    },
+    {
+      "id": "core.dragrace.e62",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was wird im Ballroom und auf dem Laufsteg mit „Category is …“ angekündigt?",
+      "options": [
+        "Die Siegerin der Woche",
+        "Das Thema, zu dem die Looks passen müssen",
+        "Der Song für den Lip Sync",
+        "Die Höhe des Preisgelds"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Auf Balls treten Teilnehmende in Kategorien wie „Realness“ oder „Face“ an. RuPaul greift die Formel für die Laufstegthemen auf."
+    },
+    {
+      "id": "core.dragrace.e63",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "terms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man Teilnehmerinnen von „RuPaul's Drag Race“ umgangssprachlich?",
+      "options": [
+        "Ru Stars",
+        "Paulettes",
+        "Ru Girls",
+        "Racers"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Wer einmal in der Show war, bleibt ein „Ru Girl“ – auch Jahre später auf Tournee oder bei DragCon."
+    },
+    {
+      "id": "core.dragrace.e64",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Worauf spielt der Name „Drag Race“ an?",
+      "options": [
+        "Auf Pferderennen",
+        "Auf einen Schönheitswettbewerb",
+        "Auf einen Staffellauf",
+        "Auf Beschleunigungsrennen mit Autos"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Drag Racing“ sind kurze Sprintrennen mit Autos. Deshalb sagt RuPaul auch „start your engines“."
+    },
+    {
+      "id": "core.dragrace.e65",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wofür wird die erste Staffel (2009) von Fans gern aufgezogen?",
+      "options": [
+        "Für ihren verschwommenen Weichzeichner-Look",
+        "Weil sie nur in Schwarz-Weiß lief",
+        "Weil RuPaul nicht moderierte",
+        "Weil sie nur drei Folgen hatte"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wegen der stark weichgezeichneten Bilder sprechen Fans scherzhaft vom „Vaseline-Filter“. Später wurde die Staffel neu aufbereitet."
+    },
+    {
+      "id": "core.dragrace.e66",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die große Hauptaufgabe jeder Folge, nach der die Jury urteilt?",
+      "options": [
+        "Mega Challenge",
+        "Maxi Challenge",
+        "Main Event",
+        "Grand Challenge"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Vor der Maxi Challenge gibt es oft eine kleinere Mini Challenge, deren Siegerin einen Vorteil erhält."
+    },
+    {
+      "id": "core.dragrace.e67",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was müssen die Queens in einer „Ball“-Challenge tun?",
+      "options": [
+        "Mit einem Partner einen Walzer tanzen",
+        "Auf einem Ball als Kellnerin arbeiten",
+        "Mehrere Looks zu vorgegebenen Kategorien zeigen, einen davon selbst genäht",
+        "Einen Ball für die Jury organisieren"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bei einem Ball präsentieren die Queens meist drei Looks hintereinander. Der letzte entsteht oft aus Materialien, die sie im Werk Room verarbeiten müssen."
+    },
+    {
+      "id": "core.dragrace.e68",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist ein „Rusical“?",
+      "options": [
+        "Eine Doku über RuPauls Leben",
+        "Ein Duett mit RuPaul",
+        "Ein Talentwettbewerb für Musikinstrumente",
+        "Eine Musical-Challenge, bei der die Queens singen und tanzen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Name verbindet „Ru“ und „Musical“. Die Queens playbacken dabei auf eigens produzierte Songs und tanzen eine Choreografie."
+    },
+    {
+      "id": "core.dragrace.e69",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Worum geht es in der klassischen „Makeover“-Challenge?",
+      "options": [
+        "Die Queens verwandeln Gäste ohne Drag-Erfahrung in Drag",
+        "Die Queens renovieren den Werk Room",
+        "Die Queens bekommen selbst ein Styling vom Profi",
+        "Die Queens tauschen ihre Outfits untereinander"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Oft sind es Familienangehörige, Sportler oder Prominente. Die Jury achtet auf die „Familienähnlichkeit“ zwischen Queen und Gast."
+    },
+    {
+      "id": "core.dragrace.e70",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was gehört zu einer typischen „Girl Group“-Challenge?",
+      "options": [
+        "Als Backgroundtänzerinnen einer echten Band auftreten",
+        "Eigene Strophen für einen RuPaul-Song schreiben und performen",
+        "Eine Band gründen und ein Instrument lernen",
+        "Eine Girlgroup-Perücke nachstylen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Queens texten meist eigene Verse oder Raps und treten in Gruppen auf. So entstanden einige Fan-Lieblinge der Show."
+    },
+    {
+      "id": "core.dragrace.e71",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bei welcher Challenge machen sich die Queens in Stand-up-Manier über Ehrengäste und Jury lustig?",
+      "options": [
+        "Snatch Game",
+        "Ball",
+        "Roast",
+        "Reading Challenge"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Beim Roast müssen die Queens auf einer Bühne derbe, aber liebevolle Witze über Prominente machen. Sie gilt als eine der schwersten Challenges."
+    },
+    {
+      "id": "core.dragrace.e72",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was müssen die Queens in einer Design-Challenge mit „unconventional materials“ tun?",
+      "options": [
+        "Ohne Make-up auf den Laufsteg gehen",
+        "Ein Outfit ohne Nähmaschine nähen lassen",
+        "Eine Perücke aus echtem Haar knüpfen",
+        "Ein Outfit aus ungewöhnlichen Materialien bauen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Schon Staffel 1 hatte eine solche Challenge. Verwendet wurden etwa Süßigkeiten, Partydeko oder Baumarktartikel."
+    },
+    {
+      "id": "core.dragrace.e73",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Womit lästern die Queens in der beliebten „Puppet“-Mini-Challenge übereinander?",
+      "options": [
+        "Mit Handpuppen, die die Konkurrentinnen darstellen",
+        "Mit Marionetten von RuPaul",
+        "Mit Pappaufstellern der Jury",
+        "Mit Barbie-Puppen in Mini-Outfits"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Jede Queen spielt mit einer Puppe eine andere Queen nach. Die Mini-Challenge ist eine Spielart des „Reading“."
+    },
+    {
+      "id": "core.dragrace.e74",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Rolle übernimmt RuPaul im „Snatch Game“?",
+      "options": [
+        "Eine Kandidatin",
+        "Den Moderator der Spielshow",
+        "Ein Jurymitglied hinter der Bühne",
+        "Den Kameramann"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "RuPaul stellt als Showmaster die Fragen. Die Queens antworten als Prominente, oft neben echten Gaststars als Mitspielern."
+    },
+    {
+      "id": "core.dragrace.e75",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die beiden schwächsten Queens einer Woche, die anschließend lip-syncen müssen?",
+      "options": [
+        "Last Two",
+        "Lower Deck",
+        "Bottom Two",
+        "Low Pair"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Am anderen Ende stehen die „Tops“. Queens dazwischen sind „safe“ und kommen ohne ausführliche Kritik weiter."
+    },
+    {
+      "id": "core.dragrace.e76",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet es, wenn eine Queen in einer Folge „safe“ ist?",
+      "options": [
+        "Sie ist bis zum Finale vor dem Ausscheiden geschützt",
+        "Sie hat die Maxi Challenge gewonnen",
+        "Sie darf in der nächsten Folge aussetzen",
+        "Sie ist weder unter den Besten noch den Schwächsten und kommt weiter"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die sicheren Queens verlassen die Bühne vor der Kritik. Die Jury bespricht dann nur die Besten und die Schwächsten."
+    },
+    {
+      "id": "core.dragrace.e77",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist mit der „Entrance Line“ einer Queen gemeint?",
+      "options": [
+        "Ihr erster Spruch beim Betreten des Werk Rooms",
+        "Ihre Reihenfolge beim Laufsteg",
+        "Ihr Abschiedssatz auf dem Spiegel",
+        "Ihr Bewerbungsvideo"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Mit dem Auftritt in Folge 1 wollen die Queens sofort Eindruck machen. Manche Entrance Lines wurden zu Kultzitaten."
+    },
+    {
+      "id": "core.dragrace.e78",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was erhält die Siegerin einer Staffel traditionell neben dem Preisgeld?",
+      "options": [
+        "Einen goldenen Pokal",
+        "Eine Krone und ein Zepter",
+        "Eine goldene Perücke",
+        "Einen Sportwagen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Krone und Zepter überreicht RuPaul nach dem letzten Lip Sync. Die Siegerinnen tragen sie oft noch Jahre später bei Auftritten."
+    },
+    {
+      "id": "core.dragrace.e79",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Titel trägt die Siegerin einer regulären US-Staffel?",
+      "options": [
+        "„Queen of the Universe“",
+        "„Miss Drag America“",
+        "„America's Next Drag Superstar“",
+        "„America's Drag Icon“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Den Titel verkündet RuPaul im Finale. Bei All Stars zieht die Siegerin dagegen in die „Hall of Fame“ ein."
+    },
+    {
+      "id": "core.dragrace.e80",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch war das Preisgeld der Siegerin über viele Staffeln hinweg, etwa von Staffel 4 bis 14?",
+      "options": [
+        "10.000 US-Dollar",
+        "50.000 US-Dollar",
+        "1 Million US-Dollar",
+        "100.000 US-Dollar"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In Staffel 1 gab es noch 20.000 US-Dollar. Ab Staffel 15 wurde das Preisgeld auf 200.000 US-Dollar verdoppelt (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.e81",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Ausruf holt RuPaul die Queens nach der Jury-Beratung zurück auf die Bühne?",
+      "options": [
+        "„Bring back my girls!“",
+        "„Ladies, come on down!“",
+        "„Queens to the stage!“",
+        "„Back to the runway!“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Während die Jury berät, warten die Queens in „Untucked“. Mit „Bring back my girls!“ geht es dann an die Urteilsverkündung."
+    },
+    {
+      "id": "core.dragrace.e82",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchen Worten beginnt RuPaul die Ankündigung des „Lip Sync for Your Life“?",
+      "options": [
+        "„The time is now, ladies.“",
+        "„Two queens stand before me.“",
+        "„Let the music play.“",
+        "„Ladies, prepare to battle.“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Es folgt: „This is your last chance to impress me and save yourself from elimination. The time has come for you to lip sync … for your life!“"
+    },
+    {
+      "id": "core.dragrace.e83",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Ausruf, zugleich ein RuPaul-Song von 2014, fordert dazu auf, selbstbewusst über den Laufsteg zu stolzieren?",
+      "options": [
+        "„Strut Your Stuff“",
+        "„Work the Runway“",
+        "„Sissy That Walk“",
+        "„Walk It Out“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Sissy That Walk“ stammt vom Album „Born Naked“. Der Titel wurde schnell zum geflügelten Wort unter Fans."
+    },
+    {
+      "id": "core.dragrace.e84",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Von welcher Queen stammt das berühmte Meme „And I oop—“?",
+      "options": [
+        "Shangela",
+        "Alyssa Edwards",
+        "Vanessa Vanjie Mateo",
+        "Jasmine Masters"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Jasmine Masters war Kandidatin in Staffel 7. Der Ausruf aus einem ihrer YouTube-Videos wurde zu einem der bekanntesten Internet-Memes."
+    },
+    {
+      "id": "core.dragrace.e85",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "rupaul",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Spitznamen hat RuPaul unter den Queens?",
+      "options": [
+        "Mama Ru",
+        "Queen Ru",
+        "Auntie Paul",
+        "Big Ru"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Für viele Queens ist RuPaul Gastgeber, Mentor und „Mutterfigur“ zugleich – daher „Mama Ru“."
+    },
+    {
+      "id": "core.dragrace.e86",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "rupaul",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lautet RuPauls bürgerlicher Nachname?",
+      "options": [
+        "Paulson",
+        "Charles",
+        "Johnson",
+        "Andrews"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "RuPaul heißt mit vollem Namen RuPaul Andre Charles. „RuPaul“ ist also tatsächlich sein Vorname."
+    },
+    {
+      "id": "core.dragrace.e87",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "rupaul",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die von RuPaul und World of Wonder gegründete Drag-Messe mit Fans, Queens und Ständen?",
+      "options": [
+        "DragFest",
+        "QueenCon",
+        "RuPaul's DragCon",
+        "Ru World Expo"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die erste DragCon fand 2015 in Los Angeles statt. Später kamen Ableger in New York und London hinzu."
+    },
+    {
+      "id": "core.dragrace.e88",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Worum geht es bei „RuPaul's Secret Celebrity Drag Race“?",
+      "options": [
+        "Queens treten verdeckt gegen Prominente im Autorennen an",
+        "RuPaul moderiert verkleidet eine Promi-Talkshow",
+        "Promis erraten, welche Queen sich hinter einer Maske versteckt",
+        "Prominente werden von früheren Queens in Drag verwandelt und treten an"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Promis bleiben bis zum Schluss hinter ihren Drag-Namen verborgen. Ihre „Drag Mothers“ sind bekannte Ru Girls. Gesammelt wird für einen guten Zweck."
+    },
+    {
+      "id": "core.dragrace.e89",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "judges",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche zwei Juroren wechseln sich seit Staffel 7 regelmäßig auf dem dritten Jurystuhl neben RuPaul und Michelle Visage ab?",
+      "options": [
+        "Ross Mathews und Carson Kressley",
+        "Graham Norton und Alan Carr",
+        "Santino Rice und Billy B",
+        "Andy Cohen und Neil Patrick Harris"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ross Mathews und Carson Kressley sind seit 2015 feste Gesichter der Hauptjury (Stand: 2025). Dazu kommen jede Woche Gastjuroren."
+    },
+    {
+      "id": "core.dragrace.e90",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "judges",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Popstar war in der ersten Folge von Staffel 9 Gastjurorin – und verkleidete sich zuvor als Kandidatin?",
+      "options": [
+        "Ariana Grande",
+        "Lady Gaga",
+        "Katy Perry",
+        "Christina Aguilera"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Lady Gaga betrat den Werk Room zunächst unerkannt als Queen. Fans feiern die Folge bis heute als Highlight."
+    },
+    {
+      "id": "core.dragrace.e91",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher britische Talkshow-Moderator sitzt bei „RuPaul's Drag Race UK“ regelmäßig in der Jury?",
+      "options": [
+        "Jonathan Ross",
+        "James Corden",
+        "Graham Norton",
+        "Piers Morgan"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Graham Norton wechselt sich mit dem Comedian Alan Carr ab (Stand: 2025). Michelle Visage ist wie im US-Original dabei."
+    },
+    {
+      "id": "core.dragrace.e92",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchen Ländern stammen die Queens bei „RuPaul's Drag Race Down Under“?",
+      "options": [
+        "Australien und Südafrika",
+        "Neuseeland und Fidschi",
+        "Australien und Indonesien",
+        "Australien und Neuseeland"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die erste Staffel wurde 2021 in Neuseeland gedreht. Im Namen steht „Down Under“ für beide Länder am anderen Ende der Welt."
+    },
+    {
+      "id": "core.dragrace.e93",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche für ihre Korsetts berühmte Queen gewann Staffel 7?",
+      "options": [
+        "Violet Chachki",
+        "Ginger Minj",
+        "Pearl",
+        "Katya"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Violet Chachki fiel durch extrem geschnürte Taillen auf. Sie wurde 2018 sogar zur Met Gala eingeladen."
+    },
+    {
+      "id": "core.dragrace.e94",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer gewann 2022 Staffel 14 von „RuPaul's Drag Race“?",
+      "options": [
+        "Lady Camden",
+        "Willow Pill",
+        "Angeria Paris VanMicheals",
+        "Daya Betty"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Willow Pill überzeugte mit schrägem Humor und Konzept-Looks. Sie spricht offen über ihre chronische Erkrankung Zystinose."
+    },
+    {
+      "id": "core.dragrace.e95",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "allstars",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Queen wurde in „All Stars 7“, in der nur frühere Siegerinnen antraten, zur „Queen of All Queens“ gekrönt?",
+      "options": [
+        "Trinity the Tuck",
+        "Raja",
+        "Jinkx Monsoon",
+        "Monét X Change"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Jinkx Monsoon hatte bereits Staffel 5 gewonnen. Damit gewann sie als erste Queen sowohl eine reguläre Staffel als auch All Stars."
+    },
+    {
+      "id": "core.dragrace.e98",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "queens",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Drag-Race-Queen spielte 2018 in „A Star Is Born“ neben Lady Gaga mit?",
+      "options": [
+        "Trixie Mattel",
+        "Shangela",
+        "Bianca Del Rio",
+        "Sasha Velour"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Shangela spielt im Film die Moderatorin der Drag-Bar, in der Lady Gagas Figur entdeckt wird."
+    },
+    {
+      "id": "core.dragrace.e99",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "queens",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wofür ist Sasha Velour optisch besonders bekannt?",
+      "options": [
+        "Sie trägt immer eine Maske",
+        "Sie zeigt sich stets mit Vollbart",
+        "Sie tritt häufig mit Glatze auf",
+        "Sie trägt nur Schwarz-Weiß"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sasha Velour nimmt in Auftritten gern dramatisch die Perücke ab. Ihre Glatze ist zum Markenzeichen geworden."
+    },
+    {
+      "id": "core.dragrace.e100",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "lipsync",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer entscheidet in einer regulären US-Staffel, welche Queen nach dem „Lip Sync for Your Life“ bleiben darf?",
+      "options": [
+        "Michelle Visage",
+        "Die übrigen Queens",
+        "Das Publikum per Abstimmung",
+        "RuPaul"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Jury gibt zwar Kritik, doch das letzte Wort hat RuPaul. Er verkündet: „Shantay, you stay“ oder „Sashay away“."
+    },
+    {
+      "id": "core.dragrace.h40",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Land startete 2018 der erste offizielle internationale Ableger der „Drag Race“-Reihe?",
+      "options": [
+        "Thailand",
+        "Großbritannien",
+        "Kanada",
+        "Australien"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Drag Race Thailand“ wurde von Art Arya und Pangina Heals moderiert. Der britische Ableger folgte erst 2019."
+    },
+    {
+      "id": "core.dragrace.h41",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Zu welchem Sender wechselte „RuPaul's Drag Race“ 2017 mit Staffel 9?",
+      "options": [
+        "MTV",
+        "VH1",
+        "Bravo",
+        "Netflix"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nach acht Staffeln bei Logo lief die Show ab Staffel 9 bei VH1. Seit Staffel 15 ist sie bei MTV zu sehen (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.h42",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Queen wurde in Staffel 4 disqualifiziert?",
+      "options": [
+        "Sharon Needles",
+        "Phi Phi O'Hara",
+        "Willam",
+        "Latrice Royale"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Willam musste wegen Regelverstößen gehen. Sie ist bis heute eine der bekanntesten Queens aus dieser Staffel."
+    },
+    {
+      "id": "core.dragrace.h43",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "judges",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Girlgroup sang Jurorin Michelle Visage Ende der 1980er?",
+      "options": [
+        "En Vogue",
+        "Exposé",
+        "The Weather Girls",
+        "Seduction"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Seduction hatte mit „Two to Make It Right“ einen Hit. Später arbeitete Michelle Visage als Radiomoderatorin."
+    },
+    {
+      "id": "core.dragrace.h44",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "rupaul",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welche Kosmetikmarke war RuPaul in den 1990ern das erste Gesicht einer Lippenstift-Kampagne zugunsten der AIDS-Hilfe?",
+      "options": [
+        "MAC",
+        "L'Oréal",
+        "Maybelline",
+        "Revlon"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Erlös des Lippenstifts „Viva Glam“ geht an den MAC AIDS Fund. RuPaul war das erste Werbegesicht."
+    },
+    {
+      "id": "core.dragrace.h45",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann 2021 die zweite Staffel von „RuPaul's Drag Race UK“?",
+      "options": [
+        "Bimini Bon Boulash",
+        "Lawrence Chaney",
+        "Tayce",
+        "Ellie Diamond"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Lawrence Chaney war die erste schottische Siegerin. Die Staffel wurde wegen der Corona-Pandemie unterbrochen."
+    },
+    {
+      "id": "core.dragrace.h46",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher australische Comedian saß in der ersten Staffel von „RuPaul's Drag Race Down Under“ neben RuPaul und Michelle Visage in der Jury?",
+      "options": [
+        "Alan Carr",
+        "Jeffrey Bowyer-Chapman",
+        "Rhys Nicholson",
+        "Ross Mathews"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Rhys Nicholson gehört seit der ersten Staffel 2021 zur festen Jury des Ablegers (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.h47",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "queens",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher HBO-Serie reisten Bob the Drag Queen, Shangela und Eureka O'Hara durch US-Kleinstädte, um dort Drag-Shows zu veranstalten?",
+      "options": [
+        "„Queer Eye“",
+        "„Pose“",
+        "„Legendary“",
+        "„We're Here“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In „We're Here“ bringen die Queens Menschen vor Ort Drag bei und treten mit ihnen in einer einmaligen Show auf."
+    },
+    {
+      "id": "core.dragrace.h48",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "snatch_game",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche TV-Persönlichkeit imitierte Bianca Del Rio im Snatch Game von Staffel 6?",
+      "options": [
+        "Judge Judy",
+        "Oprah Winfrey",
+        "Joan Rivers",
+        "Ellen DeGeneres"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die scharfzüngige Fernsehrichterin passte perfekt zu Biancas Insult-Comedy. Bianca gewann später die Staffel."
+    },
+    {
+      "id": "core.dragrace.h49",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Popdiva war das „Unauthorized Rusical“ in Staffel 12 gewidmet?",
+      "options": [
+        "Cher",
+        "Madonna",
+        "Whitney Houston",
+        "Tina Turner"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In „Madonna: The Unauthorized Rusical“ verkörperten die Queens Madonna in verschiedenen Karrierephasen. Cher bekam ihr Rusical schon in Staffel 10."
+    },
+    {
+      "id": "core.dragrace.h50",
+      "difficulty": "hard",
+      "category": "dragrace",
+      "subcategory": "allstars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie verriet in „All Stars 2“ die Siegerin eines „Lip Sync for Your Legacy“, welche Queen sie nach Hause schickt?",
+      "options": [
+        "Sie schrieb den Namen auf den Spiegel",
+        "Sie überreichte der Queen eine schwarze Schärpe",
+        "Sie zog einen Lippenstift mit dem Namen der Queen hervor",
+        "Sie flüsterte den Namen RuPaul ins Ohr"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Jede Queen hatte vorab Lippenstifte mit Namen vorbereitet. Der „Lipstick Reveal“ wurde zum festen Ritual der All-Stars-Staffeln."
+    },
+    {
+      "id": "core.dragrace.m41",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "finalists",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen wurde sowohl in Staffel 2 als auch in „All Stars 1“ Zweite?",
+      "options": [
+        "Jujubee",
+        "Pandora Boxx",
+        "Tatianna",
+        "Raven"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Raven verlor das Finale von Staffel 2 gegen Tyra Sanchez und das von All Stars 1 gegen Chad Michaels. Später arbeitete sie als Make-up-Artist für die Show."
+    },
+    {
+      "id": "core.dragrace.m42",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "finalists",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen, bekannt für ihre knallbunten Pop-Art-Looks, stand in Staffel 3 neben Raja und Alexis Mateo im Finale?",
+      "options": [
+        "Manila Luzon",
+        "Yara Sofia",
+        "Carmen Carrera",
+        "Shangela"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Manila Luzon wurde Zweite hinter Raja. Später trat sie in mehreren All-Stars-Staffeln an."
+    },
+    {
+      "id": "core.dragrace.m43",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "finalists",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Staffel-4-Finalistin lieferte sich eine erbitterte Fehde mit Siegerin Sharon Needles?",
+      "options": [
+        "Willam",
+        "Phi Phi O'Hara",
+        "Latrice Royale",
+        "Dida Ritz"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Phi Phi O'Hara und Sharon Needles gerieten immer wieder aneinander. Beide erreichten das Finale, zusammen mit Chad Michaels."
+    },
+    {
+      "id": "core.dragrace.m44",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "finalists",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche australische Queen erreichte in Staffel 6 das Finale gegen Bianca Del Rio?",
+      "options": [
+        "Adore Delano",
+        "Darienne Lake",
+        "Courtney Act",
+        "Trinity K. Bonet"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Courtney Act aus Sydney wurde gemeinsam mit Adore Delano Zweite. Später gewann sie die britische Ausgabe von „Celebrity Big Brother“."
+    },
+    {
+      "id": "core.dragrace.m45",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "finalists",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Staffel-6-Finalistin war zuvor als Kandidatin bei „American Idol“ bekannt geworden?",
+      "options": [
+        "Courtney Act",
+        "Bianca Del Rio",
+        "Laganja Estranja",
+        "Adore Delano"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Adore Delano trat 2008 als Danny Noriega bei „American Idol“ an. Nach Drag Race veröffentlichte sie mehrere Musikalben."
+    },
+    {
+      "id": "core.dragrace.m46",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "finalists",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer stand in Staffel 8 neben Bob the Drag Queen und Naomi Smalls im Finale?",
+      "options": [
+        "Kim Chi",
+        "Chi Chi DeVayne",
+        "Thorgy Thor",
+        "Derrick Barry"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Kim Chi begeisterte mit avantgardistischem Make-up und aufwendigen Kostümen. Sie wurde gemeinsam mit Naomi Smalls Zweite."
+    },
+    {
+      "id": "core.dragrace.m47",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "finalists",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Staffel-9-Finalistin trat als erste Queen der Show bereits beim Einzug offen als trans Frau an?",
+      "options": [
+        "Trinity Taylor",
+        "Peppermint",
+        "Shea Couleé",
+        "Nina Bo'nina Brown"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Peppermint wurde Zweite hinter Sasha Velour. 2018 spielte sie im Broadway-Musical „Head Over Heels“ eine Hauptrolle."
+    },
+    {
+      "id": "core.dragrace.m48",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "moments",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen musste Staffel 9 wegen einer Knieverletzung verlassen und durfte in Staffel 10 erneut antreten?",
+      "options": [
+        "Kameron Michaels",
+        "Miz Cracker",
+        "Eureka",
+        "Monét X Change"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Eureka schied in Staffel 9 verletzungsbedingt aus. In Staffel 10 kam sie bis ins Finale und wurde Zweite hinter Aquaria."
+    },
+    {
+      "id": "core.dragrace.m50",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "winners",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Obst wurde zum Markenzeichen von Staffel-16-Siegerin Nymphia Wind?",
+      "options": [
+        "Banane",
+        "Ananas",
+        "Erdbeere",
+        "Kirsche"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nymphia Wind trat schon beim Einzug in einem Bananen-Look auf. Gelb und Bananen zogen sich durch ihre ganze Staffel."
+    },
+    {
+      "id": "core.dragrace.m51",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "lip_syncs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Gegen wen verlor Asia O'Hara im Finale von Staffel 10 den Lip Sync, bei dem ihre Schmetterlinge nicht losflogen?",
+      "options": [
+        "Aquaria",
+        "Kameron Michaels",
+        "Eureka",
+        "Monét X Change"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Kameron Michaels gewann das Duell und erreichte das Finale gegen Aquaria."
+    },
+    {
+      "id": "core.dragrace.m52",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "miss_congeniality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer wurde in Staffel 2 zur „Miss Congeniality“ gewählt?",
+      "options": [
+        "Jujubee",
+        "Sahara Davenport",
+        "Pandora Boxx",
+        "Morgan McMichaels"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Pandora Boxx war wegen ihres Humors bei den Mitstreiterinnen beliebt. Später trat sie in „All Stars 1“ erneut an."
+    },
+    {
+      "id": "core.dragrace.m53",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "miss_congeniality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen aus Puerto Rico wurde in Staffel 3 „Miss Congeniality“?",
+      "options": [
+        "Alexis Mateo",
+        "Delta Work",
+        "Stacy Layne Matthews",
+        "Yara Sofia"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Yara Sofia gewann die Herzen der Fans mit ihrem Charme. Auch Alexis Mateo stammt aus Puerto Rico, wurde aber Dritte."
+    },
+    {
+      "id": "core.dragrace.m54",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "miss_congeniality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer wurde in Staffel 5 „Miss Congeniality“?",
+      "options": [
+        "Ivy Winters",
+        "Detox",
+        "Coco Montrese",
+        "Lineysha Sparx"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ivy Winters galt als besonders herzlich."
+    },
+    {
+      "id": "core.dragrace.m55",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "miss_congeniality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer wurde in Staffel 6 „Miss Congeniality“?",
+      "options": [
+        "Joslyn Fox",
+        "BenDeLaCreme",
+        "Darienne Lake",
+        "Gia Gunn"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "BenDeLaCreme aus Seattle wurde für ihre fröhliche Art ausgezeichnet. In All Stars 3 trat sie erneut an."
+    },
+    {
+      "id": "core.dragrace.m56",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "miss_congeniality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen wurde in Staffel 8 „Miss Congeniality“?",
+      "options": [
+        "Chi Chi DeVayne",
+        "Thorgy Thor",
+        "Cynthia Lee Fontaine",
+        "Acid Betty"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Cynthia Lee Fontaine aus Puerto Rico schied früh aus, blieb aber als Publikumsliebling in Erinnerung. In Staffel 9 kehrte sie zurück."
+    },
+    {
+      "id": "core.dragrace.m57",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "miss_congeniality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer wurde in Staffel 12 „Miss Congeniality“?",
+      "options": [
+        "Widow Von'Du",
+        "Jan",
+        "Brita",
+        "Heidi N Closet"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Heidi N Closet gewann mit ihrem Witz und ihrer Natürlichkeit. Die Wahl fand wegen der Pandemie per Video statt."
+    },
+    {
+      "id": "core.dragrace.m58",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "miss_congeniality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer wurde in Staffel 13 „Miss Congeniality“?",
+      "options": [
+        "LaLa Ri",
+        "Olivia Lux",
+        "Tina Burner",
+        "Denali"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "LaLa Ri aus Atlanta war wegen ihrer Herzlichkeit beliebt."
+    },
+    {
+      "id": "core.dragrace.m60",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "snatch_game",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welcher Imitation gewann Chad Michaels, ein professioneller Imitator, das Snatch Game in Staffel 4?",
+      "options": [
+        "Madonna",
+        "Barbra Streisand",
+        "Cher",
+        "Tina Turner"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Chad Michaels verdient seit Jahren als Cher-Imitator sein Geld. In Staffel 4 wurde sie Zweite, All Stars 1 gewann sie."
+    },
+    {
+      "id": "core.dragrace.m61",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "snatch_game",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Komiker spielte BenDeLaCreme beim Sieg im Snatch Game von „All Stars 3“?",
+      "options": [
+        "Liberace",
+        "Truman Capote",
+        "Charles Nelson Reilly",
+        "Paul Lynde"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Paul Lynde war Stammgast der Spielshow „Hollywood Squares“. BenDeLaCreme traf seinen Tonfall so genau, dass sie die Challenge gewann."
+    },
+    {
+      "id": "core.dragrace.m64",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "challenges",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Über welche Sängerin ging die „Unauthorized Rusical“ in Staffel 10?",
+      "options": [
+        "Madonna",
+        "Dolly Parton",
+        "Cher",
+        "Diana Ross"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In „Cher: The Unauthorized Rusical“ spielten die Queens Cher in verschiedenen Lebensphasen. Ein „Rusical“ ist ein Musical im Drag-Race-Stil."
+    },
+    {
+      "id": "core.dragrace.m69",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "all_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was war das Besondere an „All Stars 1“ (2012)?",
+      "options": [
+        "Es gab keine Jury",
+        "Die Fans wählten die Siegerin",
+        "Jede Folge war ein Snatch Game",
+        "Die Queens traten in Zweierteams an"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In All Stars 1 bildeten je zwei Queens ein Team, das gemeinsam bewertet wurde. Das Format kam bei Fans schlecht an und wurde nicht wiederholt (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.m70",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "all_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queens standen neben Siegerin Alaska im Finale von „All Stars 2“?",
+      "options": [
+        "Detox, Katya und Roxxxy Andrews",
+        "Detox, Katya und Tatianna",
+        "Alyssa Edwards, Katya und Detox",
+        "Roxxxy Andrews, Phi Phi O'Hara und Detox"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Alaska setzte sich 2016 gegen Detox und Katya durch. Die Staffel gilt bei vielen Fans als eine der besten."
+    },
+    {
+      "id": "core.dragrace.m73",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "rupaul",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der gemeinsame Podcast von RuPaul und Michelle Visage?",
+      "options": [
+        "What's the Tee?",
+        "Sibling Rivalry",
+        "The Pit Stop",
+        "Race Chaser"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In „What's the Tee?“ plaudern die beiden über Showbusiness und Lebensweisheiten. „Sibling Rivalry“ ist der Podcast von Bob und Monét X Change."
+    },
+    {
+      "id": "core.dragrace.m78",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "spin_offs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt startete 2020 die Bühnenshow „RuPaul's Drag Race Live!“ als feste Residency?",
+      "options": [
+        "New York",
+        "Los Angeles",
+        "Las Vegas",
+        "Miami"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Show mit wechselnden Queens startete 2020 im Flamingo Hotel in Las Vegas. Musik und Choreografie beziehen sich auf RuPauls Songs."
+    },
+    {
+      "id": "core.dragrace.m79",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "spin_offs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Spin-off verwandelten Drag Queens Frauen, die sich mehr Selbstbewusstsein wünschten?",
+      "options": [
+        "Drag Me to Dinner",
+        "Dragnificent!",
+        "We're Here",
+        "RuPaul's Drag U"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In „RuPaul's Drag U“ (2010–2012) wurden ehemalige Kandidatinnen zu Coaches. Sie halfen den Frauen mit Drag-Techniken zu mehr Glamour."
+    },
+    {
+      "id": "core.dragrace.m80",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "rupaul",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Netflix-Serie von 2020, in der RuPaul eine Drag Queen auf Tour durch die USA spielt?",
+      "options": [
+        "AJ and the Queen",
+        "Pose",
+        "Dragnificent!",
+        "Queer as Folk"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In „AJ and the Queen“ reist RuPauls Figur Ruby Red mit einem Mädchen durchs Land. Die Serie wurde nach einer Staffel eingestellt."
+    },
+    {
+      "id": "core.dragrace.m81",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann die vierte Staffel von „RuPaul's Drag Race UK“ (2022)?",
+      "options": [
+        "Cheddar Gorgeous",
+        "Black Peppa",
+        "Danny Beard",
+        "Jonbers Blonde"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Danny Beard aus Liverpool setzte sich im Finale gegen Cheddar Gorgeous und Black Peppa durch."
+    },
+    {
+      "id": "core.dragrace.m82",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann 2023 die fünfte Staffel von „RuPaul's Drag Race UK“?",
+      "options": [
+        "Tia Kofi",
+        "DeDeLicious",
+        "Michael Marouli",
+        "Ginger Johnson"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ginger Johnson aus Newcastle ist für ihre Musik- und Comedy-Auftritte bekannt. Sie gewann 2023 die Krone."
+    },
+    {
+      "id": "core.dragrace.m83",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann die zweite Staffel von „Canada's Drag Race“ (2021)?",
+      "options": [
+        "Icesis Couture",
+        "Kendall Gender",
+        "Pythia",
+        "Synthia Kiss"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Icesis Couture aus Ottawa überzeugte vor allem mit ihren Nähkünsten. Sie setzte sich im Finale gegen Kendall Gender und Pythia durch."
+    },
+    {
+      "id": "core.dragrace.m84",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen aus Montreal gewann die dritte Staffel von „Canada's Drag Race“ (2022)?",
+      "options": [
+        "Jada Shada Hudson",
+        "Gisèle Lullaby",
+        "Kimora Amour",
+        "Vivian Vanderpuss"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gisèle Lullaby ist für ihren eleganten Glamour-Stil bekannt. Sie war die erste Siegerin aus Québec."
+    },
+    {
+      "id": "core.dragrace.m85",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer moderiert „Drag Race Germany“ (2023)?",
+      "options": [
+        "Olivia Jones",
+        "Conchita Wurst",
+        "Barbie Breakout",
+        "Gloria Viagra"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Barbie Breakout führte durch die erste deutsche Staffel, die auf Paramount+ lief."
+    },
+    {
+      "id": "core.dragrace.m86",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "after_show",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Rolle spielte Jinkx Monsoon 2023 am Broadway im Musical „Chicago“?",
+      "options": [
+        "Roxie Hart",
+        "Velma Kelly",
+        "Billy Flynn",
+        "Matron „Mama“ Morton"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Jinkx Monsoon gab damit ihr Broadway-Debüt. Später spielte sie Audrey in „Little Shop of Horrors“."
+    },
+    {
+      "id": "core.dragrace.m87",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "after_show",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wo eröffnete Trixie Mattel ihr eigenes, knallbuntes Motel?",
+      "options": [
+        "Palm Springs",
+        "Las Vegas",
+        "Key West",
+        "Provincetown"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das „Trixie Motel“ in Palm Springs wurde in einer Doku-Serie bei Discovery+ gezeigt. Die Zimmer sind im Retro-Pink-Stil gestaltet."
+    },
+    {
+      "id": "core.dragrace.m88",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "after_show",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Figur spielte Valentina 2019 in der Live-TV-Produktion „Rent: Live“?",
+      "options": [
+        "Mimi",
+        "Angel",
+        "Maureen",
+        "Joanne"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Valentina übernahm in der Fox-Produktion die Rolle der Drag-Performerin Angel. Bekannt wurde sie in Staffel 9 und All Stars 4."
+    },
+    {
+      "id": "core.dragrace.m91",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "after_show",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen bekam mit „Dancing Queen“ eine eigene Netflix-Serie über ihre Tanzschule?",
+      "options": [
+        "Alyssa Edwards",
+        "Kennedy Davenport",
+        "Shangela",
+        "Coco Montrese"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Alyssa Edwards leitet in Texas die Tanzschule Beyond Belief. Die Netflix-Serie lief 2018."
+    },
+    {
+      "id": "core.dragrace.m92",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen prägte den Spruch „Good God, get a grip, girl!“?",
+      "options": [
+        "Latrice Royale",
+        "Alyssa Edwards",
+        "Shangela",
+        "Jujubee"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Alyssa Edwards ist für ihre Wortschöpfungen und Gesten berühmt. Dieser Satz wurde zu einem ihrer Markenzeichen."
+    },
+    {
+      "id": "core.dragrace.m94",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "rupaul",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt wurde RuPaul geboren?",
+      "options": [
+        "San Diego",
+        "Chicago",
+        "New York",
+        "Los Angeles"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "RuPaul wurde 1960 in San Diego geboren. Später zog er nach Atlanta und dann nach New York."
+    },
+    {
+      "id": "core.dragrace.e101",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist der „Runway“, der gegen Ende jeder Folge von „RuPaul's Drag Race“ gezeigt wird?",
+      "options": [
+        "Der Laufsteg-Auftritt, bei dem die Queens einen Look zum Thema der Woche präsentieren",
+        "Das Gruppeninterview der Queens nach der Jurywertung",
+        "Die Probe für den nächsten Lip Sync",
+        "Der Moment, in dem RuPaul die nächste Aufgabe verkündet"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Auf dem Runway zeigt jede Queen einen Look zur vorgegebenen Kategorie, bevor die Jury urteilt. Er fließt zusammen mit der Maxi Challenge in die Wertung ein."
+    },
+    {
+      "id": "core.dragrace.e102",
+      "difficulty": "easy",
+      "category": "dragrace",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum spielten im Theater zu Shakespeares Zeit Männer die Frauenrollen – eine oft genannte Wurzel der Drag-Kunst?",
+      "options": [
+        "Frauenrollen galten als zu schwierig für Schauspielerinnen",
+        "Frauen durften in England nicht öffentlich auf der Bühne auftreten",
+        "Männerstimmen trugen in den großen Theatern besser",
+        "Die Kostüme waren für Frauen zu schwer"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Im elisabethanischen England war die Bühne Männern vorbehalten. Junge Schauspieler übernahmen daher die Frauenrollen, etwa die Julia."
+    },
+    {
+      "id": "core.dragrace.m95",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "snatch_game",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welcher Figur gewann Kennedy Davenport das Snatch Game in Staffel 7?",
+      "options": [
+        "Whitney Houston",
+        "Diana Ross",
+        "Little Richard",
+        "James Brown"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Kennedy Davenport parodierte den Rock-'n'-Roll-Pionier Little Richard und gewann damit die Challenge."
+    },
+    {
+      "id": "core.dragrace.m96",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "snatch_game",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Filmdiva aus den 1930ern spielte Sasha Velour im Snatch Game von Staffel 9?",
+      "options": [
+        "Greta Garbo",
+        "Mae West",
+        "Bette Davis",
+        "Marlene Dietrich"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sasha Velour trat als Marlene Dietrich an. Die Jury fand die Darbietung eher blass, trotzdem gewann Sasha später die Staffel."
+    },
+    {
+      "id": "core.dragrace.m97",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "snatch_game",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welcher britischen Persönlichkeit gewann Baga Chipz das Snatch Game der ersten Staffel von „Drag Race UK“?",
+      "options": [
+        "Margaret Thatcher",
+        "Theresa May",
+        "Queen Elizabeth II.",
+        "Camilla Parker Bowles"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Baga Chipz' Margaret Thatcher brachte ihr den Challenge-Sieg ein; Baga erreichte später das Finale der Staffel."
+    },
+    {
+      "id": "core.dragrace.m98",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "snatch_game",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche First Lady imitierte Aquaria im Snatch Game von Staffel 10?",
+      "options": [
+        "Michelle Obama",
+        "Melania Trump",
+        "Hillary Clinton",
+        "Jackie Kennedy"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Aquaria spielte Melania Trump mit trockenem Humor und gewann damit die Challenge auf dem Weg zum Staffelsieg."
+    },
+    {
+      "id": "core.dragrace.m99",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "snatch_game",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche britische Sängerin spielte Ginger Minj im Snatch Game von Staffel 7?",
+      "options": [
+        "Amy Winehouse",
+        "Lily Allen",
+        "Adele",
+        "Duffy"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ginger Minj trat als Adele an. Sie schaffte es in Staffel 7 bis ins Finale."
+    },
+    {
+      "id": "core.dragrace.m100",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Von welcher Queen stammt der Meme-Ausruf „Choices!“ aus „All Stars 2“?",
+      "options": [
+        "Phi Phi O'Hara",
+        "Coco Montrese",
+        "Adore Delano",
+        "Tatianna"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Tatianna kommentierte ihre Lage mit einem gedehnten „Choices!“, das unter Fans sofort Kultstatus erlangte."
+    },
+    {
+      "id": "core.dragrace.m102",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "queens",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Alltagsgegenstand wurde durch ihre Runway-Looks in Staffel 10 zum Markenzeichen von Monét X Change?",
+      "options": [
+        "Plastiktüten",
+        "Spülschwämme",
+        "Kronkorken",
+        "Luftballons"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Monét X Change trug Outfits aus Schwämmen, darunter ein komplettes Schwammkleid. „Sponge“ ist seither ihr Running Gag."
+    },
+    {
+      "id": "core.dragrace.m103",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "finalists",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Gegen wen gewann Sasha Colby den finalen Lip Sync von Staffel 15?",
+      "options": [
+        "Luxx Noir London",
+        "Mistress Isabelle Brooks",
+        "Anetra",
+        "Loosey LaDuca"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Anetra, bekannt für ihre Kampfkunst-Moves und den Duckwalk, verlor im Finale gegen Sasha Colby."
+    },
+    {
+      "id": "core.dragrace.m104",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "finalists",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Gegen wen gewann Symone den finalen Lip Sync von Staffel 13?",
+      "options": [
+        "Gottmik",
+        "Rosé",
+        "Olivia Lux",
+        "Kandy Muse"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Kandy Muse aus New York unterlag im Finale Symone; Gottmik und Rosé waren ebenfalls im Finale."
+    },
+    {
+      "id": "core.dragrace.m105",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "finalists",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche zwei Queens standen in Staffel 12 neben Jaida Essence Hall im Finale?",
+      "options": [
+        "Crystal Methyd und Gigi Goode",
+        "Brita und Heidi N Closet",
+        "Widow Von'Du und Jackie Cox",
+        "Sherry Pie und Nicky Doll"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Finale fand wegen der Pandemie per Video statt. Jaida gewann vor Crystal Methyd und Gigi Goode."
+    },
+    {
+      "id": "core.dragrace.m106",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen wurde 2020 noch während der Ausstrahlung von Staffel 12 disqualifiziert?",
+      "options": [
+        "Brita",
+        "Sherry Pie",
+        "Aiden Zhane",
+        "Rock M. Sakura"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Sherry Pie wurde vor dem Finale disqualifiziert. Ihre Folgen liefen weiter, im Finale tauchte sie aber nicht mehr auf."
+    },
+    {
+      "id": "core.dragrace.m107",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Kandidat aus Staffel 14 war der erste heterosexuelle Cis-Mann im US-Hauptformat?",
+      "options": [
+        "Bosco",
+        "Daya Betty",
+        "Maddy Morphosis",
+        "Orion Story"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Maddy Morphosis aus Arkansas sorgte damit für eine Debatte unter Fans und schied in der Mitte der Staffel aus."
+    },
+    {
+      "id": "core.dragrace.m108",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchen Sender wechselte die US-Hauptshow 2023 mit Staffel 15?",
+      "options": [
+        "Bravo",
+        "Netflix",
+        "HBO Max",
+        "MTV"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Nach Logo und VH1 läuft „RuPaul's Drag Race“ seit Staffel 15 bei MTV (Stand: 2025)."
+    },
+    {
+      "id": "core.dragrace.m109",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "show_elements",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was war in Staffel 14 die „Golden Chocolate Bar“?",
+      "options": [
+        "Ein Gegenstand, der seine Besitzerin einmal vor dem Ausscheiden retten konnte",
+        "Ein Bonus von 10.000 US-Dollar für die beste Queen der Woche",
+        "Das Recht, den Song für den nächsten Lip Sync auszuwählen",
+        "Eine Rückkehrkarte für eine ausgeschiedene Queen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Queens bekamen Schokoriegel, in einem steckte ein goldenes Ticket. Wer es hatte, konnte sich damit einmal vor dem Rauswurf bewahren."
+    },
+    {
+      "id": "core.dragrace.m110",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Queen gewann 2024 „RuPaul's Drag Race Global All Stars“?",
+      "options": [
+        "Kitty Scott-Claus",
+        "Alyssa Edwards",
+        "Gala Varo",
+        "Tessa Testicle"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In „Global All Stars“ traten Queens aus vielen internationalen Ablegern an. Alyssa Edwards aus den USA setzte sich durch."
+    },
+    {
+      "id": "core.dragrace.m111",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann 2023 die erste Staffel von „Drag Race Germany“?",
+      "options": [
+        "Barbie Breakout",
+        "Tessa Testicle",
+        "Pandora Nox",
+        "Yvonne Nightstand"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Pandora Nox aus Berlin wurde die erste deutsche Drag-Race-Siegerin. Moderiert wurde die Staffel von Barbie Breakout."
+    },
+    {
+      "id": "core.dragrace.m112",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann 2022 die erste Staffel von „Drag Race France“?",
+      "options": [
+        "Nicky Doll",
+        "Lolita Banana",
+        "Keiona",
+        "Paloma"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Paloma gewann die erste französische Staffel, die von Nicky Doll moderiert wurde. Keiona siegte in Staffel 2."
+    },
+    {
+      "id": "core.dragrace.m113",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann 2021 die erste Staffel von „Drag Race España“?",
+      "options": [
+        "Carmen Farala",
+        "Supremme de Luxe",
+        "Sagittaria",
+        "Killer Queen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Carmen Farala gewann den spanischen Ableger, den Supremme de Luxe moderiert."
+    },
+    {
+      "id": "core.dragrace.m114",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "international",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann 2024 die zweite Staffel von „RuPaul's Drag Race UK vs the World“?",
+      "options": [
+        "Hannah Conda",
+        "Tia Kofi",
+        "Marina Summers",
+        "Mayhem Miller"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Tia Kofi, zuvor in „Drag Race UK“ Staffel 2 früh ausgeschieden, holte sich den internationalen Titel."
+    },
+    {
+      "id": "core.dragrace.m115",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "after_show",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche britische Reality-Show gewann Courtney Act im Jahr 2018?",
+      "options": [
+        "I'm a Celebrity … Get Me Out of Here!",
+        "Strictly Come Dancing",
+        "Celebrity Big Brother",
+        "The Great British Bake Off"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Courtney Act wechselte im Haus zwischen Drag und Alltagslook und gewann die Staffel im Januar 2018."
+    },
+    {
+      "id": "core.dragrace.m116",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "after_show",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Science-Fiction-Serie spielte Jinkx Monsoon 2024 den Bösewicht „Maestro“?",
+      "options": [
+        "Star Trek: Discovery",
+        "The Mandalorian",
+        "Good Omens",
+        "Doctor Who"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In der Folge „The Devil's Chord“ spielte Jinkx Monsoon das musikbesessene Wesen Maestro."
+    },
+    {
+      "id": "core.dragrace.m117",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "after_show",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche zwei Queens moderieren gemeinsam den Podcast „Sibling Rivalry“?",
+      "options": [
+        "Bob the Drag Queen und Monét X Change",
+        "Trixie Mattel und Katya",
+        "Willam und Alaska",
+        "Bianca Del Rio und Adore Delano"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bob the Drag Queen und Monét X Change bezeichnen sich als Drag-Geschwister und besprechen im Podcast Popkultur und Alltag."
+    },
+    {
+      "id": "core.dragrace.m118",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "after_show",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Filmkomödie von 2016, in der Bianca Del Rio die Hauptrolle spielt?",
+      "options": [
+        "Bianca Takes Manhattan",
+        "Hurricane Bianca",
+        "Not Today, Satan: The Movie",
+        "Queen of Texas"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In „Hurricane Bianca“ verkleidet sich ein entlassener Lehrer als Bianca und rächt sich an seiner Schule in Texas."
+    },
+    {
+      "id": "core.dragrace.m120",
+      "difficulty": "medium",
+      "category": "dragrace",
+      "subcategory": "rupaul",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Rolle spielte RuPaul 1995 in „The Brady Bunch Movie“?",
+      "options": [
+        "Die Nachbarin Mrs. Dittmeyer",
+        "Die Haushälterin Alice",
+        "Die Schuldirektorin Mrs. Whitfield",
+        "Die Vertrauenslehrerin Mrs. Cummings"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "RuPaul hatte in der Kinoparodie einen Gastauftritt als Vertrauenslehrerin Miss Cummings."
+    }
+  ]
+}

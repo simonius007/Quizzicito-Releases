@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "core.logic.e01",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Welche Zahl setzt die Folge fort?\n2, 4, 8, 16, ?",
+      "answer": { "value": 32, "tolerance": 0 },
+      "explanation": "Jede Zahl ist das Doppelte der vorherigen: 16 · 2 = 32."
+    },
+    {
+      "id": "core.logic.e02",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Alle Bloops sind Razzies. Alle Razzies sind Lazzies.\nSind dann alle Bloops auch Lazzies?",
+      "options": ["Ja", "Nein", "Nur manche", "Kann man nicht sagen"],
+      "answer": { "correctIndex": 0 },
+      "explanation": "Jedes Bloop ist ein Razzie, und jedes Razzie ist ein Lazzie – also ist auch jedes Bloop ein Lazzie."
+    },
+    {
+      "id": "core.logic.e03",
+      "category": "logic",
+      "subcategory": "trick",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Ein Bauer hat 17 Schafe. Alle bis auf 9 laufen weg.\nWie viele Schafe hat er noch?",
+      "answer": { "value": 9, "tolerance": 0 },
+      "explanation": "„Alle bis auf 9“ laufen weg – also bleiben genau 9."
+    },
+    {
+      "id": "core.logic.e04",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Wie viele Quadrate siehst du in der Figur?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4'><rect x='10' y='10' width='180' height='180'/><line x1='100' y1='10' x2='100' y2='190'/><line x1='10' y1='100' x2='190' y2='100'/></g></svg>"
+      },
+      "options": ["4", "5", "6", "8"],
+      "answer": { "correctIndex": 1 },
+      "explanation": "4 kleine Quadrate + 1 großes = 5."
+    },
+    {
+      "id": "core.logic.e05",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Anna ist größer als Ben. Ben ist größer als Clara.\nWer ist am kleinsten?",
+      "options": ["Anna", "Ben", "Clara", "Nicht bestimmbar"],
+      "answer": { "correctIndex": 2 },
+      "explanation": "Anna > Ben > Clara – Clara ist am kleinsten."
+    },
+    {
+      "id": "core.logic.e06",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Welchen Winkel schließen die Zeiger einer Uhr um genau 3:00 Uhr ein?",
+      "options": ["45°", "60°", "90°", "120°"],
+      "answer": { "correctIndex": 2 },
+      "explanation": "Zwischen 12 und 3 liegen 3 von 12 Stunden-Abschnitten: 3 · 30° = 90°."
+    },
+    {
+      "id": "core.logic.e07",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Welche Zahl setzt die Folge fort?\n1, 1, 2, 3, 5, 8, ?",
+      "answer": { "value": 13, "tolerance": 0 },
+      "explanation": "Fibonacci-Folge: Jede Zahl ist die Summe der beiden vorherigen, 5 + 8 = 13."
+    },
+    {
+      "id": "core.logic.e08",
+      "category": "logic",
+      "subcategory": "calendar",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Vorgestern war Montag.\nWelcher Wochentag ist übermorgen?",
+      "options": ["Donnerstag", "Freitag", "Samstag", "Mittwoch"],
+      "answer": { "correctIndex": 1 },
+      "explanation": "Vorgestern Montag → heute Mittwoch → übermorgen Freitag."
+    },
+    {
+      "id": "core.physics.e01",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Einheit wird die Kraft gemessen?",
+      "options": ["Joule", "Newton", "Watt", "Pascal"],
+      "answer": { "correctIndex": 1 },
+      "explanation": "1 Newton = 1 kg·m/s². Joule ist Energie, Watt Leistung, Pascal Druck."
+    },
+    {
+      "id": "core.physics.e02",
+      "category": "physics",
+      "subcategory": "constants",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie schnell ist Licht im Vakuum ungefähr?",
+      "options": ["300.000 km/s", "30.000 km/s", "3.000.000 km/s", "300 km/s"],
+      "answer": { "correctIndex": 0 },
+      "explanation": "c = 299.792,458 km/s ≈ 300.000 km/s."
+    },
+    {
+      "id": "core.physics.e03",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bei welcher Temperatur siedet Wasser bei Normaldruck (Meereshöhe)?",
+      "options": ["90 °C", "100 °C", "110 °C", "120 °C"],
+      "answer": { "correctIndex": 1 },
+      "explanation": "Bei 1013 hPa siedet Wasser bei (rund) 100 °C – auf Bergen wegen des geringeren Drucks früher."
+    },
+    {
+      "id": "core.physics.e04",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Farbe des sichtbaren Lichts hat die größte Wellenlänge?",
+      "options": ["Blau", "Grün", "Violett", "Rot"],
+      "answer": { "correctIndex": 3 },
+      "explanation": "Rot liegt bei ca. 700 nm, Violett bei ca. 400 nm."
+    },
+    {
+      "id": "core.physics.e05",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer hat die Relativitätstheorie entwickelt?",
+      "options": ["Isaac Newton", "Max Planck", "Albert Einstein", "Niels Bohr"],
+      "answer": { "correctIndex": 2 },
+      "explanation": "Albert Einstein: spezielle (1905) und allgemeine (1915) Relativitätstheorie."
+    },
+    {
+      "id": "core.physics.e06",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Einheit wird die elektrische Spannung angegeben?",
+      "options": ["Ampere", "Ohm", "Volt", "Watt"],
+      "answer": { "correctIndex": 2 },
+      "explanation": "Spannung in Volt, Stromstärke in Ampere, Widerstand in Ohm."
+    },
+    {
+      "id": "core.physics.e07",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist schwerer: 1 kg Federn oder 1 kg Eisen?",
+      "options": ["Eisen", "Federn", "Beide gleich schwer", "Hängt vom Wetter ab"],
+      "answer": { "correctIndex": 2 },
+      "explanation": "Beides ist 1 kg. Eisen hat nur die höhere Dichte."
+    },
+    {
+      "id": "core.physics.e08",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie groß ist die Fallbeschleunigung an der Erdoberfläche ungefähr?",
+      "options": ["1,6 m/s²", "9,81 m/s²", "24,8 m/s²", "98,1 m/s²"],
+      "answer": { "correctIndex": 1 },
+      "explanation": "g ≈ 9,81 m/s². 1,6 m/s² gilt auf dem Mond, 24,8 m/s² auf dem Jupiter."
+    },
+    {
+      "id": "core.search.e01",
+      "category": "search",
+      "subcategory": "object",
+      "type": "find_object",
+      "timeLimitSec": 30,
+      "prompt": "Im Park: Finde den roten Drachen und tippe darauf!",
+      "scene": {
+        "generator": "wimmel",
+        "theme": "park",
+        "crowd": 12,
+        "props": 15,
+        "target": { "kind": "object", "sprite": "kite", "attrs": { "color": "red" } },
+        "decoys": { "nearMiss": 0 },
+        "minVisiblePct": 100,
+        "zoom": false
+      },
+      "answer": { "toleranceDp": 10, "maxMisses": 3, "missPenaltySec": 3 },
+      "explanation": "Der Drachen flog hoch über den Bäumen."
+    },
+    {
+      "id": "core.search.e02",
+      "category": "search",
+      "subcategory": "object",
+      "type": "find_object",
+      "timeLimitSec": 30,
+      "prompt": "Am Strand: Finde den Wasserball und tippe darauf!",
+      "scene": {
+        "generator": "wimmel",
+        "theme": "beach",
+        "crowd": 15,
+        "props": 20,
+        "target": { "kind": "object", "sprite": "beachball" },
+        "decoys": { "nearMiss": 0 },
+        "minVisiblePct": 100,
+        "zoom": false
+      },
+      "answer": { "toleranceDp": 10, "maxMisses": 3, "missPenaltySec": 3 },
+      "explanation": "Bunt und rund – zwischen Handtüchern und Sandburgen."
+    },
+    {
+      "id": "core.search.e03",
+      "category": "search",
+      "subcategory": "animal",
+      "type": "find_object",
+      "timeLimitSec": 30,
+      "prompt": "Auf dem Bauernhof: Finde die Katze und tippe darauf!",
+      "scene": {
+        "generator": "wimmel",
+        "theme": "farm",
+        "crowd": 8,
+        "props": 20,
+        "target": { "kind": "animal", "sprite": "cat" },
+        "decoys": { "nearMiss": 0 },
+        "minVisiblePct": 100,
+        "zoom": false
+      },
+      "answer": { "toleranceDp": 10, "maxMisses": 3, "missPenaltySec": 3 },
+      "explanation": "Zwischen Kühen, Hühnern und Schafen gibt es nur eine Katze."
+    },
+    {
+      "id": "core.search.e04",
+      "category": "search",
+      "subcategory": "person",
+      "type": "find_object",
+      "timeLimitSec": 30,
+      "prompt": "Auf dem Markt: Finde die Person mit dem gelben Hut und tippe darauf!",
+      "scene": {
+        "generator": "wimmel",
+        "theme": "market",
+        "crowd": 15,
+        "props": 20,
+        "target": { "kind": "character", "attrs": { "headwear": "hat", "headwearColor": "yellow" } },
+        "decoys": { "nearMiss": 0 },
+        "minVisiblePct": 100,
+        "zoom": false
+      },
+      "answer": { "toleranceDp": 10, "maxMisses": 3, "missPenaltySec": 3 },
+      "explanation": "Niemand sonst trug einen gelben Hut."
+    },
+    {
+      "id": "core.estimate.e01",
+      "category": "estimate",
+      "subcategory": "dimensions",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist der Eiffelturm (mit Antenne)?",
+      "unit": "m",
+      "input": { "mode": "number", "min": 0, "max": 2000, "decimals": 0 },
+      "answer": { "value": 330 },
+      "scoring": { "mode": "relative", "fullWithinPct": 5, "zeroBeyondPct": 50 },
+      "explanation": "Rund 330 m (Stand: 2025) – seit 2022 durch eine neue Antenne etwas höher als früher."
+    },
+    {
+      "id": "core.estimate.e02",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Knochen hat ein erwachsener Mensch?",
+      "unit": "",
+      "input": { "mode": "number", "min": 0, "max": 2000, "decimals": 0 },
+      "answer": { "value": 206 },
+      "scoring": { "mode": "relative", "fullWithinPct": 3, "zeroBeyondPct": 40 },
+      "explanation": "206 – Babys haben sogar rund 300, viele wachsen später zusammen."
+    },
+    {
+      "id": "core.estimate.e03",
+      "category": "estimate",
+      "subcategory": "dimensions",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie lang ist ein Marathon?",
+      "unit": "km",
+      "input": { "mode": "number", "min": 0, "max": 200, "decimals": 3 },
+      "answer": { "value": 42.195 },
+      "scoring": { "mode": "relative", "fullWithinPct": 2, "zeroBeyondPct": 30 },
+      "explanation": "42,195 km – die krumme Zahl stammt von den Olympischen Spielen 1908 in London."
+    },
+    {
+      "id": "core.estimate.e04",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Tasten hat ein klassisches Klavier?",
+      "unit": "",
+      "input": { "mode": "number", "min": 0, "max": 500, "decimals": 0 },
+      "answer": { "value": 88 },
+      "scoring": { "mode": "relative", "fullWithinPct": 3, "zeroBeyondPct": 40 },
+      "explanation": "88 Tasten: 52 weiße und 36 schwarze."
+    }
+  ]
+}

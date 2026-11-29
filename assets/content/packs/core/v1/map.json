@@ -1,0 +1,3917 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "questions": [
+    {
+      "id": "core.map.e01",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_continent",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "continent-Africa"
+      },
+      "prompt": "Wo liegt Afrika?",
+      "explanation": "Afrika liegt südlich von Europa, getrennt durch das Mittelmeer, und reicht weit über den Äquator nach Süden."
+    },
+    {
+      "id": "core.map.e02",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_continent",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "continent-South_America"
+      },
+      "prompt": "Wo liegt Südamerika?",
+      "explanation": "Südamerika liegt südöstlich von Nordamerika und ist mit ihm über die schmale Landbrücke Mittelamerikas verbunden."
+    },
+    {
+      "id": "core.map.e03",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_continent",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "continent-Asia"
+      },
+      "prompt": "Wo liegt Asien?",
+      "explanation": "Asien ist der größte Kontinent und erstreckt sich östlich von Europa bis zum Pazifik."
+    },
+    {
+      "id": "core.map.e04",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_continent",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "continent-North_America"
+      },
+      "prompt": "Wo liegt Nordamerika?",
+      "explanation": "Nordamerika reicht von Kanada und Grönland im Norden bis nach Mittelamerika und zur Karibik im Süden."
+    },
+    {
+      "id": "core.map.e05",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_sea",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "sea-Indian_Ocean"
+      },
+      "prompt": "Wo liegt der Indische Ozean?",
+      "explanation": "Er liegt zwischen Afrika im Westen, Asien im Norden und Australien im Osten."
+    },
+    {
+      "id": "core.map.e06",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "USA"
+      },
+      "prompt": "Wo liegen die Vereinigten Staaten?",
+      "explanation": "Die USA liegen in der Mitte Nordamerikas zwischen Kanada im Norden und Mexiko im Süden."
+    },
+    {
+      "id": "core.map.e07",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "BRA"
+      },
+      "prompt": "Wo liegt Brasilien?",
+      "explanation": "Brasilien nimmt fast die Hälfte Südamerikas ein und liegt an dessen Ostküste am Atlantik."
+    },
+    {
+      "id": "core.map.e08",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "AUS"
+      },
+      "prompt": "Wo liegt Australien?",
+      "explanation": "Australien liegt auf der Südhalbkugel zwischen Indischem und Pazifischem Ozean, südöstlich von Asien."
+    },
+    {
+      "id": "core.map.e09",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "CHN"
+      },
+      "prompt": "Wo liegt China?",
+      "explanation": "China liegt im Osten Asiens, nördlich von Südostasien und südlich der Mongolei."
+    },
+    {
+      "id": "core.map.e10",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "IND"
+      },
+      "prompt": "Wo liegt Indien?",
+      "explanation": "Indien liegt in Südasien auf einer großen Halbinsel, die in den Indischen Ozean ragt."
+    },
+    {
+      "id": "core.map.e11",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "CAN"
+      },
+      "prompt": "Wo liegt Kanada?",
+      "explanation": "Kanada nimmt den Norden Nordamerikas ein, nördlich der USA."
+    },
+    {
+      "id": "core.map.e12",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "RUS"
+      },
+      "prompt": "Wo liegt Russland?",
+      "explanation": "Russland ist das größte Land der Erde und erstreckt sich von Osteuropa quer durch den Norden Asiens bis zum Pazifik."
+    },
+    {
+      "id": "core.map.e13",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "EGY"
+      },
+      "prompt": "Wo liegt Ägypten?",
+      "explanation": "Ägypten liegt im Nordosten Afrikas, am Mittelmeer und am Roten Meer."
+    },
+    {
+      "id": "core.map.e14",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "JPN"
+      },
+      "prompt": "Wo liegt Japan?",
+      "explanation": "Japan ist eine Inselkette im Pazifik östlich von Korea und China."
+    },
+    {
+      "id": "core.map.e15",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "MEX"
+      },
+      "prompt": "Wo liegt Mexiko?",
+      "explanation": "Mexiko liegt in Nordamerika direkt südlich der USA, zwischen Pazifik und Golf von Mexiko."
+    },
+    {
+      "id": "core.map.e16",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -74.01,
+          40.71
+        ]
+      },
+      "prompt": "Wo liegt New York City?",
+      "explanation": "New York liegt an der Ostküste der USA am Atlantik."
+    },
+    {
+      "id": "core.map.e17",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          139.69,
+          35.69
+        ]
+      },
+      "prompt": "Wo liegt Tokio?",
+      "explanation": "Tokio liegt an der Ostküste der japanischen Hauptinsel Honshu."
+    },
+    {
+      "id": "core.map.m01",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "ARG"
+      },
+      "prompt": "Wo liegt Argentinien?",
+      "explanation": "Argentinien liegt im Süden Südamerikas, östlich der Anden und Chiles."
+    },
+    {
+      "id": "core.map.m02",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "ZAF"
+      },
+      "prompt": "Wo liegt Südafrika?",
+      "explanation": "Südafrika bildet die Südspitze Afrikas zwischen Atlantik und Indischem Ozean."
+    },
+    {
+      "id": "core.map.m03",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_sea",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "sea-Arctic_Ocean"
+      },
+      "prompt": "Wo liegt der Arktische Ozean?",
+      "explanation": "Das Nordpolarmeer liegt rund um den Nordpol, nördlich von Russland, Kanada und Grönland."
+    },
+    {
+      "id": "core.map.m04",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_sea",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "sea-Caribbean_Sea"
+      },
+      "prompt": "Wo liegt das Karibische Meer?",
+      "explanation": "Es liegt nördlich von Südamerika und östlich von Mittelamerika, begrenzt von den Karibikinseln."
+    },
+    {
+      "id": "core.map.m05",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_sea",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "sea-Red_Sea"
+      },
+      "prompt": "Wo liegt das Rote Meer?",
+      "explanation": "Das Rote Meer liegt als schmaler Meeresarm zwischen Nordostafrika und der Arabischen Halbinsel."
+    },
+    {
+      "id": "core.map.m06",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_sea",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "sea-Gulf_Of_Mexico"
+      },
+      "prompt": "Wo liegt der Golf von Mexiko?",
+      "explanation": "Er liegt südlich der USA und wird im Westen und Süden von Mexiko umschlossen."
+    },
+    {
+      "id": "core.map.m07",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "MDG"
+      },
+      "prompt": "Wo liegt Madagaskar?",
+      "explanation": "Madagaskar ist eine große Insel im Indischen Ozean vor der Südostküste Afrikas."
+    },
+    {
+      "id": "core.map.m08",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "IDN"
+      },
+      "prompt": "Wo liegt Indonesien?",
+      "explanation": "Indonesien ist ein Inselstaat in Südostasien, beiderseits des Äquators zwischen Asien und Australien."
+    },
+    {
+      "id": "core.map.m09",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "SAU"
+      },
+      "prompt": "Wo liegt Saudi-Arabien?",
+      "explanation": "Saudi-Arabien nimmt den größten Teil der Arabischen Halbinsel zwischen Rotem Meer und Persischem Golf ein."
+    },
+    {
+      "id": "core.map.m10",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "NZL"
+      },
+      "prompt": "Wo liegt Neuseeland?",
+      "explanation": "Neuseeland liegt im Südwestpazifik, rund 2000 km südöstlich von Australien jenseits der Tasmansee."
+    },
+    {
+      "id": "core.map.m11",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "GRL"
+      },
+      "prompt": "Wo liegt Grönland?",
+      "explanation": "Grönland ist die größte Insel der Welt und liegt im Nordatlantik nordöstlich von Kanada."
+    },
+    {
+      "id": "core.map.m12",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "PER"
+      },
+      "prompt": "Wo liegt Peru?",
+      "explanation": "Peru liegt an der Pazifikküste im Westen Südamerikas, zwischen Ecuador und Chile."
+    },
+    {
+      "id": "core.map.m13",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          151.21,
+          -33.87
+        ]
+      },
+      "prompt": "Wo liegt Sydney?",
+      "explanation": "Sydney liegt an der Südostküste Australiens am Pazifik."
+    },
+    {
+      "id": "core.map.m14",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -43.17,
+          -22.91
+        ]
+      },
+      "prompt": "Wo liegt Rio de Janeiro?",
+      "explanation": "Rio de Janeiro liegt an der Südostküste Brasiliens am Atlantik."
+    },
+    {
+      "id": "core.map.m15",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -118.24,
+          34.05
+        ]
+      },
+      "prompt": "Wo liegt Los Angeles?",
+      "explanation": "Los Angeles liegt im Süden Kaliforniens an der Pazifikküste der USA."
+    },
+    {
+      "id": "core.map.m16",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          116.4,
+          39.9
+        ]
+      },
+      "prompt": "Wo liegt Peking?",
+      "explanation": "Chinas Hauptstadt Peking liegt im Nordosten des Landes, unweit des Gelben Meeres."
+    },
+    {
+      "id": "core.map.m17",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          18.42,
+          -33.92
+        ]
+      },
+      "prompt": "Wo liegt Kapstadt?",
+      "explanation": "Kapstadt liegt nahe der Südwestspitze Afrikas am Atlantik."
+    },
+    {
+      "id": "core.map.h01",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "MNG"
+      },
+      "prompt": "Wo liegt die Mongolei?",
+      "explanation": "Die Mongolei liegt als Binnenstaat in Zentralasien zwischen Russland im Norden und China im Süden."
+    },
+    {
+      "id": "core.map.h02",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "KAZ"
+      },
+      "prompt": "Wo liegt Kasachstan?",
+      "explanation": "Kasachstan liegt in Zentralasien südlich von Russland und reicht im Westen bis ans Kaspische Meer."
+    },
+    {
+      "id": "core.map.h03",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "BOL"
+      },
+      "prompt": "Wo liegt Bolivien?",
+      "explanation": "Bolivien ist ein Binnenstaat im Zentrum Südamerikas, westlich von Brasilien und nördlich von Argentinien."
+    },
+    {
+      "id": "core.map.h04",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "NPL"
+      },
+      "prompt": "Wo liegt Nepal?",
+      "explanation": "Nepal liegt im Himalaya zwischen Indien im Süden und China im Norden."
+    },
+    {
+      "id": "core.map.h05",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_sea",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "sea-Caspian_Sea"
+      },
+      "prompt": "Wo liegt das Kaspische Meer?",
+      "explanation": "Der größte See der Erde liegt zwischen Kaukasus und Zentralasien, östlich des Schwarzen Meeres."
+    },
+    {
+      "id": "core.map.h06",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_sea",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "sea-Hudson_Bay"
+      },
+      "prompt": "Wo liegt die Hudson Bay?",
+      "explanation": "Die Hudson Bay ist ein großes Binnenmeer im Nordosten Kanadas."
+    },
+    {
+      "id": "core.map.h07",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_sea",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "sea-Sea_Of_Okhotsk"
+      },
+      "prompt": "Wo liegt das Ochotskische Meer?",
+      "explanation": "Es liegt im Nordwestpazifik zwischen Ostsibirien, der Halbinsel Kamtschatka und der Insel Sachalin."
+    },
+    {
+      "id": "core.map.h08",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "point": [
+          86.925,
+          27.988
+        ]
+      },
+      "prompt": "Setze die Nadel auf den Mount Everest.",
+      "explanation": "Der höchste Berg der Erde liegt im Himalaya an der Grenze zwischen Nepal und China."
+    },
+    {
+      "id": "core.map.h09",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "point": [
+          103.82,
+          1.35
+        ]
+      },
+      "prompt": "Wo liegt Singapur?",
+      "explanation": "Singapur liegt an der Südspitze der Malaiischen Halbinsel, knapp nördlich des Äquators."
+    },
+    {
+      "id": "core.map.h10",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "point": [
+          37.355,
+          -3.066
+        ]
+      },
+      "prompt": "Setze die Nadel auf den Kilimandscharo.",
+      "explanation": "Afrikas höchster Berg liegt im Nordosten Tansanias nahe der Grenze zu Kenia."
+    },
+    {
+      "id": "core.map.h11",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "point": [
+          -157.86,
+          21.31
+        ]
+      },
+      "prompt": "Wo liegt Honolulu?",
+      "explanation": "Honolulu auf Hawaii liegt mitten im Nordpazifik, rund 3800 km südwestlich von Kalifornien."
+    },
+    {
+      "id": "core.map.e18",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "FRA"
+      },
+      "prompt": "Wo liegt Frankreich?",
+      "explanation": "Frankreich liegt in Westeuropa zwischen Atlantik und Mittelmeer, westlich von Deutschland."
+    },
+    {
+      "id": "core.map.e19",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "ESP"
+      },
+      "prompt": "Wo liegt Spanien?",
+      "explanation": "Spanien nimmt den größten Teil der Iberischen Halbinsel im Südwesten Europas ein."
+    },
+    {
+      "id": "core.map.e20",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "ITA"
+      },
+      "prompt": "Wo liegt Italien?",
+      "explanation": "Italien ist der „Stiefel“, der südlich der Alpen ins Mittelmeer ragt."
+    },
+    {
+      "id": "core.map.e21",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "GBR"
+      },
+      "prompt": "Wo liegt das Vereinigte Königreich?",
+      "explanation": "Es liegt auf den Britischen Inseln nordwestlich von Frankreich, jenseits des Ärmelkanals."
+    },
+    {
+      "id": "core.map.e22",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "NOR"
+      },
+      "prompt": "Wo liegt Norwegen?",
+      "explanation": "Norwegen liegt an der Westküste der Skandinavischen Halbinsel."
+    },
+    {
+      "id": "core.map.e23",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "SWE"
+      },
+      "prompt": "Wo liegt Schweden?",
+      "explanation": "Schweden liegt auf der Skandinavischen Halbinsel zwischen Norwegen und der Ostsee."
+    },
+    {
+      "id": "core.map.e24",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "GRC"
+      },
+      "prompt": "Wo liegt Griechenland?",
+      "explanation": "Griechenland liegt im Südosten Europas an der Südspitze der Balkanhalbinsel."
+    },
+    {
+      "id": "core.map.e25",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "POL"
+      },
+      "prompt": "Wo liegt Polen?",
+      "explanation": "Polen grenzt im Westen an Deutschland und liegt an der Ostsee."
+    },
+    {
+      "id": "core.map.e26",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "PRT"
+      },
+      "prompt": "Wo liegt Portugal?",
+      "explanation": "Portugal liegt ganz im Südwesten Europas an der Atlantikküste der Iberischen Halbinsel."
+    },
+    {
+      "id": "core.map.e27",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "ISL"
+      },
+      "prompt": "Wo liegt Island?",
+      "explanation": "Island ist eine Insel im Nordatlantik, knapp südlich des Polarkreises."
+    },
+    {
+      "id": "core.map.e28",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "IRL"
+      },
+      "prompt": "Wo liegt Irland?",
+      "explanation": "Irland liegt auf der westlichen der beiden großen Britischen Inseln."
+    },
+    {
+      "id": "core.map.e29",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_sea",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "sea-Mediterranean_Sea"
+      },
+      "prompt": "Wo liegt das Mittelmeer?",
+      "explanation": "Das Mittelmeer liegt zwischen Südeuropa und Nordafrika."
+    },
+    {
+      "id": "core.map.e30",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_sea",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "sea-Black_Sea"
+      },
+      "prompt": "Wo liegt das Schwarze Meer?",
+      "explanation": "Das Schwarze Meer liegt zwischen Südosteuropa und der Türkei, südlich der Ukraine."
+    },
+    {
+      "id": "core.map.e31",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          2.35,
+          48.86
+        ]
+      },
+      "prompt": "Wo liegt Paris?",
+      "explanation": "Paris liegt im Norden Frankreichs an der Seine."
+    },
+    {
+      "id": "core.map.e32",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          -0.13,
+          51.51
+        ]
+      },
+      "prompt": "Wo liegt London?",
+      "explanation": "London liegt im Südosten Englands an der Themse."
+    },
+    {
+      "id": "core.map.e33",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          12.5,
+          41.9
+        ]
+      },
+      "prompt": "Wo liegt Rom?",
+      "explanation": "Rom liegt in der Mitte Italiens nahe der Westküste."
+    },
+    {
+      "id": "core.map.e34",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          -3.7,
+          40.42
+        ]
+      },
+      "prompt": "Wo liegt Madrid?",
+      "explanation": "Madrid liegt ziemlich genau in der Mitte Spaniens."
+    },
+    {
+      "id": "core.map.e35",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          37.62,
+          55.76
+        ]
+      },
+      "prompt": "Wo liegt Moskau?",
+      "explanation": "Moskau liegt im europäischen Teil Russlands, weit östlich von Polen und Belarus."
+    },
+    {
+      "id": "core.map.m18",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "CHE"
+      },
+      "prompt": "Wo liegt die Schweiz?",
+      "explanation": "Die Schweiz liegt in den Alpen zwischen Deutschland, Frankreich, Italien und Österreich."
+    },
+    {
+      "id": "core.map.m19",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "AUT"
+      },
+      "prompt": "Wo liegt Österreich?",
+      "explanation": "Österreich liegt südöstlich von Deutschland in den Ostalpen."
+    },
+    {
+      "id": "core.map.m20",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "NLD"
+      },
+      "prompt": "Wo liegen die Niederlande?",
+      "explanation": "Die Niederlande liegen an der Nordsee westlich von Deutschland und nördlich von Belgien."
+    },
+    {
+      "id": "core.map.m21",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "BEL"
+      },
+      "prompt": "Wo liegt Belgien?",
+      "explanation": "Belgien liegt zwischen Frankreich und den Niederlanden an der Nordsee."
+    },
+    {
+      "id": "core.map.m22",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "DNK"
+      },
+      "prompt": "Wo liegt Dänemark?",
+      "explanation": "Dänemark liegt nördlich von Deutschland auf der Halbinsel Jütland und mehreren Inseln."
+    },
+    {
+      "id": "core.map.m23",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "FIN"
+      },
+      "prompt": "Wo liegt Finnland?",
+      "explanation": "Finnland liegt im Nordosten Europas zwischen Schweden und Russland."
+    },
+    {
+      "id": "core.map.m24",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "HUN"
+      },
+      "prompt": "Wo liegt Ungarn?",
+      "explanation": "Ungarn ist ein Binnenstaat in Mitteleuropa östlich von Österreich."
+    },
+    {
+      "id": "core.map.m25",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "CZE"
+      },
+      "prompt": "Wo liegt Tschechien?",
+      "explanation": "Tschechien grenzt im Westen an Deutschland und liegt nördlich von Österreich."
+    },
+    {
+      "id": "core.map.m26",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "HRV"
+      },
+      "prompt": "Wo liegt Kroatien?",
+      "explanation": "Kroatien liegt an der Ostküste der Adria, südlich von Slowenien und Ungarn."
+    },
+    {
+      "id": "core.map.m27",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "ROU"
+      },
+      "prompt": "Wo liegt Rumänien?",
+      "explanation": "Rumänien liegt im Südosten Europas am Schwarzen Meer, nördlich von Bulgarien."
+    },
+    {
+      "id": "core.map.m28",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "UKR"
+      },
+      "prompt": "Wo liegt die Ukraine?",
+      "explanation": "Die Ukraine liegt in Osteuropa nördlich des Schwarzen Meeres, zwischen Polen und Russland."
+    },
+    {
+      "id": "core.map.m29",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          6.865,
+          45.833
+        ]
+      },
+      "prompt": "Setze die Nadel auf den Mont Blanc.",
+      "explanation": "Der höchste Alpengipfel liegt an der Grenze zwischen Frankreich und Italien, nahe der Schweiz."
+    },
+    {
+      "id": "core.map.m30",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          14.15,
+          37.6
+        ]
+      },
+      "green": 30,
+      "prompt": "Wo liegt Sizilien?",
+      "explanation": "Sizilien ist die große Insel vor der Spitze des italienischen „Stiefels“."
+    },
+    {
+      "id": "core.map.m31",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          24.9,
+          35.24
+        ]
+      },
+      "green": 25,
+      "prompt": "Wo liegt Kreta?",
+      "explanation": "Kreta ist die größte griechische Insel und liegt im Mittelmeer südlich des griechischen Festlands."
+    },
+    {
+      "id": "core.map.m32",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          25.78,
+          71.17
+        ]
+      },
+      "prompt": "Setze die Nadel auf das Nordkap.",
+      "explanation": "Das Nordkap liegt ganz im Norden Norwegens am Europäischen Nordmeer."
+    },
+    {
+      "id": "core.map.m33",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          -5.6,
+          35.95
+        ]
+      },
+      "prompt": "Wo liegt die Straße von Gibraltar?",
+      "explanation": "Die Meerenge trennt Südspanien von Marokko und verbindet Atlantik und Mittelmeer."
+    },
+    {
+      "id": "core.map.m34",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          18.07,
+          59.33
+        ]
+      },
+      "prompt": "Wo liegt Stockholm?",
+      "explanation": "Schwedens Hauptstadt liegt an der Ostseeküste im Süden des Landes."
+    },
+    {
+      "id": "core.map.h12",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "region": "LUX"
+      },
+      "green": 10,
+      "prompt": "Wo liegt Luxemburg?",
+      "explanation": "Luxemburg liegt zwischen Belgien, Frankreich und Deutschland."
+    },
+    {
+      "id": "core.map.h13",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "region": "SVN"
+      },
+      "green": 8,
+      "prompt": "Wo liegt Slowenien?",
+      "explanation": "Slowenien liegt südlich von Österreich und nordwestlich von Kroatien, mit einem kurzen Stück Adriaküste."
+    },
+    {
+      "id": "core.map.h14",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "region": "MKD"
+      },
+      "green": 8,
+      "prompt": "Wo liegt Nordmazedonien?",
+      "explanation": "Nordmazedonien ist ein Binnenstaat auf dem Balkan, direkt nördlich von Griechenland."
+    },
+    {
+      "id": "core.map.h15",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "region": "MDA"
+      },
+      "green": 8,
+      "prompt": "Wo liegt die Republik Moldau?",
+      "explanation": "Moldau liegt als Binnenstaat zwischen Rumänien und der Ukraine."
+    },
+    {
+      "id": "core.map.h16",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "region": "ALB"
+      },
+      "green": 8,
+      "prompt": "Wo liegt Albanien?",
+      "explanation": "Albanien liegt an der Adria- und Ionischen Küste, nordwestlich von Griechenland."
+    },
+    {
+      "id": "core.map.h17",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          14.426,
+          40.821
+        ]
+      },
+      "prompt": "Setze die Nadel auf den Vesuv.",
+      "explanation": "Der Vesuv erhebt sich direkt am Golf von Neapel im Süden Italiens."
+    },
+    {
+      "id": "core.map.h18",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          14.51,
+          35.9
+        ]
+      },
+      "prompt": "Wo liegt Valletta, die Hauptstadt Maltas?",
+      "explanation": "Malta liegt im Mittelmeer rund 90 km südlich von Sizilien."
+    },
+    {
+      "id": "core.map.h19",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          25.28,
+          54.69
+        ]
+      },
+      "prompt": "Wo liegt Vilnius?",
+      "explanation": "Litauens Hauptstadt liegt im Südosten des Landes, nahe der Grenze zu Belarus."
+    },
+    {
+      "id": "core.map.h20",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          29.4,
+          45.2
+        ]
+      },
+      "green": 25,
+      "prompt": "Wo liegt das Donaudelta?",
+      "explanation": "Die Donau mündet an der Grenze zwischen Rumänien und der Ukraine ins Schwarze Meer."
+    },
+    {
+      "id": "core.map.h21",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          9.0,
+          40.1
+        ]
+      },
+      "green": 30,
+      "prompt": "Wo liegt Sardinien?",
+      "explanation": "Sardinien liegt im Mittelmeer westlich von Italien, direkt südlich von Korsika."
+    },
+    {
+      "id": "core.map.e36",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "region": "DE-BY"
+      },
+      "prompt": "Wo liegt Bayern?",
+      "explanation": "Bayern ist das größte Bundesland und liegt im Südosten Deutschlands."
+    },
+    {
+      "id": "core.map.e37",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "region": "DE-NW"
+      },
+      "prompt": "Wo liegt Nordrhein-Westfalen?",
+      "explanation": "NRW liegt im Westen Deutschlands an der Grenze zu den Niederlanden und Belgien."
+    },
+    {
+      "id": "core.map.e38",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "region": "DE-BW"
+      },
+      "prompt": "Wo liegt Baden-Württemberg?",
+      "explanation": "Baden-Württemberg liegt im Südwesten an der Grenze zu Frankreich und der Schweiz."
+    },
+    {
+      "id": "core.map.e39",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "region": "DE-NI"
+      },
+      "prompt": "Wo liegt Niedersachsen?",
+      "explanation": "Niedersachsen liegt im Nordwesten Deutschlands an der Nordsee."
+    },
+    {
+      "id": "core.map.e40",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "region": "DE-SH"
+      },
+      "prompt": "Wo liegt Schleswig-Holstein?",
+      "explanation": "Schleswig-Holstein ist das nördlichste Bundesland zwischen Nord- und Ostsee, an der Grenze zu Dänemark."
+    },
+    {
+      "id": "core.map.e41",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "region": "DE-BE"
+      },
+      "prompt": "Wo liegt Berlin?",
+      "explanation": "Berlin liegt im Nordosten Deutschlands, ringsum umgeben von Brandenburg."
+    },
+    {
+      "id": "core.map.e42",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "region": "DE-HH"
+      },
+      "green": 10,
+      "prompt": "Wo liegt Hamburg?",
+      "explanation": "Hamburg liegt im Norden an der Elbe, zwischen Schleswig-Holstein und Niedersachsen."
+    },
+    {
+      "id": "core.map.e43",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "region": "DE-SN"
+      },
+      "prompt": "Wo liegt Sachsen?",
+      "explanation": "Sachsen liegt im Osten Deutschlands an der Grenze zu Polen und Tschechien."
+    },
+    {
+      "id": "core.map.e44",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "region": "DE-MV"
+      },
+      "prompt": "Wo liegt Mecklenburg-Vorpommern?",
+      "explanation": "Mecklenburg-Vorpommern liegt im Nordosten an der Ostsee."
+    },
+    {
+      "id": "core.map.e45",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "region": "DE-HE"
+      },
+      "prompt": "Wo liegt Hessen?",
+      "explanation": "Hessen liegt in der Mitte Deutschlands, etwas westlich des Zentrums."
+    },
+    {
+      "id": "core.map.e46",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.58,
+          48.14
+        ]
+      },
+      "prompt": "Wo liegt München?",
+      "explanation": "München liegt im Süden Bayerns, nördlich der Alpen."
+    },
+    {
+      "id": "core.map.e47",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          6.96,
+          50.94
+        ]
+      },
+      "prompt": "Wo liegt Köln?",
+      "explanation": "Köln liegt im Westen Deutschlands am Rhein, im Süden Nordrhein-Westfalens."
+    },
+    {
+      "id": "core.map.e48",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.985,
+          47.421
+        ]
+      },
+      "prompt": "Setze die Nadel auf die Zugspitze.",
+      "explanation": "Deutschlands höchster Berg liegt in Bayern direkt an der Grenze zu Österreich."
+    },
+    {
+      "id": "core.map.e49",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.38,
+          47.62
+        ]
+      },
+      "green": 40,
+      "prompt": "Wo liegt der Bodensee?",
+      "explanation": "Der Bodensee liegt ganz im Süden zwischen Deutschland, Österreich und der Schweiz."
+    },
+    {
+      "id": "core.map.e50",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.4,
+          54.42
+        ]
+      },
+      "green": 40,
+      "prompt": "Wo liegt die Insel Rügen?",
+      "explanation": "Deutschlands größte Insel liegt in der Ostsee vor der Küste Vorpommerns."
+    },
+    {
+      "id": "core.map.m35",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "region": "DE-RP"
+      },
+      "prompt": "Wo liegt Rheinland-Pfalz?",
+      "explanation": "Rheinland-Pfalz liegt im Westen an der Grenze zu Frankreich, Luxemburg und Belgien."
+    },
+    {
+      "id": "core.map.m36",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "region": "DE-TH"
+      },
+      "prompt": "Wo liegt Thüringen?",
+      "explanation": "Thüringen liegt in der Mitte Deutschlands, südwestlich von Sachsen-Anhalt."
+    },
+    {
+      "id": "core.map.m37",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "region": "DE-ST"
+      },
+      "prompt": "Wo liegt Sachsen-Anhalt?",
+      "explanation": "Sachsen-Anhalt liegt in Mitteldeutschland zwischen Niedersachsen und Brandenburg."
+    },
+    {
+      "id": "core.map.m38",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "region": "DE-BB"
+      },
+      "prompt": "Wo liegt Brandenburg?",
+      "explanation": "Brandenburg liegt im Nordosten und umschließt Berlin, im Osten grenzt es an Polen."
+    },
+    {
+      "id": "core.map.m39",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "region": "DE-SL"
+      },
+      "prompt": "Wo liegt das Saarland?",
+      "explanation": "Das kleinste Flächenland liegt im Südwesten an der Grenze zu Frankreich und Luxemburg."
+    },
+    {
+      "id": "core.map.m40",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "region": "DE-HB"
+      },
+      "green": 12,
+      "prompt": "Wo liegt Bremen?",
+      "explanation": "Das Bundesland Bremen besteht aus Bremen und Bremerhaven an der Weser, beide umgeben von Niedersachsen."
+    },
+    {
+      "id": "core.map.m41",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.68,
+          50.11
+        ]
+      },
+      "prompt": "Wo liegt Frankfurt am Main?",
+      "explanation": "Frankfurt liegt im Süden Hessens am Main."
+    },
+    {
+      "id": "core.map.m42",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.18,
+          48.78
+        ]
+      },
+      "prompt": "Wo liegt Stuttgart?",
+      "explanation": "Stuttgart liegt in der Mitte Baden-Württembergs am Neckar."
+    },
+    {
+      "id": "core.map.m43",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.74,
+          51.05
+        ]
+      },
+      "prompt": "Wo liegt Dresden?",
+      "explanation": "Dresden liegt im Osten Sachsens an der Elbe, nicht weit von Tschechien."
+    },
+    {
+      "id": "core.map.m44",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          12.37,
+          51.34
+        ]
+      },
+      "prompt": "Wo liegt Leipzig?",
+      "explanation": "Leipzig liegt im Nordwesten Sachsens, nahe der Grenze zu Sachsen-Anhalt."
+    },
+    {
+      "id": "core.map.m45",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.73,
+          52.37
+        ]
+      },
+      "prompt": "Wo liegt Hannover?",
+      "explanation": "Hannover liegt im Südosten Niedersachsens an der Leine."
+    },
+    {
+      "id": "core.map.m46",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.08,
+          49.45
+        ]
+      },
+      "prompt": "Wo liegt Nürnberg?",
+      "explanation": "Nürnberg liegt im Norden Bayerns, in Mittelfranken."
+    },
+    {
+      "id": "core.map.m47",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          6.78,
+          51.23
+        ]
+      },
+      "prompt": "Wo liegt Düsseldorf?",
+      "explanation": "Düsseldorf liegt am Rhein im Westen Nordrhein-Westfalens, nördlich von Köln."
+    },
+    {
+      "id": "core.map.m48",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.616,
+          51.799
+        ]
+      },
+      "prompt": "Setze die Nadel auf den Brocken.",
+      "explanation": "Der höchste Berg Norddeutschlands liegt im Harz in Sachsen-Anhalt."
+    },
+    {
+      "id": "core.map.m49",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.31,
+          54.9
+        ]
+      },
+      "prompt": "Wo liegt die Insel Sylt?",
+      "explanation": "Sylt ist die nördlichste deutsche Insel und liegt in der Nordsee nahe der dänischen Grenze."
+    },
+    {
+      "id": "core.map.m50",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.004,
+          47.874
+        ]
+      },
+      "prompt": "Setze die Nadel auf den Feldberg im Schwarzwald.",
+      "explanation": "Der höchste Berg des Schwarzwalds liegt im Südwesten Baden-Württembergs, nahe der Schweizer Grenze."
+    },
+    {
+      "id": "core.map.h22",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.885,
+          54.183
+        ]
+      },
+      "prompt": "Wo liegt Helgoland?",
+      "explanation": "Helgoland liegt rund 50 km vor der Küste in der Deutschen Bucht der Nordsee."
+    },
+    {
+      "id": "core.map.h23",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.729,
+          50.139
+        ]
+      },
+      "prompt": "Setze die Nadel auf die Loreley.",
+      "explanation": "Der Loreley-Felsen liegt am Mittelrhein in Rheinland-Pfalz, zwischen Koblenz und Bingen."
+    },
+    {
+      "id": "core.map.h24",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          12.69,
+          53.43
+        ]
+      },
+      "prompt": "Wo liegt die Müritz?",
+      "explanation": "Der größte ganz in Deutschland gelegene See liegt im Süden Mecklenburg-Vorpommerns."
+    },
+    {
+      "id": "core.map.h25",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.938,
+          50.498
+        ]
+      },
+      "prompt": "Setze die Nadel auf die Wasserkuppe.",
+      "explanation": "Der höchste Berg der Rhön liegt im Osten Hessens nahe Fulda."
+    },
+    {
+      "id": "core.map.e51",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_continent",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "continent-Europe"
+      },
+      "prompt": "Wo liegt Europa?",
+      "explanation": "Europa liegt im Westen der eurasischen Landmasse, nördlich von Afrika und westlich von Asien."
+    },
+    {
+      "id": "core.map.e52",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "TUR"
+      },
+      "prompt": "Wo liegt die Türkei?",
+      "explanation": "Die Türkei liegt zwischen Schwarzem Meer und Mittelmeer und verbindet Südosteuropa mit Vorderasien."
+    },
+    {
+      "id": "core.map.e53",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "CHL"
+      },
+      "prompt": "Wo liegt Chile?",
+      "explanation": "Chile ist ein langer, schmaler Streifen an der Pazifikküste Südamerikas, westlich der Anden."
+    },
+    {
+      "id": "core.map.e54",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "MAR"
+      },
+      "prompt": "Wo liegt Marokko?",
+      "explanation": "Marokko liegt im Nordwesten Afrikas, direkt südlich von Spanien an Atlantik und Mittelmeer."
+    },
+    {
+      "id": "core.map.e55",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "THA"
+      },
+      "prompt": "Wo liegt Thailand?",
+      "explanation": "Thailand liegt in Südostasien zwischen Myanmar, Laos und Kambodscha und reicht nach Süden auf die Malaiische Halbinsel."
+    },
+    {
+      "id": "core.map.e56",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "CUB"
+      },
+      "prompt": "Wo liegt Kuba?",
+      "explanation": "Kuba ist die größte Karibikinsel und liegt rund 150 km südlich von Florida."
+    },
+    {
+      "id": "core.map.e57",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "IRN"
+      },
+      "prompt": "Wo liegt der Iran?",
+      "explanation": "Der Iran liegt in Vorderasien zwischen Kaspischem Meer im Norden und Persischem Golf im Süden."
+    },
+    {
+      "id": "core.map.e58",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "VNM"
+      },
+      "prompt": "Wo liegt Vietnam?",
+      "explanation": "Vietnam zieht sich als S-förmiger Streifen an der Ostküste Südostasiens entlang, südlich von China."
+    },
+    {
+      "id": "core.map.e59",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          31.24,
+          30.04
+        ]
+      },
+      "prompt": "Wo liegt Kairo?",
+      "explanation": "Ägyptens Hauptstadt liegt am Nil, kurz bevor er sich zum Delta auffächert, im Nordosten Afrikas."
+    },
+    {
+      "id": "core.map.e60",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -122.42,
+          37.77
+        ]
+      },
+      "prompt": "Wo liegt San Francisco?",
+      "explanation": "San Francisco liegt an der Pazifikküste Nordkaliforniens an der Einfahrt zur gleichnamigen Bucht."
+    },
+    {
+      "id": "core.map.e61",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -80.19,
+          25.76
+        ]
+      },
+      "prompt": "Wo liegt Miami?",
+      "explanation": "Miami liegt an der Südostspitze Floridas am Atlantik."
+    },
+    {
+      "id": "core.map.e62",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          55.27,
+          25.2
+        ]
+      },
+      "prompt": "Wo liegt Dubai?",
+      "explanation": "Dubai liegt in den Vereinigten Arabischen Emiraten an der Südküste des Persischen Golfs."
+    },
+    {
+      "id": "core.map.e63",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -99.13,
+          19.43
+        ]
+      },
+      "prompt": "Wo liegt Mexiko-Stadt?",
+      "explanation": "Mexikos Hauptstadt liegt im Hochland im Süden der Landesmitte, auf rund 2200 m Höhe."
+    },
+    {
+      "id": "core.map.e64",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -58.38,
+          -34.6
+        ]
+      },
+      "prompt": "Wo liegt Buenos Aires?",
+      "explanation": "Argentiniens Hauptstadt liegt im Osten des Landes am Río de la Plata, gegenüber von Uruguay."
+    },
+    {
+      "id": "core.map.e65",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "DEU"
+      },
+      "prompt": "Wo liegt Deutschland?",
+      "explanation": "Deutschland liegt in der Mitte Europas zwischen Nord- und Ostsee im Norden und den Alpen im Süden."
+    },
+    {
+      "id": "core.map.e66",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          16.37,
+          48.21
+        ]
+      },
+      "prompt": "Wo liegt Wien?",
+      "explanation": "Österreichs Hauptstadt liegt im Osten des Landes an der Donau, nahe der Slowakei."
+    },
+    {
+      "id": "core.map.e67",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          4.9,
+          52.37
+        ]
+      },
+      "prompt": "Wo liegt Amsterdam?",
+      "explanation": "Die Hauptstadt der Niederlande liegt im Westen des Landes nahe der Nordseeküste."
+    },
+    {
+      "id": "core.map.e68",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          23.73,
+          37.98
+        ]
+      },
+      "prompt": "Wo liegt Athen?",
+      "explanation": "Griechenlands Hauptstadt liegt auf der Halbinsel Attika im Südosten des Festlands."
+    },
+    {
+      "id": "core.map.e69",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          -9.14,
+          38.72
+        ]
+      },
+      "prompt": "Wo liegt Lissabon?",
+      "explanation": "Portugals Hauptstadt liegt an der Atlantikküste an der Mündung des Tejo."
+    },
+    {
+      "id": "core.map.e70",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          14.42,
+          50.09
+        ]
+      },
+      "prompt": "Wo liegt Prag?",
+      "explanation": "Tschechiens Hauptstadt liegt an der Moldau in der Mitte Böhmens."
+    },
+    {
+      "id": "core.map.e71",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          21.01,
+          52.23
+        ]
+      },
+      "prompt": "Wo liegt Warschau?",
+      "explanation": "Polens Hauptstadt liegt an der Weichsel im Osten der Landesmitte."
+    },
+    {
+      "id": "core.map.e72",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          10.75,
+          59.91
+        ]
+      },
+      "prompt": "Wo liegt Oslo?",
+      "explanation": "Norwegens Hauptstadt liegt im Südosten des Landes am Ende des Oslofjords."
+    },
+    {
+      "id": "core.map.e73",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          12.57,
+          55.68
+        ]
+      },
+      "prompt": "Wo liegt Kopenhagen?",
+      "explanation": "Dänemarks Hauptstadt liegt auf der Insel Seeland am Öresund, gegenüber von Schweden."
+    },
+    {
+      "id": "core.map.e74",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          -6.26,
+          53.35
+        ]
+      },
+      "prompt": "Wo liegt Dublin?",
+      "explanation": "Irlands Hauptstadt liegt an der Ostküste der Insel an der Irischen See."
+    },
+    {
+      "id": "core.map.e75",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          4.35,
+          50.85
+        ]
+      },
+      "prompt": "Wo liegt Brüssel?",
+      "explanation": "Belgiens Hauptstadt liegt in der Mitte des Landes und ist Sitz vieler EU-Institutionen."
+    },
+    {
+      "id": "core.map.e76",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          19.04,
+          47.5
+        ]
+      },
+      "prompt": "Wo liegt Budapest?",
+      "explanation": "Ungarns Hauptstadt liegt im Norden des Landes beiderseits der Donau."
+    },
+    {
+      "id": "core.map.e77",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          28.98,
+          41.01
+        ]
+      },
+      "prompt": "Wo liegt Istanbul?",
+      "explanation": "Istanbul liegt am Bosporus und erstreckt sich über Europa und Asien."
+    },
+    {
+      "id": "core.map.e78",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          2.17,
+          41.39
+        ]
+      },
+      "prompt": "Wo liegt Barcelona?",
+      "explanation": "Barcelona liegt im Nordosten Spaniens an der Mittelmeerküste Kataloniens."
+    },
+    {
+      "id": "core.map.e79",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          12.34,
+          45.44
+        ]
+      },
+      "prompt": "Wo liegt Venedig?",
+      "explanation": "Venedig liegt in einer Lagune an der nördlichen Adria im Nordosten Italiens."
+    },
+    {
+      "id": "core.map.e80",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          2.95,
+          39.6
+        ]
+      },
+      "prompt": "Wo liegt Mallorca?",
+      "green": 25,
+      "explanation": "Mallorca ist die größte Baleareninsel und liegt im Mittelmeer östlich der spanischen Küste."
+    },
+    {
+      "id": "core.map.e81",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_sea",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "sea-North_Sea"
+      },
+      "prompt": "Wo liegt die Nordsee?",
+      "explanation": "Die Nordsee liegt zwischen Großbritannien im Westen, Norwegen und Dänemark im Osten und den Niederlanden und Deutschland im Süden."
+    },
+    {
+      "id": "core.map.e82",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_sea",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "sea-Baltic_Sea"
+      },
+      "prompt": "Wo liegt die Ostsee?",
+      "explanation": "Die Ostsee liegt zwischen Skandinavien, dem Baltikum, Polen und Deutschland."
+    },
+    {
+      "id": "core.map.e83",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          33.2,
+          35.1
+        ]
+      },
+      "prompt": "Wo liegt die Insel Zypern?",
+      "green": 25,
+      "explanation": "Zypern liegt im östlichen Mittelmeer südlich der Türkei und westlich von Syrien."
+    },
+    {
+      "id": "core.map.e84",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          24.94,
+          60.17
+        ]
+      },
+      "prompt": "Wo liegt Helsinki?",
+      "explanation": "Finnlands Hauptstadt liegt an der Südküste am Finnischen Meerbusen, gegenüber von Tallinn."
+    },
+    {
+      "id": "core.map.e85",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.47,
+          51.51
+        ]
+      },
+      "prompt": "Wo liegt Dortmund?",
+      "explanation": "Dortmund liegt im Osten des Ruhrgebiets in Nordrhein-Westfalen."
+    },
+    {
+      "id": "core.map.e86",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.1,
+          50.73
+        ]
+      },
+      "prompt": "Wo liegt Bonn?",
+      "explanation": "Die frühere Bundeshauptstadt liegt am Rhein im Süden Nordrhein-Westfalens, südlich von Köln."
+    },
+    {
+      "id": "core.map.e87",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.14,
+          54.32
+        ]
+      },
+      "prompt": "Wo liegt Kiel?",
+      "explanation": "Schleswig-Holsteins Landeshauptstadt liegt an der Kieler Förde an der Ostsee."
+    },
+    {
+      "id": "core.map.e88",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          12.1,
+          54.09
+        ]
+      },
+      "prompt": "Wo liegt Rostock?",
+      "explanation": "Rostock liegt an der Warnow nahe der Ostseeküste in Mecklenburg-Vorpommern."
+    },
+    {
+      "id": "core.map.e89",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.69,
+          53.87
+        ]
+      },
+      "prompt": "Wo liegt Lübeck?",
+      "explanation": "Die Hansestadt liegt an der Trave im Südosten Schleswig-Holsteins, nahe der Ostsee."
+    },
+    {
+      "id": "core.map.e90",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.63,
+          52.13
+        ]
+      },
+      "prompt": "Wo liegt Magdeburg?",
+      "explanation": "Sachsen-Anhalts Landeshauptstadt liegt an der Elbe im Norden des Landes."
+    },
+    {
+      "id": "core.map.e91",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.03,
+          50.98
+        ]
+      },
+      "prompt": "Wo liegt Erfurt?",
+      "explanation": "Thüringens Landeshauptstadt liegt in der Mitte des Bundeslandes."
+    },
+    {
+      "id": "core.map.e92",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.27,
+          50.0
+        ]
+      },
+      "prompt": "Wo liegt Mainz?",
+      "explanation": "Die Landeshauptstadt von Rheinland-Pfalz liegt am Rhein gegenüber der Mainmündung, direkt neben Wiesbaden."
+    },
+    {
+      "id": "core.map.e93",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          6.99,
+          49.24
+        ]
+      },
+      "prompt": "Wo liegt Saarbrücken?",
+      "explanation": "Die Landeshauptstadt des Saarlands liegt an der Saar direkt an der Grenze zu Frankreich."
+    },
+    {
+      "id": "core.map.e94",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.41,
+          53.63
+        ]
+      },
+      "prompt": "Wo liegt Schwerin?",
+      "explanation": "Mecklenburg-Vorpommerns Landeshauptstadt liegt im Westen des Landes am Schweriner See."
+    },
+    {
+      "id": "core.map.e95",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.4,
+          49.01
+        ]
+      },
+      "prompt": "Wo liegt Karlsruhe?",
+      "explanation": "Karlsruhe liegt im Nordwesten Baden-Württembergs nahe dem Rhein und der Grenze zu Frankreich."
+    },
+    {
+      "id": "core.map.e96",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.9,
+          48.37
+        ]
+      },
+      "prompt": "Wo liegt Augsburg?",
+      "explanation": "Augsburg liegt in Bayerisch-Schwaben, rund 60 km nordwestlich von München."
+    },
+    {
+      "id": "core.map.e97",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.48,
+          51.31
+        ]
+      },
+      "prompt": "Wo liegt Kassel?",
+      "explanation": "Kassel liegt im Norden Hessens an der Fulda."
+    },
+    {
+      "id": "core.map.e98",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          6.08,
+          50.78
+        ]
+      },
+      "prompt": "Wo liegt Aachen?",
+      "explanation": "Aachen ist die westlichste Großstadt Deutschlands, am Dreiländereck mit Belgien und den Niederlanden."
+    },
+    {
+      "id": "core.map.e99",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.69,
+          49.4
+        ]
+      },
+      "prompt": "Wo liegt Heidelberg?",
+      "explanation": "Heidelberg liegt am Neckar im Nordwesten Baden-Württembergs, südöstlich von Mannheim."
+    },
+    {
+      "id": "core.map.e100",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.75,
+          47.56
+        ]
+      },
+      "prompt": "Setze die Nadel auf Schloss Neuschwanstein.",
+      "explanation": "Das Märchenschloss liegt im Ostallgäu bei Füssen, ganz im Süden Bayerns an der Grenze zu Österreich."
+    },
+    {
+      "id": "core.map.m51",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "COL"
+      },
+      "prompt": "Wo liegt Kolumbien?",
+      "explanation": "Kolumbien liegt im Nordwesten Südamerikas und hat als einziges Land des Kontinents Küsten an Pazifik und Karibik."
+    },
+    {
+      "id": "core.map.m52",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "VEN"
+      },
+      "prompt": "Wo liegt Venezuela?",
+      "explanation": "Venezuela liegt an der Karibikküste im Norden Südamerikas, östlich von Kolumbien."
+    },
+    {
+      "id": "core.map.m53",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "NGA"
+      },
+      "prompt": "Wo liegt Nigeria?",
+      "explanation": "Nigeria liegt in Westafrika am Golf von Guinea, zwischen Benin und Kamerun."
+    },
+    {
+      "id": "core.map.m54",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "KEN"
+      },
+      "prompt": "Wo liegt Kenia?",
+      "explanation": "Kenia liegt in Ostafrika am Indischen Ozean, der Äquator verläuft mitten durch das Land."
+    },
+    {
+      "id": "core.map.m55",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "ETH"
+      },
+      "prompt": "Wo liegt Äthiopien?",
+      "explanation": "Äthiopien ist ein Binnenstaat am Horn von Afrika, westlich von Somalia."
+    },
+    {
+      "id": "core.map.m56",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "PAK"
+      },
+      "prompt": "Wo liegt Pakistan?",
+      "explanation": "Pakistan liegt in Südasien zwischen Indien im Osten, Afghanistan und Iran im Westen und dem Arabischen Meer im Süden."
+    },
+    {
+      "id": "core.map.m57",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "AFG"
+      },
+      "prompt": "Wo liegt Afghanistan?",
+      "explanation": "Afghanistan ist ein Binnenstaat zwischen Iran im Westen und Pakistan im Osten und Süden."
+    },
+    {
+      "id": "core.map.m58",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "IRQ"
+      },
+      "prompt": "Wo liegt der Irak?",
+      "explanation": "Der Irak liegt in Vorderasien an Euphrat und Tigris, zwischen Syrien, Iran und Saudi-Arabien."
+    },
+    {
+      "id": "core.map.m59",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "PHL"
+      },
+      "prompt": "Wo liegen die Philippinen?",
+      "explanation": "Die Philippinen sind ein Inselstaat im Westpazifik, nordöstlich von Borneo und südlich von Taiwan."
+    },
+    {
+      "id": "core.map.m60",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "KOR"
+      },
+      "prompt": "Wo liegt Südkorea?",
+      "explanation": "Südkorea nimmt den Süden der Koreanischen Halbinsel zwischen China und Japan ein."
+    },
+    {
+      "id": "core.map.m61",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "PRK"
+      },
+      "prompt": "Wo liegt Nordkorea?",
+      "explanation": "Nordkorea liegt im Norden der Koreanischen Halbinsel und grenzt an China, Russland und Südkorea."
+    },
+    {
+      "id": "core.map.m62",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "DZA"
+      },
+      "prompt": "Wo liegt Algerien?",
+      "explanation": "Algerien ist das flächengrößte Land Afrikas und liegt im Norden zwischen Marokko und Libyen."
+    },
+    {
+      "id": "core.map.m63",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          72.88,
+          19.08
+        ]
+      },
+      "prompt": "Wo liegt Mumbai?",
+      "explanation": "Mumbai liegt an der Westküste Indiens am Arabischen Meer."
+    },
+    {
+      "id": "core.map.m64",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          114.17,
+          22.32
+        ]
+      },
+      "prompt": "Wo liegt Hongkong?",
+      "explanation": "Hongkong liegt an der Südküste Chinas am Perlflussdelta, östlich von Macau."
+    },
+    {
+      "id": "core.map.m65",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -87.63,
+          41.88
+        ]
+      },
+      "prompt": "Wo liegt Chicago?",
+      "explanation": "Chicago liegt im Mittleren Westen der USA am Südwestufer des Michigansees."
+    },
+    {
+      "id": "core.map.m66",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -79.07,
+          43.08
+        ]
+      },
+      "prompt": "Setze die Nadel auf die Niagarafälle.",
+      "explanation": "Die Niagarafälle liegen an der Grenze zwischen den USA und Kanada, zwischen Eriesee und Ontariosee."
+    },
+    {
+      "id": "core.map.m67",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -112.14,
+          36.06
+        ]
+      },
+      "prompt": "Setze die Nadel auf den Grand Canyon.",
+      "explanation": "Der Grand Canyon liegt im Norden Arizonas im Südwesten der USA, eingeschnitten vom Colorado River."
+    },
+    {
+      "id": "core.map.m68",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -79.75,
+          9.12
+        ]
+      },
+      "prompt": "Setze die Nadel auf den Panamakanal.",
+      "explanation": "Der Panamakanal durchquert die schmale Landenge von Panama und verbindet Atlantik und Pazifik."
+    },
+    {
+      "id": "core.map.m69",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "BGR"
+      },
+      "prompt": "Wo liegt Bulgarien?",
+      "explanation": "Bulgarien liegt im Osten der Balkanhalbinsel am Schwarzen Meer, südlich von Rumänien."
+    },
+    {
+      "id": "core.map.m70",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "SRB"
+      },
+      "prompt": "Wo liegt Serbien?",
+      "explanation": "Serbien ist ein Binnenstaat auf dem Balkan, südlich von Ungarn und östlich von Bosnien und Herzegowina."
+    },
+    {
+      "id": "core.map.m71",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "SVK"
+      },
+      "prompt": "Wo liegt die Slowakei?",
+      "explanation": "Die Slowakei liegt zwischen Tschechien, Polen, Ungarn und der Ukraine."
+    },
+    {
+      "id": "core.map.m72",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "BLR"
+      },
+      "prompt": "Wo liegt Belarus?",
+      "explanation": "Belarus liegt in Osteuropa zwischen Polen und Russland, nördlich der Ukraine."
+    },
+    {
+      "id": "core.map.m73",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "EST"
+      },
+      "prompt": "Wo liegt Estland?",
+      "explanation": "Estland ist der nördlichste der drei baltischen Staaten, südlich des Finnischen Meerbusens."
+    },
+    {
+      "id": "core.map.m74",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "region": "LVA"
+      },
+      "prompt": "Wo liegt Lettland?",
+      "explanation": "Lettland ist der mittlere der baltischen Staaten, zwischen Estland und Litauen."
+    },
+    {
+      "id": "core.map.m75",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          7.45,
+          46.95
+        ]
+      },
+      "prompt": "Wo liegt Bern?",
+      "explanation": "Die Schweizer Bundesstadt liegt an der Aare im Westen der Landesmitte."
+    },
+    {
+      "id": "core.map.m76",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          26.1,
+          44.43
+        ]
+      },
+      "prompt": "Wo liegt Bukarest?",
+      "explanation": "Rumäniens Hauptstadt liegt im Süden des Landes, nicht weit von der Donau und der bulgarischen Grenze."
+    },
+    {
+      "id": "core.map.m77",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          -21.94,
+          64.15
+        ]
+      },
+      "prompt": "Wo liegt Reykjavík?",
+      "explanation": "Islands Hauptstadt liegt im Südwesten der Insel und ist die nördlichste Hauptstadt eines souveränen Staates."
+    },
+    {
+      "id": "core.map.m78",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          -3.19,
+          55.95
+        ]
+      },
+      "prompt": "Wo liegt Edinburgh?",
+      "explanation": "Schottlands Hauptstadt liegt an der Ostküste am Firth of Forth."
+    },
+    {
+      "id": "core.map.m79",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          30.32,
+          59.94
+        ]
+      },
+      "prompt": "Wo liegt Sankt Petersburg?",
+      "explanation": "Sankt Petersburg liegt an der Newa-Mündung am Ostende des Finnischen Meerbusens."
+    },
+    {
+      "id": "core.map.m80",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          11.26,
+          43.77
+        ]
+      },
+      "prompt": "Wo liegt Florenz?",
+      "explanation": "Florenz liegt am Arno in der Toskana in Mittelitalien."
+    },
+    {
+      "id": "core.map.m81",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          5.37,
+          43.3
+        ]
+      },
+      "prompt": "Wo liegt Marseille?",
+      "explanation": "Marseille liegt an der Mittelmeerküste Südfrankreichs, östlich des Rhonedeltas."
+    },
+    {
+      "id": "core.map.m82",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          9.1,
+          42.15
+        ]
+      },
+      "prompt": "Wo liegt Korsika?",
+      "green": 25,
+      "explanation": "Korsika ist eine französische Mittelmeerinsel südöstlich von Nizza und nördlich von Sardinien."
+    },
+    {
+      "id": "core.map.m83",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          17.75,
+          46.85
+        ]
+      },
+      "prompt": "Wo liegt der Plattensee (Balaton)?",
+      "explanation": "Der größte See Mitteleuropas liegt im Westen Ungarns, südwestlich von Budapest."
+    },
+    {
+      "id": "core.map.m84",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_sea",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          -1.5,
+          50.2
+        ]
+      },
+      "prompt": "Wo liegt der Ärmelkanal?",
+      "green": 45,
+      "explanation": "Der Ärmelkanal trennt Südengland von Nordfrankreich und verbindet Nordsee und Atlantik."
+    },
+    {
+      "id": "core.map.m85",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_sea",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          -4.5,
+          45.5
+        ]
+      },
+      "prompt": "Wo liegt der Golf von Biskaya?",
+      "green": 45,
+      "explanation": "Die Bucht liegt im Atlantik zwischen der Westküste Frankreichs und der Nordküste Spaniens."
+    },
+    {
+      "id": "core.map.m86",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.63,
+          51.96
+        ]
+      },
+      "prompt": "Wo liegt Münster?",
+      "explanation": "Münster liegt im Norden Nordrhein-Westfalens im Münsterland."
+    },
+    {
+      "id": "core.map.m87",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.53,
+          52.02
+        ]
+      },
+      "prompt": "Wo liegt Bielefeld?",
+      "explanation": "Bielefeld liegt im Nordosten Nordrhein-Westfalens am Teutoburger Wald."
+    },
+    {
+      "id": "core.map.m88",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          12.1,
+          49.02
+        ]
+      },
+      "prompt": "Wo liegt Regensburg?",
+      "explanation": "Regensburg liegt in Ostbayern am nördlichsten Punkt der Donau."
+    },
+    {
+      "id": "core.map.m89",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.93,
+          49.79
+        ]
+      },
+      "prompt": "Wo liegt Würzburg?",
+      "explanation": "Würzburg liegt am Main in Unterfranken im Nordwesten Bayerns."
+    },
+    {
+      "id": "core.map.m90",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.52,
+          52.27
+        ]
+      },
+      "prompt": "Wo liegt Braunschweig?",
+      "explanation": "Braunschweig liegt im Osten Niedersachsens, östlich von Hannover."
+    },
+    {
+      "id": "core.map.m91",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          12.92,
+          50.83
+        ]
+      },
+      "prompt": "Wo liegt Chemnitz?",
+      "explanation": "Chemnitz liegt im Westen Sachsens am Nordrand des Erzgebirges."
+    },
+    {
+      "id": "core.map.m92",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.46,
+          48.57
+        ]
+      },
+      "prompt": "Wo liegt Passau?",
+      "explanation": "Die Dreiflüssestadt liegt ganz im Osten Bayerns an der Grenze zu Österreich, wo Inn und Ilz in die Donau münden."
+    },
+    {
+      "id": "core.map.m93",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.44,
+          54.78
+        ]
+      },
+      "prompt": "Wo liegt Flensburg?",
+      "explanation": "Flensburg liegt ganz im Norden Schleswig-Holsteins an der Grenze zu Dänemark."
+    },
+    {
+      "id": "core.map.m94",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          6.64,
+          49.75
+        ]
+      },
+      "prompt": "Wo liegt Trier?",
+      "explanation": "Die Römerstadt liegt an der Mosel im Westen von Rheinland-Pfalz, nahe Luxemburg."
+    },
+    {
+      "id": "core.map.m95",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.21,
+          53.14
+        ]
+      },
+      "prompt": "Wo liegt Oldenburg?",
+      "explanation": "Oldenburg liegt im Nordwesten Niedersachsens, westlich von Bremen."
+    },
+    {
+      "id": "core.map.m96",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          12.98,
+          47.55
+        ]
+      },
+      "prompt": "Wo liegt der Königssee?",
+      "explanation": "Der Königssee liegt im Berchtesgadener Land im äußersten Südosten Bayerns, am Fuß des Watzmanns."
+    },
+    {
+      "id": "core.map.m97",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          12.43,
+          47.87
+        ]
+      },
+      "prompt": "Wo liegt der Chiemsee?",
+      "green": 35,
+      "explanation": "Das „Bayerische Meer“ liegt im Südosten Bayerns zwischen München und Salzburg."
+    },
+    {
+      "id": "core.map.m98",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.15,
+          54.45
+        ]
+      },
+      "prompt": "Wo liegt die Insel Fehmarn?",
+      "green": 35,
+      "explanation": "Fehmarn liegt in der Ostsee im Osten Schleswig-Holsteins, verbunden über die Fehmarnsundbrücke."
+    },
+    {
+      "id": "core.map.m99",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.2,
+          53.71
+        ]
+      },
+      "prompt": "Wo liegt die Insel Norderney?",
+      "explanation": "Norderney ist eine der Ostfriesischen Inseln vor der Nordseeküste Niedersachsens."
+    },
+    {
+      "id": "core.map.m100",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          14.0,
+          53.95
+        ]
+      },
+      "prompt": "Wo liegt die Insel Usedom?",
+      "green": 40,
+      "explanation": "Usedom liegt ganz im Nordosten an der Ostsee; ihr östlicher Zipfel gehört zu Polen."
+    },
+    {
+      "id": "core.map.h26",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "UZB"
+      },
+      "prompt": "Wo liegt Usbekistan?",
+      "explanation": "Usbekistan liegt in Zentralasien südlich von Kasachstan und ist einer von nur zwei doppelten Binnenstaaten der Welt."
+    },
+    {
+      "id": "core.map.h27",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "MMR"
+      },
+      "prompt": "Wo liegt Myanmar?",
+      "explanation": "Myanmar liegt in Südostasien zwischen Bangladesch und Indien im Westen und Thailand im Osten."
+    },
+    {
+      "id": "core.map.h28",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "AGO"
+      },
+      "prompt": "Wo liegt Angola?",
+      "explanation": "Angola liegt an der Atlantikküste im Südwesten Afrikas, nördlich von Namibia."
+    },
+    {
+      "id": "core.map.h29",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "MLI"
+      },
+      "prompt": "Wo liegt Mali?",
+      "explanation": "Mali ist ein Binnenstaat in Westafrika, südlich von Algerien, durchflossen vom Niger."
+    },
+    {
+      "id": "core.map.h30",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "ECU"
+      },
+      "prompt": "Wo liegt Ecuador?",
+      "explanation": "Ecuador liegt an der Pazifikküste im Nordwesten Südamerikas zwischen Kolumbien und Peru; der Äquator gab ihm den Namen."
+    },
+    {
+      "id": "core.map.h31",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "PRY"
+      },
+      "prompt": "Wo liegt Paraguay?",
+      "explanation": "Paraguay ist ein Binnenstaat im Süden Südamerikas zwischen Argentinien, Bolivien und Brasilien."
+    },
+    {
+      "id": "core.map.h32",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "URY"
+      },
+      "prompt": "Wo liegt Uruguay?",
+      "explanation": "Uruguay liegt an der Atlantikküste zwischen Brasilien im Norden und Argentinien im Westen."
+    },
+    {
+      "id": "core.map.h33",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "LKA"
+      },
+      "prompt": "Wo liegt Sri Lanka?",
+      "explanation": "Sri Lanka ist eine Insel im Indischen Ozean vor der Südostspitze Indiens."
+    },
+    {
+      "id": "core.map.h34",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "point": [
+          25.857,
+          -17.924
+        ]
+      },
+      "prompt": "Setze die Nadel auf die Victoriafälle.",
+      "explanation": "Die Victoriafälle liegen am Sambesi an der Grenze zwischen Sambia und Simbabwe im südlichen Afrika."
+    },
+    {
+      "id": "core.map.h35",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "point": [
+          -72.545,
+          -13.163
+        ]
+      },
+      "prompt": "Setze die Nadel auf Machu Picchu.",
+      "explanation": "Die Inkastadt liegt in den Anden im Süden Perus, nordwestlich von Cusco."
+    },
+    {
+      "id": "core.map.h36",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "point": [
+          -67.27,
+          -55.98
+        ]
+      },
+      "prompt": "Setze die Nadel auf Kap Hoorn.",
+      "explanation": "Kap Hoorn ist die Südspitze Südamerikas auf einer chilenischen Insel südlich von Feuerland."
+    },
+    {
+      "id": "core.map.h37",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "point": [
+          131.04,
+          -25.34
+        ]
+      },
+      "prompt": "Setze die Nadel auf den Uluru (Ayers Rock).",
+      "explanation": "Der Uluru liegt im Zentrum Australiens im Süden des Northern Territory."
+    },
+    {
+      "id": "core.map.h38",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "point": [
+          -54.44,
+          -25.69
+        ]
+      },
+      "prompt": "Setze die Nadel auf die Iguaçu-Wasserfälle.",
+      "explanation": "Die Iguaçu-Fälle liegen an der Grenze zwischen Brasilien und Argentinien, nahe dem Dreiländereck mit Paraguay."
+    },
+    {
+      "id": "core.map.h39",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "region": "BIH"
+      },
+      "prompt": "Wo liegt Bosnien und Herzegowina?",
+      "green": 6,
+      "explanation": "Das Land liegt auf dem Balkan, umschlossen von Kroatien, Serbien und Montenegro, mit nur einem winzigen Küstenstück."
+    },
+    {
+      "id": "core.map.h40",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "region": "MNE"
+      },
+      "prompt": "Wo liegt Montenegro?",
+      "green": 8,
+      "explanation": "Montenegro liegt an der südlichen Adria zwischen Kroatien und Albanien."
+    },
+    {
+      "id": "core.map.h41",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "region": "KOS"
+      },
+      "prompt": "Wo liegt der Kosovo?",
+      "green": 8,
+      "explanation": "Der Kosovo ist ein Binnenland auf dem Balkan zwischen Serbien, Albanien, Nordmazedonien und Montenegro."
+    },
+    {
+      "id": "core.map.h42",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "region": "GEO"
+      },
+      "prompt": "Wo liegt Georgien?",
+      "explanation": "Georgien liegt im Kaukasus an der Ostküste des Schwarzen Meeres, südlich von Russland."
+    },
+    {
+      "id": "core.map.h43",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "region": "AND"
+      },
+      "prompt": "Wo liegt Andorra?",
+      "green": 10,
+      "explanation": "Der Zwergstaat liegt in den Pyrenäen zwischen Frankreich und Spanien."
+    },
+    {
+      "id": "core.map.h44",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "region": "FRO"
+      },
+      "prompt": "Wo liegen die Färöer?",
+      "green": 12,
+      "explanation": "Die Färöer liegen im Nordatlantik zwischen Schottland und Island und gehören zu Dänemark."
+    },
+    {
+      "id": "core.map.h45",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "region": "IMN"
+      },
+      "prompt": "Wo liegt die Isle of Man?",
+      "green": 10,
+      "explanation": "Die Isle of Man liegt in der Irischen See zwischen Großbritannien und Irland."
+    },
+    {
+      "id": "core.map.h46",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          18.5,
+          57.45
+        ]
+      },
+      "prompt": "Wo liegt die Insel Gotland?",
+      "green": 20,
+      "explanation": "Schwedens größte Insel liegt mitten in der Ostsee vor der Ostküste Südschwedens."
+    },
+    {
+      "id": "core.map.h47",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          12.954,
+          50.429
+        ]
+      },
+      "prompt": "Setze die Nadel auf den Fichtelberg.",
+      "explanation": "Der höchste Berg Sachsens liegt im Erzgebirge bei Oberwiesenthal, direkt an der Grenze zu Tschechien."
+    },
+    {
+      "id": "core.map.h48",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.134,
+          49.113
+        ]
+      },
+      "prompt": "Setze die Nadel auf den Großen Arber.",
+      "explanation": "Der höchste Berg des Bayerischen Waldes liegt in Ostbayern nahe der tschechischen Grenze."
+    },
+    {
+      "id": "core.map.h49",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          14.074,
+          50.962
+        ]
+      },
+      "prompt": "Setze die Nadel auf die Bastei.",
+      "explanation": "Die Felsformation liegt im Elbsandsteingebirge (Sächsische Schweiz) südöstlich von Dresden."
+    },
+    {
+      "id": "core.map.h50",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.839,
+          51.912
+        ]
+      },
+      "prompt": "Setze die Nadel auf das Hermannsdenkmal.",
+      "explanation": "Das Denkmal steht im Teutoburger Wald bei Detmold im Osten Nordrhein-Westfalens."
+    }
+  ]
+}

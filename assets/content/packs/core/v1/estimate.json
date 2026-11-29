@@ -1,0 +1,5951 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "questions": [
+    {
+      "id": "core.estimate.e05",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie lang ist ein Fußballfeld nach FIFA-Empfehlung für internationale Spiele?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 105
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "105 m lang und 68 m breit – zusammen gut 7.000 m²."
+    },
+    {
+      "id": "core.estimate.e06",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist der Mount Everest?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 30000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 8849
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "8.849 m – etwa dreimal so hoch wie die Zugspitze."
+    },
+    {
+      "id": "core.estimate.e07",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Zähne hat ein vollständiges Erwachsenengebiss (mit Weisheitszähnen)?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 32
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "32 Zähne – das Milchgebiss hat dagegen nur 20."
+    },
+    {
+      "id": "core.estimate.e08",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist der Ruhepuls eines gesunden Erwachsenen im Mittel?",
+      "unit": "Schläge/min",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 70
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Etwa 60 bis 80 Schläge pro Minute, im Mittel rund 70 – Ausdauersportler liegen oft deutlich darunter."
+    },
+    {
+      "id": "core.estimate.e09",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Tage dauert eine menschliche Schwangerschaft im Mittel (gerechnet ab dem ersten Tag der letzten Periode)?",
+      "unit": "Tage",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 280
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Rund 280 Tage, also 40 Wochen – daraus wird der errechnete Geburtstermin bestimmt."
+    },
+    {
+      "id": "core.estimate.e10",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "dimensions",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch sind die Türme des Kölner Doms?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 157
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 157 m – von 1880 bis 1884 war er das höchste Gebäude der Welt."
+    },
+    {
+      "id": "core.estimate.e11",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie schnell breitet sich Schall in Luft bei 20 °C aus?",
+      "unit": "m/s",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 343
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Etwa 343 m/s – deshalb ist ein Gewitter pro 3 Sekunden zwischen Blitz und Donner rund 1 km entfernt."
+    },
+    {
+      "id": "core.estimate.e12",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "An wie viele Staaten grenzt Deutschland?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 50,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 9
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "9 Nachbarstaaten: Dänemark, Polen, Tschechien, Österreich, die Schweiz, Frankreich, Luxemburg, Belgien und die Niederlande."
+    },
+    {
+      "id": "core.estimate.e13",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie lang ist der Rhein von der Quelle bis zur Mündung?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 1233
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 1.230 km von den Schweizer Alpen bis zur Nordsee in den Niederlanden."
+    },
+    {
+      "id": "core.estimate.e14",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viel wiegt ein Hühnerei der Größe M?",
+      "unit": "g",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 58
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Zwischen 53 und 63 g – Größe M liegt also bei knapp 60 g."
+    },
+    {
+      "id": "core.estimate.e15",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Höhe hängt der Ring eines Basketballkorbs?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 3.05
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "3,05 m – das entspricht genau 10 Fuß."
+    },
+    {
+      "id": "core.estimate.e16",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viel wiegt ein ausgewachsener Bulle des Afrikanischen Elefanten im Mittel?",
+      "unit": "t",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 6
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 60
+      },
+      "explanation": "Rund 6 Tonnen – so viel wie etwa vier Mittelklasseautos."
+    },
+    {
+      "id": "core.estimate.e17",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie groß ist eine ausgewachsene männliche Giraffe ungefähr (bis zum Scheitel)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 30,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 5
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Etwa 5 m – Giraffen sind die höchsten Landtiere der Erde."
+    },
+    {
+      "id": "core.estimate.e18",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Sekunden hat ein Tag?",
+      "unit": "s",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 86400
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "24 · 60 · 60 = 86.400 Sekunden."
+    },
+    {
+      "id": "core.estimate.e19",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist ein Fußballtor (Unterkante der Latte)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 2.44
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "2,44 m hoch und 7,32 m breit – das sind genau 8 mal 24 Fuß."
+    },
+    {
+      "id": "core.estimate.e20",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie lang ist ein Tennisplatz von Grundlinie zu Grundlinie?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 23.77
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "23,77 m (78 Fuß) – das Netz teilt ihn in zwei Hälften von knapp 12 m."
+    },
+    {
+      "id": "core.estimate.e21",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viel wiegt ein offizieller Fußball (Größe 5) ungefähr?",
+      "unit": "g",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 430
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 8,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Zwischen 410 und 450 g – etwas weniger als ein halber Liter Wasser."
+    },
+    {
+      "id": "core.estimate.e22",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viel Blut hat ein erwachsener Mensch ungefähr im Körper?",
+      "unit": "l",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 5
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Etwa 5 Liter – rund 7 bis 8 % des Körpergewichts."
+    },
+    {
+      "id": "core.estimate.e23",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie lange braucht das Licht von der Sonne bis zur Erde?",
+      "unit": "min",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 8.3
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Gut 8 Minuten – wir sehen die Sonne also immer so, wie sie vor 8 Minuten war."
+    },
+    {
+      "id": "core.estimate.e24",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "dimensions",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist der Berliner Fernsehturm?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 2000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 368
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "368 m – das höchste Bauwerk Deutschlands (Stand: 2025)."
+    },
+    {
+      "id": "core.estimate.e25",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "dimensions",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist die Freiheitsstatue in New York vom Boden bis zur Fackelspitze (mit Sockel)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 93
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 93 m – die Figur allein misst etwa 46 m, den Rest macht der Sockel aus."
+    },
+    {
+      "id": "core.estimate.e26",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Tage dauert es von einem Vollmond bis zum nächsten?",
+      "unit": "Tage",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 365,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 29.5
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Im Mittel 29,5 Tage – daher kommt grob die Länge unserer Monate."
+    },
+    {
+      "id": "core.estimate.e27",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Welche Höchstgeschwindigkeit erreicht ein Gepard im Sprint ungefähr?",
+      "unit": "km/h",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 100
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 100 km/h – allerdings nur für wenige hundert Meter."
+    },
+    {
+      "id": "core.estimate.e28",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie lang werden die größten Blauwale?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 300,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 30
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Bis zu etwa 30 m – das größte Tier, das je gelebt hat."
+    },
+    {
+      "id": "core.estimate.e29",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Aus wie vielen Karten besteht ein Skatblatt?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 32
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "32 Karten: Sieben bis Ass in vier Farben."
+    },
+    {
+      "id": "core.estimate.e30",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Jahre stand die Berliner Mauer?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 28
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "28 Jahre – vom 13. August 1961 bis zum 9. November 1989."
+    },
+    {
+      "id": "core.estimate.e31",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie alt wurde Wolfgang Amadeus Mozart?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 150,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 35
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Nur 35 Jahre (1756–1791) – und hinterließ trotzdem über 600 Werke."
+    },
+    {
+      "id": "core.estimate.e32",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Kilokalorien stecken in 100 g Haushaltszucker?",
+      "unit": "kcal",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 400
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 400 kcal – Zucker ist fast reines Kohlenhydrat mit etwa 4 kcal pro Gramm."
+    },
+    {
+      "id": "core.estimate.e33",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "dimensions",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist der Burj Khalifa in Dubai?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 828
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "828 m – das höchste Gebäude der Welt (Stand: 2025), mehr als doppelt so hoch wie der Eiffelturm."
+    },
+    {
+      "id": "core.estimate.e34",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie weit ist es von Berlin nach München (Luftlinie)?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 504
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Rund 500 km Luftlinie – auf der Straße sind es knapp 600 km."
+    },
+    {
+      "id": "core.estimate.e35",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Stunden am Tag schläft oder döst ein Koala ungefähr?",
+      "unit": "h",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 24,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 20
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "18 bis 22 Stunden – die energiearmen Eukalyptusblätter zwingen ihn zum Energiesparen."
+    },
+    {
+      "id": "core.estimate.e36",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie schwer ist das Gehirn eines erwachsenen Menschen ungefähr?",
+      "unit": "kg",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 1.4
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Etwa 1,3 bis 1,4 kg – rund 2 % des Körpergewichts, verbraucht aber etwa 20 % der Energie."
+    },
+    {
+      "id": "core.estimate.e37",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie lang ist der Erdumfang am Äquator?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 40075
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Rund 40.075 km – der Meter war ursprünglich so definiert, dass ein Meridian etwa 40.000 km misst."
+    },
+    {
+      "id": "core.estimate.e38",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viel Luft atmet ein Erwachsener in Ruhe pro Atemzug ein?",
+      "unit": "l",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 0.5
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 60
+      },
+      "explanation": "Etwa 0,5 Liter – nach tiefstem Ausatmen lassen sich aber 4 bis 5 Liter einatmen (Vitalkapazität)."
+    },
+    {
+      "id": "core.estimate.m05",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist der mittlere Durchmesser der Erde?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 12742
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 12.742 km – der Erdumfang von 40.000 km geteilt durch π."
+    },
+    {
+      "id": "core.estimate.m06",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie heiß ist die sichtbare Oberfläche der Sonne?",
+      "unit": "°C",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 5500
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Etwa 5.500 °C (5.772 K) – im Kern sind es dagegen rund 15 Millionen Grad."
+    },
+    {
+      "id": "core.estimate.m07",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie weit ist die Sonne im Mittel von der Erde entfernt?",
+      "unit": "Mio. km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 2000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 149.6
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 149,6 Millionen km – diese Strecke heißt Astronomische Einheit."
+    },
+    {
+      "id": "core.estimate.m08",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie lang ist die Donau?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 2850
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Rund 2.850 km vom Schwarzwald bis ins Schwarze Meer – sie fließt durch zehn Staaten."
+    },
+    {
+      "id": "core.estimate.m09",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie tief ist der Baikalsee an seiner tiefsten Stelle?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 1642
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "1.642 m – der tiefste See der Erde, er enthält rund ein Fünftel des flüssigen Süßwassers an der Oberfläche."
+    },
+    {
+      "id": "core.estimate.m10",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie hoch ist der Mont Blanc, der höchste Berg der Alpen?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 4806
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Rund 4.806 m – die Höhe schwankt um einige Meter, weil sich die Eiskappe auf dem Gipfel verändert."
+    },
+    {
+      "id": "core.estimate.m11",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "dimensions",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie weit ist die Hauptspannweite der Golden Gate Bridge zwischen den beiden Pylonen?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 1280
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "1.280 m – bei ihrer Eröffnung 1937 war das die größte Spannweite einer Hängebrücke."
+    },
+    {
+      "id": "core.estimate.m12",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie lang war die Titanic?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 2000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 269
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 269 m – etwa zweieinhalb Fußballfelder."
+    },
+    {
+      "id": "core.estimate.m13",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist die Flügelspannweite eines Airbus A380?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 79.8
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Knapp 80 m – deutlich mehr, als ein Fußballfeld breit ist (68 m)."
+    },
+    {
+      "id": "core.estimate.m14",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie schnell fährt ein ICE 3 im Regelbetrieb in Deutschland höchstens?",
+      "unit": "km/h",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 2000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 300
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "300 km/h – etwa auf der Schnellfahrstrecke Köln–Frankfurt."
+    },
+    {
+      "id": "core.estimate.m15",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist die Hautoberfläche eines erwachsenen Menschen ungefähr?",
+      "unit": "m²",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 1.8
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 1,5 bis 2 m² – etwa so viel wie die Fläche einer Zimmertür."
+    },
+    {
+      "id": "core.estimate.m16",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Haare wachsen auf dem Kopf eines Menschen ungefähr?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 100000
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 60
+      },
+      "explanation": "Rund 100.000 – Blonde haben eher mehr (um 150.000), Rothaarige eher weniger."
+    },
+    {
+      "id": "core.estimate.m17",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viel wächst ein Kopfhaar ungefähr in einem Monat?",
+      "unit": "cm",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 50,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 1
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 60
+      },
+      "explanation": "Etwa 1 cm pro Monat, also gut 12 cm im Jahr."
+    },
+    {
+      "id": "core.estimate.m18",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viel wiegt ein Straußenei im Mittel?",
+      "unit": "kg",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 50,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 1.4
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 1,4 kg – so viel wie etwa 24 Hühnereier."
+    },
+    {
+      "id": "core.estimate.m19",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Eier legt eine moderne Legehenne ungefähr pro Jahr?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 300
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 300 Eier – ein Wildhuhn legt dagegen nur 10 bis 20 im Jahr."
+    },
+    {
+      "id": "core.estimate.m20",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Monate dauert die Tragzeit beim Afrikanischen Elefanten?",
+      "unit": "Monate",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 22
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 22 Monate – die längste Tragzeit aller Landsäugetiere."
+    },
+    {
+      "id": "core.estimate.m21",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Erdtage dauert ein Jahr auf dem Mars?",
+      "unit": "Tage",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 687
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "687 Tage – fast zwei Erdjahre."
+    },
+    {
+      "id": "core.estimate.m22",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Stunden dauert eine Umdrehung des Jupiters um seine eigene Achse?",
+      "unit": "h",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 9.9
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Knapp 10 Stunden – der größte Planet dreht sich am schnellsten von allen."
+    },
+    {
+      "id": "core.estimate.m23",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie heiß ist es im Mittel an der Oberfläche der Venus?",
+      "unit": "°C",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 464
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 464 °C – heiß genug, um Blei zu schmelzen, wegen des extremen Treibhauseffekts."
+    },
+    {
+      "id": "core.estimate.m24",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie hoch ist der mittlere Luftdruck auf Meereshöhe?",
+      "unit": "hPa",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 1013
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 2,
+        "zeroBeyondPct": 30
+      },
+      "explanation": "1.013 hPa – das entspricht dem Gewicht von gut 10 Tonnen Luft auf jedem Quadratmeter."
+    },
+    {
+      "id": "core.estimate.m25",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Bei welcher Temperatur schmilzt reines Eisen?",
+      "unit": "°C",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 1538
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Bei 1.538 °C – Hochöfen arbeiten deshalb mit Temperaturen von deutlich über 1.500 °C."
+    },
+    {
+      "id": "core.estimate.m26",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie lange fällt ein Stein aus 20 m Höhe bis zum Boden (ohne Luftwiderstand)?",
+      "unit": "s",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 2.0
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Etwa 2 Sekunden: t = √(2h/g) = √(40/9,81)."
+    },
+    {
+      "id": "core.estimate.m27",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Mit wie vielen Bildern pro Sekunde werden Kinofilme klassisch gedreht und gezeigt?",
+      "unit": "Bilder/s",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 24
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "24 Bilder pro Sekunde – seit der Tonfilmzeit der Standard im Kino."
+    },
+    {
+      "id": "core.estimate.m28",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Jahre vergingen von der Grundsteinlegung des Kölner Doms bis zu seiner Fertigstellung?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 632
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "632 Jahre – von 1248 bis 1880, mit einer Baupause von fast drei Jahrhunderten."
+    },
+    {
+      "id": "core.estimate.m29",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Jahre dauerte der Hundertjährige Krieg zwischen England und Frankreich tatsächlich?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 116
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "116 Jahre – von 1337 bis 1453, unterbrochen von längeren Waffenstillständen."
+    },
+    {
+      "id": "core.estimate.m30",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Jahre liegen zwischen der Ankunft von Kolumbus in Amerika und der ersten Mondlandung?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 477
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "477 Jahre – von 1492 bis 1969."
+    },
+    {
+      "id": "core.estimate.m31",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Tage dauerte die Mondmission Apollo 11 vom Start bis zur Wasserung?",
+      "unit": "Tage",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 365,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 8
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Gut 8 Tage – vom 16. bis 24. Juli 1969."
+    },
+    {
+      "id": "core.estimate.m32",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie schwer ist die Kugel beim Kugelstoßen der Männer?",
+      "unit": "kg",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 7.26
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "7,26 kg – das sind genau 16 englische Pfund; bei den Frauen sind es 4 kg."
+    },
+    {
+      "id": "core.estimate.m33",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie lautet der Weltrekord der Männer über 100 m (Stand 2025)?",
+      "unit": "s",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 30,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 9.58
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 2,
+        "zeroBeyondPct": 30
+      },
+      "explanation": "9,58 s (Stand: 2025) – aufgestellt von Usain Bolt 2009 in Berlin, im Schnitt über 37 km/h."
+    },
+    {
+      "id": "core.estimate.m34",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie hoch ist ein Tischtennisnetz?",
+      "unit": "cm",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 15.25
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "15,25 cm – das entspricht genau 6 Zoll."
+    },
+    {
+      "id": "core.estimate.m35",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist die Fläche Deutschlands?",
+      "unit": "km²",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 357600
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 357.600 km² – etwa 870 km von Nord nach Süd."
+    },
+    {
+      "id": "core.estimate.m36",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie hoch ist der Kilimandscharo, der höchste Berg Afrikas?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 5895
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "5.895 m – ein freistehender Vulkan, der rund 5.000 m über die umliegende Ebene aufragt."
+    },
+    {
+      "id": "core.estimate.m37",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "society",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Menschen leben auf der Erde (Stand 2024)?",
+      "unit": "Mrd.",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 8.1
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Rund 8,1 Milliarden (Stand: 2024) – die 8-Milliarden-Marke wurde laut UN im November 2022 überschritten."
+    },
+    {
+      "id": "core.estimate.h05",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Aus wie vielen Zellen besteht der Körper eines erwachsenen Menschen ungefähr (ohne Bakterien)?",
+      "unit": "",
+      "input": {
+        "mode": "log_slider",
+        "min": 1000000.0,
+        "max": 1e+22
+      },
+      "answer": {
+        "value": 30000000000000.0
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.5,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Rund 30 Billionen (3 · 10¹³) – davon sind allein etwa 25 Billionen rote Blutkörperchen."
+    },
+    {
+      "id": "core.estimate.h06",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viele Nervenzellen (Neuronen) hat das menschliche Gehirn ungefähr?",
+      "unit": "",
+      "input": {
+        "mode": "log_slider",
+        "min": 100000.0,
+        "max": 1e+18
+      },
+      "answer": {
+        "value": 86000000000.0
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.3,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Rund 86 Milliarden – etwa zehnmal so viele, wie Menschen auf der Erde leben."
+    },
+    {
+      "id": "core.estimate.h07",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie weit ist Proxima Centauri, der nächste Stern nach der Sonne, von uns entfernt?",
+      "unit": "km",
+      "input": {
+        "mode": "log_slider",
+        "min": 1000000.0,
+        "max": 1e+20
+      },
+      "answer": {
+        "value": 40000000000000.0
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.3,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Rund 40 Billionen km (4 · 10¹³), also 4,24 Lichtjahre – das Licht ist gut vier Jahre unterwegs."
+    },
+    {
+      "id": "core.estimate.h08",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie groß ist der Durchmesser der Sonne?",
+      "unit": "km",
+      "input": {
+        "mode": "log_slider",
+        "min": 1000,
+        "max": 10000000000.0
+      },
+      "answer": {
+        "value": 1392700
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.2,
+        "zeroBeyondFactor": 30
+      },
+      "explanation": "Rund 1,39 Millionen km – etwa 109 Erddurchmesser."
+    },
+    {
+      "id": "core.estimate.h09",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viele Erdkugeln würden vom Volumen her in die Sonne passen?",
+      "unit": "",
+      "input": {
+        "mode": "log_slider",
+        "min": 10,
+        "max": 1000000000000.0
+      },
+      "answer": {
+        "value": 1300000
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.3,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Rund 1,3 Millionen: Der Sonnendurchmesser ist etwa 109-mal so groß, und 109³ ≈ 1,3 Millionen."
+    },
+    {
+      "id": "core.estimate.h10",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viele Wassermoleküle sind in einem Liter Wasser enthalten?",
+      "unit": "",
+      "input": {
+        "mode": "log_slider",
+        "min": 10000000000.0,
+        "max": 1e+40
+      },
+      "answer": {
+        "value": 3.3e+25
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.3,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Etwa 3,3 · 10²⁵: 1.000 g ÷ 18 g/mol ≈ 55,5 mol, mal 6 · 10²³ Teilchen pro Mol."
+    },
+    {
+      "id": "core.estimate.h11",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie oft schlägt ein Herz in 80 Lebensjahren bei durchschnittlich 70 Schlägen pro Minute?",
+      "unit": "",
+      "input": {
+        "mode": "log_slider",
+        "min": 10000.0,
+        "max": 1000000000000000.0
+      },
+      "answer": {
+        "value": 2900000000.0
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.2,
+        "zeroBeyondFactor": 30
+      },
+      "explanation": "Rund 3 Milliarden Mal: 70 · 60 · 24 · 365 · 80 ≈ 2,9 · 10⁹."
+    },
+    {
+      "id": "core.estimate.h12",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viele Kilometer legt das Licht in einem Jahr zurück (ein Lichtjahr)?",
+      "unit": "km",
+      "input": {
+        "mode": "log_slider",
+        "min": 100000.0,
+        "max": 1e+20
+      },
+      "answer": {
+        "value": 9460000000000.0
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.2,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Rund 9,46 Billionen km: 300.000 km/s mal etwa 31,6 Millionen Sekunden."
+    },
+    {
+      "id": "core.estimate.h13",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viel Wasser enthalten alle Ozeane der Erde zusammen?",
+      "unit": "km³",
+      "input": {
+        "mode": "log_slider",
+        "min": 1000,
+        "max": 1000000000000000.0
+      },
+      "answer": {
+        "value": 1335000000.0
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.3,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Rund 1,3 Milliarden km³: gut 360 Millionen km² Fläche mal knapp 3,7 km mittlere Tiefe."
+    },
+    {
+      "id": "core.estimate.h14",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viel Wasser fasst der Bodensee?",
+      "unit": "km³",
+      "input": {
+        "mode": "log_slider",
+        "min": 0.01,
+        "max": 100000
+      },
+      "answer": {
+        "value": 48
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.3,
+        "zeroBeyondFactor": 30
+      },
+      "explanation": "Rund 48 km³, also 48 Billionen Liter – bei gut 500 km² Fläche und rund 90 m mittlerer Tiefe."
+    },
+    {
+      "id": "core.estimate.h15",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie groß ist die Masse der gesamten Erdatmosphäre?",
+      "unit": "kg",
+      "input": {
+        "mode": "log_slider",
+        "min": 100000000.0,
+        "max": 1e+30
+      },
+      "answer": {
+        "value": 5.15e+18
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.3,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Etwa 5 · 10¹⁸ kg: Rund 10 Tonnen Luft lasten auf jedem m², mal 510 Millionen km² Erdoberfläche."
+    },
+    {
+      "id": "core.estimate.h16",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Aus wie vielen Atomen besteht ein 70 kg schwerer Mensch ungefähr?",
+      "unit": "",
+      "input": {
+        "mode": "log_slider",
+        "min": 10000000000.0,
+        "max": 1e+40
+      },
+      "answer": {
+        "value": 7e+27
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.5,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Etwa 7 · 10²⁷ – zwei Drittel davon sind Wasserstoffatome, vor allem aus dem Wasser im Körper."
+    },
+    {
+      "id": "core.estimate.h17",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie schnell umkreist die Internationale Raumstation ISS die Erde?",
+      "unit": "km/h",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 27600
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 27.600 km/h (7,66 km/s) – eine Erdumrundung dauert nur etwa 90 Minuten."
+    },
+    {
+      "id": "core.estimate.m102",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Höhe über der Erdoberfläche kreist die ISS ungefähr?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 50000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 400
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 60
+      },
+      "explanation": "Rund 400 km – auf einem Globus von 1 m Durchmesser wären das nur gut 3 cm."
+    },
+    {
+      "id": "core.estimate.h19",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie lange braucht Licht vom Mond bis zur Erde?",
+      "unit": "s",
+      "input": {
+        "mode": "log_slider",
+        "min": 0.0001,
+        "max": 100000
+      },
+      "answer": {
+        "value": 1.28
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.15,
+        "zeroBeyondFactor": 10
+      },
+      "explanation": "Etwa 1,3 Sekunden: 384.400 km ÷ 300.000 km/s."
+    },
+    {
+      "id": "core.estimate.h20",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Welche Strahlungsleistung gibt die Sonne insgesamt ab?",
+      "unit": "W",
+      "input": {
+        "mode": "log_slider",
+        "min": 10000000000.0,
+        "max": 1e+40
+      },
+      "answer": {
+        "value": 3.8e+26
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.5,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Rund 3,8 · 10²⁶ Watt – die Erde fängt davon nur etwa ein Zwei-Milliardstel auf."
+    },
+    {
+      "id": "core.estimate.h21",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viel Sonnenleistung trifft oberhalb der Atmosphäre auf einen Quadratmeter, der senkrecht zur Sonne steht (Solarkonstante)?",
+      "unit": "W/m²",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 1361
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 1.361 W/m² – am Boden kommen bei klarem Himmel noch etwa 1.000 W/m² an."
+    },
+    {
+      "id": "core.estimate.h22",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viel Energie steckt in einem Liter Benzin ungefähr?",
+      "unit": "kWh",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 8.8
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 8,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Knapp 9 kWh – ein E-Auto fährt mit dieser Energiemenge rund 50 km."
+    },
+    {
+      "id": "core.estimate.h23",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Welche Wellenlänge hat grünes Licht ungefähr?",
+      "unit": "nm",
+      "input": {
+        "mode": "log_slider",
+        "min": 0.001,
+        "max": 1000000000.0
+      },
+      "answer": {
+        "value": 530
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.1,
+        "zeroBeyondFactor": 10
+      },
+      "explanation": "Etwa 530 nm – sichtbares Licht reicht von rund 380 nm (violett) bis 780 nm (rot)."
+    },
+    {
+      "id": "core.estimate.h24",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie dick ist ein menschliches Kopfhaar ungefähr?",
+      "unit": "µm",
+      "input": {
+        "mode": "log_slider",
+        "min": 0.001,
+        "max": 1000000.0
+      },
+      "answer": {
+        "value": 70
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.5,
+        "zeroBeyondFactor": 20
+      },
+      "explanation": "Rund 50 bis 100 µm, also weniger als ein Zehntelmillimeter."
+    },
+    {
+      "id": "core.estimate.h25",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Welchen Durchmesser hat ein Wasserstoffatom ungefähr?",
+      "unit": "m",
+      "input": {
+        "mode": "log_slider",
+        "min": 1e-20,
+        "max": 1
+      },
+      "answer": {
+        "value": 1e-10
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 2,
+        "zeroBeyondFactor": 1000
+      },
+      "explanation": "Etwa 10⁻¹⁰ m (0,1 nm) – zehn Millionen Atome nebeneinander ergeben gerade einen Millimeter."
+    },
+    {
+      "id": "core.estimate.h26",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie lang ist ein Darmbakterium Escherichia coli ungefähr?",
+      "unit": "µm",
+      "input": {
+        "mode": "log_slider",
+        "min": 0.0001,
+        "max": 100000
+      },
+      "answer": {
+        "value": 2
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.5,
+        "zeroBeyondFactor": 30
+      },
+      "explanation": "Etwa 2 µm lang und 1 µm dick – rund 35 davon passen nebeneinander über die Dicke eines Haares."
+    },
+    {
+      "id": "core.estimate.h27",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie groß ist die Fläche Russlands, des größten Staates der Erde?",
+      "unit": "Mio. km²",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 17.1
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 17,1 Millionen km² – fast 48-mal die Fläche Deutschlands."
+    },
+    {
+      "id": "core.estimate.h28",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Vor ungefähr wie vielen Jahren wurde die Cheops-Pyramide in Gizeh errichtet?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 4500
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Vor rund 4.500 Jahren (um 2560 v. Chr.) – Kleopatra lebte zeitlich näher an der Mondlandung als am Pyramidenbau."
+    },
+    {
+      "id": "core.estimate.h29",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Vor wie vielen Millionen Jahren starben die Dinosaurier (außer den Vögeln) aus?",
+      "unit": "Mio. Jahre",
+      "input": {
+        "mode": "log_slider",
+        "min": 0.001,
+        "max": 10000
+      },
+      "answer": {
+        "value": 66
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.15,
+        "zeroBeyondFactor": 10
+      },
+      "explanation": "Vor rund 66 Millionen Jahren – vermutlich ausgelöst durch einen Asteroideneinschlag auf der Halbinsel Yucatán."
+    },
+    {
+      "id": "core.estimate.h30",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Seit wie vielen Jahren gibt es den modernen Menschen (Homo sapiens) ungefähr?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "log_slider",
+        "min": 100,
+        "max": 10000000000.0
+      },
+      "answer": {
+        "value": 300000
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.3,
+        "zeroBeyondFactor": 30
+      },
+      "explanation": "Seit etwa 300.000 Jahren – so alt sind die ältesten Funde aus Marokko (Jebel Irhoud)."
+    },
+    {
+      "id": "core.estimate.h31",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viele Tage bräuchte man, um bei 5 km/h ohne Pause einmal um den Äquator zu laufen?",
+      "unit": "Tage",
+      "input": {
+        "mode": "log_slider",
+        "min": 1,
+        "max": 1000000.0
+      },
+      "answer": {
+        "value": 334
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.1,
+        "zeroBeyondFactor": 10
+      },
+      "explanation": "Rund 334 Tage: 40.075 km ÷ 5 km/h ≈ 8.000 Stunden – also fast ein Jahr."
+    },
+    {
+      "id": "core.estimate.h32",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viele Fußballfelder (105 × 68 m) passen auf die Fläche Berlins (rund 891 km²)?",
+      "unit": "",
+      "input": {
+        "mode": "log_slider",
+        "min": 10,
+        "max": 10000000000.0
+      },
+      "answer": {
+        "value": 125000
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.2,
+        "zeroBeyondFactor": 30
+      },
+      "explanation": "Rund 125.000: 891 Mio. m² ÷ 7.140 m² pro Feld."
+    },
+    {
+      "id": "core.estimate.h33",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie groß ist die Fluchtgeschwindigkeit von der Erdoberfläche (ohne Luftwiderstand)?",
+      "unit": "km/s",
+      "input": {
+        "mode": "log_slider",
+        "min": 0.001,
+        "max": 100000
+      },
+      "answer": {
+        "value": 11.2
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.1,
+        "zeroBeyondFactor": 10
+      },
+      "explanation": "Rund 11,2 km/s, also gut 40.000 km/h – damit entkommt ein Körper dem Schwerefeld der Erde."
+    },
+    {
+      "id": "core.estimate.h34",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie heiß ist es im Kern der Sonne?",
+      "unit": "°C",
+      "input": {
+        "mode": "log_slider",
+        "min": 100,
+        "max": 1000000000000.0
+      },
+      "answer": {
+        "value": 15000000.0
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.3,
+        "zeroBeyondFactor": 30
+      },
+      "explanation": "Rund 15 Millionen °C – heiß genug, damit Wasserstoff zu Helium verschmilzt."
+    },
+    {
+      "id": "core.estimate.h35",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viel wiegt ein Würfel aus reinem Gold mit 10 cm Kantenlänge?",
+      "unit": "kg",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 19.3
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 19,3 kg: 1 Liter Volumen mal 19,3 g/cm³ – fast 20-mal so schwer wie ein Liter Wasser."
+    },
+    {
+      "id": "core.estimate.h36",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie alt ist die Erde?",
+      "unit": "Mrd. Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 4.54
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 4,54 Milliarden Jahre – bestimmt über den radioaktiven Zerfall in Meteoriten und alten Gesteinen."
+    },
+    {
+      "id": "core.estimate.m103",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Sekunden hat ein Jahr?",
+      "unit": "s",
+      "input": {
+        "mode": "log_slider",
+        "min": 100,
+        "max": 1000000000000000.0
+      },
+      "answer": {
+        "value": 31536000
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.1,
+        "zeroBeyondFactor": 10
+      },
+      "explanation": "31.536.000 Sekunden (365 Tage) – praktisch zum Merken: π · 10⁷ liegt nur knapp darunter."
+    },
+    {
+      "id": "core.estimate.e39",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie lang ist ein olympisches Schwimmbecken?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 50
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "50 m lang und mindestens 25 m breit – auf dieser „Langbahn“ werden die olympischen Wettkämpfe geschwommen."
+    },
+    {
+      "id": "core.estimate.e40",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie breit ist ein Fußballtor (Innenmaß zwischen den Pfosten)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 50,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 7.32
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "7,32 m – das sind genau 8 Yards; die Höhe von 2,44 m entspricht 8 Fuß."
+    },
+    {
+      "id": "core.estimate.e41",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "dimensions",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist das Brandenburger Tor in Berlin (mit Quadriga)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 26
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 26 m – das Tor wurde 1791 fertiggestellt, die Quadriga obendrauf ist etwa 5 m hoch."
+    },
+    {
+      "id": "core.estimate.e42",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist die normale Körpertemperatur eines gesunden Menschen ungefähr?",
+      "unit": "°C",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 37
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 2,
+        "zeroBeyondPct": 20
+      },
+      "explanation": "Etwa 37 °C im Körperinneren – im Tagesverlauf schwankt sie um bis zu 1 °C, ab etwa 38 °C spricht man von Fieber."
+    },
+    {
+      "id": "core.estimate.e43",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "society",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Mitgliedstaaten hat die Europäische Union (Stand 2025)?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 27
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "27 Staaten (Stand: 2025) – seit dem Austritt des Vereinigten Königreichs Anfang 2020."
+    },
+    {
+      "id": "core.estimate.e44",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Felder hat ein Schachbrett?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 64
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "8 × 8 = 64 Felder, abwechselnd hell und dunkel; unten rechts liegt immer ein helles Feld."
+    },
+    {
+      "id": "core.estimate.e45",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist der Brocken, der höchste Berg Norddeutschlands?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 1141
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "1.141 m – der Gipfel im Harz liegt an rund 300 Tagen im Jahr im Nebel."
+    },
+    {
+      "id": "core.estimate.e46",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Welche Spannung liegt an einer normalen Haushaltssteckdose in Deutschland an?",
+      "unit": "V",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 2000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 230
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "230 V Wechselspannung mit 50 Hz – früher waren es offiziell 220 V."
+    },
+    {
+      "id": "core.estimate.e47",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Höhe fliegen Verkehrsflugzeuge auf Langstrecken typischerweise?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 11
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 60
+      },
+      "explanation": "Meist zwischen 10 und 12 km – dort ist die Luft dünn, der Luftwiderstand gering und das meiste Wetter liegt darunter."
+    },
+    {
+      "id": "core.estimate.e48",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viel Prozent der Schwerkraft auf der Erde herrscht auf dem Mond?",
+      "unit": "%",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 16.5
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund ein Sechstel, also 16,5 % – ein 72-kg-Mensch fühlt sich dort so schwer wie 12 kg auf der Erde."
+    },
+    {
+      "id": "core.estimate.e49",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie lang ist die lange Seite eines DIN-A4-Blatts?",
+      "unit": "cm",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 29.7
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "29,7 cm × 21 cm – das Seitenverhältnis 1 : √2 bleibt beim Halbieren erhalten, deshalb passt A4 genau zweimal auf A3."
+    },
+    {
+      "id": "core.estimate.e50",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie alt wurde Johann Wolfgang von Goethe?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 150,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 82
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "82 Jahre (1749–1832) – den zweiten Teil des „Faust“ vollendete er erst kurz vor seinem Tod."
+    },
+    {
+      "id": "core.estimate.e51",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Jahre dauerte der Zweite Weltkrieg in Europa ungefähr?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 5.7
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Vom Überfall auf Polen am 1. September 1939 bis zur Kapitulation am 8. Mai 1945 – gut 5 Jahre und 8 Monate."
+    },
+    {
+      "id": "core.estimate.e52",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Monate dauert die Trächtigkeit bei einer Pferdestute ungefähr?",
+      "unit": "Monate",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 11
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 11 Monate (etwa 330–345 Tage) – Fohlen können meist schon eine Stunde nach der Geburt stehen."
+    },
+    {
+      "id": "core.estimate.e53",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie schwer ist ein reifes Neugeborenes in Deutschland im Mittel?",
+      "unit": "kg",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 50,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 3.4
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Im Mittel etwa 3,4 kg bei rund 51 cm Länge – Jungen sind im Schnitt etwas schwerer als Mädchen."
+    },
+    {
+      "id": "core.estimate.e54",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Minuten dauert ein Handballspiel (reguläre Spielzeit ohne Pause)?",
+      "unit": "min",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 60
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "2 × 30 Minuten – anders als im Fußball wird bei Unterbrechungen die Uhr angehalten."
+    },
+    {
+      "id": "core.estimate.e55",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele unabhängige Staaten gibt es in Afrika (UN-Mitglieder)?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 54
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "54 Staaten (Stand: 2025) – Afrika ist damit der Kontinent mit den meisten Ländern; der jüngste ist der Südsudan (2011)."
+    },
+    {
+      "id": "core.estimate.m38",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie schnell ist Licht im Vakuum?",
+      "unit": "km/s",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 299792
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "299.792 km/s – das Licht könnte die Erde in einer Sekunde etwa 7,5-mal umrunden."
+    },
+    {
+      "id": "core.estimate.m39",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viel wiegt eine 1-Euro-Münze?",
+      "unit": "g",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 7.5
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "7,5 g – die Münze besteht aus zwei Teilen: einem silberfarbenen Kern und einem messingfarbenen Ring."
+    },
+    {
+      "id": "core.estimate.m40",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist die Fläche des Bodensees?",
+      "unit": "km²",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 536
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 536 km² – nach Plattensee und Genfersee ist er der drittgrößte See Mitteleuropas."
+    },
+    {
+      "id": "core.estimate.m41",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie lang ist die Elbe von der Quelle bis zur Mündung?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 1094
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Rund 1.094 km – sie entspringt im Riesengebirge in Tschechien und mündet bei Cuxhaven in die Nordsee."
+    },
+    {
+      "id": "core.estimate.m42",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Halswirbel hat eine Giraffe?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 7
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "7 – genauso viele wie der Mensch und fast alle Säugetiere; bei der Giraffe ist aber jeder Wirbel bis zu 25 cm lang."
+    },
+    {
+      "id": "core.estimate.m43",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Augen hat eine Honigbiene insgesamt (Facetten- und Punktaugen zusammen)?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 5
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "5 – zwei große Facettenaugen und drei kleine Punktaugen (Ocellen) oben auf dem Kopf."
+    },
+    {
+      "id": "core.estimate.m44",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist der Durchmesser des Mondes?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 3474
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 3.474 km – etwas mehr als ein Viertel des Erddurchmessers."
+    },
+    {
+      "id": "core.estimate.m45",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Erdjahre braucht Jupiter für einen Umlauf um die Sonne?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 11.9
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Knapp 11,9 Jahre – deshalb wandert Jupiter jedes Jahr etwa ein Tierkreissternbild weiter."
+    },
+    {
+      "id": "core.estimate.m46",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie lang ist eine Röhre des Gotthard-Basistunnels in der Schweiz?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 57.1
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 57 km – seit seiner Eröffnung 2016 ist er der längste Eisenbahntunnel der Welt (Stand: 2025)."
+    },
+    {
+      "id": "core.estimate.m47",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie schnell flog das Überschall-Passagierflugzeug Concorde höchstens?",
+      "unit": "km/h",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 2180
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 2.180 km/h, also etwa doppelte Schallgeschwindigkeit – London–New York dauerte nur gut 3,5 Stunden."
+    },
+    {
+      "id": "core.estimate.m48",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Jahre war Elisabeth II. Königin des Vereinigten Königreichs?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 70
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "70 Jahre (1952–2022) – die längste Regentschaft der britischen Geschichte."
+    },
+    {
+      "id": "core.estimate.m49",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie lang war die Berliner Mauer rund um West-Berlin insgesamt?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 2000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 155
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 155 km – davon verliefen etwa 43 km mitten durch die Stadt zwischen Ost- und West-Berlin."
+    },
+    {
+      "id": "core.estimate.m50",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie hoch hängt das Volleyballnetz bei den Männern (Oberkante)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 2.43
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "2,43 m – bei den Frauen sind es 2,24 m."
+    },
+    {
+      "id": "core.estimate.m51",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viel darf ein Golfball nach den offiziellen Regeln höchstens wiegen?",
+      "unit": "g",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 45.9
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "45,93 g (1,62 Unzen) – sein Durchmesser muss mindestens 42,67 mm betragen."
+    },
+    {
+      "id": "core.estimate.m52",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viel Blut pumpt das Herz eines Erwachsenen in Ruhe pro Minute?",
+      "unit": "l",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 5
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 5 Liter – also etwa das gesamte Blutvolumen einmal pro Minute; bei Belastung kann es das Vier- bis Fünffache werden."
+    },
+    {
+      "id": "core.estimate.m53",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Bei welcher Temperatur in Grad Fahrenheit siedet Wasser auf Meereshöhe?",
+      "unit": "°F",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 2000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 212
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "212 °F – der Gefrierpunkt liegt bei 32 °F, dazwischen liegen also 180 Fahrenheit-Grade."
+    },
+    {
+      "id": "core.estimate.m54",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie hoch ist der Salto Ángel in Venezuela, der höchste Wasserfall der Erde, insgesamt?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 979
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "979 m Gesamthöhe, davon über 800 m freier Fall – benannt nach dem Piloten Jimmie Angel."
+    },
+    {
+      "id": "core.estimate.h38",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie groß ist die Masse der Sonne?",
+      "unit": "kg",
+      "input": {
+        "mode": "log_slider",
+        "min": 1e+20,
+        "max": 1e+40
+      },
+      "answer": {
+        "value": 1.989e+30
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.3,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Rund 2 · 10³⁰ kg – das sind etwa 333.000 Erdmassen und 99,86 % der Masse des Sonnensystems."
+    },
+    {
+      "id": "core.estimate.h39",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie weit ist die Andromedagalaxie von uns entfernt?",
+      "unit": "Lichtjahre",
+      "input": {
+        "mode": "log_slider",
+        "min": 1000,
+        "max": 1000000000000.0
+      },
+      "answer": {
+        "value": 2500000.0
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.3,
+        "zeroBeyondFactor": 30
+      },
+      "explanation": "Rund 2,5 Millionen Lichtjahre – sie ist das fernste Objekt, das man mit bloßem Auge sehen kann."
+    },
+    {
+      "id": "core.estimate.h40",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie weit ist Neptun im Mittel von der Sonne entfernt?",
+      "unit": "km",
+      "input": {
+        "mode": "log_slider",
+        "min": 1000000.0,
+        "max": 1000000000000000.0
+      },
+      "answer": {
+        "value": 4500000000.0
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.2,
+        "zeroBeyondFactor": 30
+      },
+      "explanation": "Rund 4,5 Milliarden km, etwa 30-mal so weit wie die Erde – ein Neptunjahr dauert knapp 165 Erdjahre."
+    },
+    {
+      "id": "core.estimate.h41",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie groß ist die Masse eines Elektrons?",
+      "unit": "kg",
+      "input": {
+        "mode": "log_slider",
+        "min": 1e-40,
+        "max": 1e-10
+      },
+      "answer": {
+        "value": 9.11e-31
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.5,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Rund 9,1 · 10⁻³¹ kg – ein Proton ist etwa 1.836-mal so schwer."
+    },
+    {
+      "id": "core.estimate.h42",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie schnell bewegt sich ein Punkt am Äquator durch die Erdrotation?",
+      "unit": "km/h",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 1670
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 1.670 km/h – 40.075 km Umfang geteilt durch knapp 24 Stunden; an den Polen sind es null."
+    },
+    {
+      "id": "core.estimate.h43",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie groß ist die gesamte Oberfläche der Erde?",
+      "unit": "Mio. km²",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 510
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 510 Millionen km², davon sind etwa 71 % von Wasser bedeckt."
+    },
+    {
+      "id": "core.estimate.h44",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie weit ist es von Berlin nach New York (Luftlinie)?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 50000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 6385
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Rund 6.400 km – ein Direktflug braucht dafür etwa 8 bis 9 Stunden."
+    },
+    {
+      "id": "core.estimate.h45",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie lang wäre die DNA aus einer einzigen menschlichen Körperzelle, wenn man sie aneinanderreihen würde?",
+      "unit": "m",
+      "input": {
+        "mode": "log_slider",
+        "min": 1e-06,
+        "max": 1000000.0
+      },
+      "answer": {
+        "value": 2
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.5,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Rund 2 Meter – verpackt in einem Zellkern von nur etwa 6 µm Durchmesser."
+    },
+    {
+      "id": "core.estimate.h46",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie lange lebt ein rotes Blutkörperchen im Mittel?",
+      "unit": "Tage",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 120
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Etwa 120 Tage – danach wird es vor allem in Milz und Leber abgebaut; pro Sekunde entstehen rund 2 Millionen neue."
+    },
+    {
+      "id": "core.estimate.h47",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viele Tage dauerte die Überfahrt der Mayflower von England nach Amerika im Jahr 1620?",
+      "unit": "Tage",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 66
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 66 Tage – die Pilgerväter brachen im September in Plymouth auf und erreichten im November Cape Cod."
+    },
+    {
+      "id": "core.estimate.h48",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viele Jahre war Ludwig XIV., der „Sonnenkönig“, König von Frankreich?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 72
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "72 Jahre (1643–1715) – er bestieg den Thron mit vier Jahren; es ist die längste Regentschaft eines europäischen Monarchen in einem souveränen Staat."
+    },
+    {
+      "id": "core.estimate.h49",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "In welcher Höhe über dem Äquator kreisen geostationäre Satelliten?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 35786
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "35.786 km – dort dauert ein Umlauf genau einen Sterntag, sodass der Satellit über einem Punkt der Erde stillzustehen scheint."
+    },
+    {
+      "id": "core.estimate.h50",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viel Energie wird frei, wenn 1 kg Uran-235 vollständig gespalten wird?",
+      "unit": "kWh",
+      "input": {
+        "mode": "log_slider",
+        "min": 1,
+        "max": 1000000000000000.0
+      },
+      "answer": {
+        "value": 23000000.0
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.5,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Rund 23 Millionen kWh (etwa 80 TJ) – so viel wie beim Verbrennen von etwa 2,6 Millionen Litern Benzin."
+    },
+    {
+      "id": "core.estimate.h51",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie weit ist der Weltrekord der Männer im Weitsprung (Stand 2025)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 50,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 8.95
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 30
+      },
+      "explanation": "8,95 m (Stand: 2025) – aufgestellt von Mike Powell bei der WM 1991 in Tokio; der Rekord hält seitdem."
+    },
+    {
+      "id": "core.estimate.h52",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie hoch ist der Weltrekord der Männer im Hochsprung (Stand 2025)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 2.45
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 30
+      },
+      "explanation": "2,45 m (Stand: 2025) – gesprungen von Javier Sotomayor 1993 in Salamanca."
+    },
+    {
+      "id": "core.estimate.h53",
+      "difficulty": "hard",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie viele verschiedene Stellungen kann ein klassischer Zauberwürfel (3 × 3 × 3) einnehmen?",
+      "unit": "",
+      "input": {
+        "mode": "log_slider",
+        "min": 1000,
+        "max": 1e+40
+      },
+      "answer": {
+        "value": 4.3e+19
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.5,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Rund 4,3 · 10¹⁹ – trotzdem lässt sich jede Stellung in höchstens 20 Zügen lösen."
+    },
+    {
+      "id": "core.estimate.m104",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie alt ist das Universum?",
+      "unit": "Mrd. Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 13.8
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 13,8 Milliarden Jahre (aus der kosmischen Hintergrundstrahlung bestimmt)."
+    },
+    {
+      "id": "core.estimate.e56",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "dimensions",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch war die Cheops-Pyramide in Gizeh ursprünglich, als sie fertiggestellt wurde?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 146.6
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Ursprünglich rund 146,6 m – heute sind es nur noch knapp 139 m, weil die Spitze und die äußere Verkleidung fehlen."
+    },
+    {
+      "id": "core.estimate.e57",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "dimensions",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist der Uhrturm des Londoner Parlaments, in dem die Glocke „Big Ben“ hängt (Elizabeth Tower)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 96
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 96 m – „Big Ben“ ist eigentlich nur der Name der größten Glocke im Turm."
+    },
+    {
+      "id": "core.estimate.e58",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "dimensions",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist das Empire State Building in New York insgesamt, einschließlich Antenne?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 2000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 443
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 443 m mit Antenne, das Dach liegt bei etwa 381 m. Von 1931 bis 1970 war es das höchste Gebäude der Welt."
+    },
+    {
+      "id": "core.estimate.e59",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist das Matterhorn an der Grenze zwischen der Schweiz und Italien?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 4478
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "4.478 m – mit seiner markanten Pyramidenform ist es einer der bekanntesten Berge der Alpen."
+    },
+    {
+      "id": "core.estimate.e60",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie weit ist es von Berlin nach Hamburg (Luftlinie zwischen den Stadtzentren)?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 255
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 255 km Luftlinie – auf der Straße sind es knapp 290 km."
+    },
+    {
+      "id": "core.estimate.e61",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie groß ist die Nord-Süd-Ausdehnung Deutschlands an der längsten Stelle?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 876
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 876 km von Sylt bis zu den Allgäuer Alpen; von West nach Ost sind es etwa 640 km."
+    },
+    {
+      "id": "core.estimate.e64",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Aus wie vielen Kantonen besteht die Schweiz?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 26
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "26 Kantone – darunter sechs, die früher als „Halbkantone“ bezeichnet wurden, etwa Basel-Stadt und Basel-Landschaft."
+    },
+    {
+      "id": "core.estimate.e65",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viel Prozent der Erdoberfläche sind von Wasser bedeckt?",
+      "unit": "%",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 71
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 71 % – deshalb wird die Erde auch der „Blaue Planet“ genannt. Der allergrößte Teil davon ist Salzwasser."
+    },
+    {
+      "id": "core.estimate.e66",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viel Prozent der trockenen Luft macht Sauerstoff aus (Volumenanteil)?",
+      "unit": "%",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 21
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 21 % – den größten Anteil hat mit etwa 78 % der Stickstoff."
+    },
+    {
+      "id": "core.estimate.e67",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie groß ist die Fallbeschleunigung an der Erdoberfläche?",
+      "unit": "m/s²",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 9.81
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Rund 9,81 m/s² – ein frei fallender Gegenstand wird also jede Sekunde um knapp 10 m/s schneller (ohne Luftwiderstand)."
+    },
+    {
+      "id": "core.estimate.e68",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Um wie viele Grad liegt der absolute Nullpunkt unter 0 °C? (Betrag angeben)",
+      "unit": "°C",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 273.15
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Der absolute Nullpunkt liegt bei −273,15 °C, also 0 Kelvin. Kälter geht es nicht."
+    },
+    {
+      "id": "core.estimate.e69",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele chemische Elemente umfasst das Periodensystem (alle bisher entdeckten und anerkannten, Stand 2025)?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 118
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "118 Elemente (Stand: 2025) – das schwerste bisher bekannte ist Oganesson mit der Ordnungszahl 118."
+    },
+    {
+      "id": "core.estimate.e70",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist der obere (systolische) Blutdruckwert, der bei einem gesunden Erwachsenen als Richtwert gilt?",
+      "unit": "mmHg",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 120
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Etwa 120 mmHg – der klassische Richtwert lautet „120 zu 80“."
+    },
+    {
+      "id": "core.estimate.e71",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Chromosomen hat eine normale menschliche Körperzelle?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 46
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "46 Chromosomen, also 23 Paare – je eines stammt von der Mutter und eines vom Vater."
+    },
+    {
+      "id": "core.estimate.e72",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Rippen hat ein Mensch normalerweise?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 24
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "24 Rippen, also 12 Paare – bei Männern und Frauen gleich viele."
+    },
+    {
+      "id": "core.estimate.e73",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viel Prozent des Körpergewichts eines erwachsenen Menschen sind ungefähr Wasser?",
+      "unit": "%",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 60
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 60 % – bei Neugeborenen sind es sogar etwa 75 %."
+    },
+    {
+      "id": "core.estimate.e74",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Tage dauert die Trächtigkeit einer Hündin im Mittel?",
+      "unit": "Tage",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 63
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 63 Tage, also etwa neun Wochen – bei Katzen ist es ähnlich lang."
+    },
+    {
+      "id": "core.estimate.e75",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Herzen hat ein Oktopus (Krake)?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 3
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "3 Herzen – zwei pumpen das Blut durch die Kiemen, eines durch den übrigen Körper. Das Blut ist übrigens blau."
+    },
+    {
+      "id": "core.estimate.e76",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Minuten dauert ein Fußballspiel regulär (ohne Pause, Nachspielzeit und Verlängerung)?",
+      "unit": "min",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 90
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "90 Minuten, aufgeteilt in zwei Halbzeiten zu je 45 Minuten."
+    },
+    {
+      "id": "core.estimate.e77",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie weit ist der Elfmeterpunkt beim Fußball von der Torlinie entfernt?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 11
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "11 m – daher der Name „Elfmeter“."
+    },
+    {
+      "id": "core.estimate.e78",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie breit ist ein Handballtor (Innenmaß zwischen den Pfosten)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 50,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 3
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "3 m breit und 2 m hoch – deutlich kleiner als ein Fußballtor mit 7,32 m."
+    },
+    {
+      "id": "core.estimate.e79",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie lang ist ein Volleyballfeld (Halle)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 18
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "18 m lang und 9 m breit – jede Mannschaft hat also ein Quadrat von 9 × 9 m."
+    },
+    {
+      "id": "core.estimate.e80",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie lang ist eine Runde auf der Innenbahn einer Standard-Leichtathletik-Laufbahn?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 400
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "400 m – der 1.500-m-Lauf entspricht deshalb dreieinhalb Runden plus 100 m."
+    },
+    {
+      "id": "core.estimate.e81",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Löcher hat ein regulärer Golfplatz für eine volle Runde?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 18
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "18 Löcher – diese Zahl hat sich vom Old Course in St Andrews aus durchgesetzt."
+    },
+    {
+      "id": "core.estimate.e82",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Punkte kann man beim Darts mit drei Pfeilen in einer Aufnahme höchstens erzielen?",
+      "unit": "Punkte",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 180
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "180 Punkte – dafür muss man dreimal die Triple-20 treffen."
+    },
+    {
+      "id": "core.estimate.e83",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Punkte hat ein perfektes Spiel beim Bowling (zwölf Strikes hintereinander)?",
+      "unit": "Punkte",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 300
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "300 Punkte – das ist die höchstmögliche Punktzahl in einem Bowlingspiel."
+    },
+    {
+      "id": "core.estimate.e84",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie groß ist die Summe aller Augenzahlen auf einem normalen sechsseitigen Spielwürfel?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 21
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "1 + 2 + 3 + 4 + 5 + 6 = 21. Gegenüberliegende Seiten ergeben übrigens immer 7."
+    },
+    {
+      "id": "core.estimate.e85",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Aus wie vielen Karten besteht ein französisches Kartenblatt (z. B. für Poker) ohne Joker?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 52
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "52 Karten – vier Farben mit je 13 Karten von der Zwei bis zum Ass."
+    },
+    {
+      "id": "core.estimate.e86",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele farbige Felder sind auf der Oberfläche eines klassischen Zauberwürfels (3 × 3 × 3) zu sehen?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 54
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "54 Felder – sechs Seiten mit je 9 Feldern."
+    },
+    {
+      "id": "core.estimate.e87",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie lang ist die lange Seite einer Bankkarte im Scheckkartenformat?",
+      "unit": "mm",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 85.6
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "85,6 mm × 54 mm – dieses Format (ID-1) hat auch der deutsche Personalausweis."
+    },
+    {
+      "id": "core.estimate.e88",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viel Wein passt in eine Standard-Weinflasche?",
+      "unit": "l",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 0.75
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "0,75 l – das reicht für etwa sechs Gläser zu je 0,125 l."
+    },
+    {
+      "id": "core.estimate.e89",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Flaschen stecken in einem Standard-Bierkasten mit 0,5-l-Flaschen?",
+      "unit": "Flaschen",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 20
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "20 Flaschen à 0,5 l, also 10 l Bier – für 0,33-l-Flaschen gibt es Kästen mit 24 Stück."
+    },
+    {
+      "id": "core.estimate.e90",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viel wiegt ein Kubikmeter Wasser ungefähr?",
+      "unit": "kg",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 1000
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 1.000 kg, also eine Tonne – ein Liter Wasser wiegt etwa 1 kg."
+    },
+    {
+      "id": "core.estimate.e92",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Saiten hat eine klassische Gitarre?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 6
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "6 Saiten, meist gestimmt auf E, A, D, G, H und E."
+    },
+    {
+      "id": "core.estimate.e93",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Sinfonien hat Ludwig van Beethoven vollendet?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 9
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "9 Sinfonien – die Melodie der „Ode an die Freude“ aus der Neunten ist heute die Europahymne."
+    },
+    {
+      "id": "core.estimate.e94",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Jahre dauerte der Erste Weltkrieg ungefähr (von Kriegsbeginn bis zum Waffenstillstand)?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 4.3
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Von Ende Juli 1914 bis zum Waffenstillstand am 11. November 1918 – gut vier Jahre."
+    },
+    {
+      "id": "core.estimate.e95",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie alt wurde der Dichter Friedrich Schiller?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 45
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "45 Jahre (1759–1805) – sein Freund Goethe überlebte ihn um fast 27 Jahre."
+    },
+    {
+      "id": "core.estimate.e96",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie alt wurde der Physiker Albert Einstein?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 76
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "76 Jahre (1879–1955) – er starb in Princeton in den USA."
+    },
+    {
+      "id": "core.estimate.e97",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Jahre bestand die DDR ungefähr (von der Gründung bis zur Wiedervereinigung)?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 41
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Vom 7. Oktober 1949 bis zum 3. Oktober 1990 – also knapp 41 Jahre."
+    },
+    {
+      "id": "core.estimate.e98",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist die empfohlene Richtgeschwindigkeit auf deutschen Autobahnen?",
+      "unit": "km/h",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 130
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "130 km/h (Stand: 2025) – sie gilt als Empfehlung überall dort, wo kein Tempolimit ausgeschildert ist."
+    },
+    {
+      "id": "core.estimate.e99",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Kilokalorien liefert ein Gramm Fett ungefähr?",
+      "unit": "kcal",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 9
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 9 kcal pro Gramm – mehr als doppelt so viel wie Kohlenhydrate oder Eiweiß mit je etwa 4 kcal."
+    },
+    {
+      "id": "core.estimate.e100",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Planeten umkreisen die Sonne (nach heutiger Definition)?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 8
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "8 Planeten – Pluto zählt seit 2006 als Zwergplanet."
+    },
+    {
+      "id": "core.estimate.m55",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie hoch ist der Aconcagua, der höchste Berg Südamerikas?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 6961
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Rund 6961 m – der Aconcagua in Argentinien ist zugleich der höchste Berg außerhalb Asiens."
+    },
+    {
+      "id": "core.estimate.m56",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie hoch ist der Großglockner, der höchste Berg Österreichs?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 3798
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Der Großglockner misst 3798 m; an seinem Fuß liegt die Pasterze, der größte Gletscher Österreichs."
+    },
+    {
+      "id": "core.estimate.m57",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist die Fläche Bayerns, des größten deutschen Bundeslandes?",
+      "unit": "km²",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 70542
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 70 500 km² – damit macht Bayern fast ein Fünftel der Fläche Deutschlands aus."
+    },
+    {
+      "id": "core.estimate.m58",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist die Fläche Österreichs?",
+      "unit": "km²",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 83879
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 83 900 km² – also knapp ein Viertel der Fläche Deutschlands."
+    },
+    {
+      "id": "core.estimate.m59",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie lang ist die Wolga, der längste Fluss Europas?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 3530
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Rund 3530 km – die Wolga mündet bei Astrachan ins Kaspische Meer."
+    },
+    {
+      "id": "core.estimate.m60",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie weit ist es von Berlin nach Paris (Luftlinie)?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 878
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Rund 880 km Luftlinie – mit dem Auto sind es etwa 1050 km."
+    },
+    {
+      "id": "core.estimate.m61",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Erdtage braucht der Merkur für einen Umlauf um die Sonne?",
+      "unit": "Tage",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 88
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "88 Tage – der sonnennächste Planet hat das kürzeste Jahr im Sonnensystem."
+    },
+    {
+      "id": "core.estimate.m62",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie lange dauert ein Sonnentag auf dem Mars (ein „Sol“)?",
+      "unit": "h",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 24.7
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Ein Sol dauert 24 Stunden und 39 Minuten – nur wenig länger als ein Erdentag."
+    },
+    {
+      "id": "core.estimate.m63",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist der mittlere Durchmesser des Mars?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 6779
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 6780 km – der Mars ist damit etwa halb so groß wie die Erde."
+    },
+    {
+      "id": "core.estimate.m64",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Erdjahre braucht Saturn für einen Umlauf um die Sonne?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 29.5
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 29,5 Jahre – ein Mensch erlebt also nur zwei bis drei Saturnjahre."
+    },
+    {
+      "id": "core.estimate.m65",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viel Prozent der Schwerkraft auf der Erde herrscht auf dem Mars?",
+      "unit": "%",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 38
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 38 % – wer auf der Erde 80 kg wiegt, würde sich auf dem Mars wie gut 30 kg fühlen."
+    },
+    {
+      "id": "core.estimate.m66",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Minuten braucht die Internationale Raumstation ISS für eine Erdumrundung?",
+      "unit": "min",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 93
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Etwa 93 Minuten – die Besatzung erlebt so rund 16 Sonnenaufgänge pro Tag."
+    },
+    {
+      "id": "core.estimate.m67",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Bei welcher Temperatur schmilzt reines Gold?",
+      "unit": "°C",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 1064
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Bei 1064 °C – deutlich niedriger als Eisen, das erst bei 1538 °C schmilzt."
+    },
+    {
+      "id": "core.estimate.m68",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Welche Dichte hat reines Eisen?",
+      "unit": "g/cm³",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 7.87
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 7,9 g/cm³ – ein Liter Eisen wiegt also knapp 8 kg."
+    },
+    {
+      "id": "core.estimate.m69",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie schnell breitet sich Schall in Wasser (Süßwasser, 20 °C) aus?",
+      "unit": "m/s",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 1480
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 1480 m/s – mehr als viermal so schnell wie in Luft."
+    },
+    {
+      "id": "core.estimate.m70",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Bei welcher Temperatur schmilzt Wolfram, das Metall mit dem höchsten Schmelzpunkt?",
+      "unit": "°C",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 3422
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Bei 3422 °C – deshalb wurde Wolfram für die Glühfäden klassischer Glühbirnen verwendet."
+    },
+    {
+      "id": "core.estimate.m71",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Bei welcher Temperatur siedet reiner Alkohol (Ethanol) auf Meereshöhe?",
+      "unit": "°C",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 78
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Bei rund 78 °C – das nutzt man beim Destillieren, um Alkohol von Wasser zu trennen."
+    },
+    {
+      "id": "core.estimate.m72",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Milchzähne hat ein Kind, wenn das Milchgebiss vollständig ist?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 20
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "20 Milchzähne – das bleibende Gebiss hat später bis zu 32 Zähne."
+    },
+    {
+      "id": "core.estimate.m73",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Zähne hat ein ausgewachsener Hund?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 42
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "42 Zähne – zehn mehr als ein vollständiges menschliches Erwachsenengebiss."
+    },
+    {
+      "id": "core.estimate.m74",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Aus wie vielen Kammern besteht der Magen eines Rindes?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 4
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Vier: Pansen, Netzmagen und Blättermagen als Vormägen sowie der Labmagen."
+    },
+    {
+      "id": "core.estimate.m75",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie alt wurde Ludwig van Beethoven?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 150,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 56
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "56 Jahre – Beethoven lebte von 1770 bis 1827 und war in seinen letzten Lebensjahren fast völlig taub."
+    },
+    {
+      "id": "core.estimate.m77",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Jahre war Helmut Kohl Bundeskanzler?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 16
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "16 Jahre, von 1982 bis 1998 – so lange wie kein anderer Bundeskanzler (Stand: 2025; Angela Merkel kam ebenfalls auf 16 Jahre)."
+    },
+    {
+      "id": "core.estimate.m78",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "history",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Jahre war Queen Victoria Königin des Vereinigten Königreichs?",
+      "unit": "Jahre",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 63
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Fast 64 Jahre, von 1837 bis 1901 – nach ihr ist ein ganzes Zeitalter benannt, die Viktorianische Epoche."
+    },
+    {
+      "id": "core.estimate.m79",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie hoch ist eine Hürde beim 110-m-Hürdenlauf der Männer?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 20,
+        "decimals": 3
+      },
+      "answer": {
+        "value": 1.067
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "1,067 m – das entspricht genau 42 Zoll."
+    },
+    {
+      "id": "core.estimate.m80",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viel wiegt ein Wettkampfspeer der Männer?",
+      "unit": "g",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 800
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "800 g – der Speer der Frauen wiegt 600 g."
+    },
+    {
+      "id": "core.estimate.m81",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie lang ist ein Basketballfeld nach den internationalen FIBA-Regeln?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 28
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "28 m lang und 15 m breit."
+    },
+    {
+      "id": "core.estimate.m82",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie weit ist die Abwurflinie beim Steeldart von der Scheibe entfernt (waagerecht gemessen)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 50,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 2.37
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "2,37 m – die Mitte des Bullseye hängt dabei 1,73 m hoch."
+    },
+    {
+      "id": "core.estimate.m83",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "sport",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie hoch ist ein Tennisnetz in der Mitte?",
+      "unit": "cm",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 91.4
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "91,4 cm (3 Fuß) – an den Pfosten ist es mit 1,07 m etwas höher."
+    },
+    {
+      "id": "core.estimate.m84",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie lang ist der Eurotunnel unter dem Ärmelkanal?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 50.5
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 50 km, davon etwa 38 km unter dem Meer – mehr als bei jedem anderen Tunnel (Stand: 2025)."
+    },
+    {
+      "id": "core.estimate.m85",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie lang ist ein 40-Fuß-Standardcontainer (Außenmaß)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 200,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 12.2
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "12,19 m – das entspricht 40 Fuß; dazu kommen 2,44 m Breite."
+    },
+    {
+      "id": "core.estimate.m86",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie hoch war die Mondrakete Saturn V?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 110.6
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 111 m – höher als die Freiheitsstatue samt Sockel."
+    },
+    {
+      "id": "core.estimate.m89",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "society",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Abgeordnete hat der Deutsche Bundestag seit der Wahlrechtsreform (Wahl 2025)?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 630
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "630 Sitze (Stand: 2025) – die Reform hat Überhang- und Ausgleichsmandate abgeschafft; in der Wahlperiode davor waren es über 730 Abgeordnete."
+    },
+    {
+      "id": "core.estimate.m90",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "society",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Mitgliedstaaten haben die Vereinten Nationen (Stand 2025)?",
+      "unit": "",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 193
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "193 Staaten (Stand: 2025) – zuletzt kam 2011 der Südsudan dazu."
+    },
+    {
+      "id": "core.estimate.m91",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "society",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Menschen leben in der Europäischen Union (Stand 2024)?",
+      "unit": "Mio.",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 449
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Rund 449 Millionen (Stand: 2024) – knapp ein Fünftel davon in Deutschland."
+    },
+    {
+      "id": "core.estimate.e101",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "dimensions",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie hoch ist der Schiefe Turm von Pisa?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 1000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 56
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 56 m – durch die Neigung ist er auf der einen Seite knapp einen Meter höher als auf der anderen."
+    },
+    {
+      "id": "core.estimate.e102",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie lang ist ein normaler Linienbus ohne Gelenk (Solobus)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 12
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 12 m – Gelenkbusse kommen auf etwa 18 m."
+    },
+    {
+      "id": "core.estimate.e103",
+      "difficulty": "easy",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 20,
+      "prompt": "Wie schnell fliegt ein Passagierjet wie der Airbus A320 oder die Boeing 737 auf Reiseflughöhe ungefähr?",
+      "unit": "km/h",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 850
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 850 km/h (etwa Mach 0,78) – große Langstreckenjets sind mit gut 900 km/h etwas schneller."
+    },
+    {
+      "id": "core.estimate.m92",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "everyday",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viel Trinkwasser verbraucht ein Mensch in Deutschland im Haushalt pro Tag im Mittel (Stand 2023)?",
+      "unit": "l",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 2000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 122
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 122 Liter laut BDEW (Stand: 2023) – den größten Anteil haben Duschen, Baden und die Toilettenspülung."
+    },
+    {
+      "id": "core.estimate.m93",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie lang ist die A7, die längste Autobahn Deutschlands?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 962
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 960 km – von der dänischen Grenze bei Flensburg bis nach Füssen an der österreichischen Grenze."
+    },
+    {
+      "id": "core.estimate.m94",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie hoch ist der Feldberg, der höchste Berg im Schwarzwald?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 1493
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "1.493 m – damit ist er auch der höchste deutsche Berg außerhalb der Alpen."
+    },
+    {
+      "id": "core.estimate.m95",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "animals",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viel Milch gibt eine Milchkuh in Deutschland im Mittel pro Jahr?",
+      "unit": "kg",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 8500
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 8.500 kg (Stand: 2023) – vor 1990 war es nur etwa halb so viel."
+    },
+    {
+      "id": "core.estimate.m96",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "biology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viel wiegt das Herz eines erwachsenen Menschen ungefähr?",
+      "unit": "g",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 5000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 300
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 10,
+        "zeroBeyondPct": 60
+      },
+      "explanation": "Rund 300 g – etwa so viel wie eine Faust groß ist es auch."
+    },
+    {
+      "id": "core.estimate.m97",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "physics",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie viel wiegt ein Liter Benzin?",
+      "unit": "kg",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 10,
+        "decimals": 2
+      },
+      "answer": {
+        "value": 0.75
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Rund 0,75 kg – Benzin ist leichter als Wasser und schwimmt deshalb oben."
+    },
+    {
+      "id": "core.estimate.m98",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "dimensions",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie hoch ist das One World Trade Center in New York (mit Turmspitze)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 3000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 541
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 5,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "541 m, also genau 1.776 Fuß – eine Anspielung auf das Jahr der US-Unabhängigkeitserklärung."
+    },
+    {
+      "id": "core.estimate.m100",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "technology",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Wie lang ist das Streckennetz der Deutschen Bahn (DB InfraGO) ungefähr?",
+      "unit": "km",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 500000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 33300
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 8,
+        "zeroBeyondPct": 50
+      },
+      "explanation": "Rund 33.000 km Strecke (Stand: 2024) – etwa vier Fünftel davon sind elektrifiziert oder werden es."
+    },
+    {
+      "id": "core.estimate.m101",
+      "difficulty": "medium",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 30,
+      "prompt": "Welche Höchsttemperatur wurde in Deutschland laut Deutschem Wetterdienst bisher gemessen (Stand 2025)?",
+      "unit": "°C",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100,
+        "decimals": 1
+      },
+      "answer": {
+        "value": 41.2
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 30
+      },
+      "explanation": "41,2 °C (Stand: 2025) – gemessen am 25. Juli 2019 in Duisburg-Baerl und Tönisvorst. Die zunächst gemeldeten 42,6 °C aus Lingen hat der DWD nachträglich nicht anerkannt."
+    }
+  ]
+}

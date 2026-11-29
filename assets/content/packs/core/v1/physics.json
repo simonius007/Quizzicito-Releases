@@ -1,0 +1,4295 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "questions": [
+    {
+      "id": "core.physics.e09",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Einheit wird die Leistung angegeben?",
+      "options": [
+        "Watt",
+        "Joule",
+        "Newton",
+        "Volt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "1 Watt = 1 Joule pro Sekunde. Joule ist die Einheit der Energie."
+    },
+    {
+      "id": "core.physics.e10",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche ist die SI-Einheit der Energie?",
+      "options": [
+        "Watt",
+        "Joule",
+        "Pascal",
+        "Hertz"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "1 J = 1 N·m = 1 W·s. Auch die Kilowattstunde ist eine Energieeinheit: 1 kWh = 3,6 Mio. J."
+    },
+    {
+      "id": "core.physics.e11",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Einheit wird die Frequenz gemessen?",
+      "options": [
+        "Tesla",
+        "Kelvin",
+        "Hertz",
+        "Coulomb"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "1 Hertz = eine Schwingung pro Sekunde (1/s), benannt nach Heinrich Hertz."
+    },
+    {
+      "id": "core.physics.e12",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche ist die SI-Einheit des Drucks?",
+      "options": [
+        "Newton",
+        "Tesla",
+        "Joule",
+        "Pascal"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "1 Pa = 1 N/m². Der Luftdruck auf Meereshöhe beträgt etwa 1013 hPa."
+    },
+    {
+      "id": "core.physics.e13",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer formulierte das allgemeine Gravitationsgesetz?",
+      "options": [
+        "Isaac Newton",
+        "Galileo Galilei",
+        "Johannes Kepler",
+        "Nikolaus Kopernikus"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Isaac Newton veröffentlichte es 1687 in seinen „Principia“. Berühmt ist die Anekdote vom fallenden Apfel."
+    },
+    {
+      "id": "core.physics.e14",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bei welcher Temperatur gefriert reines Wasser bei Normaldruck?",
+      "options": [
+        "−4 °C",
+        "0 °C",
+        "4 °C",
+        "−10 °C"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bei 1013 hPa liegt der Gefrierpunkt bei 0 °C. Gelöstes Salz senkt ihn – deshalb wird im Winter gestreut."
+    },
+    {
+      "id": "core.physics.e15",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Planet ist der Sonne am nächsten?",
+      "options": [
+        "Venus",
+        "Mars",
+        "Merkur",
+        "Erde"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Merkur umkreist die Sonne im mittleren Abstand von etwa 58 Mio. km. Er ist zugleich der kleinste Planet."
+    },
+    {
+      "id": "core.physics.e16",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher ist der größte Planet unseres Sonnensystems?",
+      "options": [
+        "Saturn",
+        "Neptun",
+        "Uranus",
+        "Jupiter"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Jupiter hat mehr als die doppelte Masse aller anderen Planeten zusammen."
+    },
+    {
+      "id": "core.physics.e17",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Ein Lichtstrahl trifft unter 30° zum Lot auf einen ebenen Spiegel. Unter welchem Winkel zum Lot wird er reflektiert?",
+      "options": [
+        "30°",
+        "15°",
+        "60°",
+        "90°"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Reflexionsgesetz: Einfallswinkel = Reflexionswinkel, beide gemessen zum Lot."
+    },
+    {
+      "id": "core.physics.e18",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum ist der Himmel am Tag blau?",
+      "options": [
+        "Weil sich das Meer darin spiegelt",
+        "Weil kurzwelliges blaues Licht an den Luftmolekülen stärker gestreut wird",
+        "Weil die Sonne vor allem blaues Licht aussendet",
+        "Weil Ozon blaues Licht abstrahlt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Rayleigh-Streuung: Die Streuung wächst mit 1/λ⁴, blaues Licht wird also viel stärker gestreut als rotes."
+    },
+    {
+      "id": "core.physics.e19",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man eine Linse, die in der Mitte dicker ist als am Rand?",
+      "options": [
+        "Zerstreuungslinse",
+        "Hohlspiegel",
+        "Sammellinse",
+        "Planplatte"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Solche (konvexen) Linsen bündeln parallel einfallendes Licht im Brennpunkt – etwa als Lupe oder Brennglas."
+    },
+    {
+      "id": "core.physics.e20",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "electromagnetism",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was passiert, wenn man die Nordpole zweier Magnete einander nähert?",
+      "options": [
+        "Sie ziehen sich an",
+        "Nichts – Magnete wirken nur auf Eisen",
+        "Sie entmagnetisieren sich sofort",
+        "Sie stoßen sich ab"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Gleichnamige Pole stoßen sich ab, ungleichnamige ziehen sich an."
+    },
+    {
+      "id": "core.physics.e21",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "electromagnetism",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Metalle wird von einem Magneten angezogen?",
+      "options": [
+        "Eisen",
+        "Kupfer",
+        "Aluminium",
+        "Gold"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Eisen ist ferromagnetisch – ebenso Nickel und Cobalt. Kupfer, Aluminium und Gold werden praktisch nicht angezogen."
+    },
+    {
+      "id": "core.physics.e22",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt der direkte Übergang eines Stoffes vom festen in den gasförmigen Zustand?",
+      "options": [
+        "Kondensation",
+        "Sublimation",
+        "Resublimation",
+        "Schmelzen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Beispiel: Trockeneis (festes CO₂) sublimiert bei Normaldruck direkt. Der umgekehrte Weg heißt Resublimation."
+    },
+    {
+      "id": "core.physics.e23",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Größe gibt an, wie viel Masse in einem bestimmten Volumen steckt?",
+      "options": [
+        "Gewichtskraft",
+        "Druck",
+        "Dichte",
+        "Viskosität"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Dichte = Masse ÷ Volumen, z. B. Wasser ≈ 1 g/cm³, Eisen ≈ 7,9 g/cm³."
+    },
+    {
+      "id": "core.physics.e24",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer formulierte die drei Gesetze der Planetenbewegung (u. a. elliptische Bahnen)?",
+      "options": [
+        "Galileo Galilei",
+        "Tycho Brahe",
+        "Isaac Newton",
+        "Johannes Kepler"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Johannes Kepler veröffentlichte sie 1609 und 1619, gestützt auf die Beobachtungsdaten von Tycho Brahe."
+    },
+    {
+      "id": "core.physics.e25",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer entdeckte 1895 die „X-Strahlen“?",
+      "options": [
+        "Wilhelm Conrad Röntgen",
+        "Marie Curie",
+        "Heinrich Hertz",
+        "Ernest Rutherford"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Im Deutschen heißen sie heute Röntgenstrahlen. Röntgen erhielt dafür 1901 den ersten Nobelpreis für Physik."
+    },
+    {
+      "id": "core.physics.e26",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Forscherin erhielt sowohl einen Nobelpreis für Physik als auch einen für Chemie?",
+      "options": [
+        "Lise Meitner",
+        "Marie Curie",
+        "Emmy Noether",
+        "Irène Joliot-Curie"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Marie Curie: Physik 1903 (Radioaktivität), Chemie 1911 (Entdeckung von Polonium und Radium)."
+    },
+    {
+      "id": "core.physics.e27",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "atomic",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Woraus besteht ein Atomkern?",
+      "options": [
+        "Aus Protonen und Elektronen",
+        "Aus Elektronen und Neutronen",
+        "Aus Protonen und Neutronen",
+        "Nur aus Elektronen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Protonen und Neutronen bilden den Kern, die Elektronen die Hülle. Sonderfall: Der gewöhnliche Wasserstoffkern ist ein einzelnes Proton."
+    },
+    {
+      "id": "core.physics.e28",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "atomic",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche elektrische Ladung hat ein Elektron?",
+      "options": [
+        "Positiv",
+        "Neutral",
+        "Je nach Atom verschieden",
+        "Negativ"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Elektron trägt die negative Elementarladung −e ≈ −1,602 · 10⁻¹⁹ C."
+    },
+    {
+      "id": "core.physics.e29",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lange braucht die Erde ungefähr für eine Drehung um ihre eigene Achse?",
+      "options": [
+        "24 Stunden",
+        "12 Stunden",
+        "28 Tage",
+        "365 Tage"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bezogen auf die Sonne 24 Stunden (Sonnentag); bezogen auf die Fixsterne sind es 23 h 56 min (Sterntag)."
+    },
+    {
+      "id": "core.physics.e30",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "waves",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum hört man im Weltraum keine Explosionen?",
+      "options": [
+        "Weil es dort zu kalt ist",
+        "Weil Schall ein Medium zur Ausbreitung braucht",
+        "Weil dort keine Schwerkraft wirkt",
+        "Weil Schall im Vakuum zu schnell ist, um gehört zu werden"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Schall ist eine Druckwelle in Materie. Im nahezu leeren Weltraum gibt es nichts, was schwingen könnte."
+    },
+    {
+      "id": "core.physics.e31",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "everyday",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Gerät misst man den Luftdruck?",
+      "options": [
+        "Hygrometer",
+        "Anemometer",
+        "Barometer",
+        "Seismometer"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Barometer: Luftdruck. Hygrometer: Luftfeuchte, Anemometer: Windgeschwindigkeit, Seismometer: Bodenbewegungen."
+    },
+    {
+      "id": "core.physics.e32",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche ist die SI-Basiseinheit der Temperatur?",
+      "options": [
+        "Grad Celsius",
+        "Grad Fahrenheit",
+        "Joule",
+        "Kelvin"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Kelvin ist SI-Basiseinheit. Eine Temperaturdifferenz von 1 K entspricht genau 1 °C."
+    },
+    {
+      "id": "core.physics.e33",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was gibt ein Lichtjahr an?",
+      "options": [
+        "Eine Entfernung",
+        "Eine Zeitspanne",
+        "Eine Helligkeit",
+        "Eine Geschwindigkeit"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Strecke, die Licht im Vakuum in einem Jahr zurücklegt – trotz des Namens also keine Zeitangabe."
+    },
+    {
+      "id": "core.physics.e34",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie entstehen die Mondphasen?",
+      "options": [
+        "Der Erdschatten fällt unterschiedlich stark auf den Mond",
+        "Wir sehen je nach Stellung von Sonne, Erde und Mond unterschiedlich viel von der beleuchteten Mondhälfte",
+        "Der Mond dreht sich unterschiedlich schnell um sich selbst",
+        "Wolken in der Mondatmosphäre verdecken ihn teilweise"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Mond ist stets zur Hälfte von der Sonne beleuchtet. Der Erdschatten spielt nur bei Mondfinsternissen eine Rolle."
+    },
+    {
+      "id": "core.physics.e35",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Materialien leitet elektrischen Strom am besten?",
+      "options": [
+        "Glas",
+        "Gummi",
+        "Kupfer",
+        "Trockenes Holz"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In Metallen wie Kupfer gibt es frei bewegliche Elektronen. Glas, Gummi und trockenes Holz sind Isolatoren."
+    },
+    {
+      "id": "core.physics.e36",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "electromagnetism",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wonach richtet sich eine Kompassnadel aus?",
+      "options": [
+        "Nach dem Sonnenstand",
+        "Nach der Windrichtung",
+        "Nach dem Polarstern",
+        "Nach dem Erdmagnetfeld"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die magnetisierte Nadel stellt sich entlang der Feldlinien des Erdmagnetfelds ein. Der magnetische Pol liegt nicht genau am geografischen Pol."
+    },
+    {
+      "id": "core.physics.e37",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Strahlung der Sonne verursacht Sonnenbrand?",
+      "options": [
+        "Ultraviolettstrahlung",
+        "Infrarotstrahlung",
+        "Mikrowellenstrahlung",
+        "Radiowellen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "UV-Licht (vor allem UV-B) ist energiereich genug, um Hautzellen zu schädigen. Infrarot spüren wir als Wärme."
+    },
+    {
+      "id": "core.physics.e38",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "everyday",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum sieht man bei einem Gewitter den Blitz, bevor man den Donner hört?",
+      "options": [
+        "Weil der Donner erst nach dem Blitz entsteht",
+        "Weil Licht viel schneller ist als Schall",
+        "Weil Wolken den Schall abbremsen",
+        "Weil das Auge schneller reagiert als das Ohr"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Licht braucht für 1 km rund 3 Mikrosekunden, Schall rund 3 Sekunden. Faustregel: Sekunden ÷ 3 ≈ Entfernung in km."
+    },
+    {
+      "id": "core.physics.e39",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer schloss aus Streuversuchen mit Alphateilchen an Goldfolie, dass Atome einen winzigen, massereichen Kern haben?",
+      "options": [
+        "Niels Bohr",
+        "J. J. Thomson",
+        "Ernest Rutherford",
+        "John Dalton"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ernest Rutherford (1911): Fast alle Alphateilchen flogen durch, einige wenige wurden stark abgelenkt – Hinweis auf einen kleinen, positiv geladenen Kern."
+    },
+    {
+      "id": "core.physics.e40",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "everyday",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Spannung liegt an einer gewöhnlichen Haushaltssteckdose in Deutschland an?",
+      "options": [
+        "110 V",
+        "400 V",
+        "12 V",
+        "230 V"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "230 V Wechselspannung (Effektivwert). 400 V liegen zwischen zwei Außenleitern des Drehstromnetzes an, z. B. am Herdanschluss."
+    },
+    {
+      "id": "core.physics.e41",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Stern ist der Erde am nächsten?",
+      "options": [
+        "Proxima Centauri",
+        "Sirius",
+        "Die Sonne",
+        "Polarstern"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Sonne ist ein Stern, etwa 150 Mio. km entfernt. Danach folgt Proxima Centauri in rund 4,2 Lichtjahren."
+    },
+    {
+      "id": "core.physics.e42",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "number_input",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Planeten hat unser Sonnensystem?",
+      "answer": {
+        "value": 8,
+        "tolerance": 0
+      },
+      "explanation": "Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun. Pluto gilt seit 2006 als Zwergplanet."
+    },
+    {
+      "id": "core.physics.m09",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein Prisma zerlegt weißes Licht in Spektralfarben. Wie heißt die zugrunde liegende Abhängigkeit der Brechzahl von der Wellenlänge?",
+      "options": [
+        "Dispersion",
+        "Interferenz",
+        "Polarisation",
+        "Beugung"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Dispersion: Blaues Licht wird in Glas stärker gebrochen als rotes, deshalb fächert das Licht auf."
+    },
+    {
+      "id": "core.physics.m10",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "number_input",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Basiseinheiten hat das Internationale Einheitensystem (SI)?",
+      "answer": {
+        "value": 7,
+        "tolerance": 0
+      },
+      "explanation": "Sekunde, Meter, Kilogramm, Ampere, Kelvin, Mol und Candela."
+    },
+    {
+      "id": "core.physics.m11",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein Flaschenzug halbiert die nötige Zugkraft (ohne Reibung). Was gilt für die Seillänge, die man ziehen muss?",
+      "options": [
+        "Sie halbiert sich",
+        "Sie verdoppelt sich",
+        "Sie bleibt gleich",
+        "Sie vervierfacht sich"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Goldene Regel der Mechanik: Was man an Kraft spart, muss man an Weg zusetzen. Die Arbeit F · s bleibt gleich."
+    },
+    {
+      "id": "core.physics.m12",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein Stein fällt aus der Ruhe frei herab (ohne Luftwiderstand, g ≈ 10 m/s²). Welche Strecke legt er in den ersten 2 Sekunden zurück?",
+      "options": [
+        "5 m",
+        "10 m",
+        "20 m",
+        "40 m"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "s = ½ g t² = ½ · 10 m/s² · (2 s)² = 20 m."
+    },
+    {
+      "id": "core.physics.m13",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein Astronaut hat auf der Erde eine Masse von 80 kg. Wie groß ist seine Masse auf dem Mond?",
+      "options": [
+        "ca. 13 kg",
+        "0 kg",
+        "ca. 480 kg",
+        "80 kg"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Masse ist ortsunabhängig. Nur die Gewichtskraft sinkt auf dem Mond auf etwa ein Sechstel."
+    },
+    {
+      "id": "core.physics.m14",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "nuclear",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Anteil eines radioaktiven Stoffes ist nach drei Halbwertszeiten noch nicht zerfallen?",
+      "options": [
+        "1/8",
+        "1/3",
+        "1/6",
+        "1/9"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Mit jeder Halbwertszeit halbiert sich die Menge: ½ · ½ · ½ = 1/8."
+    },
+    {
+      "id": "core.physics.m15",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "nuclear",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche radioaktive Strahlung wird bereits von einem Blatt Papier weitgehend abgeschirmt?",
+      "options": [
+        "Gammastrahlung",
+        "Alphastrahlung",
+        "Betastrahlung",
+        "Neutronenstrahlung"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Alphateilchen (Heliumkerne) sind schwer und zweifach geladen und geben ihre Energie auf kurzer Strecke ab. Für Beta genügen wenige Millimeter Aluminium, Gamma braucht dicke Blei- oder Betonschichten."
+    },
+    {
+      "id": "core.physics.m16",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "nuclear",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was wird beim β⁻-Zerfall aus dem Atomkern ausgesandt?",
+      "options": [
+        "Ein Heliumkern",
+        "Ein Positron und ein Neutrino",
+        "Ein Elektron und ein Antineutrino",
+        "Ein Proton"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ein Neutron wandelt sich in ein Proton um und sendet ein Elektron und ein Elektron-Antineutrino aus. Positron und Neutrino entstehen beim β⁺-Zerfall."
+    },
+    {
+      "id": "core.physics.m17",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Woher bezieht die Sonne ihre Energie?",
+      "options": [
+        "Aus der Kernspaltung von Uran",
+        "Aus der Verbrennung von Wasserstoff mit Sauerstoff",
+        "Aus dem langsamen Zusammenziehen durch die Schwerkraft",
+        "Aus der Kernfusion von Wasserstoff zu Helium"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Im Kern verschmelzen bei rund 15 Mio. K Wasserstoffkerne (vor allem über die Proton-Proton-Kette) zu Helium. Kontraktion allein würde nur für einige zehn Millionen Jahre reichen."
+    },
+    {
+      "id": "core.physics.m18",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer entdeckte Ende 1938 die Kernspaltung des Urans?",
+      "options": [
+        "Otto Hahn und Fritz Straßmann",
+        "Enrico Fermi",
+        "Ernest Rutherford",
+        "J. Robert Oppenheimer"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Hahn und Straßmann wiesen Barium als Spaltprodukt nach; Lise Meitner und Otto Frisch lieferten die physikalische Deutung."
+    },
+    {
+      "id": "core.physics.m19",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welcher Frequenz schwingt die Wechselspannung im europäischen Stromnetz?",
+      "options": [
+        "60 Hz",
+        "50 Hz",
+        "230 Hz",
+        "16,7 Hz"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "50 Hz. In Nordamerika sind es 60 Hz; das Bahnstromnetz in Deutschland arbeitet mit 16,7 Hz."
+    },
+    {
+      "id": "core.physics.m20",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zwei Widerstände von je 100 Ω werden parallel geschaltet. Wie groß ist der Gesamtwiderstand?",
+      "options": [
+        "200 Ω",
+        "100 Ω",
+        "50 Ω",
+        "25 Ω"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "1/R = 1/(100 Ω) + 1/(100 Ω) → R = 50 Ω. In Reihe wären es 200 Ω."
+    },
+    {
+      "id": "core.physics.m21",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein Wasserkocher nimmt an 230 V eine Leistung von 2.300 W auf. Welcher Strom fließt?",
+      "options": [
+        "1 A",
+        "23 A",
+        "100 A",
+        "10 A"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "P = U · I → I = 2.300 W ÷ 230 V = 10 A."
+    },
+    {
+      "id": "core.physics.m22",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein idealer Transformator hat 1.000 Windungen auf der Primär- und 50 auf der Sekundärseite. Primär liegen 230 V an. Welche Spannung liefert er sekundär?",
+      "options": [
+        "11,5 V",
+        "4,6 V",
+        "46 V",
+        "4.600 V"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "U₂ / U₁ = N₂ / N₁ = 50 / 1.000 → U₂ = 230 V ÷ 20 = 11,5 V."
+    },
+    {
+      "id": "core.physics.m23",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Warum ist man bei Gewitter in einem Auto mit Metallkarosserie relativ sicher?",
+      "options": [
+        "Weil die Gummireifen gegen den Boden isolieren",
+        "Weil die Metallkarosserie als Faradayscher Käfig wirkt",
+        "Weil Blitze nicht in fahrende Objekte einschlagen",
+        "Weil die Antenne den Blitz gezielt ableitet"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Strom fließt über die leitende Hülle außen herum, im Innenraum bleibt das Feld nahezu null. Ein paar Zentimeter Gummi könnten einen Blitz nicht aufhalten."
+    },
+    {
+      "id": "core.physics.m24",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer entdeckte 1831 die elektromagnetische Induktion?",
+      "options": [
+        "James Clerk Maxwell",
+        "André-Marie Ampère",
+        "Michael Faraday",
+        "Alessandro Volta"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Michael Faraday; Joseph Henry fand sie unabhängig etwa zur gleichen Zeit. Maxwell fasste später die Elektrodynamik in seinen Gleichungen zusammen."
+    },
+    {
+      "id": "core.physics.m25",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchem Effekt beruht die Lichtleitung in Glasfaserkabeln?",
+      "options": [
+        "Beugung",
+        "Polarisation",
+        "Fluoreszenz",
+        "Totalreflexion"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Trifft das Licht flach genug auf die Grenze zum optisch dünneren Mantel, wird es vollständig reflektiert und bleibt im Kern gefangen."
+    },
+    {
+      "id": "core.physics.m26",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie groß ist die Brechzahl von Wasser für sichtbares Licht ungefähr?",
+      "options": [
+        "1,33",
+        "1,00",
+        "1,50",
+        "2,42"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "n ≈ 1,33. Typisches Glas hat etwa 1,5, Diamant 2,42, das Vakuum genau 1."
+    },
+    {
+      "id": "core.physics.m27",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "waves",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man es, wenn sich zwei gleichartige Wellen überlagern und dabei gegenseitig auslöschen?",
+      "options": [
+        "Resonanz",
+        "Destruktive Interferenz",
+        "Dispersion",
+        "Absorption"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Treffen Wellenberg und Wellental aufeinander (Gangunterschied λ/2), löschen sie sich aus. Das nutzen z. B. Kopfhörer mit aktiver Geräuschunterdrückung."
+    },
+    {
+      "id": "core.physics.m28",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "waves",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Art von Welle ist Schall in Luft?",
+      "options": [
+        "Transversalwelle",
+        "Elektromagnetische Welle",
+        "Longitudinalwelle",
+        "Oberflächenwelle"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Luftteilchen schwingen in Ausbreitungsrichtung (Verdichtungen und Verdünnungen). Gase können keine Transversalwellen tragen."
+    },
+    {
+      "id": "core.physics.m29",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "waves",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Frequenzbereich kann ein junger, gesunder Mensch etwa hören?",
+      "options": [
+        "2 Hz bis 2 kHz",
+        "200 Hz bis 200 kHz",
+        "20 kHz bis 200 kHz",
+        "20 Hz bis 20 kHz"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Etwa 20 Hz bis 20 kHz. Darunter liegt Infraschall, darüber Ultraschall; die obere Grenze sinkt mit dem Alter."
+    },
+    {
+      "id": "core.physics.m30",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "waves",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Um welchen Faktor steigt die Schallintensität, wenn der Schallpegel um 10 dB zunimmt?",
+      "options": [
+        "Faktor 10",
+        "Faktor 2",
+        "Faktor 3",
+        "Faktor 100"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Pegel ist logarithmisch: +10 dB bedeuten die zehnfache, +3 dB etwa die doppelte Intensität."
+    },
+    {
+      "id": "core.physics.m31",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Strecke entspricht ein Lichtjahr ungefähr?",
+      "options": [
+        "9,5 Milliarden km",
+        "9,5 Billionen km",
+        "9,5 Billiarden km",
+        "9,5 Millionen km"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "300.000 km/s · rund 31,6 Mio. s ≈ 9,46 · 10¹² km, also etwa 9,5 Billionen km."
+    },
+    {
+      "id": "core.physics.m32",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ist die Hauptursache der Jahreszeiten auf der Erde?",
+      "options": [
+        "Der schwankende Abstand der Erde zur Sonne",
+        "Schwankungen der Sonnenaktivität",
+        "Die Neigung der Erdachse gegen die Bahnebene",
+        "Die Stellung des Mondes"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Erdachse ist um etwa 23,4° geneigt, daher ändern sich Sonnenhöhe und Tageslänge im Jahreslauf. Am sonnennächsten ist die Erde übrigens Anfang Januar."
+    },
+    {
+      "id": "core.physics.m33",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Grenzfläche um ein Schwarzes Loch, hinter der nichts – nicht einmal Licht – mehr entkommen kann?",
+      "options": [
+        "Akkretionsscheibe",
+        "Photonensphäre",
+        "Roche-Grenze",
+        "Ereignishorizont"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Ereignishorizont. Bei einem nicht rotierenden Schwarzen Loch liegt er beim Schwarzschild-Radius."
+    },
+    {
+      "id": "core.physics.m34",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchem Weg gelangt die Wärme der Sonne zur Erde?",
+      "options": [
+        "Wärmestrahlung",
+        "Wärmeleitung",
+        "Konvektion",
+        "Verdunstung"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Durch das Vakuum des Weltraums ist nur elektromagnetische Strahlung möglich – Wärmeleitung und Konvektion brauchen Materie."
+    },
+    {
+      "id": "core.physics.m35",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bei welcher Temperatur hat Wasser (bei Normaldruck) seine größte Dichte?",
+      "options": [
+        "0 °C",
+        "4 °C",
+        "−4 °C",
+        "10 °C"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bei etwa 4 °C (genauer 3,98 °C). Diese Dichteanomalie sorgt dafür, dass Seen von oben her zufrieren."
+    },
+    {
+      "id": "core.physics.m36",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie groß ist die spezifische Wärmekapazität von flüssigem Wasser ungefähr?",
+      "options": [
+        "0,42 kJ/(kg·K)",
+        "1,0 kJ/(kg·K)",
+        "4,19 kJ/(kg·K)",
+        "41,9 kJ/(kg·K)"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Um 1 kg Wasser um 1 K zu erwärmen, braucht man rund 4,2 kJ – ein ungewöhnlich hoher Wert, der Wasser zum guten Wärmespeicher macht."
+    },
+    {
+      "id": "core.physics.m37",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was besagt der Erste Hauptsatz der Thermodynamik?",
+      "options": [
+        "Die Entropie eines abgeschlossenen Systems nimmt nie ab",
+        "Der absolute Nullpunkt ist unerreichbar",
+        "Wärme fließt von selbst nur von warm nach kalt",
+        "Energie kann weder erzeugt noch vernichtet werden"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Er ist der Energieerhaltungssatz: Die innere Energie ändert sich um die zugeführte Wärme plus die am System verrichtete Arbeit. Die anderen Aussagen gehören zum Zweiten bzw. Dritten Hauptsatz."
+    },
+    {
+      "id": "core.physics.m38",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer führte im Jahr 1900 die Quantenhypothese ein, um die Strahlung Schwarzer Körper zu erklären?",
+      "options": [
+        "Max Planck",
+        "Albert Einstein",
+        "Niels Bohr",
+        "Werner Heisenberg"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Max Planck nahm an, dass Energie nur in Portionen E = h · f ausgetauscht wird – die Geburtsstunde der Quantenphysik."
+    },
+    {
+      "id": "core.physics.m39",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wofür erhielt Albert Einstein den Nobelpreis für Physik (für das Jahr 1921)?",
+      "options": [
+        "Für die spezielle Relativitätstheorie",
+        "Für die Erklärung des photoelektrischen Effekts",
+        "Für die Formel E = mc²",
+        "Für die allgemeine Relativitätstheorie"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Laut Begründung für seine Verdienste um die theoretische Physik, insbesondere für die Entdeckung des Gesetzes des photoelektrischen Effekts (verliehen 1922). Die Relativitätstheorie wurde nicht genannt, die Lichtquantenhypothese bewusst ebenfalls nicht."
+    },
+    {
+      "id": "core.physics.m40",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "relativity",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Eine Uhr bewegt sich sehr schnell an dir vorbei. Was stellst du laut spezieller Relativitätstheorie fest?",
+      "options": [
+        "Sie geht schneller",
+        "Sie geht genauso schnell",
+        "Sie geht langsamer",
+        "Sie bleibt stehen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zeitdilatation: Bewegte Uhren gehen um den Faktor γ = 1/√(1 − v²/c²) langsamer. Belegt z. B. durch Myonen aus der Höhenstrahlung."
+    },
+    {
+      "id": "core.physics.m41",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "atomic",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Worin unterscheiden sich Isotope desselben Elements?",
+      "options": [
+        "In der Protonenzahl",
+        "In der Elektronenzahl",
+        "In der Ordnungszahl",
+        "In der Neutronenzahl"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Gleiche Protonenzahl (also gleiches Element), aber unterschiedliche Neutronenzahl – z. B. Kohlenstoff-12 und Kohlenstoff-14."
+    },
+    {
+      "id": "core.physics.h09",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "relativity",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß wäre der Schwarzschild-Radius der Sonne, wenn man ihre gesamte Masse komprimierte?",
+      "options": [
+        "ca. 3 mm",
+        "ca. 3 km",
+        "ca. 30 km",
+        "ca. 300 km"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "r = 2GM/c² ≈ 2,95 km. Für die Erde wären es nur etwa 9 mm."
+    },
+    {
+      "id": "core.physics.h10",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "quantum",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie lautet die Heisenbergsche Unschärferelation für Ort und Impuls (Δ = Standardabweichung)?",
+      "options": [
+        "Δx · Δp ≥ ħ/2",
+        "Δx · Δp ≥ 2ħ",
+        "Δx · Δp ≤ ħ/2",
+        "Δx · Δp = ħ"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Δx · Δp ≥ ħ/2 mit ħ = h/2π. Das Produkt der Unschärfen kann diese Grenze nicht unterschreiten."
+    },
+    {
+      "id": "core.physics.h11",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "particles",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welchen Spin hat das Photon?",
+      "options": [
+        "0",
+        "½",
+        "1",
+        "2"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Photon ist ein Vektorboson mit Spin 1. Weil es masselos ist, gibt es nur die zwei Helizitätszustände ±1."
+    },
+    {
+      "id": "core.physics.h12",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "particles",
+      "type": "number_input",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele verschiedene Quark-Flavours kennt das Standardmodell?",
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "Up, Down, Strange, Charm, Bottom und Top – verteilt auf drei Generationen."
+    },
+    {
+      "id": "core.physics.h13",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "particles",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Austauschteilchen vermitteln die starke Wechselwirkung zwischen Quarks?",
+      "options": [
+        "Photonen",
+        "W- und Z-Bosonen",
+        "Higgs-Bosonen",
+        "Gluonen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Acht Gluonen, die selbst Farbladung tragen. W- und Z-Bosonen vermitteln die schwache Wechselwirkung."
+    },
+    {
+      "id": "core.physics.h14",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "particles",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist die Ruheenergie m·c² eines Elektrons?",
+      "options": [
+        "ca. 511 keV",
+        "ca. 938 MeV",
+        "ca. 13,6 eV",
+        "ca. 1,022 MeV"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "≈ 511 keV. 938 MeV gilt für das Proton, 1,022 MeV (= 2 · 511 keV) ist die Schwelle der Paarbildung, 13,6 eV die Ionisierungsenergie von Wasserstoff."
+    },
+    {
+      "id": "core.physics.h15",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "atomic",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist der Bohrsche Radius (innerste Bahn im Bohrschen Wasserstoffmodell)?",
+      "options": [
+        "ca. 0,53 fm",
+        "ca. 53 pm",
+        "ca. 53 nm",
+        "ca. 5,3 µm"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "a₀ ≈ 5,29 · 10⁻¹¹ m = 52,9 pm, also etwa ein halbes Ångström."
+    },
+    {
+      "id": "core.physics.h16",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Die absolute Temperatur eines Schwarzen Körpers wird verdoppelt. Um welchen Faktor steigt die insgesamt abgestrahlte Leistung?",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Stefan-Boltzmann-Gesetz: P ∝ T⁴, also 2⁴ = 16."
+    },
+    {
+      "id": "core.physics.h17",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Gesetz beschreibt, dass das Strahlungsmaximum eines Schwarzen Körpers mit steigender Temperatur zu kürzeren Wellenlängen wandert?",
+      "options": [
+        "Stefan-Boltzmann-Gesetz",
+        "Rayleigh-Jeans-Gesetz",
+        "Wiensches Verschiebungsgesetz",
+        "Kirchhoffsches Strahlungsgesetz"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "λ(max) · T ≈ 2,898 · 10⁻³ m·K. Deshalb glüht erhitztes Eisen erst rot und dann gelblich-weiß."
+    },
+    {
+      "id": "core.physics.h18",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "cosmology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Temperatur hat die kosmische Mikrowellen-Hintergrundstrahlung heute?",
+      "options": [
+        "ca. 0,27 K",
+        "ca. 2,7 K",
+        "ca. 27 K",
+        "ca. 270 K"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "≈ 2,725 K. Sie stammt aus der Zeit rund 380.000 Jahre nach dem Urknall und ist seither durch die Expansion stark abgekühlt."
+    },
+    {
+      "id": "core.physics.h19",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer entdeckte 1964/65 die kosmische Hintergrundstrahlung – zunächst als rätselhaftes „Rauschen“ einer Antenne?",
+      "options": [
+        "Edwin Hubble und Milton Humason",
+        "Ralph Alpher und George Gamow",
+        "Russell Hulse und Joseph Taylor",
+        "Arno Penzias und Robert Wilson"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Penzias und Wilson erhielten dafür 1978 den Nobelpreis. Alpher, Herman und Gamow hatten eine solche Reststrahlung schon Ende der 1940er-Jahre vorhergesagt."
+    },
+    {
+      "id": "core.physics.h20",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "solid_state",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Verdrängung eines Magnetfelds aus dem Inneren eines Supraleiters?",
+      "options": [
+        "Meißner-Ochsenfeld-Effekt",
+        "Josephson-Effekt",
+        "Hall-Effekt",
+        "Zeeman-Effekt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "1933 entdeckt. Er unterscheidet einen Supraleiter von einem bloßen idealen Leiter und lässt Magnete über Supraleitern schweben."
+    },
+    {
+      "id": "core.physics.h21",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "solid_state",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißen die gebundenen Elektronenpaare, mit denen die BCS-Theorie die konventionelle Supraleitung erklärt?",
+      "options": [
+        "Exzitonen",
+        "Polaronen",
+        "Cooper-Paare",
+        "Magnonen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Über Gitterschwingungen (Phononen) vermittelt ziehen sich zwei Elektronen effektiv an. Die entstehenden Cooper-Paare verhalten sich wie Bosonen."
+    },
+    {
+      "id": "core.physics.h22",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "atomic",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Aufspaltung bzw. Verschiebung von Spektrallinien in einem äußeren elektrischen Feld?",
+      "options": [
+        "Zeeman-Effekt",
+        "Stark-Effekt",
+        "Paschen-Back-Effekt",
+        "Lamb-Verschiebung"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Stark-Effekt (Johannes Stark, 1913). Zeeman- und Paschen-Back-Effekt treten in Magnetfeldern auf."
+    },
+    {
+      "id": "core.physics.h23",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "quantum",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Bei welchem Effekt vergrößert sich die Wellenlänge eines Röntgenphotons durch Streuung an einem nahezu freien Elektron?",
+      "options": [
+        "Rayleigh-Streuung",
+        "Raman-Effekt",
+        "Photoeffekt",
+        "Compton-Effekt"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Δλ = h/(m·c) · (1 − cos θ). Arthur Compton belegte damit 1923 den Teilchencharakter des Lichts."
+    },
+    {
+      "id": "core.physics.h24",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "relativity",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist der Lorentz-Faktor γ für einen Körper mit der Geschwindigkeit v = 0,6 c?",
+      "options": [
+        "0,8",
+        "1,25",
+        "1,6",
+        "2,5"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "γ = 1/√(1 − 0,6²) = 1/√0,64 = 1/0,8 = 1,25."
+    },
+    {
+      "id": "core.physics.h25",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "particles",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist die mittlere Lebensdauer eines ruhenden Myons ungefähr?",
+      "options": [
+        "2,2 ns",
+        "2,2 ms",
+        "2,2 µs",
+        "2,2 s"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "τ ≈ 2,2 µs. Dass Myonen aus der oberen Atmosphäre dennoch den Erdboden erreichen, ist ein klassischer Beleg der Zeitdilatation."
+    },
+    {
+      "id": "core.physics.h26",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "nuclear",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie lange lebt ein freies Neutron im Mittel ungefähr?",
+      "options": [
+        "ca. 15 Minuten",
+        "ca. 15 Sekunden",
+        "ca. 15 Stunden",
+        "Es ist stabil"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Etwa 880 s, also knapp 15 Minuten; dann zerfällt es in Proton, Elektron und Antineutrino. Im Atomkern kann es dagegen stabil sein."
+    },
+    {
+      "id": "core.physics.h27",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "atomic",
+      "type": "number_input",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Elektronen passen maximal in die Schale mit der Hauptquantenzahl n = 3?",
+      "answer": {
+        "value": 18,
+        "tolerance": 0
+      },
+      "explanation": "Maximal 2n² = 18: Die Unterschalen 3s, 3p und 3d fassen 2 + 6 + 10 Elektronen."
+    },
+    {
+      "id": "core.physics.h28",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "theory",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie lautet die Lagrange-Funktion eines klassischen Systems mit kinetischer Energie T und potentieller Energie V?",
+      "options": [
+        "L = T + V",
+        "L = V − T",
+        "L = T · V",
+        "L = T − V"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "L = T − V; die Bewegungsgleichungen folgen über die Euler-Lagrange-Gleichungen aus dem Prinzip der stationären Wirkung. T + V ist die Gesamtenergie."
+    },
+    {
+      "id": "core.physics.h29",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "electromagnetism",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche der Maxwell-Gleichungen drückt aus, dass es keine magnetischen Monopole gibt?",
+      "options": [
+        "Gaußsches Gesetz für Magnetfelder",
+        "Gaußsches Gesetz für elektrische Felder",
+        "Faradaysches Induktionsgesetz",
+        "Ampère-Maxwell-Gesetz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "∇ · B = 0: Magnetische Feldlinien haben weder Anfang noch Ende, der magnetische Fluss durch jede geschlossene Fläche ist null."
+    },
+    {
+      "id": "core.physics.h30",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Ein Himmelskörper umkreist die Sonne mit einer großen Halbachse von 4 Astronomischen Einheiten. Wie lange dauert ein Umlauf?",
+      "options": [
+        "4 Jahre",
+        "8 Jahre",
+        "16 Jahre",
+        "64 Jahre"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Drittes Keplersches Gesetz: T² ∝ a³ → T = √(4³) Jahre = √64 Jahre = 8 Jahre."
+    },
+    {
+      "id": "core.physics.m98",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist die Fluchtgeschwindigkeit von der Erdoberfläche (ohne Luftwiderstand und Erdrotation)?",
+      "options": [
+        "7,9 km/s",
+        "16,7 km/s",
+        "11,2 km/s",
+        "42,1 km/s"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "v = √(2GM/R) ≈ 11,2 km/s. 7,9 km/s ist die erste kosmische Geschwindigkeit (Kreisbahn dicht über der Oberfläche)."
+    },
+    {
+      "id": "core.physics.h32",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "quantum",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Energie hat der Grundzustand eines quantenmechanischen harmonischen Oszillators?",
+      "options": [
+        "0",
+        "½ ħω",
+        "ħω",
+        "2 ħω"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "E = ħω (n + ½), also im Grundzustand ½ ħω – die Nullpunktsenergie. Ein Zustand mit E = 0 würde der Unschärferelation widersprechen."
+    },
+    {
+      "id": "core.physics.m99",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "quantum",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Mikroskop nutzt unmittelbar den quantenmechanischen Tunneleffekt zur Abbildung?",
+      "options": [
+        "Transmissionselektronenmikroskop",
+        "Konfokalmikroskop",
+        "Phasenkontrastmikroskop",
+        "Rastertunnelmikroskop"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Beim Rastertunnelmikroskop (Binnig und Rohrer, Nobelpreis 1986) hängt der Tunnelstrom zwischen Spitze und Probe exponentiell vom Abstand ab."
+    },
+    {
+      "id": "core.physics.h34",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "statistical",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Jahr gelang erstmals die Erzeugung eines Bose-Einstein-Kondensats aus einem verdünnten atomaren Gas?",
+      "options": [
+        "1924",
+        "1957",
+        "1995",
+        "2012"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "1995 durch Cornell und Wieman (Rubidium) sowie Ketterle (Natrium), Nobelpreis 2001. Vorhergesagt hatten es Bose und Einstein 1924/25."
+    },
+    {
+      "id": "core.physics.h35",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "constants",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist die Planck-Länge ungefähr?",
+      "options": [
+        "1,6 · 10⁻³⁵ m",
+        "1,6 · 10⁻¹⁵ m",
+        "1,6 · 10⁻²⁵ m",
+        "1,6 · 10⁻⁴⁵ m"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "√(ħG/c³) ≈ 1,6 · 10⁻³⁵ m – die Skala, auf der Quanteneffekte der Gravitation erwartet werden. Ein Proton ist mit rund 10⁻¹⁵ m riesig dagegen."
+    },
+    {
+      "id": "core.physics.h36",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "relativity",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Jahr registrierte LIGO erstmals direkt Gravitationswellen?",
+      "options": [
+        "1974",
+        "2005",
+        "2015",
+        "2019"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Am 14. September 2015 (GW150914), ausgelöst von zwei verschmelzenden Schwarzen Löchern; Nobelpreis 2017. Der 1974 entdeckte Hulse-Taylor-Doppelpulsar hatte sie bereits indirekt belegt."
+    },
+    {
+      "id": "core.physics.m100",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Eine ideale Carnot-Maschine arbeitet zwischen 600 K und 300 K. Wie groß ist ihr Wirkungsgrad?",
+      "options": [
+        "25 %",
+        "33 %",
+        "50 %",
+        "67 %"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "η = 1 − T(kalt)/T(warm) = 1 − 300/600 = 50 %. Keine Wärmekraftmaschine zwischen diesen Temperaturen kann mehr erreichen."
+    },
+    {
+      "id": "core.physics.h38",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "statistical",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Formel für die Entropie steht auf dem Grabstein von Ludwig Boltzmann in Wien?",
+      "options": [
+        "S = k · W",
+        "S = W / k",
+        "S = k · W²",
+        "S = k · log W"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "S = k · log W (natürlicher Logarithmus): W ist die Zahl der Mikrozustände eines Makrozustands, k die Boltzmann-Konstante."
+    },
+    {
+      "id": "core.physics.h39",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "constants",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Durch welche Kombination von Naturkonstanten ist die von-Klitzing-Konstante (Quanten-Hall-Effekt) gegeben?",
+      "options": [
+        "h/e²",
+        "e²/h",
+        "h/(2e)",
+        "2e/h"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "h/e² ≈ 25.812,8 Ω. h/(2e) ist das magnetische Flussquant, 2e/h die Josephson-Konstante."
+    },
+    {
+      "id": "core.physics.h40",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer wies 1932 das Positron in der kosmischen Strahlung nach?",
+      "options": [
+        "Paul Dirac",
+        "Carl D. Anderson",
+        "James Chadwick",
+        "Wolfgang Pauli"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Carl D. Anderson mit einer Nebelkammer; Paul Dirac hatte das Antiteilchen des Elektrons theoretisch vorhergesagt. Chadwick entdeckte im selben Jahr das Neutron."
+    },
+    {
+      "id": "core.physics.h41",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "particles",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt das bläuliche Leuchten, das entsteht, wenn sich geladene Teilchen in einem Medium schneller als das Licht in diesem Medium bewegen?",
+      "options": [
+        "Bremsstrahlung",
+        "Synchrotronstrahlung",
+        "Tscherenkow-Strahlung",
+        "Hawking-Strahlung"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Tscherenkow-Strahlung – ein optisches Gegenstück zum Überschallknall. Man sieht sie z. B. im Wasserbecken von Forschungsreaktoren."
+    },
+    {
+      "id": "core.physics.e43",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lautet das zweite Newtonsche Gesetz (Grundgleichung der Mechanik)?",
+      "options": [
+        "F = m / a",
+        "F = m · v",
+        "F = m · a",
+        "F = a / m"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Kraft ist Masse mal Beschleunigung. Daraus folgt die Einheit 1 N = 1 kg·m/s²."
+    },
+    {
+      "id": "core.physics.e44",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Einheit wird der elektrische Widerstand angegeben?",
+      "options": [
+        "Ohm",
+        "Ampere",
+        "Farad",
+        "Volt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Widerstand wird in Ohm (Ω) gemessen, benannt nach Georg Simon Ohm. 1 Ω = 1 V/A."
+    },
+    {
+      "id": "core.physics.e45",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "everyday",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum schwimmt Eis auf Wasser?",
+      "options": [
+        "Weil im Eis Luftblasen eingeschlossen sind",
+        "Weil Eis eine geringere Dichte hat als flüssiges Wasser",
+        "Weil kaltes Wasser nach oben steigt",
+        "Weil die Oberflächenspannung das Eis trägt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Beim Gefrieren ordnen sich die Wassermoleküle in einem offenen Kristallgitter an. Eis ist dadurch rund 9 % weniger dicht als flüssiges Wasser – auch ganz ohne Luftblasen."
+    },
+    {
+      "id": "core.physics.e46",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche drei Lichtfarben ergeben bei additiver Farbmischung zusammen Weiß?",
+      "options": [
+        "Rot, Gelb, Blau",
+        "Cyan, Magenta, Gelb",
+        "Orange, Grün, Violett",
+        "Rot, Grün, Blau"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Rot, Grün und Blau sind die Grundfarben der additiven Mischung (RGB), die Bildschirme nutzen. Cyan, Magenta und Gelb sind die Grundfarben der subtraktiven Mischung beim Drucken."
+    },
+    {
+      "id": "core.physics.e47",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "acoustics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Eigenschaft einer Schallwelle bestimmt die Tonhöhe?",
+      "options": [
+        "Die Amplitude",
+        "Die Frequenz",
+        "Die Ausbreitungsgeschwindigkeit",
+        "Die Dauer"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Je höher die Frequenz, desto höher der Ton. Die Amplitude bestimmt dagegen die Lautstärke."
+    },
+    {
+      "id": "core.physics.e48",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Planet wird wegen seiner rostfarbenen Oberfläche oft „der Rote Planet“ genannt?",
+      "options": [
+        "Venus",
+        "Jupiter",
+        "Mars",
+        "Merkur"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Eisenoxid (Rost) im Staub und Gestein färbt die Marsoberfläche rötlich."
+    },
+    {
+      "id": "core.physics.e49",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die Eigenschaft eines Körpers, seinen Bewegungszustand ohne äußere Kraft beizubehalten?",
+      "options": [
+        "Trägheit",
+        "Reibung",
+        "Elastizität",
+        "Schwerkraft"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das ist das Trägheitsprinzip (erstes Newtonsches Gesetz). Deshalb wird man bei einer Vollbremsung nach vorn gedrückt – der Körper will sich weiterbewegen."
+    },
+    {
+      "id": "core.physics.e50",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Bauteil im Sicherungskasten unterbricht den Stromkreis, wenn zu viel Strom fließt?",
+      "options": [
+        "Kondensator",
+        "Transformator",
+        "Diode",
+        "Leitungsschutzschalter"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Leitungsschutzschalter (umgangssprachlich „Sicherung“) schaltet bei Überlast oder Kurzschluss ab und schützt so die Leitungen vor Überhitzung."
+    },
+    {
+      "id": "core.physics.e51",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Ein Metall- und ein Holzgeländer haben im Winter dieselbe Temperatur. Warum fühlt sich das Metall kälter an?",
+      "options": [
+        "Weil Metall Wärme viel besser leitet und sie schneller aus der Hand abführt",
+        "Weil Metall in Wirklichkeit kälter ist",
+        "Weil Holz selbst Wärme erzeugt",
+        "Weil Metall Kälte speichert und abgibt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Unser Temperaturempfinden reagiert vor allem auf den Wärmestrom aus der Haut. Gute Wärmeleiter wie Metall entziehen der Hand schneller Wärme."
+    },
+    {
+      "id": "core.physics.e52",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer baute um 1800 die erste elektrochemische Batterie, eine Säule aus Zink- und Kupferscheiben?",
+      "options": [
+        "Luigi Galvani",
+        "Alessandro Volta",
+        "André-Marie Ampère",
+        "Michael Faraday"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Alessandro Volta stellte 1800 die „Voltasche Säule“ vor. Nach ihm ist die Einheit Volt benannt."
+    },
+    {
+      "id": "core.physics.e53",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was passiert bei einer Sonnenfinsternis?",
+      "options": [
+        "Die Erde wirft ihren Schatten auf die Sonne",
+        "Die Sonne erlischt kurzzeitig",
+        "Der Mond schiebt sich zwischen Sonne und Erde",
+        "Die Erde schiebt sich zwischen Sonne und Mond"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Mond verdeckt von der Erde aus gesehen die Sonne. Steht dagegen die Erde zwischen Sonne und Mond, gibt es eine Mondfinsternis."
+    },
+    {
+      "id": "core.physics.e54",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "nuclear",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Gerät weist man radioaktive Strahlung nach, oft hörbar durch ein Knacken?",
+      "options": [
+        "Oszilloskop",
+        "Voltmeter",
+        "Spektrometer",
+        "Geiger-Müller-Zählrohr"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Im Zählrohr ionisiert die Strahlung ein Gas und löst einen kurzen Stromimpuls aus, der als Knacken hörbar gemacht werden kann."
+    },
+    {
+      "id": "core.physics.e55",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "number_input",
+      "timeLimitSec": 20,
+      "prompt": "Ein Auto fährt 2 Stunden lang mit konstant 60 km/h. Wie viele Kilometer legt es zurück?",
+      "answer": {
+        "value": 120,
+        "tolerance": 0
+      },
+      "explanation": "Strecke = Geschwindigkeit × Zeit = 60 km/h × 2 h = 120 km."
+    },
+    {
+      "id": "core.physics.e56",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt ein Spiegel, der nach innen gewölbt ist wie die Innenseite eines Löffels?",
+      "options": [
+        "Hohlspiegel",
+        "Wölbspiegel",
+        "Planspiegel",
+        "Zerrspiegel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ein Hohlspiegel (Konkavspiegel) bündelt paralleles Licht im Brennpunkt. Nach außen gewölbte Spiegel heißen Wölbspiegel (Konvexspiegel)."
+    },
+    {
+      "id": "core.physics.e57",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "everyday",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum schneidet ein scharfes Messer besser als ein stumpfes?",
+      "options": [
+        "Weil es schwerer ist",
+        "Weil die Kraft auf eine kleinere Fläche wirkt und so der Druck größer ist",
+        "Weil es weniger Reibung hat",
+        "Weil scharfe Klingen magnetisch sind"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Druck ist Kraft pro Fläche. Die winzige Auflagefläche der scharfen Schneide erzeugt bei gleicher Kraft einen sehr hohen Druck."
+    },
+    {
+      "id": "core.physics.e58",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "acoustics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man Schall, der von einer Felswand zurückgeworfen und zeitversetzt wieder gehört wird?",
+      "options": [
+        "Resonanz",
+        "Interferenz",
+        "Echo",
+        "Rückkopplung"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ein Echo ist reflektierter Schall. Getrennt wahrnehmbar ist es erst ab etwa 0,1 s Verzögerung – die Wand muss also rund 17 m entfernt sein."
+    },
+    {
+      "id": "core.physics.e59",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die Galaxie, in der unser Sonnensystem liegt?",
+      "options": [
+        "Andromedagalaxie",
+        "Große Magellansche Wolke",
+        "Dreiecksgalaxie",
+        "Milchstraße"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Milchstraße ist eine Balkenspiralgalaxie mit geschätzt 100 bis 400 Milliarden Sternen. Die Andromedagalaxie ist die nächste große Nachbargalaxie."
+    },
+    {
+      "id": "core.physics.m42",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein Auto beschleunigt gleichmäßig in 10 s aus dem Stand auf 108 km/h. Wie groß ist seine Beschleunigung?",
+      "options": [
+        "1,08 m/s²",
+        "3 m/s²",
+        "10,8 m/s²",
+        "30 m/s²"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "108 km/h sind 30 m/s; 30 m/s geteilt durch 10 s ergibt 3 m/s² – knapp ein Drittel der Fallbeschleunigung."
+    },
+    {
+      "id": "core.physics.m43",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Größe bleibt bei jedem Stoß in einem abgeschlossenen System erhalten – auch beim vollständig unelastischen?",
+      "options": [
+        "Der Gesamtimpuls",
+        "Die gesamte kinetische Energie",
+        "Die Geschwindigkeit jedes Körpers",
+        "Die Temperatur der Körper"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Impuls ist immer erhalten. Kinetische Energie bleibt nur beim elastischen Stoß erhalten; beim unelastischen geht ein Teil z. B. in Wärme und Verformung über."
+    },
+    {
+      "id": "core.physics.m44",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Eine Sammellinse hat eine Brennweite von 50 cm. Wie groß ist ihre Brechkraft?",
+      "options": [
+        "0,5 dpt",
+        "20 dpt",
+        "2 dpt",
+        "50 dpt"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Brechkraft ist der Kehrwert der Brennweite in Metern: 1 / 0,5 m = 2 Dioptrien."
+    },
+    {
+      "id": "core.physics.m45",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein Heizlüfter nimmt eine elektrische Leistung von 2.000 W auf. Wie viel Energie verbraucht er in 3 Stunden?",
+      "options": [
+        "0,6 kWh",
+        "600 kWh",
+        "6.000 kWh",
+        "6 kWh"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Energie = Leistung × Zeit = 2 kW × 3 h = 6 kWh."
+    },
+    {
+      "id": "core.physics.m46",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "acoustics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie schnell breitet sich Schall in Wasser im Vergleich zu Luft aus?",
+      "options": [
+        "Etwa 4- bis 5-mal so schnell",
+        "Etwa gleich schnell",
+        "Etwa halb so schnell",
+        "Etwa 100-mal so schnell"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In Wasser sind es rund 1.480 m/s, in Luft bei 20 °C etwa 343 m/s. Ausschlaggebend ist die viel geringere Kompressibilität von Wasser."
+    },
+    {
+      "id": "core.physics.m47",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Warum kühlt Schwitzen den Körper?",
+      "options": [
+        "Weil Schweiß kälter ist als die Haut",
+        "Weil beim Verdunsten des Schweißes der Haut Wärme entzogen wird",
+        "Weil Schweiß die Wärmestrahlung reflektiert",
+        "Weil das Salz im Schweiß Wärme bindet"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Zum Verdunsten braucht Wasser Energie (Verdampfungswärme), die es der Haut entzieht. Bei sehr feuchter Luft verdunstet weniger – Schwitzen kühlt dann schlechter."
+    },
+    {
+      "id": "core.physics.m48",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bei welcher Temperatur zeigen die Celsius- und die Fahrenheit-Skala denselben Zahlenwert?",
+      "options": [
+        "−32 Grad",
+        "0 Grad",
+        "−40 Grad",
+        "−273,15 Grad"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Aus F = 1,8 · C + 32 und F = C folgt C = −40. Es gilt also −40 °C = −40 °F."
+    },
+    {
+      "id": "core.physics.m49",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Warum sehen wir von der Erde aus stets (nahezu) dieselbe Seite des Mondes?",
+      "options": [
+        "Weil sich der Mond nicht um sich selbst dreht",
+        "Weil die Rückseite nie von der Sonne beleuchtet wird",
+        "Weil die Erde den Blick auf die Rückseite verdeckt",
+        "Weil seine Eigendrehung genauso lange dauert wie ein Umlauf um die Erde"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Diese gebundene Rotation entstand durch Gezeitenreibung. Die Rückseite ist übrigens nicht dauerhaft dunkel – bei Neumond ist sie voll beleuchtet."
+    },
+    {
+      "id": "core.physics.m50",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "nuclear",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Isotop nutzt die Radiokarbonmethode zur Altersbestimmung organischer Funde?",
+      "options": [
+        "Kohlenstoff-12",
+        "Kohlenstoff-14",
+        "Kohlenstoff-13",
+        "Stickstoff-14"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "C-14 entsteht in der Atmosphäre und zerfällt mit einer Halbwertszeit von rund 5.730 Jahren. Nach dem Tod eines Lebewesens nimmt sein C-14-Anteil daher messbar ab."
+    },
+    {
+      "id": "core.physics.m51",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer bestimmte mit dem Öltröpfchenversuch (ab 1909) die Elementarladung?",
+      "options": [
+        "Robert Millikan",
+        "J. J. Thomson",
+        "Ernest Rutherford",
+        "James Chadwick"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Millikan beobachtete geladene Öltröpfchen im elektrischen Feld: Ihre Ladung war stets ein ganzzahliges Vielfaches von etwa 1,6 · 10⁻¹⁹ C. Dafür erhielt er 1923 den Nobelpreis."
+    },
+    {
+      "id": "core.physics.m52",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer wies 1932 das Neutron experimentell nach?",
+      "options": [
+        "Enrico Fermi",
+        "Niels Bohr",
+        "James Chadwick",
+        "Ernest Rutherford"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "James Chadwick erklärte damit eine durchdringende, ungeladene Strahlung aus mit Alphateilchen beschossenem Beryllium. Er erhielt dafür 1935 den Nobelpreis."
+    },
+    {
+      "id": "core.physics.m53",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "electromagnetism",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was beobachtete Hans Christian Ørsted 1820?",
+      "options": [
+        "Dass ein bewegter Magnet in einer Spule Strom erzeugt",
+        "Dass Licht eine elektromagnetische Welle ist",
+        "Dass Elektronen negativ geladen sind",
+        "Dass ein stromdurchflossener Draht eine Kompassnadel ablenkt"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ørsted zeigte als Erster, dass elektrischer Strom ein Magnetfeld erzeugt – der Startpunkt des Elektromagnetismus. Die Umkehrung, die Induktion, fand Faraday 1831."
+    },
+    {
+      "id": "core.physics.m54",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Warum sieht ein schräg stehender Strohhalm in einem Wasserglas an der Wasseroberfläche geknickt aus?",
+      "options": [
+        "Weil Licht beim Übergang von Wasser in Luft gebrochen wird",
+        "Weil Wasser das Licht stärker beugt als Luft",
+        "Weil der Strohhalm im Wasser aufquillt",
+        "Weil sich der Strohhalm an der Oberfläche spiegelt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "An der Grenzfläche ändert Licht wegen der unterschiedlichen Brechzahlen seine Richtung. Das Gehirn verlängert die Strahlen geradlinig – der Teil unter Wasser erscheint deshalb verschoben."
+    },
+    {
+      "id": "core.physics.m55",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "cosmology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Zusammenhang veröffentlichte Edwin Hubble 1929 für ferne Galaxien?",
+      "options": [
+        "Ihre Helligkeit nimmt mit der Entfernung linear ab",
+        "Ihre Fluchtgeschwindigkeit wächst ungefähr proportional zur Entfernung",
+        "Sie bewegen sich alle auf die Milchstraße zu",
+        "Ihre Farbe hängt nur von ihrem Alter ab"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das heute Hubble-Lemaître-Gesetz genannte Ergebnis (v = H₀ · d) gilt als Beleg für die Expansion des Universums. Georges Lemaître hatte den Zusammenhang schon 1927 abgeleitet."
+    },
+    {
+      "id": "core.physics.m56",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viel Energie entspricht einer Kilowattstunde?",
+      "options": [
+        "3.600 J",
+        "36 MJ",
+        "3,6 MJ",
+        "1.000 J"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "1 kWh = 1.000 W × 3.600 s = 3.600.000 J = 3,6 MJ."
+    },
+    {
+      "id": "core.physics.m57",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "everyday",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie erwärmt ein Mikrowellenherd das Essen hauptsächlich?",
+      "options": [
+        "Mit UV-Strahlung, die die Oberfläche erhitzt",
+        "Durch radioaktive Strahlung aus dem Magnetron",
+        "Durch heiße Luft, die ein Gebläse umwälzt",
+        "Polare Moleküle wie Wasser folgen dem schnell wechselnden elektrischen Feld, dabei entsteht Wärme"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Mikrowellen von etwa 2,45 GHz drehen Wasserdipole ständig hin und her; durch die Wechselwirkung mit Nachbarmolekülen wird die Energie zu Wärme (dielektrische Erwärmung)."
+    },
+    {
+      "id": "core.physics.m58",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Eine Schraubenfeder dehnt sich bei einer Kraft von 2 N um 4 cm. Um wie viel dehnt sie sich bei 5 N (im elastischen Bereich)?",
+      "options": [
+        "10 cm",
+        "8 cm",
+        "12,5 cm",
+        "20 cm"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nach dem Hookeschen Gesetz ist die Dehnung proportional zur Kraft: 2 cm pro Newton, also 10 cm bei 5 N."
+    },
+    {
+      "id": "core.physics.h42",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Satz liefert das Trägheitsmoment um eine Achse, die parallel zu einer Achse durch den Schwerpunkt verläuft (J = J_S + m · d²)?",
+      "options": [
+        "Satz von Gauß",
+        "Satz von Stokes",
+        "Satz von Steiner",
+        "Satz von Noether"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Steinersche Satz (Parallelachsensatz) addiert zum Trägheitsmoment um die Schwerpunktachse die Masse mal dem Quadrat des Achsabstands."
+    },
+    {
+      "id": "core.physics.h43",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Eine Vollkugel, ein Vollzylinder und ein dünnwandiger Hohlzylinder rollen gleichzeitig aus der Ruhe ohne Schlupf und Luftwiderstand eine schiefe Ebene hinab. Welcher Körper ist zuerst unten?",
+      "options": [
+        "Der Vollzylinder",
+        "Die Vollkugel",
+        "Der Hohlzylinder",
+        "Alle kommen gleichzeitig an"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Entscheidend ist J/(m·r²): 2/5 (Vollkugel) < 1/2 (Vollzylinder) < 1 (Hohlzylinder). Je weniger Energie in die Rotation geht, desto schneller rollt der Körper – unabhängig von Masse und Radius."
+    },
+    {
+      "id": "core.physics.h44",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Licht fällt aus Luft auf Glas (n ≈ 1,5). Unter welchem Einfallswinkel ist das reflektierte Licht vollständig linear polarisiert?",
+      "options": [
+        "ca. 34°",
+        "ca. 42°",
+        "ca. 90°",
+        "ca. 56°"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Beim Brewster-Winkel gilt tan θ_B = n₂/n₁ = 1,5, also θ_B ≈ 56,3°. 42° ist etwa der Grenzwinkel der Totalreflexion beim Übergang von Glas in Luft."
+    },
+    {
+      "id": "core.physics.h45",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Ein ungeladener Kondensator wird über einen Widerstand an eine Gleichspannung gelegt. Welchen Anteil der Endspannung erreicht er nach einer Zeitkonstante τ = R · C?",
+      "options": [
+        "ca. 63 %",
+        "ca. 37 %",
+        "50 %",
+        "100 %"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "U(t) = U₀ · (1 − e^(−t/τ)); für t = τ ergibt sich 1 − 1/e ≈ 0,632. Nach etwa 5 τ gilt der Kondensator praktisch als voll geladen."
+    },
+    {
+      "id": "core.physics.h46",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "electromagnetism",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Kraft wirkt auf eine Punktladung q, die sich mit der Geschwindigkeit v durch ein Magnetfeld der Flussdichte B bewegt (ohne elektrisches Feld)?",
+      "options": [
+        "F = q · (v · B) als Skalarprodukt",
+        "F = q · (v × B)",
+        "F = q · v · B²",
+        "F = q · B / v"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Lorentzkraft steht senkrecht auf v und B. Sie verrichtet deshalb keine Arbeit und ändert nur die Richtung, nicht den Betrag der Geschwindigkeit."
+    },
+    {
+      "id": "core.physics.h47",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie groß ist der Adiabatenexponent κ = c_p/c_V eines idealen einatomigen Gases?",
+      "options": [
+        "7/5",
+        "4/3",
+        "5/3",
+        "1"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ein einatomiges ideales Gas hat nur 3 Translationsfreiheitsgrade: c_V = 3/2 R, c_p = 5/2 R, also κ = 5/3. Zweiatomige Gase haben bei Raumtemperatur κ ≈ 7/5."
+    },
+    {
+      "id": "core.physics.h48",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Ein Mol eines idealen Gases verdoppelt isotherm und reversibel sein Volumen. Um wie viel ändert sich seine Entropie?",
+      "options": [
+        "Sie bleibt gleich",
+        "Um R/2",
+        "Um 2R",
+        "Um R · ln 2"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bei isothermer Expansion gilt ΔS = n · R · ln(V₂/V₁), hier also R · ln 2 ≈ 5,76 J/K."
+    },
+    {
+      "id": "core.physics.h49",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "acoustics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Eine an einem Ende geschlossene, am anderen offene Pfeife hat die Länge L. Welche Wellenlänge hat ihr Grundton (ohne Mündungskorrektur)?",
+      "options": [
+        "4L",
+        "2L",
+        "L",
+        "L/2"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Am geschlossenen Ende liegt ein Schwingungsknoten, am offenen ein Bauch – das ist eine Viertelwellenlänge. Eine beidseitig offene Pfeife gleicher Länge hat λ = 2L und klingt eine Oktave höher."
+    },
+    {
+      "id": "core.physics.m101",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "acoustics",
+      "type": "number_input",
+      "timeLimitSec": 30,
+      "prompt": "Zwei Stimmgabeln schwingen gleichzeitig mit 440 Hz und 444 Hz. Wie viele Schwebungen (Lautstärkemaxima) pro Sekunde hört man?",
+      "answer": {
+        "value": 4,
+        "tolerance": 0
+      },
+      "explanation": "Die Schwebungsfrequenz ist die Differenz der beiden Frequenzen: 444 Hz − 440 Hz = 4 Hz. Beim Stimmen nutzt man das: Bei gleicher Frequenz verschwindet die Schwebung."
+    },
+    {
+      "id": "core.physics.h51",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "nuclear",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie viel Energie wird bei einer einzelnen Fusion von Deuterium und Tritium zu Helium-4 und einem Neutron frei?",
+      "options": [
+        "ca. 2,2 MeV",
+        "ca. 17,6 MeV",
+        "ca. 200 MeV",
+        "ca. 4,8 MeV"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Es sind etwa 17,6 MeV, davon rund 14,1 MeV als Bewegungsenergie des Neutrons. Rund 200 MeV werden dagegen bei der Spaltung eines Uran-235-Kerns frei."
+    },
+    {
+      "id": "core.physics.h52",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "nuclear",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Energie entspricht eine atomare Masseneinheit (1 u) nach E = mc²?",
+      "options": [
+        "ca. 511 keV",
+        "ca. 1,0 GeV",
+        "ca. 931,5 MeV",
+        "ca. 13,6 eV"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "1 u ≈ 1,6605 · 10⁻²⁷ kg entspricht etwa 931,5 MeV. Mit diesem Faktor rechnet man Massendefekte direkt in Bindungsenergien um."
+    },
+    {
+      "id": "core.physics.h53",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was haben alle Sterne gemeinsam, die auf der Hauptreihe des Hertzsprung-Russell-Diagramms liegen?",
+      "options": [
+        "Sie haben alle etwa die Masse der Sonne",
+        "Sie sind alle gleich alt",
+        "Ihr Kern besteht bereits überwiegend aus Kohlenstoff",
+        "Sie fusionieren in ihrem Kern Wasserstoff zu Helium"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Hauptreihe ist die lange, stabile Phase des zentralen Wasserstoffbrennens. Wo ein Stern auf ihr liegt, hängt vor allem von seiner Masse ab."
+    },
+    {
+      "id": "core.physics.h54",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "cosmology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welchen Anteil an der gesamten Energiedichte des Universums hat gewöhnliche (baryonische) Materie laut kosmologischem Standardmodell (ΛCDM)?",
+      "options": [
+        "ca. 5 %",
+        "ca. 27 %",
+        "ca. 68 %",
+        "ca. 50 %"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nach den Daten des Planck-Satelliten entfallen rund 5 % auf baryonische Materie, etwa 27 % auf Dunkle Materie und etwa 68 % auf Dunkle Energie."
+    },
+    {
+      "id": "core.physics.m102",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Experiment von 1887 fand keinen Hinweis auf eine Bewegung der Erde relativ zu einem „Lichtäther“?",
+      "options": [
+        "Fizeau-Experiment",
+        "Michelson-Morley-Experiment",
+        "Stern-Gerlach-Experiment",
+        "Davisson-Germer-Experiment"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Interferometer zeigte keine Abhängigkeit der Lichtgeschwindigkeit von der Ausrichtung. Das Nullergebnis wurde später durch die spezielle Relativitätstheorie erklärt."
+    },
+    {
+      "id": "core.physics.h56",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "quantum",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was zeigte das Stern-Gerlach-Experiment von 1922?",
+      "options": [
+        "Dass Elektronen Welleneigenschaften haben",
+        "Dass Licht aus Photonen besteht",
+        "Dass ein Silberatomstrahl im inhomogenen Magnetfeld in zwei getrennte Teilstrahlen aufspaltet",
+        "Dass Atomkerne einen Spin von ½ haben"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Statt einer kontinuierlichen Verbreiterung entstanden zwei getrennte Flecken – ein direkter Nachweis der Richtungsquantisierung. Heute führt man sie auf den Elektronenspin zurück."
+    },
+    {
+      "id": "core.physics.h57",
+      "difficulty": "hard",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer postulierte 1930 ein neutrales, sehr leichtes Teilchen, um das kontinuierliche Energiespektrum beim β-Zerfall zu erklären?",
+      "options": [
+        "Enrico Fermi",
+        "Paul Dirac",
+        "Niels Bohr",
+        "Wolfgang Pauli"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Pauli schlug das Teilchen in einem Brief an die „lieben radioaktiven Damen und Herren“ vor. Fermi gab ihm später den Namen Neutrino; nachgewiesen wurde es erst 1956."
+    },
+    {
+      "id": "core.physics.m103",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "particles",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Teilchen wurde 2012 am CERN nachgewiesen?",
+      "options": [
+        "Top-Quark",
+        "W-Boson",
+        "Higgs-Boson",
+        "Tau-Neutrino"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Experimente ATLAS und CMS am LHC verkündeten am 4. Juli 2012 den Nachweis des Higgs-Bosons."
+    },
+    {
+      "id": "core.physics.m104",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Ein Fadenpendel wird viermal so lang gemacht (kleine Auslenkung).\nWie ändert sich seine Schwingungsdauer?",
+      "options": [
+        "Sie vervierfacht sich",
+        "Sie verdoppelt sich",
+        "Sie halbiert sich",
+        "Sie bleibt gleich"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "T = 2π √(L/g) → √4 = 2, die Periode verdoppelt sich."
+    },
+    {
+      "id": "core.physics.e60",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche ist die SI-Einheit der elektrischen Stromstärke?",
+      "options": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Watt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Ampere ist eine der sieben SI-Basiseinheiten. Benannt ist es nach dem französischen Physiker André-Marie Ampère."
+    },
+    {
+      "id": "core.physics.e61",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Ein Buch wird vom Boden auf ein hohes Regal gehoben. Welche Energieform hat es dadurch gewonnen?",
+      "options": [
+        "Kinetische Energie",
+        "Elektrische Energie",
+        "Potenzielle Energie (Höhenenergie)",
+        "Chemische Energie"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Hubarbeit wird als potenzielle Energie E = m · g · h gespeichert. Fällt das Buch herunter, wird sie in Bewegungsenergie umgewandelt."
+    },
+    {
+      "id": "core.physics.e62",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In einem luftleeren Rohr lässt man eine Feder und eine Stahlkugel gleichzeitig aus derselben Höhe fallen. Was passiert?",
+      "options": [
+        "Die Kugel kommt deutlich zuerst an",
+        "Die Feder kommt zuerst an",
+        "Die Feder schwebt",
+        "Beide kommen gleichzeitig unten an"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ohne Luftwiderstand fallen alle Körper gleich schnell. Der Astronaut David Scott führte das 1971 auf dem Mond mit Hammer und Feder vor."
+    },
+    {
+      "id": "core.physics.e63",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher antike Gelehrte soll nach einer Entdeckung zum Auftrieb „Heureka!“ gerufen haben?",
+      "options": [
+        "Archimedes",
+        "Pythagoras",
+        "Euklid",
+        "Aristoteles"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Archimedes von Syrakus erkannte: Ein Körper in einer Flüssigkeit erfährt einen Auftrieb, der der Gewichtskraft der verdrängten Flüssigkeit entspricht."
+    },
+    {
+      "id": "core.physics.e64",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wodurch entsteht ein Regenbogen?",
+      "options": [
+        "Durch Spiegelung des Sonnenlichts an Wolken",
+        "Durch Brechung und Reflexion des Sonnenlichts in Regentropfen",
+        "Durch Leuchten von Wasserdampf",
+        "Durch Beugung des Lichts an Staubteilchen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Beim Ein- und Austritt wird das Licht gebrochen und dabei in Farben zerlegt, im Tropfen wird es reflektiert. Deshalb steht die Sonne immer im Rücken des Betrachters."
+    },
+    {
+      "id": "core.physics.e65",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Farbe sieht man, wenn rotes und grünes Licht additiv gemischt werden?",
+      "options": [
+        "Braun",
+        "Blau",
+        "Gelb",
+        "Violett"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bei der additiven Farbmischung (z. B. auf Bildschirmen) ergeben Rot und Grün Gelb. Beim Mischen von Malfarben (subtraktiv) entsteht dagegen ein Braunton."
+    },
+    {
+      "id": "core.physics.e66",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die Fehlsichtigkeit, bei der man nahe Gegenstände scharf, weit entfernte aber unscharf sieht?",
+      "options": [
+        "Weitsichtigkeit",
+        "Nachtblindheit",
+        "Farbenfehlsichtigkeit",
+        "Kurzsichtigkeit"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bei Kurzsichtigkeit entsteht das Bild ferner Gegenstände vor der Netzhaut. Eine Zerstreuungslinse (Minus-Dioptrien) korrigiert das."
+    },
+    {
+      "id": "core.physics.e67",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie sind die Steckdosen einer Wohnung geschaltet, damit jedes Gerät unabhängig von den anderen betrieben werden kann?",
+      "options": [
+        "Parallel",
+        "In Reihe",
+        "Als Wechselschaltung",
+        "Als Kreuzschaltung"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In der Parallelschaltung liegt an jedem Gerät die volle Netzspannung an. Wird ein Gerät ausgeschaltet, laufen die anderen weiter."
+    },
+    {
+      "id": "core.physics.e68",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bei einer alten Lichterkette sind alle Lämpchen in Reihe geschaltet. Was passiert, wenn in einem Lämpchen der Glühfaden reißt?",
+      "options": [
+        "Nur dieses Lämpchen geht aus",
+        "Alle Lämpchen gehen aus",
+        "Die übrigen Lämpchen leuchten heller",
+        "Die Sicherung im Haus fliegt heraus"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In einer Reihenschaltung gibt es nur einen Stromweg. Wird er an einer Stelle unterbrochen, fließt im ganzen Kreis kein Strom mehr."
+    },
+    {
+      "id": "core.physics.e69",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Materialien ist ein guter elektrischer Isolator?",
+      "options": [
+        "Aluminium",
+        "Graphit",
+        "Gummi",
+        "Salzwasser"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Gummi hat kaum frei bewegliche Ladungsträger und leitet daher praktisch keinen Strom. Deshalb sind Kabel mit Kunststoff oder Gummi ummantelt."
+    },
+    {
+      "id": "core.physics.e70",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Reibt man einen Luftballon an den Haaren, stehen sie danach ab und werden vom Ballon angezogen. Warum?",
+      "options": [
+        "Der Ballon wird magnetisch",
+        "Die Reibungswärme macht die Haare leichter",
+        "Der Ballon saugt Luft an",
+        "Ballon und Haare laden sich durch die Reibung elektrisch auf"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Beim Reiben gehen Elektronen von den Haaren auf den Ballon über. Ungleiche Ladungen ziehen sich an, die gleich geladenen Haare stoßen sich gegenseitig ab."
+    },
+    {
+      "id": "core.physics.e71",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "electromagnetism",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was erhält man, wenn man Strom durch eine Drahtspule mit Eisenkern fließen lässt?",
+      "options": [
+        "Einen Elektromagneten",
+        "Einen Kondensator",
+        "Eine Batterie",
+        "Einen Permanentmagneten"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die stromdurchflossene Spule erzeugt ein Magnetfeld, der Eisenkern verstärkt es. Schaltet man den Strom ab, verschwindet die Magnetwirkung weitgehend."
+    },
+    {
+      "id": "core.physics.e72",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welche Richtung fließt Wärme von selbst?",
+      "options": [
+        "Vom kälteren zum wärmeren Körper",
+        "Vom wärmeren zum kälteren Körper",
+        "Immer von unten nach oben",
+        "Vom schwereren zum leichteren Körper"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das ist eine Aussage des Zweiten Hauptsatzes der Thermodynamik. Umgekehrt geht es nur mit Arbeitsaufwand, etwa im Kühlschrank."
+    },
+    {
+      "id": "core.physics.e73",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Nach dem Duschen beschlägt der Badezimmerspiegel. Wie heißt der Übergang vom gasförmigen in den flüssigen Zustand?",
+      "options": [
+        "Verdunstung",
+        "Sublimation",
+        "Kondensation",
+        "Resublimation"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Wasserdampf kühlt am kalten Spiegel ab und kondensiert zu feinen Tröpfchen. Resublimation wäre der direkte Übergang von gasförmig zu fest, etwa bei Raureif."
+    },
+    {
+      "id": "core.physics.e74",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wozu dienen die Spalten mit beweglichen Metallprofilen an den Enden vieler Brücken?",
+      "options": [
+        "Sie lassen Regenwasser ablaufen",
+        "Sie dämpfen den Verkehrslärm",
+        "Sie verhindern, dass Fahrzeuge zu schnell fahren",
+        "Sie gleichen die Wärmeausdehnung aus"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Fast alle Stoffe dehnen sich beim Erwärmen aus. Eine lange Stahl- oder Betonbrücke kann sich zwischen Winter und Sommer um mehrere Zentimeter in der Länge ändern."
+    },
+    {
+      "id": "core.physics.e75",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum wird einem in der Sonne in dunkler Kleidung wärmer als in heller?",
+      "options": [
+        "Dunkle Stoffe absorbieren mehr Licht und wandeln es in Wärme um",
+        "Dunkle Stoffe sind immer dicker",
+        "Helle Stoffe erzeugen Kälte",
+        "Dunkle Stoffe ziehen Wärme aus der Luft an"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Helle Flächen reflektieren einen großen Teil des Sonnenlichts. Dunkle Flächen absorbieren es und erwärmen sich dadurch stärker."
+    },
+    {
+      "id": "core.physics.e76",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum gart Essen im Schnellkochtopf schneller als in einem offenen Topf?",
+      "options": [
+        "Weil der Topf das Essen mit Mikrowellen erhitzt",
+        "Weil der höhere Druck den Siedepunkt des Wassers über 100 °C anhebt",
+        "Weil der Deckel die Wärme verdoppelt",
+        "Weil das Wasser darin schneller verdampft"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Im geschlossenen Topf steigt der Druck, und Wasser siedet erst bei etwa 115 bis 120 °C. Die höhere Temperatur gart das Essen schneller."
+    },
+    {
+      "id": "core.physics.e77",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lange braucht die Erde ungefähr für einen Umlauf um die Sonne?",
+      "options": [
+        "Etwa 30 Tage",
+        "Etwa 180 Tage",
+        "Etwa 365 Tage",
+        "Etwa 730 Tage"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ein Umlauf dauert etwa 365,25 Tage. Wegen des Vierteltags gibt es (fast) alle vier Jahre ein Schaltjahr mit 366 Tagen."
+    },
+    {
+      "id": "core.physics.e78",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Planet ist besonders für seine großen, hellen Ringe bekannt?",
+      "options": [
+        "Jupiter",
+        "Mars",
+        "Venus",
+        "Saturn"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Saturns Ringe bestehen überwiegend aus Eisbrocken und sind schon mit einem kleinen Fernrohr zu sehen. Jupiter, Uranus und Neptun haben ebenfalls Ringe, aber viel lichtschwächere."
+    },
+    {
+      "id": "core.physics.e79",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lange braucht der Mond ungefähr für einen Umlauf um die Erde?",
+      "options": [
+        "Etwa einen Monat",
+        "Etwa eine Woche",
+        "Etwa einen Tag",
+        "Etwa ein Jahr"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Relativ zu den Sternen dauert ein Umlauf rund 27,3 Tage, von Vollmond zu Vollmond rund 29,5 Tage. Davon leitet sich das Wort „Monat“ ab."
+    },
+    {
+      "id": "core.physics.e80",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was verursacht hauptsächlich Ebbe und Flut?",
+      "options": [
+        "Der Wind über dem Meer",
+        "Die Gezeitenkraft des Mondes",
+        "Meeresströmungen wie der Golfstrom",
+        "Schmelzwasser der Polkappen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Gravitation des Mondes wirkt auf verschiedene Seiten der Erde unterschiedlich stark und erzeugt so zwei Flutberge. Die Sonne trägt etwa halb so viel bei."
+    },
+    {
+      "id": "core.physics.e81",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum schweben Astronauten in der Raumstation ISS scheinbar schwerelos?",
+      "options": [
+        "Weil es im Weltraum keine Schwerkraft gibt",
+        "Weil die ISS außerhalb der Erdanziehung kreist",
+        "Weil sie sich gemeinsam mit der Station im freien Fall um die Erde befinden",
+        "Weil die ISS ein eigenes Gegen-Schwerefeld erzeugt"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In rund 400 km Höhe ist die Erdanziehung noch etwa 90 % so stark wie am Boden. Station und Besatzung fallen aber gemeinsam ständig um die Erde herum und sind dadurch schwerelos."
+    },
+    {
+      "id": "core.physics.e82",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "acoustics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Einheit wird der Schallpegel (umgangssprachlich „Lautstärke“) angegeben?",
+      "options": [
+        "Hertz",
+        "Pascal",
+        "Watt",
+        "Dezibel"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Dezibel ist ein logarithmisches Maß. Ein Gespräch hat etwa 60 dB, ab etwa 120 dB wird Schall schmerzhaft."
+    },
+    {
+      "id": "core.physics.e83",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "acoustics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man Schall oberhalb der menschlichen Hörgrenze, mit dem sich z. B. Fledermäuse orientieren?",
+      "options": [
+        "Ultraschall",
+        "Infraschall",
+        "Überschall",
+        "Hyperschall"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ultraschall hat Frequenzen über etwa 20 kHz. Infraschall liegt unter der Hörgrenze, „Überschall“ bezeichnet dagegen eine Geschwindigkeit."
+    },
+    {
+      "id": "core.physics.e84",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "atomic",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Teilchen im Atomkern ist elektrisch positiv geladen?",
+      "options": [
+        "Neutron",
+        "Proton",
+        "Elektron",
+        "Photon"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Protonen tragen eine positive Elementarladung, Neutronen sind neutral. Die Anzahl der Protonen bestimmt, um welches Element es sich handelt."
+    },
+    {
+      "id": "core.physics.e85",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "nuclear",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Vorgang liefert in einem Kernkraftwerk die Energie?",
+      "options": [
+        "Kernfusion",
+        "Verbrennung von Uran mit Sauerstoff",
+        "Kernspaltung",
+        "Radioaktiver Alphazerfall"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Uran-235-Kerne werden durch Neutronen gespalten und setzen dabei viel Energie als Wärme frei. Damit wird Wasserdampf für Turbinen erzeugt."
+    },
+    {
+      "id": "core.physics.e86",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "energy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Energieform wandelt eine Solarzelle direkt in elektrische Energie um?",
+      "options": [
+        "Wärmeenergie",
+        "Windenergie",
+        "Chemische Energie",
+        "Lichtenergie"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Solarzellen nutzen den photovoltaischen Effekt: Licht setzt im Halbleiter Ladungsträger frei. Solarthermie-Anlagen nutzen dagegen die Wärme der Sonne."
+    },
+    {
+      "id": "core.physics.e87",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie berechnet man die Durchschnittsgeschwindigkeit eines Körpers?",
+      "options": [
+        "Zurückgelegter Weg geteilt durch die benötigte Zeit",
+        "Benötigte Zeit geteilt durch den Weg",
+        "Weg mal Zeit",
+        "Masse mal Weg"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "v = s / t. Wer 100 m in 20 s läuft, hat eine Durchschnittsgeschwindigkeit von 5 m/s."
+    },
+    {
+      "id": "core.physics.e88",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "number_input",
+      "timeLimitSec": 20,
+      "prompt": "Ein Radfahrer fährt mit 36 km/h. Wie vielen Metern pro Sekunde entspricht das?",
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "36 km/h = 36.000 m in 3.600 s = 10 m/s. Allgemein teilt man km/h durch 3,6."
+    },
+    {
+      "id": "core.physics.e89",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "energy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum braucht eine LED-Lampe weniger Strom als eine Glühlampe gleicher Helligkeit?",
+      "options": [
+        "Weil LEDs mit Gleichstrom aus einer Batterie laufen",
+        "Weil die Glühlampe den größten Teil der Energie in Wärme statt in Licht umwandelt",
+        "Weil LEDs ihr Licht von außen aufnehmen",
+        "Weil LEDs kein elektrisches Feld brauchen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bei einer Glühlampe werden rund 95 % der elektrischen Energie zu Wärme. Eine LED braucht für die gleiche Helligkeit nur etwa ein Achtel bis ein Zehntel der Leistung."
+    },
+    {
+      "id": "core.physics.e90",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum lässt sich eine Tür am Griff leichter aufdrücken als dicht neben den Scharnieren?",
+      "options": [
+        "Weil der Griff aus Metall ist",
+        "Weil dort weniger Reibung herrscht",
+        "Weil dort der Hebelarm größer ist",
+        "Weil die Tür am Rand leichter ist"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Drehmoment ist Kraft mal Hebelarm. Weit weg von der Drehachse genügt deshalb eine kleinere Kraft."
+    },
+    {
+      "id": "core.physics.e91",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie ändert sich der Wasserdruck, wenn man im See tiefer taucht?",
+      "options": [
+        "Er bleibt gleich",
+        "Er nimmt ab",
+        "Er schwankt zufällig",
+        "Er nimmt zu"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Mit jedem Meter Tiefe lastet mehr Wasser über einem. Pro 10 m Tiefe steigt der Druck um etwa 1 bar."
+    },
+    {
+      "id": "core.physics.e92",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Art von Strom liefert eine Batterie?",
+      "options": [
+        "Gleichstrom",
+        "Wechselstrom",
+        "Drehstrom",
+        "Hochfrequenzstrom"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bei einer Batterie sind Plus- und Minuspol fest, der Strom fließt immer in dieselbe Richtung. Aus der Steckdose kommt dagegen Wechselstrom."
+    },
+    {
+      "id": "core.physics.e93",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer erfand im 18. Jahrhundert den Blitzableiter?",
+      "options": [
+        "Thomas Edison",
+        "Benjamin Franklin",
+        "Isaac Newton",
+        "James Watt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Benjamin Franklin erforschte die Elektrizität von Gewittern, unter anderem mit seinem berühmten Drachenexperiment, und schlug um 1750 den Blitzableiter vor."
+    },
+    {
+      "id": "core.physics.e94",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Forscher entdeckte 1610 mit einem Fernrohr die vier großen Monde des Jupiter?",
+      "options": [
+        "Nikolaus Kopernikus",
+        "Johannes Kepler",
+        "Galileo Galilei",
+        "Tycho Brahe"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Galilei entdeckte Io, Europa, Ganymed und Kallisto. Sie heißen daher bis heute „Galileische Monde“."
+    },
+    {
+      "id": "core.physics.e95",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "waves",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Art von Wellen empfängt ein Radio?",
+      "options": [
+        "Schallwellen",
+        "Ultraschallwellen",
+        "Druckwellen",
+        "Elektromagnetische Wellen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Radiowellen sind elektromagnetische Wellen wie Licht, nur mit viel größerer Wellenlänge. Erst der Lautsprecher macht daraus Schall."
+    },
+    {
+      "id": "core.physics.e96",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Temperaturskala wird im Alltag vor allem in den USA verwendet?",
+      "options": [
+        "Fahrenheit",
+        "Celsius",
+        "Kelvin",
+        "Réaumur"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Auf der Fahrenheit-Skala gefriert Wasser bei 32 °F und siedet bei 212 °F (bei Normaldruck)."
+    },
+    {
+      "id": "core.physics.e97",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Eine Rakete stößt heiße Gase nach hinten aus und wird dadurch nach vorn beschleunigt. Welches Prinzip steckt dahinter?",
+      "options": [
+        "Das Archimedische Prinzip",
+        "Das Wechselwirkungsprinzip (actio = reactio)",
+        "Das Trägheitsprinzip",
+        "Das Hebelgesetz"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nach Newtons drittem Gesetz übt das Gas eine gleich große, entgegengesetzte Kraft auf die Rakete aus. Deshalb funktioniert der Antrieb auch im luftleeren Raum."
+    },
+    {
+      "id": "core.physics.e98",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie stark ist die Fallbeschleunigung auf dem Mond im Vergleich zur Erde ungefähr?",
+      "options": [
+        "Etwa halb so groß",
+        "Etwa doppelt so groß",
+        "Etwa ein Sechstel so groß",
+        "Fast null"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Auf dem Mond beträgt sie etwa 1,6 m/s², auf der Erde etwa 9,8 m/s². Deshalb konnten die Apollo-Astronauten trotz schwerer Anzüge weit springen."
+    },
+    {
+      "id": "core.physics.e99",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wodurch entstehen Polarlichter?",
+      "options": [
+        "Durch gespiegeltes Sonnenlicht",
+        "Durch Blitze in großer Höhe",
+        "Durch Vulkanasche in der Luft",
+        "Durch geladene Teilchen, die Luft anregen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Erdmagnetfeld lenkt die Teilchen des Sonnenwinds zu den Polregionen. Angeregter Sauerstoff leuchtet dabei meist grün, seltener rot."
+    },
+    {
+      "id": "core.physics.e100",
+      "difficulty": "easy",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist eine Sternschnuppe?",
+      "options": [
+        "Ein kleiner Körper aus dem All, der in der Erdatmosphäre verglüht",
+        "Ein Stern, der vom Himmel fällt",
+        "Ein explodierender Stern",
+        "Ein Satellit, der Sonnenlicht spiegelt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Meist sind es nur sandkorngroße Teilchen, die mit vielen Kilometern pro Sekunde in die Atmosphäre eintreten. Die Luft um sie herum wird dabei zum Leuchten gebracht."
+    },
+    {
+      "id": "core.physics.m59",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie groß ist nach dem archimedischen Prinzip die Auftriebskraft auf einen vollständig in Wasser eingetauchten Körper?",
+      "options": [
+        "So groß wie die Gewichtskraft des verdrängten Wassers",
+        "So groß wie die Gewichtskraft des Körpers selbst",
+        "Immer halb so groß wie die Gewichtskraft des Körpers",
+        "Sie hängt nur von der Eintauchtiefe ab"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Auftrieb entspricht der Gewichtskraft der verdrängten Flüssigkeit. Ist er größer als das Gewicht des Körpers, steigt dieser auf – deshalb schwimmen auch tonnenschwere Stahlschiffe."
+    },
+    {
+      "id": "core.physics.m60",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bei einer hydraulischen Presse hat der kleine Kolben eine Fläche von 2 cm², der große von 50 cm². Auf den kleinen Kolben wirkt eine Kraft von 100 N. Welche Kraft übt der große Kolben aus (ohne Reibung)?",
+      "options": [
+        "4 N",
+        "2.500 N",
+        "250 N",
+        "5.000 N"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Druck p = F/A ist in der Flüssigkeit überall gleich. Die 25-fache Fläche liefert daher die 25-fache Kraft: 100 N · 25 = 2.500 N – dafür bewegt sich der große Kolben nur 1/25 so weit."
+    },
+    {
+      "id": "core.physics.m61",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "An einem zweiseitigen Hebel hängt 0,5 m vom Drehpunkt entfernt eine Last mit 400 N Gewichtskraft. Welche Kraft muss man auf der anderen Seite in 2 m Abstand senkrecht aufbringen, um Gleichgewicht herzustellen (Hebel masselos)?",
+      "options": [
+        "50 N",
+        "200 N",
+        "100 N",
+        "1.600 N"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Hebelgesetz: Kraft × Kraftarm = Last × Lastarm. Also F · 2 m = 400 N · 0,5 m, woraus F = 100 N folgt."
+    },
+    {
+      "id": "core.physics.m62",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein Auto durchfährt dieselbe Kurve einmal mit 50 km/h und einmal mit 100 km/h. Wie verändert sich dabei die nötige Zentripetalkraft?",
+      "options": [
+        "Sie verdoppelt sich",
+        "Sie bleibt gleich",
+        "Sie halbiert sich",
+        "Sie vervierfacht sich"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Zentripetalkraft F = m · v²/r wächst mit dem Quadrat der Geschwindigkeit. Doppelte Geschwindigkeit bedeutet also vierfache Kraft – deshalb sind zu schnell gefahrene Kurven so gefährlich."
+    },
+    {
+      "id": "core.physics.m63",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus derselben Höhe wird eine Kugel fallen gelassen und gleichzeitig eine zweite waagerecht weggeworfen. Welche kommt zuerst auf dem ebenen Boden an (ohne Luftwiderstand)?",
+      "options": [
+        "Beide kommen gleichzeitig an",
+        "Die fallen gelassene Kugel",
+        "Die geworfene Kugel",
+        "Das hängt von der Masse der Kugeln ab"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Waagerechte und senkrechte Bewegung sind unabhängig voneinander. In senkrechter Richtung starten beide mit der Geschwindigkeit null und fallen gleich schnell."
+    },
+    {
+      "id": "core.physics.m64",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Wassertiefe ist der Gesamtdruck auf einen Taucher ungefähr doppelt so groß wie an der Wasseroberfläche?",
+      "options": [
+        "In etwa 1 m Tiefe",
+        "In etwa 10 m Tiefe",
+        "In etwa 50 m Tiefe",
+        "In etwa 100 m Tiefe"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "An der Oberfläche herrscht etwa 1 bar Luftdruck. Je 10 m Wassersäule kommt rund 1 bar hinzu, in 10 m Tiefe sind es also etwa 2 bar."
+    },
+    {
+      "id": "core.physics.m65",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "everyday",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie groß ist der mittlere Luftdruck auf Meereshöhe?",
+      "options": [
+        "ca. 101 hPa",
+        "ca. 760 hPa",
+        "ca. 1.013 hPa",
+        "ca. 10.130 hPa"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Normdruck beträgt 1.013,25 hPa (= 101.325 Pa). Die Zahl 760 kennt man aus der alten Einheit Millimeter Quecksilbersäule (760 mmHg)."
+    },
+    {
+      "id": "core.physics.m66",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein Heizdraht wird bei gleichbleibender Spannung durch einen mit doppeltem Widerstand ersetzt. Wie ändert sich die aufgenommene Leistung?",
+      "options": [
+        "Sie verdoppelt sich",
+        "Sie vervierfacht sich",
+        "Sie bleibt gleich",
+        "Sie halbiert sich"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bei konstanter Spannung gilt P = U²/R. Doppelter Widerstand bedeutet halben Strom und damit halbe Leistung."
+    },
+    {
+      "id": "core.physics.m67",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "electromagnetism",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein starker Magnet fällt durch ein senkrechtes Kupferrohr deutlich langsamer als daneben durch die Luft. Warum?",
+      "options": [
+        "Im Rohr entstehen Wirbelströme, deren Magnetfeld die Bewegung des Magneten bremst",
+        "Kupfer ist ferromagnetisch und zieht den Magneten an",
+        "Die Luft im Rohr wird zusammengepresst und bremst den Magneten",
+        "Der Magnet lädt sich durch Reibung elektrostatisch auf"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das sich ändernde Magnetfeld induziert im Kupfer Ströme. Nach der Lenzschen Regel wirken sie ihrer Ursache, also der Fallbewegung, entgegen – obwohl Kupfer selbst nicht magnetisch ist."
+    },
+    {
+      "id": "core.physics.m68",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Kombination von Einheiten entspricht ein Coulomb, die Einheit der elektrischen Ladung?",
+      "options": [
+        "Volt mal Ampere",
+        "Ampere mal Sekunde",
+        "Ampere pro Sekunde",
+        "Joule pro Sekunde"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ladung ist Strom mal Zeit: Fließt eine Sekunde lang ein Strom von 1 A, wird 1 C transportiert. Volt mal Ampere und Joule pro Sekunde ergeben dagegen Watt."
+    },
+    {
+      "id": "core.physics.m69",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wo muss die Sonne stehen, damit man einen Regenbogen sehen kann?",
+      "options": [
+        "Direkt vor dem Beobachter",
+        "Genau im Zenit",
+        "Im Rücken des Beobachters",
+        "Hinter der Regenwand, dem Beobachter gegenüber"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Licht wird in den Tropfen gebrochen und zurückgeworfen. Der Hauptregenbogen erscheint als Kreisbogen von etwa 42° um den Gegenpunkt der Sonne – deshalb muss sie hinter einem stehen."
+    },
+    {
+      "id": "core.physics.m70",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welcher Brillenlinse korrigiert man Kurzsichtigkeit?",
+      "options": [
+        "Mit einer Sammellinse",
+        "Mit einer Zylinderlinse",
+        "Mit einer Fresnel-Linse",
+        "Mit einer Zerstreuungslinse"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Beim kurzsichtigen Auge entsteht das Bild ferner Gegenstände vor der Netzhaut. Eine Zerstreuungslinse (negative Dioptrien) verschiebt es nach hinten auf die Netzhaut."
+    },
+    {
+      "id": "core.physics.m71",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie hoch muss ein senkrecht hängender, ebener Spiegel mindestens sein, damit man sich darin vollständig von Kopf bis Fuß sehen kann?",
+      "options": [
+        "Halb so hoch wie man selbst",
+        "Genauso hoch wie man selbst",
+        "Ein Viertel der eigenen Körpergröße",
+        "Das hängt vom Abstand zum Spiegel ab"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Lichtweg vom Fuß zum Auge trifft den Spiegel auf halber Höhe zwischen Fuß und Auge, entsprechend für den Kopf. Deshalb genügt die halbe Körpergröße – unabhängig vom Abstand."
+    },
+    {
+      "id": "core.physics.m72",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie schnell breitet sich Licht in Glas mit der Brechzahl n = 1,5 ungefähr aus?",
+      "options": [
+        "ca. 300.000 km/s",
+        "ca. 200.000 km/s",
+        "ca. 450.000 km/s",
+        "ca. 100.000 km/s"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Lichtgeschwindigkeit im Medium ist c/n, also etwa 300.000 km/s : 1,5 = 200.000 km/s. Die Verlangsamung beim Übergang ist die Ursache der Lichtbrechung."
+    },
+    {
+      "id": "core.physics.m73",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "waves",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein UKW-Sender strahlt auf 100 MHz. Wie groß ist die Wellenlänge seiner Radiowellen ungefähr?",
+      "options": [
+        "30 cm",
+        "30 m",
+        "3 m",
+        "300 m"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Es gilt λ = c/f = (3 · 10⁸ m/s) / (10⁸ Hz) = 3 m. Eine typische UKW-Stabantenne ist deshalb etwa 75 cm (λ/4) lang."
+    },
+    {
+      "id": "core.physics.m74",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "waves",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt das Phänomen, durch das ein Weinglas zerspringen kann, wenn ein lauter Ton genau seiner Eigenfrequenz anhaltend darauf trifft?",
+      "options": [
+        "Interferenz",
+        "Beugung",
+        "Dispersion",
+        "Resonanz"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Wird ein schwingfähiges System mit seiner Eigenfrequenz angeregt, schaukelt sich die Schwingung auf. Bei schwacher Dämpfung kann die Amplitude so groß werden, dass das Glas bricht."
+    },
+    {
+      "id": "core.physics.m76",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein ideales Gas in einem starren Behälter wird von 27 °C auf 327 °C erwärmt. Wie ändert sich sein Druck?",
+      "options": [
+        "Er steigt etwa auf das Zwölffache",
+        "Er verdoppelt sich",
+        "Er bleibt gleich",
+        "Er vervierfacht sich"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bei konstantem Volumen ist der Druck proportional zur absoluten Temperatur. 27 °C sind 300 K, 327 °C sind 600 K – also doppelter Druck, nicht das Zwölffache."
+    },
+    {
+      "id": "core.physics.m77",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "thermodynamics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein gut durchmischtes Eis-Wasser-Gemisch wird bei Normaldruck langsam erwärmt. Was geschieht mit seiner Temperatur, solange noch Eis vorhanden ist?",
+      "options": [
+        "Sie steigt gleichmäßig an",
+        "Sie sinkt zunächst leicht unter 0 °C",
+        "Sie bleibt bei 0 °C",
+        "Sie steigt sprunghaft auf 4 °C"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die zugeführte Wärme wird als Schmelzwärme zum Aufbrechen des Eisgitters verbraucht. Erst wenn alles Eis geschmolzen ist, steigt die Temperatur wieder."
+    },
+    {
+      "id": "core.physics.m78",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Farbe haben die Sterne mit der höchsten Oberflächentemperatur?",
+      "options": [
+        "Rot",
+        "Orange",
+        "Gelb",
+        "Blau bzw. bläulich-weiß"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Je heißer ein Stern, desto kürzer liegt das Maximum seiner Strahlung. Blaue Sterne haben Oberflächen von über 10.000 K, rote nur rund 3.000 K; die Sonne mit knapp 5.800 K erscheint weiß-gelblich."
+    },
+    {
+      "id": "core.physics.m79",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Strecke entspricht eine Astronomische Einheit (AE) ungefähr?",
+      "options": [
+        "ca. 150 Millionen km",
+        "ca. 384.000 km",
+        "ca. 15 Millionen km",
+        "ca. 1,5 Milliarden km"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die AE entspricht etwa dem mittleren Abstand Erde–Sonne und ist seit 2012 exakt auf 149.597.870.700 m festgelegt."
+    },
+    {
+      "id": "core.physics.m80",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Höhe über dem Äquator kreist ein geostationärer Satellit, der scheinbar stets über demselben Punkt der Erde steht?",
+      "options": [
+        "ca. 400 km",
+        "ca. 36.000 km",
+        "ca. 20.000 km",
+        "ca. 384.000 km"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nur in rund 35.800 km Höhe dauert ein Umlauf genau so lange wie eine Erddrehung. Die ISS fliegt in etwa 400 km Höhe, GPS-Satelliten in rund 20.000 km."
+    },
+    {
+      "id": "core.physics.m82",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "nuclear",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Uranisotop wird in Leichtwasserreaktoren hauptsächlich durch Neutronen gespalten?",
+      "options": [
+        "Uran-238",
+        "Uran-234",
+        "Uran-236",
+        "Uran-235"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Uran-235 lässt sich gut durch langsame Neutronen spalten, macht im Natururan aber nur etwa 0,7 % aus. Für Leichtwasserreaktoren wird es daher auf einige Prozent angereichert."
+    },
+    {
+      "id": "core.physics.m83",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "nuclear",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Aufgabe hat der Moderator in einem Kernreaktor?",
+      "options": [
+        "Er bremst die schnellen Neutronen aus der Spaltung ab",
+        "Er fängt überschüssige Neutronen ein, um die Leistung zu regeln",
+        "Er schirmt die Gammastrahlung nach außen ab",
+        "Er reichert das Uran-235 im Brennstoff an"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Langsame (thermische) Neutronen spalten Uran-235 viel wahrscheinlicher als schnelle. Moderatoren sind z. B. Wasser oder Graphit; das Einfangen von Neutronen ist dagegen Aufgabe der Steuerstäbe."
+    },
+    {
+      "id": "core.physics.m84",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "quantum",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wovon hängt beim photoelektrischen Effekt die maximale Bewegungsenergie der herausgelösten Elektronen ab (bei gegebenem Material)?",
+      "options": [
+        "Von der Intensität des Lichts",
+        "Von der Frequenz des Lichts",
+        "Von der Dauer der Bestrahlung",
+        "Von der Größe der bestrahlten Fläche"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Jedes Photon gibt seine Energie E = h · f an ein einzelnes Elektron ab. Hellere Beleuchtung löst nur mehr Elektronen heraus, macht sie aber nicht schneller."
+    },
+    {
+      "id": "core.physics.m85",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchem physikalischen Prozess beruht die Lichtverstärkung in einem Laser?",
+      "options": [
+        "Spontane Emission",
+        "Wärmestrahlung",
+        "Stimulierte Emission",
+        "Totalreflexion"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ein Photon regt ein angeregtes Atom dazu an, ein identisches Photon gleicher Richtung, Phase und Frequenz auszusenden. Das steckt schon im Namen: Light Amplification by Stimulated Emission of Radiation."
+    },
+    {
+      "id": "core.physics.m87",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer wies in den 1880er-Jahren erstmals elektromagnetische Wellen experimentell nach?",
+      "options": [
+        "Heinrich Hertz",
+        "James Clerk Maxwell",
+        "Guglielmo Marconi",
+        "Nikola Tesla"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Maxwell hatte die Wellen theoretisch vorhergesagt, Hertz erzeugte und empfing sie in Karlsruhe. Nach ihm ist die Einheit der Frequenz benannt."
+    },
+    {
+      "id": "core.physics.m88",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Einheit wird die magnetische Flussdichte angegeben?",
+      "options": [
+        "Weber",
+        "Tesla",
+        "Henry",
+        "Farad"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "1 T = 1 V·s/m². Weber ist die Einheit des magnetischen Flusses, Henry die der Induktivität und Farad die der Kapazität."
+    },
+    {
+      "id": "core.physics.m89",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "solid_state",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was geschieht mit dem elektrischen Widerstand eines Supraleiters, wenn er unter seine Sprungtemperatur abgekühlt wird?",
+      "options": [
+        "Er steigt sprunghaft stark an",
+        "Er halbiert sich",
+        "Er fällt auf null",
+        "Er bleibt unverändert"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Unterhalb der Sprungtemperatur leitet ein Supraleiter Gleichstrom völlig verlustfrei. Entdeckt hat das Heike Kamerlingh Onnes 1911 an Quecksilber bei etwa 4,2 K."
+    },
+    {
+      "id": "core.physics.m90",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "solid_state",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man das gezielte Einbringen von Fremdatomen in einen Halbleiter wie Silizium, um seine Leitfähigkeit zu verändern?",
+      "options": [
+        "Legierung",
+        "Passivierung",
+        "Sinterung",
+        "Dotierung"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Fremdatome mit einem Valenzelektron mehr (z. B. Phosphor) erzeugen n-Leitung, solche mit einem weniger (z. B. Bor) p-Leitung. Darauf beruhen Dioden, Transistoren und Solarzellen."
+    },
+    {
+      "id": "core.physics.m92",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "mechanics",
+      "type": "number_input",
+      "timeLimitSec": 25,
+      "prompt": "Ein Körper mit einer Masse von 2 kg wird um 5 m angehoben (g ≈ 10 m/s²). Um wie viele Joule nimmt seine Lageenergie zu?",
+      "answer": {
+        "value": 100,
+        "tolerance": 0
+      },
+      "explanation": "Die Lageenergie ist E = m · g · h = 2 kg · 10 m/s² · 5 m = 100 J. Genau diese Arbeit muss man beim Anheben verrichten."
+    },
+    {
+      "id": "core.physics.m93",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "nuclear",
+      "type": "number_input",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Protonen enthält ein Alphateilchen?",
+      "answer": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "Ein Alphateilchen ist ein Helium-4-Kern aus 2 Protonen und 2 Neutronen. Deshalb sinkt beim Alphazerfall die Ordnungszahl um 2 und die Massenzahl um 4."
+    },
+    {
+      "id": "core.physics.m94",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "electricity",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie muss ein Strommessgerät (Amperemeter) in einen Stromkreis eingebaut werden?",
+      "options": [
+        "Parallel zum Verbraucher",
+        "In Reihe mit dem Verbraucher",
+        "Zwischen Pluspol und Erde",
+        "Das ist egal"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Durch das Amperemeter muss derselbe Strom fließen wie durch den Verbraucher, deshalb kommt es in Reihe. Ein Spannungsmessgerät schaltet man dagegen parallel."
+    },
+    {
+      "id": "core.physics.m95",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein rotes T-Shirt wird in einem dunklen Raum nur mit rein blauem Licht beleuchtet. Wie erscheint es?",
+      "options": [
+        "Rot",
+        "Violett",
+        "Fast schwarz",
+        "Blau"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der rote Stoff reflektiert vor allem rotes Licht und verschluckt das blaue. Da kein rotes Licht da ist, wirft er kaum Licht zurück und wirkt dunkel."
+    },
+    {
+      "id": "core.physics.m96",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "units",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche SI-Basiseinheit gehört zur Lichtstärke?",
+      "options": [
+        "Lumen",
+        "Lux",
+        "Dioptrie",
+        "Candela"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Candela ist eine der sieben SI-Basiseinheiten. Lumen (Lichtstrom) und Lux (Beleuchtungsstärke) sind davon abgeleitet."
+    },
+    {
+      "id": "core.physics.m97",
+      "difficulty": "medium",
+      "category": "physics",
+      "subcategory": "optics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "An heißen Tagen scheint auf einer Asphaltstraße in der Ferne eine glänzende Wasserfläche zu liegen. Wie heißt das Phänomen?",
+      "options": [
+        "Luftspiegelung",
+        "Halo",
+        "Glorie",
+        "Polarisation"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die heiße Luft direkt über dem Asphalt ist optisch dünner. Flach einfallendes Himmelslicht wird darin nach oben gekrümmt, sodass man den Himmel scheinbar gespiegelt auf der Straße sieht."
+    }
+  ]
+}

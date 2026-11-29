@@ -1,0 +1,4758 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "questions": [
+    {
+      "id": "core.himym.e01",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer erzählt in „How I Met Your Mother“ seinen Kindern die Geschichte?",
+      "options": [
+        "Marshall Eriksen",
+        "Ted Mosby",
+        "Barney Stinson",
+        "Lily Aldrin"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der „Future Ted“ erzählt seinen Kindern im Jahr 2030, wie er ihre Mutter kennengelernt hat. Die Erzählstimme gehört Bob Saget."
+    },
+    {
+      "id": "core.himym.e02",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "places",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die Stammkneipe der Clique?",
+      "options": [
+        "MacLaren's Pub",
+        "Paddy's Pub",
+        "Central Perk",
+        "Cheers"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Im MacLaren's sitzt die Clique fast in jeder Folge in derselben Nische. Central Perk ist das Café aus „Friends“."
+    },
+    {
+      "id": "core.himym.e03",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Ausruf fordert Barney seine Freunde auf, einen Anzug anzuziehen?",
+      "options": [
+        "„Look sharp!“",
+        "„Dress up!“",
+        "„Tie on!“",
+        "„Suit up!“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Suit up!“ ist Barneys bekanntestes Motto. Für ihn ist ein Anzug zu jedem Anlass Pflicht."
+    },
+    {
+      "id": "core.himym.e04",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit wem ist Marshall seit der ersten Staffel verlobt und später verheiratet?",
+      "options": [
+        "Robin",
+        "Victoria",
+        "Lily",
+        "Stella"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Marshall und Lily sind seit ihrer Studienzeit ein Paar. Sie heiraten am Ende der zweiten Staffel."
+    },
+    {
+      "id": "core.himym.e05",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Beruf hat Ted Mosby gelernt?",
+      "options": [
+        "Anwalt",
+        "Architekt",
+        "Journalist",
+        "Lehrer für Geschichte"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ted ist Architekt und unterrichtet später auch Architektur an der Universität."
+    },
+    {
+      "id": "core.himym.e06",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem Land stammt Robin Scherbatsky?",
+      "options": [
+        "Kanada",
+        "Australien",
+        "Irland",
+        "Großbritannien"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Robin ist Kanadierin – ein Dauerthema für die Witze ihrer Freunde, besonders von Barney."
+    },
+    {
+      "id": "core.himym.e07",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer muss bei der „Slap Bet“ die Ohrfeigen einstecken?",
+      "options": [
+        "Marshall",
+        "Ted",
+        "Robin",
+        "Barney"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Barney verliert die Wette gegen Marshall. Seitdem darf Marshall ihm zu beliebigen Zeitpunkten Ohrfeigen verpassen."
+    },
+    {
+      "id": "core.himym.e08",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wem gehört der gelbe Regenschirm, der immer wieder in der Serie auftaucht?",
+      "options": [
+        "Robin",
+        "Lily",
+        "Der Mutter",
+        "Stella"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der gelbe Regenschirm gehört Tracy, der Mutter von Teds Kindern. Er ist das wichtigste Erkennungszeichen auf dem Weg zu ihr."
+    },
+    {
+      "id": "core.himym.e09",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was stiehlt Ted beim ersten Date mit Robin aus einem Restaurant?",
+      "options": [
+        "Einen Weinkühler",
+        "Ein blaues Waldhorn",
+        "Ein Ölgemälde",
+        "Einen Kerzenleuchter"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das blaue Waldhorn (Blue French Horn) hängt im Restaurant an der Wand. Ted nimmt es für Robin mit – es taucht bis zum Finale wieder auf."
+    },
+    {
+      "id": "core.himym.e10",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt Robins Teenie-Pop-Hit als „Robin Sparkles“?",
+      "options": [
+        "„Let's Go to the Mall“",
+        "„Party in the USA“",
+        "„Canada Girl“",
+        "„Shopping Queen“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Let's Go to the Mall“ war in Kanada ein Hit. Robin schämt sich so sehr dafür, dass sie es lange geheim hält."
+    },
+    {
+      "id": "core.himym.e11",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Wort spricht Barney gern mit „wait for it“ in der Mitte aus?",
+      "options": [
+        "Awesome",
+        "Incredible",
+        "Fantastic",
+        "Legendary"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Legen – wait for it – dary!“ In der deutschen Fassung wird daraus „Legen – warte, warte – där!“."
+    },
+    {
+      "id": "core.himym.e12",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer spielt Barney Stinson?",
+      "options": [
+        "Jason Segel",
+        "Josh Radnor",
+        "Neil Patrick Harris",
+        "Matthew Perry"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Neil Patrick Harris wurde für die Rolle mehrfach für den Emmy nominiert. Bekannt wurde er als Kinderstar in „Doogie Howser, M.D.“."
+    },
+    {
+      "id": "core.himym.e13",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Schauspielerin spielt Lily Aldrin?",
+      "options": [
+        "Cobie Smulders",
+        "Alyson Hannigan",
+        "Cristin Milioti",
+        "Sarah Michelle Gellar"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Alyson Hannigan war zuvor als Willow in „Buffy – Im Bann der Dämonen“ und in „American Pie“ zu sehen."
+    },
+    {
+      "id": "core.himym.e14",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die Mutter von Teds Kindern mit Vornamen?",
+      "options": [
+        "Tracy",
+        "Victoria",
+        "Zoey",
+        "Stella"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ihr Name Tracy McConnell fällt erst im Finale. Ted nennt ihn seinen Kindern ganz am Ende."
+    },
+    {
+      "id": "core.himym.e15",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "places",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt spielt die Serie hauptsächlich?",
+      "options": [
+        "Chicago",
+        "Los Angeles",
+        "Boston",
+        "New York"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Clique lebt in Manhattan, Teds Wohnung liegt an der Upper West Side."
+    },
+    {
+      "id": "core.himym.e16",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "show_facts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Staffeln hat „How I Met Your Mother“?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Serie lief von 2005 bis 2014 in neun Staffeln auf CBS."
+    },
+    {
+      "id": "core.himym.e17",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem US-Bundesstaat stammt Marshall?",
+      "options": [
+        "Ohio",
+        "Minnesota",
+        "Texas",
+        "Wisconsin"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Marshall kommt aus St. Cloud in Minnesota. Seine Familie ist für ihre Herzlichkeit und ihre Körpergröße bekannt."
+    },
+    {
+      "id": "core.himym.e18",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Als was arbeitet Lily die meiste Zeit der Serie?",
+      "options": [
+        "Kindergärtnerin",
+        "Krankenschwester",
+        "Kellnerin",
+        "Bankangestellte"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Lily ist Kindergärtnerin. Eigentlich träumt sie aber von einer Karriere als Malerin."
+    },
+    {
+      "id": "core.himym.e19",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Beruf übt Marshall aus?",
+      "options": [
+        "Arzt",
+        "Polizist",
+        "Ingenieur",
+        "Jurist"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Marshall studiert Jura, will Umweltanwalt werden und wird am Ende sogar Richter."
+    },
+    {
+      "id": "core.himym.e20",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt das Regelwerk für Männerfreundschaften, das Barney ständig zitiert?",
+      "options": [
+        "Guy Bible",
+        "Man Law",
+        "Bro Code",
+        "Buddy Rules"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der „Bro Code“ erschien sogar als echtes Buch – angeblich geschrieben von Barney Stinson."
+    },
+    {
+      "id": "core.himym.e21",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bei wem steht Ted in der letzten Szene der Serie mit dem blauen Waldhorn vor dem Fenster?",
+      "options": [
+        "Stella",
+        "Robin",
+        "Victoria",
+        "Zoey"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nach Tracys Tod ermutigen ihn seine Kinder, Robin wiederzusehen. Die Szene greift das Ende der Pilotfolge auf."
+    },
+    {
+      "id": "core.himym.e22",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Beruf arbeitet Robin?",
+      "options": [
+        "Fernsehjournalistin",
+        "Polizistin",
+        "Ärztin",
+        "Anwältin"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Robin arbeitet als Reporterin und Nachrichtensprecherin und wird später eine bekannte Journalistin."
+    },
+    {
+      "id": "core.himym.e23",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißen Teds Kinder?",
+      "options": [
+        "Lucy und Max",
+        "Emma und Jack",
+        "Daisy und Marvin",
+        "Penny und Luke"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Penny und Luke hören die ganze Serie über auf dem Sofa zu – oft eher gelangweilt."
+    },
+    {
+      "id": "core.himym.e24",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welcher Frage stellt Barney Ted gern fremden Frauen vor?",
+      "options": [
+        "„Do you know Ted?“",
+        "„Want to meet Ted?“",
+        "„Have you met Ted?“",
+        "„This is Ted!“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Have you met Ted?“ ist Barneys Lieblingseinstieg als Wingman. Im Deutschen heißt es „Kennst du schon Ted?“."
+    },
+    {
+      "id": "core.himym.e25",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt Barneys Buch mit Anmach-Tricks?",
+      "options": [
+        "The Handbook",
+        "The Playbook",
+        "The Rulebook",
+        "The Notebook"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Im „Playbook“ stehen absurde Maschen wie „The Naked Man“ oder „The Lorenzo Von Matterhorn“."
+    },
+    {
+      "id": "core.himym.e26",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wen heiratet Barney in der neunten Staffel?",
+      "options": [
+        "Robin",
+        "Nora",
+        "Lily",
+        "Quinn"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Barney und Robin heiraten im Finale der Staffel 9. Die Ehe hält laut Finale aber nur drei Jahre."
+    },
+    {
+      "id": "core.himym.e27",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer spielt Ted Mosby?",
+      "options": [
+        "Jim Parsons",
+        "Jason Segel",
+        "Zachary Levi",
+        "Josh Radnor"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Josh Radnor spielt den jungen Ted, die Stimme des erzählenden „Future Ted“ stammt von Bob Saget."
+    },
+    {
+      "id": "core.himym.e28",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Kosenamen hat Marshall für Lily?",
+      "options": [
+        "Little Lily",
+        "Lollipop",
+        "Lilypad",
+        "Lilybug"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Marshall nennt sie „Lilypad“, sie ihn „Marshmallow“."
+    },
+    {
+      "id": "core.himym.e29",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "show_facts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Jahr erzählt der „Future Ted“ seinen Kindern die Geschichte?",
+      "options": [
+        "2020",
+        "2025",
+        "2030",
+        "2040"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Rahmenhandlung spielt im Jahr 2030."
+    },
+    {
+      "id": "core.himym.e30",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Über welchen Zeitraum spielt der Großteil der neunten Staffel?",
+      "options": [
+        "Barneys und Robins Hochzeitswochenende",
+        "Eine Weltreise",
+        "Ein Sommer in Minnesota",
+        "Teds Studienjahr in Chicago"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die letzte Staffel erzählt fast nur das Hochzeitswochenende in Farhampton – mit vielen Rück- und Vorblenden."
+    },
+    {
+      "id": "core.himym.e31",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Schauspielerin spielt Robin Scherbatsky?",
+      "options": [
+        "Jennifer Morrison",
+        "Ashley Williams",
+        "Sarah Chalke",
+        "Cobie Smulders"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Cobie Smulders ist selbst Kanadierin – wie ihre Rolle Robin. Später spielte sie Maria Hill im Marvel-Universum."
+    },
+    {
+      "id": "core.himym.e32",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer spielt Marshall Eriksen?",
+      "options": [
+        "Seth Rogen",
+        "Jonah Hill",
+        "Jason Segel",
+        "Paul Rudd"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Jason Segel schrieb auch Drehbücher, etwa für „Nie wieder Sex mit der Ex“ und „Die Muppets“."
+    },
+    {
+      "id": "core.himym.e33",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "places",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wo liegt das MacLaren's aus Sicht von Teds Wohnung?",
+      "options": [
+        "Am anderen Ende der Stadt",
+        "Im Erdgeschoss desselben Hauses",
+        "Gegenüber vom Central Park",
+        "Neben Barneys Büro"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Bar liegt direkt unter Teds Wohnung."
+    },
+    {
+      "id": "core.himym.m01",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Ohrfeigen, verteilt auf alle Ewigkeit, wählt Barney nach Lilys Urteil als „Slap Bet Commissioner“?",
+      "options": [
+        "Drei",
+        "Fünf",
+        "Sieben",
+        "Zehn"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Statt zehn Ohrfeigen sofort darf Marshall fünf Ohrfeigen verteilen – wann immer er will. Später kommen weitere dazu."
+    },
+    {
+      "id": "core.himym.m02",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer ist der „Slap Bet Commissioner“?",
+      "options": [
+        "Lily",
+        "Robin",
+        "Carl",
+        "Ted"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Lily überwacht als Kommissarin die Wette und legt fest, wie viele Ohrfeigen Marshall verteilen darf."
+    },
+    {
+      "id": "core.himym.m03",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was finden die Freunde in der Folge „Slap Bet“ über Robins Vergangenheit heraus?",
+      "options": [
+        "Sie hat einen Zwillingsbruder",
+        "Sie war schon einmal verheiratet",
+        "Sie war Profi-Eishockeyspielerin",
+        "Sie war in Kanada ein Teenie-Popstar"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Marshall vermutet eine heimliche Ehe, Barney einen Pornofilm – heraus kommt das Musikvideo von Robin Sparkles."
+    },
+    {
+      "id": "core.himym.m04",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Beruf hat Teds Verlobte Stella?",
+      "options": [
+        "Zahnärztin",
+        "Tierärztin",
+        "Hautärztin",
+        "Augenärztin"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ted lernt Stella kennen, als er sich bei ihr sein Schmetterlings-Tattoo entfernen lässt."
+    },
+    {
+      "id": "core.himym.m05",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für wen lässt Stella Ted vor dem Altar stehen?",
+      "options": [
+        "Ihren Chef",
+        "Tony, den Vater ihrer Tochter",
+        "Barney",
+        "Ihren Jugendfreund Max"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Stella kehrt zu Tony zurück, dem Vater ihrer Tochter Lucy. Tony entschuldigt sich später, indem er Ted einen Job verschafft."
+    },
+    {
+      "id": "core.himym.m06",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Motiv hat Teds peinliches Tattoo am unteren Rücken?",
+      "options": [
+        "Ein Schmetterling",
+        "Ein Delfin",
+        "Eine Rose",
+        "Ein Herz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ted hat sich nach einer durchzechten Nacht ein Schmetterlings-„Arschgeweih“ stechen lassen."
+    },
+    {
+      "id": "core.himym.m07",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was liegt in der Folge „The Pineapple Incident“ nach einer durchzechten Nacht in Teds Bett?",
+      "options": [
+        "Ein Hund",
+        "Eine Wassermelone",
+        "Ein Verkehrskegel",
+        "Eine Ananas"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Woher die Ananas stammt, bleibt in der Folge ein Rätsel. Die Auflösung gibt es erst als Szene auf der DVD."
+    },
+    {
+      "id": "core.himym.m08",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt Barneys Halbbruder?",
+      "options": [
+        "Jerome",
+        "Marcus",
+        "James",
+        "Carl"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "James ist schwul und schwarz – Barney hält ihn trotzdem für seinen „Doppelgänger“. Jerome ist Barneys Vater."
+    },
+    {
+      "id": "core.himym.m09",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer spielt Barneys Vater Jerome Whittaker?",
+      "options": [
+        "Bryan Cranston",
+        "John Lithgow",
+        "Martin Sheen",
+        "Kelsey Grammer"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "John Lithgow war vorher unter anderem aus „Hinterm Mond gleich links“ und „Dexter“ bekannt."
+    },
+    {
+      "id": "core.himym.m10",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der Barkeeper im MacLaren's?",
+      "options": [
+        "Carl",
+        "Moe",
+        "Gunther",
+        "Sam"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Carl ist der Barkeeper und Türsteher des MacLaren's. Gunther arbeitet im Central Perk aus „Friends“."
+    },
+    {
+      "id": "core.himym.m11",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welche Stadt geht Lily, als sie sich kurz vor der Hochzeit von Marshall trennt?",
+      "options": [
+        "Los Angeles",
+        "Paris",
+        "Chicago",
+        "San Francisco"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Lily will dort ein Kunststipendium wahrnehmen. Sie kehrt nach dem Ende der ersten Staffel enttäuscht nach New York zurück."
+    },
+    {
+      "id": "core.himym.m12",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Song läuft in Marshalls Pontiac Fiero ununterbrochen, weil die Kassette feststeckt?",
+      "options": [
+        "„Africa“ von Toto",
+        "„Born to Run“ von Bruce Springsteen",
+        "„500 Miles“ von The Proclaimers",
+        "„Highway to Hell“ von AC/DC"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„I'm Gonna Be (500 Miles)“ läuft auf der Fahrt von New York nach Chicago immer wieder."
+    },
+    {
+      "id": "core.himym.m13",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der erste Sohn von Marshall und Lily?",
+      "options": [
+        "Max",
+        "Marvin",
+        "Marshall Jr.",
+        "Luke"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Marvin ist nach Marshalls verstorbenem Vater benannt. Sein zweiter Vorname lautet „Waitforit“."
+    },
+    {
+      "id": "core.himym.m14",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was steckt hinter Barneys Trick „The Naked Man“?",
+      "options": [
+        "Nackt auf der Couch warten, wenn das Date kurz den Raum verlässt",
+        "Nackt durch die Bar laufen",
+        "Ein Nacktfoto als Profilbild nutzen",
+        "Sich als Aktmodell ausgeben"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Barney behauptet, der Trick funktioniere in zwei von drei Fällen. Sogar Ted und Robin probieren ihn aus."
+    },
+    {
+      "id": "core.himym.m15",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt Barneys Diagramm, mit dem er Frauen bewertet?",
+      "options": [
+        "Der Bro-Graph",
+        "Die Lemon-Kurve",
+        "Die Mosby-Matrix",
+        "Die Hot/Crazy-Skala"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Laut Barney muss eine Frau so attraktiv sein wie verrückt. Die Grenze dazwischen nennt er „Vicky-Mendoza-Diagonale“."
+    },
+    {
+      "id": "core.himym.m16",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der zweite Robin-Sparkles-Song, eine Ballade, die die Clique entdeckt?",
+      "options": [
+        "„Ocean Love“",
+        "„Starlight Canada“",
+        "„Sandcastles in the Sand“",
+        "„Summer in Toronto“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Sandcastles in the Sand“ handelt von einer verflossenen Liebe."
+    },
+    {
+      "id": "core.himym.m17",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Popsängerin spielt Abby, die Sprechstundenhilfe in Stellas Praxis?",
+      "options": [
+        "Christina Aguilera",
+        "Britney Spears",
+        "Jessica Simpson",
+        "Mandy Moore"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Britney Spears verliebt sich als Abby in Ted."
+    },
+    {
+      "id": "core.himym.m18",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "An welcher Universität unterrichtet Ted Architektur?",
+      "options": [
+        "Columbia",
+        "Yale",
+        "NYU",
+        "Harvard"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ted wird Professor an der Columbia University in New York. Seine erste Vorlesung hält er versehentlich im falschen Hörsaal."
+    },
+    {
+      "id": "core.himym.m19",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was hält die Clique hoch, wenn sie eine „Intervention“ für einen Freund veranstaltet?",
+      "options": [
+        "Fotos aus der Vergangenheit",
+        "Rote Karten",
+        "Ein Megafon",
+        "Ein Transparent mit „Intervention“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das „Intervention“-Banner wird in der Serie immer wieder hervorgeholt – selbst für kleine Marotten."
+    },
+    {
+      "id": "core.himym.m20",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie lange darf man laut „Lemon Law“ nach Beginn eines Dates gehen, ohne als unhöflich zu gelten?",
+      "options": [
+        "Eine Minute",
+        "Fünfzehn Minuten",
+        "Fünf Minuten",
+        "Eine Stunde"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das „Lemon Law“ erlaubt es, ein Date in den ersten fünf Minuten abzubrechen, ganz ohne schlechtes Gewissen."
+    },
+    {
+      "id": "core.himym.m21",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Lebensmittel spielt in Teds Theorie über perfekte Paare die Hauptrolle?",
+      "options": [
+        "Pilze",
+        "Oliven",
+        "Sardellen",
+        "Koriander"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Laut „Olive Theory“ mag einer die Oliven, der andere nicht. Später kommt heraus, dass Marshall Oliven eigentlich liebt."
+    },
+    {
+      "id": "core.himym.m22",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welches Land geht Teds Freundin Victoria für ein Konditorei-Stipendium?",
+      "options": [
+        "Deutschland",
+        "Italien",
+        "Frankreich",
+        "Österreich"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Victoria geht nach Deutschland. Die Fernbeziehung mit Ted scheitert daran."
+    },
+    {
+      "id": "core.himym.m23",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Schauspielerin spielt die Mutter?",
+      "options": [
+        "Ashley Benson",
+        "Jennifer Morrison",
+        "Abby Elliott",
+        "Cristin Milioti"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Cristin Milioti stand vorher am Broadway im Musical „Once“. Sie stieß erst in der letzten Staffel zum festen Cast."
+    },
+    {
+      "id": "core.himym.m24",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Spitzname entsteht, als eine Barista Barneys Namen falsch auf den Becher schreibt?",
+      "options": [
+        "Barnster",
+        "Stinsy",
+        "Swarley",
+        "Barnacle"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Barney hasst den Namen „Swarley“ – also nennen ihn alle anderen ab sofort genau so."
+    },
+    {
+      "id": "core.himym.m25",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was meint der erzählende Ted, wenn er von „Sandwiches“ erzählt?",
+      "options": [
+        "Alkohol",
+        "Marihuana",
+        "Schulden",
+        "One-Night-Stands"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ted will seinen Kindern nicht sagen, dass er im College gekifft hat. Deshalb aß man dort angeblich nur Sandwiches."
+    },
+    {
+      "id": "core.himym.m26",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bei welcher Bank arbeiten Barney und später Marshall?",
+      "options": [
+        "Goliath National Bank",
+        "Goldman Sachs",
+        "Bank of America",
+        "First National Bank"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Goliath National Bank (GNB) ist ein fiktiver Konzern. Was genau Barney dort macht, bleibt lange ein Geheimnis."
+    },
+    {
+      "id": "core.himym.m27",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Geheimnis verschweigt Lily, als sie und Marshall eine Wohnung kaufen wollen?",
+      "options": [
+        "Eine Affäre",
+        "Eine Ehe in Las Vegas",
+        "Eine Vorstrafe",
+        "Hohe Kreditkartenschulden"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Lily ist kaufsüchtig und hat hohe Schulden. Deshalb bekommen die beiden keinen guten Kredit."
+    },
+    {
+      "id": "core.himym.m28",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "places",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wo heiraten Barney und Robin?",
+      "options": [
+        "Im MacLaren's",
+        "In Las Vegas",
+        "In Farhampton",
+        "In Toronto"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Hochzeit findet im Farhampton Inn auf Long Island statt. Dort lernt Ted auch die Mutter kennen."
+    },
+    {
+      "id": "core.himym.m29",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was muss Barney ein Jahr lang tragen, um zwei Ohrfeigen der Slap Bet zu entgehen?",
+      "options": [
+        "Einen Hut mit Feder",
+        "Eine Krawatte mit Entchen",
+        "Ein Hawaiihemd",
+        "Eine Kinderbrille"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Barney wählt die „Ducky Tie“."
+    },
+    {
+      "id": "core.himym.m30",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wo sprechen Ted und die Mutter zum ersten Mal miteinander?",
+      "options": [
+        "Auf einem Bahnsteig",
+        "Im MacLaren's",
+        "In einem Hörsaal",
+        "Im Flugzeug"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Unter dem gelben Regenschirm treffen sie sich am Bahnhof von Farhampton – ganz am Ende der Serie."
+    },
+    {
+      "id": "core.himym.m31",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Getränk trinkt Robin am liebsten?",
+      "options": [
+        "Rotwein",
+        "Tequila",
+        "Wodka",
+        "Scotch"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Robin liebt Scotch, Zigarren und Waffen – Klischees, die eher Barney erwartet hätte."
+    },
+    {
+      "id": "core.himym.m32",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ruft Barney, wenn ihm jemand eine Herausforderung stellt?",
+      "options": [
+        "„Game on!“",
+        "„Bring it on!“",
+        "„Challenge accepted!“",
+        "„Let's do this!“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Challenge accepted!“ ist neben „Suit up!“ und „Legendary“ einer von Barneys Standardsätzen."
+    },
+    {
+      "id": "core.himym.m33",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt Robins eitler Moderationskollege bei Metro News 1?",
+      "options": [
+        "Doug Martin",
+        "Sandy Rivers",
+        "Brad Morris",
+        "Gary Blauman"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Sandy Rivers ist für Arroganz und Anmachen bekannt. Don Frank ist Robins späterer Kollege und Freund."
+    },
+    {
+      "id": "core.himym.h01",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Instrument spielt die Mutter?",
+      "options": [
+        "Bass",
+        "Schlagzeug",
+        "Keyboard",
+        "Gitarre"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Tracy spielt Bass in einer Band, die bei Barneys und Robins Hochzeit auftritt."
+    },
+    {
+      "id": "core.himym.h02",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie hieß die große Liebe der Mutter, die an ihrem 21. Geburtstag starb?",
+      "options": [
+        "Kevin",
+        "Louis",
+        "Darren",
+        "Max"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Max starb an Tracys 21. Geburtstag. Erst Jahre später lässt sie sich auf Louis und schließlich auf Ted ein."
+    },
+    {
+      "id": "core.himym.h03",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Jahr stirbt Tracy laut Serienfinale?",
+      "options": [
+        "2020",
+        "2024",
+        "2028",
+        "2030"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Tracy wird 2024 krank und stirbt. Ted erzählt die Geschichte sechs Jahre später, im Jahr 2030."
+    },
+    {
+      "id": "core.himym.h04",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "show_facts",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Folgen hat „How I Met Your Mother“ insgesamt?",
+      "options": [
+        "176",
+        "192",
+        "208",
+        "236"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die neun Staffeln umfassen 208 Folgen, das Finale „Last Forever“ war eine Doppelfolge."
+    },
+    {
+      "id": "core.himym.h05",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Aus welchem Restaurant stiehlt Ted das blaue Waldhorn?",
+      "options": [
+        "Carmichael's",
+        "Morrison's",
+        "Le Bernardin",
+        "Mosby's"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Horn hängt in der Pilotfolge im Restaurant „Carmichael's“."
+    },
+    {
+      "id": "core.himym.h06",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "show_facts",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer hat die Serie erfunden?",
+      "options": [
+        "Chuck Lorre und Bill Prady",
+        "David Crane und Marta Kauffman",
+        "Greg Daniels und Michael Schur",
+        "Carter Bays und Craig Thomas"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Carter Bays und Craig Thomas ließen sich von ihrem eigenen Freundeskreis in New York inspirieren. Crane und Kauffman erfanden „Friends“."
+    },
+    {
+      "id": "core.himym.h07",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer leiht dem erzählenden „Future Ted“ seine Stimme?",
+      "options": [
+        "Ron Howard",
+        "Morgan Freeman",
+        "Bob Saget",
+        "Josh Radnor"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bob Saget, bekannt aus „Full House“, sprach den Erzähler – meist ohne jemals im Bild zu sein."
+    },
+    {
+      "id": "core.himym.h08",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Unter welchem Namen versuchte sich Robin nach Robin Sparkles als Grunge-Sängerin?",
+      "options": [
+        "Robin Shadows",
+        "Robin Daggers",
+        "Robin Thorns",
+        "Dark Robin"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Als Robin Daggers sang sie den düsteren Song „P.S. I Love You“."
+    },
+    {
+      "id": "core.himym.h09",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer spielt Robins frühere Kollegin Jessica Glitter?",
+      "options": [
+        "Nicole Scherzinger",
+        "Katy Perry",
+        "Rihanna",
+        "Alanis Morissette"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Pussycat-Dolls-Sängerin Nicole Scherzinger spielte Robins Partnerin aus der Kinderserie „Space Teens“."
+    },
+    {
+      "id": "core.himym.h10",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher kanadische Star singt im Video zu „Sandcastles in the Sand“ mit?",
+      "options": [
+        "William Shatner",
+        "Michael J. Fox",
+        "Paul Anka",
+        "Alan Thicke"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Alan Thicke spielt sich in der Serie selbst. Er war Vater des Sängers Robin Thicke."
+    },
+    {
+      "id": "core.himym.h11",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Unter welchem Spitznamen war Marshall am College als Basketballer bekannt?",
+      "options": [
+        "The Tower",
+        "Big Foot",
+        "Big Fudge",
+        "Marshmallow Man"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Big Fudge“ stammt von einem Basketballspiel in seiner Studentenzeit."
+    },
+    {
+      "id": "core.himym.h12",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie lautet Teds zweiter Vorname?",
+      "options": [
+        "Edward",
+        "Evelyn",
+        "Elliott",
+        "Everett"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Theodore Evelyn Mosby – Ted verheimlicht den Namen lange, weil er ihm peinlich ist."
+    },
+    {
+      "id": "core.himym.h13",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt Barneys Mutter?",
+      "options": [
+        "Loretta",
+        "Judy",
+        "Virginia",
+        "Sandra"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Loretta Stinson wird von Frances Conroy gespielt. Judy ist Marshalls Mutter."
+    },
+    {
+      "id": "core.himym.h14",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer spielt Teds hochnäsige College-Freundin Karen?",
+      "options": [
+        "Mila Kunis",
+        "Busy Philipps",
+        "Alyson Michalka",
+        "Laura Prepon"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Laura Prepon war vorher als Donna in „Die wilden Siebziger“ bekannt. Karen ist bei Teds Freunden äußerst unbeliebt."
+    },
+    {
+      "id": "core.himym.h15",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Womit versucht Lilys Vater Mickey reich zu werden?",
+      "options": [
+        "Mit Hundesalons",
+        "Mit Kochbüchern",
+        "Mit Brettspielen",
+        "Mit Immobilien"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Mickey Aldrin erfindet erfolglose Brettspiele wie „Diseases“. Lily hat dadurch eine schwierige Beziehung zu ihm."
+    },
+    {
+      "id": "core.himym.h16",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches große Gebäude entwirft Ted als Architekt?",
+      "options": [
+        "Ein neues Stadion für die Knicks",
+        "Die Zentrale der Goliath National Bank",
+        "Das Farhampton Inn",
+        "Den Neubau der Columbia University"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ted plant den neuen GNB-Hauptsitz. Für das Projekt muss das alte Arcadian abgerissen werden."
+    },
+    {
+      "id": "core.himym.h17",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt Teds eigenes Architekturbüro?",
+      "options": [
+        "Mosbius Designs",
+        "Mosby & Partners",
+        "Ted Mosby Architects",
+        "MacLaren Studio"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Mosbius Designs“ ist ein Wortspiel mit dem Möbiusband. Das Büro hat allerdings kaum Aufträge."
+    },
+    {
+      "id": "core.himym.h18",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer spielt „The Captain“, den exzentrischen Ex-Mann von Zoey?",
+      "options": [
+        "Bill Pullman",
+        "Kevin Bacon",
+        "Jeff Goldblum",
+        "Kyle MacLachlan"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Kyle MacLachlan ist bekannt als Agent Cooper aus „Twin Peaks“. Sein Captain ist ein reicher Schiffsliebhaber."
+    },
+    {
+      "id": "core.himym.h19",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Schauspielerin spielt Zoey Pierson, Teds Gegnerin und spätere Freundin?",
+      "options": [
+        "Judy Greer",
+        "Sarah Chalke",
+        "Jennifer Morrison",
+        "Abby Elliott"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Jennifer Morrison war vorher Dr. Cameron in „Dr. House“."
+    },
+    {
+      "id": "core.himym.h20",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie lautet Robins vollständiger Name?",
+      "options": [
+        "Robin Marie Scherbatsky",
+        "Robin Charles Scherbatsky Jr.",
+        "Robin Daniel Scherbatsky Jr.",
+        "Robin Elizabeth Scherbatsky"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ihr Vater wollte eigentlich einen Sohn und erzog sie entsprechend – sie trägt sogar seinen Namen."
+    },
+    {
+      "id": "core.himym.h21",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Bei welchem Playbook-Trick legt Barney gefälschte Websites über sich an?",
+      "options": [
+        "„The Lorenzo Von Matterhorn“",
+        "„The Mrs. Stinsfire“",
+        "„The Scuba Diver“",
+        "„The Naked Man“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Frauen googeln „Lorenzo Von Matterhorn“ und finden absurde, von Barney erfundene Einträge."
+    },
+    {
+      "id": "core.himym.h22",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt der letzte Trick im Playbook, mit dem Barney seiner späteren Frau einen Antrag macht?",
+      "options": [
+        "„The Final Play“",
+        "„The Stinsfire“",
+        "„The Ted Mosby“",
+        "„The Robin“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„The Robin“ ist der aufwendigste Plan im Playbook: Barney täuscht ein Ende des Playbooks vor, um Robin zu gewinnen."
+    },
+    {
+      "id": "core.himym.h23",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt Barneys Musicalnummer in der 100. Folge?",
+      "options": [
+        "„Suit Up!“",
+        "„Legendary“",
+        "„Nothing Suits Me Like a Suit“",
+        "„Bro Before Ho's“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In der Jubiläumsfolge „Girls Versus Suits“ singt Neil Patrick Harris die große Broadway-Nummer."
+    },
+    {
+      "id": "core.himym.h24",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was ist in der Folge „Bad News“ versteckt eingebaut?",
+      "options": [
+        "Das Gesicht der Mutter in jeder Szene",
+        "Ein Countdown von 50 bis 1 im Bild",
+        "Ein gelber Regenschirm im Hintergrund",
+        "Kein einziges gesprochenes Wort"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Zahlen zählen bis zur Nachricht vom Tod von Marshalls Vater herunter."
+    },
+    {
+      "id": "core.himym.h25",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer spielt Robins Therapeuten und Freund Kevin?",
+      "options": [
+        "Kal Penn",
+        "Aziz Ansari",
+        "Kumail Nanjiani",
+        "Dev Patel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Kal Penn, bekannt aus „Harold & Kumar“, unterbrach seine Schauspielkarriere zeitweise für eine Tätigkeit im Weißen Haus."
+    },
+    {
+      "id": "core.himym.h26",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt Barneys Tochter?",
+      "options": [
+        "Penny",
+        "Emma",
+        "Lucy",
+        "Ellie"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Barneys Tochter Ellie macht den einstigen Frauenhelden schlagartig zum hingebungsvollen Vater."
+    },
+    {
+      "id": "core.himym.h27",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt das dritte Kind von Marshall und Lily?",
+      "options": [
+        "Marvin",
+        "Penny",
+        "Daisy",
+        "Emma"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Daisy ist das jüngste Kind der Eriksens. Ihr Bruder Marvin ist der Erstgeborene."
+    },
+    {
+      "id": "core.himym.h28",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die letzte Doppelfolge der Serie?",
+      "options": [
+        "„The End“",
+        "„Last Forever“",
+        "„How I Met Your Mother“",
+        "„Legendary“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Last Forever“ lief am 31. März 2014 und spaltete die Fans wegen des Endes mit Robin."
+    },
+    {
+      "id": "core.himym.h29",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt der Titelsong der Serie?",
+      "options": [
+        "„Hey Beautiful“",
+        "„Hey There Delilah“",
+        "„Beautiful Day“",
+        "„Hello Friend“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Hey Beautiful“ stammt von The Solids – der Band der Serienerfinder Carter Bays und Craig Thomas."
+    },
+    {
+      "id": "core.himym.h30",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Folge, in der Marshall Barney mit einem Countdown bis zur nächsten Ohrfeige quält?",
+      "options": [
+        "„Slapocalypse“",
+        "„Thanks for Slapping“",
+        "„Slap Bet“",
+        "„Slapsgiving“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In „Slapsgiving“ lässt Marshall Barney mit einem Countdown zappeln. Am Ende gibt es sogar ein Lied dazu."
+    },
+    {
+      "id": "core.himym.h31",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "places",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches alte Gebäude will Zoey vor dem Abriss retten?",
+      "options": [
+        "Das Flatiron",
+        "Das Chrysler Building",
+        "Das Arcadian",
+        "Das MacLaren's"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ted soll an der Stelle des Arcadian die neue GNB-Zentrale bauen – Zoey kämpft dagegen."
+    },
+    {
+      "id": "core.himym.h32",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie gelangt der gelbe Regenschirm von Ted zurück zur Mutter?",
+      "options": [
+        "Barney verkauft ihn auf einem Flohmarkt",
+        "Ted vergisst ihn bei Cindy, der Mitbewohnerin der Mutter",
+        "Lily schenkt ihn ihr zum Geburtstag",
+        "Ted gibt ihn im Fundbüro ab"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ted hatte ihn auf einer Party mitgenommen und vergisst ihn bei Cindy. Ihre Mitbewohnerin ist Tracy."
+    },
+    {
+      "id": "core.himym.h33",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wo sitzt die Mutter, als Ted an seinem ersten Tag als Professor im falschen Hörsaal steht?",
+      "options": [
+        "In einer Wirtschaftsvorlesung",
+        "In einem Kunstseminar",
+        "In einer Jura-Vorlesung",
+        "In einem Musikkurs"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ted hält seine erste Vorlesung versehentlich vor einem Ökonomie-Kurs. Darin sitzt auch seine spätere Frau."
+    },
+    {
+      "id": "core.himym.e34",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lautet Barneys Nachname?",
+      "options": [
+        "Stinson",
+        "Mosby",
+        "Eriksen",
+        "Scherbatsky"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Barney Stinson ist der Frauenheld der Clique. Den Nachnamen hat er von seiner Mutter Loretta."
+    },
+    {
+      "id": "core.himym.e35",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lautet Lilys Nachname vor der Hochzeit?",
+      "options": [
+        "Eriksen",
+        "Aldrin",
+        "Mosby",
+        "Stinson"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Lily heißt mit Mädchennamen Aldrin. Ihr Vater ist der erfolglose Spieleerfinder Mickey Aldrin."
+    },
+    {
+      "id": "core.himym.e36",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lautet Marshalls Nachname?",
+      "options": [
+        "Aldrin",
+        "Stinson",
+        "Eriksen",
+        "Mosby"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Marshall Eriksen stammt aus einer großen, sehr herzlichen Familie aus Minnesota."
+    },
+    {
+      "id": "core.himym.e37",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Sportart begeistert sich Robin als echte Kanadierin besonders?",
+      "options": [
+        "Baseball",
+        "Basketball",
+        "Football",
+        "Eishockey"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Robin ist großer Eishockey-Fan und schwärmt für die Vancouver Canucks."
+    },
+    {
+      "id": "core.himym.e38",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Haustiere hat Robin in der ersten Staffel in ihrer Wohnung?",
+      "options": [
+        "Mehrere Hunde",
+        "Mehrere Katzen",
+        "Einen Papagei",
+        "Ein Aquarium voller Fische"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Robin lebt anfangs mit mehreren Hunden zusammen – ihre große Tierliebe überrascht Ted beim ersten Besuch."
+    },
+    {
+      "id": "core.himym.e39",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "An welches Wesen glaubt Marshall fest, obwohl alle anderen darüber lachen?",
+      "options": [
+        "Vampire",
+        "Bigfoot",
+        "Werwölfe",
+        "Kobolde"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Marshall ist überzeugt, dass Bigfoot existiert – ebenso wie das Ungeheuer von Loch Ness."
+    },
+    {
+      "id": "core.himym.e40",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ruft Marshall, wenn er jemanden mit juristischer Logik besiegt hat?",
+      "options": [
+        "„Objection!“",
+        "„Case closed!“",
+        "„Lawyered!“",
+        "„Sustained!“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Lawyered!“ ist Marshalls Triumphruf – meist begleitet von einem ausgestreckten Zeigefinger."
+    },
+    {
+      "id": "core.himym.e41",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Nach welcher Uhrzeit passiert laut Teds Mutter nichts Gutes mehr?",
+      "options": [
+        "Mitternacht",
+        "1 Uhr nachts",
+        "4 Uhr morgens",
+        "2 Uhr nachts"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Nothing good happens after 2 a.m.“ – die Regel bewahrheitet sich in der gleichnamigen Folge prompt für Ted."
+    },
+    {
+      "id": "core.himym.e42",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was tut Barney nach eigener Aussage, wenn er traurig ist?",
+      "options": [
+        "Er hört auf, traurig zu sein, und ist stattdessen „awesome“",
+        "Er zieht einen neuen Anzug an",
+        "Er ruft seine Mutter an",
+        "Er geht in die Bar und bestellt Scotch"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„When I get sad, I stop being sad and be awesome instead.“ – einer von Barneys bekanntesten Sprüchen."
+    },
+    {
+      "id": "core.himym.e43",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchen zwei Worten bekräftigt Barney gern seine haarsträubenden Geschichten?",
+      "options": [
+        "„No joke.“",
+        "„True story.“",
+        "„I swear.“",
+        "„Trust me.“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Barney hängt „True story.“ an selbst die unglaubwürdigsten Behauptungen an."
+    },
+    {
+      "id": "core.himym.e44",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Freizeitspiel liebt Barney und spielt es mit kindischem Ehrgeiz?",
+      "options": [
+        "Paintball",
+        "Bowling",
+        "Lasertag",
+        "Minigolf"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Barney ist begeisterter Lasertag-Spieler und legt sich dabei sogar mit Kindern an."
+    },
+    {
+      "id": "core.himym.e45",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Hobby pflegt Barney neben seinen Anmachtricks?",
+      "options": [
+        "Modelleisenbahn",
+        "Origami",
+        "Vogelbeobachtung",
+        "Zaubertricks"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Barney ist Hobby-Zauberer und baut Zaubertricks immer wieder in seine Pläne ein."
+    },
+    {
+      "id": "core.himym.e46",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie sah Barney aus, bevor er zum Anzugträger wurde?",
+      "options": [
+        "Er war ein langhaariger Hippie mit Gitarre",
+        "Er war ein Punk mit Irokesenschnitt",
+        "Er war ein schüchterner Nerd mit Zahnspange",
+        "Er war ein Surfer mit Dauerbräune"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der junge Barney war ein idealistischer Hippie. Als ihn seine Freundin für einen Mann im Anzug verließ, änderte er sich radikal."
+    },
+    {
+      "id": "core.himym.e47",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was lehnt Barney über viele Staffeln strikt ab?",
+      "options": [
+        "Alkohol",
+        "Feste Beziehungen",
+        "Anzüge",
+        "Wetten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Barney hat panische Angst vor Verbindlichkeit – bis er sich in Robin verliebt."
+    },
+    {
+      "id": "core.himym.e48",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Geste liebt Barney so sehr, dass er unzählige Varianten davon erfindet?",
+      "options": [
+        "Den Fist Bump",
+        "Die Umarmung",
+        "Das High Five",
+        "Das Augenzwinkern"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Barney verlangt ständig High Fives – von „Tiny Five“ bis zum „Air Five“."
+    },
+    {
+      "id": "core.himym.e49",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Wort spricht der erzählende Ted seine Zuhörer meistens an?",
+      "options": [
+        "„Folks“",
+        "„Guys“",
+        "„Darlings“",
+        "„Kids“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Kids, …“ – so beginnt Future Ted unzählige Erzählabschnitte an seine Tochter und seinen Sohn."
+    },
+    {
+      "id": "core.himym.e50",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Pakt schließen Ted und Robin?",
+      "options": [
+        "Sie heiraten einander, wenn beide mit 40 noch Single sind",
+        "Sie ziehen nie wieder zusammen",
+        "Sie erzählen Barney nie von ihrer Beziehung",
+        "Sie verbringen jedes Silvester gemeinsam"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Pakt fürs Alter von 40 taucht in der Serie immer wieder auf und wird in Teds Gefühlen für Robin wichtig."
+    },
+    {
+      "id": "core.himym.e51",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wen nennt Ted am Ende der Pilotfolge überraschend „Tante“?",
+      "options": [
+        "Lily",
+        "Robin",
+        "Victoria",
+        "Stella"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Pilotfolge endet mit „… and that's how I met your Aunt Robin“ – Robin ist also nicht die Mutter."
+    },
+    {
+      "id": "core.himym.e52",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Satz vermasselt Ted sein erstes Date mit Robin?",
+      "options": [
+        "„Willst du mich heiraten?“",
+        "„Ich hasse Hunde.“",
+        "„Ich glaube, ich liebe dich.“",
+        "„Ich bin eigentlich Barneys Bruder.“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ted gesteht Robin schon beim ersten Date seine Liebe – Robin ist entsprechend abgeschreckt."
+    },
+    {
+      "id": "core.himym.e53",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit wem teilt sich Ted zu Beginn der Serie die Wohnung?",
+      "options": [
+        "Barney",
+        "Robin",
+        "Carl",
+        "Marshall"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ted und Marshall sind seit dem College Mitbewohner. Lily ist ohnehin fast immer da und zieht später ganz ein."
+    },
+    {
+      "id": "core.himym.e54",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welcher Gegend stammt Ted?",
+      "options": [
+        "Aus der Nähe von Cleveland, Ohio",
+        "Aus St. Cloud, Minnesota",
+        "Aus Vancouver",
+        "Aus Brooklyn"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ted wuchs in Shaker Heights auf, einem Vorort von Cleveland, Ohio."
+    },
+    {
+      "id": "core.himym.e55",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt der Limousinenfahrer, der der Clique immer wieder begegnet?",
+      "options": [
+        "Carl",
+        "Ranjit",
+        "Gary",
+        "Sanjay"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ranjit fährt die Clique in Limousinen und Taxis durch New York – und taucht über viele Staffeln immer wieder auf."
+    },
+    {
+      "id": "core.himym.e56",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt Barney seine Theorie, dass Frauen in einer Gruppe attraktiver wirken als allein?",
+      "options": [
+        "Wolfpack Theory",
+        "Hot Mess Rule",
+        "Cheerleader Effect",
+        "Squad Bonus"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Laut „Cheerleader Effect“ wirken Frauen in Gruppen attraktiver – einzeln betrachtet sieht es oft anders aus."
+    },
+    {
+      "id": "core.himym.e57",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "show_facts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus wie vielen Freunden besteht die Hauptclique der Serie?",
+      "options": [
+        "Vier",
+        "Sechs",
+        "Sieben",
+        "Fünf"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ted, Marshall, Lily, Robin und Barney bilden die Clique. Die Mutter kommt erst in der letzten Staffel hinzu."
+    },
+    {
+      "id": "core.himym.e58",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "show_facts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt das Spin-off, das 2022 startete?",
+      "options": [
+        "„How I Met Your Father“",
+        "„How I Met Your Mother: The Next Generation“",
+        "„How Your Mother Met Me“",
+        "„Legendary“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„How I Met Your Father“ lief zwei Staffeln lang auf dem Streamingdienst Hulu."
+    },
+    {
+      "id": "core.himym.e59",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer spielt die Hauptrolle Sophie im Spin-off „How I Met Your Father“?",
+      "options": [
+        "Miley Cyrus",
+        "Hilary Duff",
+        "Selena Gomez",
+        "Ashley Tisdale"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Hilary Duff, bekannt aus „Lizzie McGuire“, spielt Sophie, die ihrem Sohn erzählt, wie sie seinen Vater kennengelernt hat."
+    },
+    {
+      "id": "core.himym.e60",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "show_facts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welchem Sender lief die Serie in Deutschland im Free-TV?",
+      "options": [
+        "RTL",
+        "Sat.1",
+        "ProSieben",
+        "ZDF"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "ProSieben zeigte die Serie in deutscher Synchronfassung und wiederholte sie über viele Jahre."
+    },
+    {
+      "id": "core.himym.e61",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche schmerzhafte Nachricht erhält Robin in der siebten Staffel?",
+      "options": [
+        "Sie wird nach Kanada versetzt",
+        "Ihr Vater ist gestorben",
+        "Ihr Sender wird geschlossen",
+        "Sie kann keine Kinder bekommen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Obwohl Robin nie Kinder wollte, trifft sie die Diagnose schwer. Die Folge „Symphony of Illumination“ dreht sich darum."
+    },
+    {
+      "id": "core.himym.e63",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welcher kanadischen Stadt stammt Robin?",
+      "options": [
+        "Toronto",
+        "Vancouver",
+        "Montreal",
+        "Ottawa"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Robin ist in Vancouver aufgewachsen – passend zu ihrer Liebe für die Vancouver Canucks."
+    },
+    {
+      "id": "core.himym.e64",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt Barney Robin oft?",
+      "options": [
+        "„Robbie“",
+        "„Canada“",
+        "Mit ihrem Nachnamen „Scherbatsky“",
+        "„Sparkles“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Barney nennt Robin fast immer „Scherbatsky“ – auch noch, als sie längst ein Paar sind."
+    },
+    {
+      "id": "core.himym.e65",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum trennen sich Ted und Robin am Ende der zweiten Staffel?",
+      "options": [
+        "Robin zieht zurück nach Kanada",
+        "Ted verliebt sich in Victoria",
+        "Barney gesteht Robin seine Liebe",
+        "Ted will Heirat und Kinder, Robin nicht"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Beide merken, dass sie unterschiedliche Lebensziele haben. Die Trennung behalten sie zunächst geheim."
+    },
+    {
+      "id": "core.himym.e66",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wonach sucht Marshall seit Jahren in New York, bis er es endlich wiederfindet?",
+      "options": [
+        "Den besten Burger der Stadt",
+        "Seine verlorene Gitarre",
+        "Den Bigfoot",
+        "Seinen alten Basketball"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In „The Best Burger in New York“ jagt Marshall dem perfekten Burger nach, den er in seiner ersten Woche in der Stadt gegessen hat."
+    },
+    {
+      "id": "core.himym.e67",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "An welchem Abend spielt die Folge „The Limo“?",
+      "options": [
+        "An Halloween",
+        "An Silvester",
+        "An Thanksgiving",
+        "Am Valentinstag"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Clique fährt an Silvester in einer Limousine von Party zu Party, um die perfekte Nacht zu erleben."
+    },
+    {
+      "id": "core.himym.e68",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf wen wartet Ted jedes Jahr an Halloween auf einer Dachterrassen-Party?",
+      "options": [
+        "Auf eine Frau im Hexen-Kostüm",
+        "Auf Robin im Vampir-Kostüm",
+        "Auf eine Frau im Kürbis-Kostüm",
+        "Auf Barney im Gorilla-Kostüm"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ted hofft jahrelang, die Frau im „Slutty Pumpkin“-Kostüm wiederzusehen, mit der er einst ein tolles Gespräch hatte."
+    },
+    {
+      "id": "core.himym.e69",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist das Besondere an der Folge „How Your Mother Met Me“?",
+      "options": [
+        "Sie ist komplett als Musical gedreht",
+        "Sie spielt im Jahr 2030",
+        "Sie wird von Barney erzählt",
+        "Sie zeigt die Jahre vor dem Treffen aus Sicht der Mutter"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Folge der neunten Staffel erzählt Tracys Leben, wie sie Ted mehrfach knapp verpasst."
+    },
+    {
+      "id": "core.himym.e70",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "places",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wohin ziehen Marshall und Lily, als sie ihr erstes Kind erwarten?",
+      "options": [
+        "Nach Long Island",
+        "Nach Minnesota",
+        "Nach San Francisco",
+        "Nach New Jersey"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sie ziehen in das Haus von Lilys Großeltern auf Long Island – kehren aber bald nach Manhattan zurück."
+    },
+    {
+      "id": "core.himym.e71",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "places",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welche Stadt will Ted nach Barneys und Robins Hochzeit ziehen?",
+      "options": [
+        "Boston",
+        "Chicago",
+        "San Francisco",
+        "Seattle"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ted plant den Umzug nach Chicago, um Abstand von Robin zu gewinnen. Am Bahnhof trifft er dann die Mutter."
+    },
+    {
+      "id": "core.himym.e72",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Hauptdarsteller ist mit David Burtka verheiratet, der in der Serie Lilys Ex-Freund Scooter spielt?",
+      "options": [
+        "Josh Radnor",
+        "Jason Segel",
+        "Neil Patrick Harris",
+        "Bob Saget"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Neil Patrick Harris und David Burtka sind seit 2014 verheiratet (Stand: 2025). Burtka spielt Scooter, der Lily seit der Schulzeit nachtrauert."
+    },
+    {
+      "id": "core.himym.e73",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Weltstar hat einen Gastauftritt als selbstbewusste Buchautorin Anita, die Barney abblitzen lässt?",
+      "options": [
+        "Shakira",
+        "Beyoncé",
+        "Christina Aguilera",
+        "Jennifer Lopez"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Jennifer Lopez spielt Anita, eine Ratgeber-Autorin, die Frauen beibringt, auf Typen wie Barney nicht hereinzufallen."
+    },
+    {
+      "id": "core.himym.e74",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche „Scrubs“-Schauspielerin spielt Teds Verlobte Stella?",
+      "options": [
+        "Sarah Chalke",
+        "Judy Reyes",
+        "Elizabeth Banks",
+        "Heather Graham"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sarah Chalke war in „Scrubs“ Dr. Elliot Reid. In HIMYM lässt ihre Stella Ted vor dem Altar stehen."
+    },
+    {
+      "id": "core.himym.e75",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Filmreihe schauen Ted und Marshall alle drei Jahre gemeinsam an?",
+      "options": [
+        "„Der Herr der Ringe“",
+        "„Star Wars“",
+        "„Zurück in die Zukunft“",
+        "„Indiana Jones“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Folge „Trilogy Time“ zeigt, wie die beiden seit dem College alle drei Jahre die „Star Wars“-Trilogie schauen."
+    },
+    {
+      "id": "core.himym.e76",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Beruf hat Quinn, mit der Barney in der siebten Staffel verlobt ist?",
+      "options": [
+        "Flugbegleiterin",
+        "Anwältin",
+        "Stripperin",
+        "Barkeeperin"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Barney lernt Quinn in einem Stripclub kennen. Die Verlobung scheitert später am gegenseitigen Misstrauen."
+    },
+    {
+      "id": "core.himym.e77",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Warum kündigt Ted Barney in der dritten Staffel die Freundschaft?",
+      "options": [
+        "Barney hat Teds Auto zu Schrott gefahren",
+        "Barney hat Teds Wohnung verkauft",
+        "Barney hat Stella von Ted erzählt",
+        "Barney hat mit Robin geschlafen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Für Ted ist das ein Verstoß gegen den Bro Code. Erst nach einem Unfall versöhnen sich die beiden wieder."
+    },
+    {
+      "id": "core.himym.e78",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was passiert Barney im Finale der dritten Staffel?",
+      "options": [
+        "Er wird von einem Bus angefahren",
+        "Er wird verhaftet",
+        "Er verliert seinen Job",
+        "Er heiratet heimlich in Las Vegas"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nach dem Unfall eilt Ted ins Krankenhaus – die beiden sind wieder Freunde, und Barney gesteht sich seine Liebe zu Robin ein."
+    },
+    {
+      "id": "core.himym.e79",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt die Clique Frauen, die beim Feiern ständig laut jubeln?",
+      "options": [
+        "Party Girls",
+        "Woo Girls",
+        "Yay Girls",
+        "Shout Girls"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Woo Girls“ rufen bei jeder Gelegenheit „Woo!“. Robin wird in einer Folge selbst zu einem."
+    },
+    {
+      "id": "core.himym.e80",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was gelingt Marshall trotz vieler Versuche einfach nicht?",
+      "options": [
+        "Pfeifen",
+        "Mit den Fingern schnipsen",
+        "Zwinkern",
+        "Rückwärts einparken"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Marshalls Versuche zu zwinkern sehen eher aus, als hätte er Schmerzen – ein wiederkehrender Gag."
+    },
+    {
+      "id": "core.himym.e81",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Rolle spielt „Breaking Bad“-Star Bryan Cranston in der Serie?",
+      "options": [
+        "Barneys Vater",
+        "Robins Vater",
+        "Lilys Vater",
+        "Teds Chef im Architekturbüro"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Cranston spielt Hammond Druthers, Teds arroganten Chef, der Ted schließlich feuert."
+    },
+    {
+      "id": "core.himym.e82",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Haarfarbe hat Lily die meiste Zeit der Serie?",
+      "options": [
+        "Rot",
+        "Blond",
+        "Schwarz",
+        "Braun"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Lilys rote Haare sind ihr Markenzeichen – Alyson Hannigan trug sie schon als Willow in „Buffy“."
+    },
+    {
+      "id": "core.himym.e83",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "show_facts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie alt ist Ted zu Beginn der Serie?",
+      "options": [
+        "22",
+        "27",
+        "30",
+        "33"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ted ist 2005 bei Beginn der Geschichte 27 Jahre alt und will endlich die Richtige finden."
+    },
+    {
+      "id": "core.himym.e84",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Jahr lernt Ted die Mutter kennen?",
+      "options": [
+        "2009",
+        "2011",
+        "2013",
+        "2015"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ted trifft Tracy 2013 nach Barneys und Robins Hochzeit am Bahnhof von Farhampton."
+    },
+    {
+      "id": "core.himym.e85",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher aus „Lost“ bekannte Schauspieler spielt Steve „The Blitz“ Henry?",
+      "options": [
+        "Josh Holloway",
+        "Terry O'Quinn",
+        "Daniel Dae Kim",
+        "Jorge Garcia"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„The Blitz“ verpasst immer das Beste, sobald er den Raum verlässt. Jorge Garcia war in „Lost“ Hurley."
+    },
+    {
+      "id": "core.himym.e86",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Partynamen gibt sich Ted, wenn er besonders cool sein will?",
+      "options": [
+        "Teddy Westside",
+        "Ted Mosbius",
+        "Big T",
+        "Teddy Bear"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Als „Teddy Westside“ feiert Ted ausgelassen – sein Alter Ego taucht bei jeder wilden Nacht auf."
+    },
+    {
+      "id": "core.himym.e87",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche auffälligen Schuhe trägt Ted stolz, obwohl alle ihn auslachen?",
+      "options": [
+        "Goldene Turnschuhe",
+        "Rote Cowboystiefel",
+        "Lila Lackschuhe",
+        "Grüne Gummistiefel"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ted findet die roten Cowboystiefel großartig – seine Freunde sehen das ganz anders."
+    },
+    {
+      "id": "core.himym.e88",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "catchphrases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Lebensregel vertritt Barney ganz grundsätzlich?",
+      "options": [
+        "„Old is gold.“",
+        "„Less is more.“",
+        "„New is always better.“",
+        "„Safety first.“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Neu ist immer besser“ – Barneys Regel gilt für Frauen, Anzüge und alles andere."
+    },
+    {
+      "id": "core.himym.e89",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "show_facts",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Jahr beginnt die erzählte Geschichte mit der Pilotfolge?",
+      "options": [
+        "2000",
+        "2003",
+        "2008",
+        "2005"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Future Ted beginnt seine Geschichte 2005, als Marshall Lily einen Antrag macht und Ted Robin begegnet."
+    },
+    {
+      "id": "core.himym.e90",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt Barney den Tag vor dem Valentinstag?",
+      "options": [
+        "Desperation Day",
+        "Single Day",
+        "Last Chance Day",
+        "Lonely Day"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Am 13. Februar sind Singles laut Barney besonders verzweifelt – für ihn der beste Tag des Jahres."
+    },
+    {
+      "id": "core.himym.e91",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Sportereignis will die Clique in der Folge „Monday Night Football“ ohne Spoiler aufgezeichnet ansehen?",
+      "options": [
+        "Die World Series",
+        "Den Super Bowl",
+        "Das NBA-Finale",
+        "Den Stanley Cup"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Wegen einer Beerdigung verpassen alle das Spiel und versuchen verzweifelt, das Ergebnis nicht zu erfahren."
+    },
+    {
+      "id": "core.himym.e92",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Hauptdarsteller moderierte 2015 die Oscar-Verleihung?",
+      "options": [
+        "Jason Segel",
+        "Josh Radnor",
+        "Neil Patrick Harris",
+        "Cobie Smulders"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Neil Patrick Harris führte durch die 87. Academy Awards und moderierte auch mehrfach die Tony Awards."
+    },
+    {
+      "id": "core.himym.e93",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche überaus freundliche Kollegin wird von Robin ständig grundlos schlecht behandelt?",
+      "options": [
+        "Nora",
+        "Jeanette",
+        "Wendy",
+        "Patrice"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Robin kann Patrice nicht ausstehen und schreit sie bei jeder Gelegenheit an – obwohl Patrice immer nett ist."
+    },
+    {
+      "id": "core.himym.e94",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die Kellnerin im MacLaren's?",
+      "options": [
+        "Wendy",
+        "Patrice",
+        "Heather",
+        "Nora"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wendy the Waitress bedient die Clique über viele Staffeln hinweg in ihrer Stammkneipe."
+    },
+    {
+      "id": "core.himym.e95",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher spätere „Better Call Saul“-Star spielt Marshalls cholerischen Chef Arthur?",
+      "options": [
+        "Jonathan Banks",
+        "Bob Odenkirk",
+        "Giancarlo Esposito",
+        "Michael McKean"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Als Arthur Hobbs brüllt Bob Odenkirk Marshall in der Anwaltskanzlei regelmäßig an."
+    },
+    {
+      "id": "core.himym.e97",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer ist Barneys Trauzeuge bei seiner Hochzeit mit Robin?",
+      "options": [
+        "Marshall",
+        "Carl",
+        "James",
+        "Ted"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ted ist Barneys Best Man – trotz seiner eigenen Gefühle für die Braut."
+    },
+    {
+      "id": "core.himym.e98",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Popsängerin spielt in der sechsten Staffel die naive Honey?",
+      "options": [
+        "Katy Perry",
+        "Lady Gaga",
+        "Taylor Swift",
+        "Kesha"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Katy Perry spielt Honey, eine erstaunlich leichtgläubige junge Frau, die bei einer Party auf Barney trifft."
+    },
+    {
+      "id": "core.himym.e99",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher „Dawson's Creek“-Star spielt Robins Jugendliebe Simon?",
+      "options": [
+        "Joshua Jackson",
+        "James Van Der Beek",
+        "Chad Michael Murray",
+        "Jensen Ackles"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Simon ist der Musiker, der Robin als Teenager das Herz gebrochen hat. Jahre später taucht er wieder auf."
+    },
+    {
+      "id": "core.himym.e100",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bei welchem Film ist Barney überzeugt, dass der vermeintliche Bösewicht der wahre Held ist?",
+      "options": [
+        "„Rocky“",
+        "„Top Gun“",
+        "„Karate Kid“",
+        "„Dirty Dancing“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Für Barney ist Johnny Lawrence der eigentliche Karate Kid. Ralph Macchio und William Zabka haben sogar Gastauftritte."
+    },
+    {
+      "id": "core.himym.h34",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was antwortet Barney jahrelang auf die Frage nach seinem Job?",
+      "options": [
+        "„Please.“",
+        "„Classified.“",
+        "„Money.“",
+        "„Suits.“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Erst spät kommt heraus: P.L.E.A.S.E. steht für „Provide Legal Exculpation And Sign Everything“ – Barney ist der Sündenbock seiner Firma."
+    },
+    {
+      "id": "core.himym.h35",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Unter welchem Künstlernamen tritt Barneys Verlobte Quinn im Stripclub auf?",
+      "options": [
+        "Destiny",
+        "Karma",
+        "Candy",
+        "Diamond"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Quinn heißt im Club „Karma“ – für Barney ein passender Name angesichts seiner Vergangenheit."
+    },
+    {
+      "id": "core.himym.h36",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie nennt Barney die Frau, mit der er im Finale ein Kind bekommt?",
+      "options": [
+        "„Nummer 7“",
+        "„Nummer 100“",
+        "„Nummer 31“",
+        "„Nummer 12“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Barney versucht einen „perfekten Monat“ mit 31 Frauen in 31 Tagen. Die letzte davon wird schwanger."
+    },
+    {
+      "id": "core.himym.h37",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "places",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wofür steht der angeblich schicke Stadtteil „DoWiSeTrePla“, in dem Marshall und Lily eine Wohnung kaufen?",
+      "options": [
+        "Down West Seventh Tree Plaza",
+        "Downtown Williamsburg Seaside Terrace Place",
+        "Dock West Second Train Platform",
+        "Downwind of the Sewage Treatment Plant"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Makler verkauft das Viertel als Trend-Lage – tatsächlich liegt es im Geruch einer Kläranlage."
+    },
+    {
+      "id": "core.himym.h38",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie wollen Ted und Barney ihre eigene Traumbar nennen?",
+      "options": [
+        "Puzzles",
+        "Legendary",
+        "The Bro Zone",
+        "Mosbius Bar"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Witz: Das Rätsel („Puzzle“) ist, warum die Bar Puzzles heißt."
+    },
+    {
+      "id": "core.himym.h39",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "An welcher Universität lernen sich Ted und Marshall kennen?",
+      "options": [
+        "Columbia University",
+        "Wesleyan University",
+        "Yale University",
+        "University of Minnesota"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ted, Marshall und Lily studierten an der Wesleyan University in Connecticut."
+    },
+    {
+      "id": "core.himym.h40",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welchen Showmaster hält Barney als Kind für seinen Vater?",
+      "options": [
+        "Pat Sajak",
+        "Alex Trebek",
+        "Bob Barker",
+        "Regis Philbin"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Barney tritt deshalb in „The Price Is Right“ auf, um Bob Barker zu treffen – und gewinnt alles."
+    },
+    {
+      "id": "core.himym.h41",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher bekannte Modeberater spielt sich selbst als Barneys Schneider?",
+      "options": [
+        "Guido Maria Kretschmer",
+        "Carson Kressley",
+        "Isaac Mizrahi",
+        "Tim Gunn"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Tim Gunn aus „Project Runway“ ist in der Serie für Barneys maßgeschneiderte Anzüge zuständig."
+    },
+    {
+      "id": "core.himym.h42",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer spielt Marshalls Vater Marvin Eriksen Sr.?",
+      "options": [
+        "Bill Fagerbakke",
+        "Fred Willard",
+        "Ray Wise",
+        "Bob Odenkirk"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bill Fagerbakke ist im Original auch die Stimme von Patrick Star aus „SpongeBob Schwammkopf“."
+    },
+    {
+      "id": "core.himym.h43",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer spielt Naomi, die Frau im Kürbis-Kostüm, auf die Ted jahrelang wartet?",
+      "options": [
+        "Mandy Moore",
+        "Katie Holmes",
+        "Rachel Bilson",
+        "Jessica Alba"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In „The Slutty Pumpkin Returns“ trifft Ted Naomi endlich wieder – mit ernüchterndem Ergebnis."
+    },
+    {
+      "id": "core.himym.h44",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Popstar spielt Robins argentinischen Freund Gael?",
+      "options": [
+        "Ricky Martin",
+        "Marc Anthony",
+        "Enrique Iglesias",
+        "Pitbull"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Gael ist ein lässiger Reisender, den Robin aus dem Urlaub mitbringt – sehr zum Ärger von Ted."
+    },
+    {
+      "id": "core.himym.h45",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer spielt Barneys Halbbruder James?",
+      "options": [
+        "Taye Diggs",
+        "Terrence Howard",
+        "Donald Faison",
+        "Wayne Brady"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Wayne Brady ist vor allem als Improvisationskomiker aus „Whose Line Is It Anyway?“ bekannt."
+    },
+    {
+      "id": "core.himym.h46",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer spielt Teds Sohn Luke in der Rahmenhandlung?",
+      "options": [
+        "David Henrie",
+        "Cole Sprouse",
+        "Nick Jonas",
+        "Josh Hutcherson"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "David Henrie war als Justin Russo in „Die Zauberer vom Waverly Place“ bekannt. Penny wird von Lyndsy Fonseca gespielt."
+    },
+    {
+      "id": "core.himym.h47",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer spricht im Spin-off „How I Met Your Father“ die erzählende ältere Sophie?",
+      "options": [
+        "Sarah Jessica Parker",
+        "Kim Cattrall",
+        "Cynthia Nixon",
+        "Lisa Kudrow"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Kim Cattrall, bekannt als Samantha aus „Sex and the City“, übernimmt die Rolle des Future Ted im Spin-off."
+    },
+    {
+      "id": "core.himym.h48",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wo macht Ted Tracy den Heiratsantrag?",
+      "options": [
+        "Im MacLaren's",
+        "Auf dem Dach seines alten Wohnhauses",
+        "Am Leuchtturm von Farhampton",
+        "Am Bahnhof von Farhampton"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Leuchtturm von Farhampton ist ein wiederkehrender Ort der letzten Staffel – dort hält Ted 2015 um Tracys Hand an."
+    },
+    {
+      "id": "core.himym.h49",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer spielt Lilys Vater Mickey Aldrin?",
+      "options": [
+        "Fred Armisen",
+        "Steve Buscemi",
+        "Michael McKean",
+        "Chris Elliott"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Chris Elliott ist der Vater von Abby Elliott, die in der Serie Teds Freundin Jeanette spielt."
+    },
+    {
+      "id": "core.himym.h50",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Lied singt die Mutter zur Ukulele für ihre verstorbene große Liebe?",
+      "options": [
+        "„La Vie en rose“",
+        "„Moon River“",
+        "„Can't Help Falling in Love“",
+        "„Somewhere Over the Rainbow“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Cristin Milioti sang „La Vie en rose“ in der Folge „How Your Mother Met Me“ selbst."
+    },
+    {
+      "id": "core.himym.m34",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Schicksalsschlag trifft Marshall in der sechsten Staffel völlig unerwartet?",
+      "options": [
+        "Sein Vater stirbt",
+        "Er verliert seinen Job bei der Bank",
+        "Lily verlässt ihn",
+        "Sein Elternhaus brennt ab"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Am Ende der Folge „Bad News“ sagt Lily Marshall unter Tränen, dass sein Vater Marvin an einem Herzinfarkt gestorben ist."
+    },
+    {
+      "id": "core.himym.m36",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Warum wurde Robin von ihrem Vater wie ein Junge erzogen?",
+      "options": [
+        "Sie hatte drei ältere Brüder",
+        "Ihre Mutter war Eishockeytrainerin",
+        "Er hatte sich einen Sohn gewünscht",
+        "Sie sollte Holzfällerin werden"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Robin Scherbatsky Sr. wollte unbedingt einen Sohn und brachte Robin Jagen, Eishockey und Whisky bei."
+    },
+    {
+      "id": "core.himym.m38",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Tier wohnte an einem von Teds Geburtstagen im Badezimmer der Wohnung?",
+      "options": [
+        "Ein Schwein",
+        "Eine Ziege",
+        "Ein Huhn",
+        "Ein Lama"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In „The Goat“ korrigiert Future Ted sich: Die Ziege, die Lily bei sich aufgenommen hatte, gehörte zu seinem 31. und nicht zu seinem 30. Geburtstag."
+    },
+    {
+      "id": "core.himym.m42",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer spielt Amy, mit der Ted nach der Trennung von Robin um die Häuser zieht?",
+      "options": [
+        "Hilary Duff",
+        "Jessica Simpson",
+        "Mandy Moore",
+        "Avril Lavigne"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Mandy Moore spielt in „Wait for It“ die wilde Amy – die Nacht mit ihr endet mit Teds Tattoo am unteren Rücken."
+    },
+    {
+      "id": "core.himym.m44",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Schauspielerin spielt Barneys Mutter?",
+      "options": [
+        "Kathy Bates",
+        "Jessica Lange",
+        "Swoosie Kurtz",
+        "Frances Conroy"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Frances Conroy wurde vorher als Ruth Fisher in „Six Feet Under“ bekannt."
+    },
+    {
+      "id": "core.himym.m45",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Schauspielerin spielt Teds Tochter, die auf der Couch zuhört?",
+      "options": [
+        "Ashley Benson",
+        "Lucy Hale",
+        "Kaley Cuoco",
+        "Lyndsy Fonseca"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Lyndsy Fonseca und David Henrie spielen Teds Kinder. Ihre Schlussszene wurde schon 2006 gedreht, damit die beiden im Finale nicht zu alt wirken."
+    },
+    {
+      "id": "core.himym.m46",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer spielt Cindy, die Mitbewohnerin der Mutter?",
+      "options": [
+        "Mischa Barton",
+        "Alexis Bledel",
+        "Rachel Bilson",
+        "Kristen Bell"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Rachel Bilson („O.C., California“) spielt Cindy, mit der Ted kurz ausgeht, bevor er die Mutter kennt."
+    },
+    {
+      "id": "core.himym.m51",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der Film, in dem Stellas Freund Tony Ted als Bösewicht darstellt?",
+      "options": [
+        "„The Runaway Groom“",
+        "„The Wedding Bride“",
+        "„Left at the Altar“",
+        "„The Best Man“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Tony verarbeitet die Geschichte aus seiner Sicht. Ted wird darin zum pedantischen „Jed Mosely“."
+    },
+    {
+      "id": "core.himym.m52",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie macht Ted mit seiner Freundin Natalie Schluss?",
+      "options": [
+        "Auf ihrem Anrufbeantworter an ihrem Geburtstag",
+        "Per SMS mitten in der Nacht",
+        "Mit einem Brief in ihrem Briefkasten",
+        "Über Barney als Boten"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Als Ted es später noch einmal mit ihr versucht und wieder Schluss macht, verprügelt Natalie ihn in einem Restaurant."
+    },
+    {
+      "id": "core.himym.m55",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Rechtsgebiet will Marshall eigentlich als Anwalt arbeiten?",
+      "options": [
+        "Umweltrecht",
+        "Strafrecht",
+        "Familienrecht",
+        "Steuerrecht"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Marshall will die Umwelt retten, landet aber zunächst bei einer großen Kanzlei und der Goliath National Bank."
+    },
+    {
+      "id": "core.himym.m57",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welches Land möchte Lily mit ihrer Familie in der neunten Staffel ziehen?",
+      "options": [
+        "Frankreich",
+        "Spanien",
+        "Japan",
+        "Italien"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Lily soll für The Captain in Rom als Kunstberaterin arbeiten – Marshall nimmt heimlich ein Richteramt an, was zu Streit führt."
+    },
+    {
+      "id": "core.himym.m59",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie lange hält die Ehe von Barney und Robin laut Finale?",
+      "options": [
+        "Ein Jahr",
+        "Drei Jahre",
+        "Fünf Jahre",
+        "Zehn Jahre"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Robins Job als Reporterin führt beide um die Welt. Nach drei Jahren lassen sie sich scheiden."
+    },
+    {
+      "id": "core.himym.m60",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ist an der Hochzeit von Ted und Tracy besonders?",
+      "options": [
+        "Die beiden haben zu dem Zeitpunkt schon zwei Kinder",
+        "Sie heiraten im MacLaren's",
+        "Barney traut die beiden",
+        "Sie heiraten am Bahnhof von Farhampton"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ted und Tracy verloben sich, bekommen Penny und Luke und heiraten erst Jahre später – die Kinder sind bei der Trauung dabei."
+    },
+    {
+      "id": "core.himym.m61",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt der erzählende Ted eine Frau, deren Namen er vergessen hat?",
+      "options": [
+        "„Blah Blah“",
+        "„Sowieso“",
+        "„Tante X“",
+        "„Miss Mystery“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ted weiß nicht mehr, wie sie hieß, also nennt er die Online-Bekanntschaft einfach „Blah Blah“."
+    },
+    {
+      "id": "core.himym.m63",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was werfen Teds Kinder ihrem Vater am Ende der Erzählung vor?",
+      "options": [
+        "Dass er die Hälfte erfunden hat",
+        "Dass die Geschichte viel zu kurz war",
+        "Dass die Geschichte eigentlich von Robin handelt",
+        "Dass Barney die Hauptfigur ist"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Kinder merken, dass ihre Mutter kaum vorkommt, und ermuntern Ted, Robin um ein Date zu bitten."
+    },
+    {
+      "id": "core.himym.m64",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Late-Night-Bandleader schwärmte Robin als Teenager obsessiv?",
+      "options": [
+        "Max Weinberg",
+        "Paul Shaffer",
+        "Doc Severinsen",
+        "Kevin Eubanks"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In der Folge „P.S. I Love You“ kommt heraus, dass Robin dem Bandleader von David Letterman einst nachstellte."
+    },
+    {
+      "id": "core.himym.m65",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Song singt Marshall, um Barney mit der nächsten Ohrfeige zu quälen?",
+      "options": [
+        "„Slap Happy“",
+        "„You Just Got Slapped“",
+        "„Hit Me Baby One More Time“",
+        "„The Slap Song“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Marshall singt das selbst getextete Lied am Klavier, nachdem er Barney geohrfeigt hat."
+    },
+    {
+      "id": "core.himym.m67",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Veranstaltung besucht die Clique lieber als eine elegante Party der High Society?",
+      "options": [
+        "„Monster Truck Madness“",
+        "„Zombies vs. Ninjas“",
+        "„Laser Battle Royale“",
+        "„Robots vs. Wrestlers“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ted will sich in der feinen Gesellschaft etablieren – entscheidet sich am Ende aber doch für Roboter gegen Wrestler."
+    },
+    {
+      "id": "core.himym.m70",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was besagt Teds „Platinum Rule“?",
+      "options": [
+        "Nie beim ersten Date über Exfreunde reden",
+        "Nie etwas mit jemandem anfangen, den man regelmäßig sieht",
+        "Immer bezahlen, wenn man eingeladen hat",
+        "Nie jemanden aus dem MacLaren's daten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ted erklärt die Regel ausführlich – und bricht sie trotzdem mit seiner Hautärztin Stella."
+    },
+    {
+      "id": "core.himym.m71",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was rufen Marshall und Lily, wenn sie einen Streit unterbrechen wollen?",
+      "options": [
+        "„Pause!“",
+        "„Time out!“",
+        "„Stopp!“",
+        "„Waffenstillstand!“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Mit „Pause“ legen die beiden Streitereien auf Eis – in der neunten Staffel dauert eine solche Pause fast die ganze Fahrt nach Farhampton."
+    },
+    {
+      "id": "core.himym.m72",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "places",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Teil Manhattans liegen Teds Wohnung und das MacLaren's?",
+      "options": [
+        "Greenwich Village",
+        "Lower East Side",
+        "Harlem",
+        "Upper West Side"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ted, Marshall und Lily wohnen direkt über dem MacLaren's auf der Upper West Side."
+    },
+    {
+      "id": "core.himym.m74",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Durch welche Serie wurde Barney-Darsteller Neil Patrick Harris als Teenager berühmt?",
+      "options": [
+        "„Doogie Howser, M.D.“",
+        "„Saved by the Bell“",
+        "„Wunderbare Jahre“",
+        "„Full House“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Als Doogie Howser spielte er ein 16-jähriges Medizin-Wunderkind. In HIMYM spielt er zudem eine überzogene Version von sich selbst."
+    },
+    {
+      "id": "core.himym.m75",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bei welchem Film schrieb Marshall-Darsteller Jason Segel 2011 das Drehbuch mit und spielte die Hauptrolle?",
+      "options": [
+        "„Die Muppets“",
+        "„Superbad“",
+        "„Bad Teacher“",
+        "„Zeit der Kannibalen“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Jason Segel ist großer Muppets-Fan und holte die Puppen mit „Die Muppets“ zurück ins Kino."
+    },
+    {
+      "id": "core.himym.m76",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Filmreihe spielte Lily-Darstellerin Alyson Hannigan die Bandcamp-erfahrene Michelle?",
+      "options": [
+        "„Scary Movie“",
+        "„Road Trip“",
+        "„Final Destination“",
+        "„American Pie“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Alyson Hannigan wurde außerdem als Willow in „Buffy – Im Bann der Dämonen“ bekannt."
+    },
+    {
+      "id": "core.himym.m77",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Rolle spielt Robin-Darstellerin Cobie Smulders im Marvel-Universum?",
+      "options": [
+        "Peggy Carter",
+        "Natasha Romanoff",
+        "Maria Hill",
+        "Sharon Carter"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Cobie Smulders ist als S.H.I.E.L.D.-Agentin Maria Hill unter anderem in „The Avengers“ zu sehen."
+    },
+    {
+      "id": "core.himym.m78",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie lange dauert Teds erstes Date mit Stella?",
+      "options": [
+        "Zehn Minuten",
+        "Zwei Minuten",
+        "Eine halbe Stunde",
+        "Eine Stunde"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Weil Stella keine Zeit hat, packt Ted ein ganzes Date in zwei Minuten – samt Essen, Film und Taxifahrt."
+    },
+    {
+      "id": "core.himym.m79",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was macht Barney, obwohl er überhaupt nicht dafür trainiert hat?",
+      "options": [
+        "Er besteigt den Mount Everest",
+        "Er läuft den New-York-Marathon",
+        "Er schwimmt um Manhattan",
+        "Er fährt ein Radrennen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Marshall hatte trainiert, verletzt sich aber. Barney läuft für ihn – danach kann er in der U-Bahn nicht mehr aufstehen."
+    },
+    {
+      "id": "core.himym.m80",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Wort setzt Future Ted ein, statt das Schimpfwort zu wiederholen, mit dem er Lily einmal bezeichnet hat?",
+      "options": [
+        "„Grinch“",
+        "„Scrooge“",
+        "„Hexe“",
+        "„Biest“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In „How Lily Stole Christmas“ ersetzt Ted das Wort kinderfreundlich durch „Grinch“ – Lily ist trotzdem tief gekränkt."
+    },
+    {
+      "id": "core.himym.m81",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was hat Barney seiner Mutter jahrelang vorgespielt?",
+      "options": [
+        "Dass er Arzt ist",
+        "Dass er in Paris lebt",
+        "Dass er Millionär ist",
+        "Dass er Frau und Sohn hat"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Für seine Mutter engagiert Barney Schauspieler, die seine Ehefrau Betty und seinen Sohn Tyler spielen."
+    },
+    {
+      "id": "core.himym.m82",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Unter welchem Spitznamen ist Teds Schulfreund aus Ohio bekannt?",
+      "options": [
+        "Smiley",
+        "Crunchy",
+        "Punchy",
+        "Slappy"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Punchy und Ted verbindet die Liebe zu den Cleveland Browns. Ted ist bei Punchys Hochzeit Trauzeuge."
+    },
+    {
+      "id": "core.himym.m84",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt die Clique das Phänomen, in alte Verhaltensmuster zu fallen, sobald man Menschen von früher trifft?",
+      "options": [
+        "Retrosis",
+        "Revertigo",
+        "Flashbackitis",
+        "Déjà-Ted"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In der gleichnamigen Folge verfallen die Freunde in ihre alten Rollen, sobald sie alte Bekannte treffen."
+    },
+    {
+      "id": "core.himym.m85",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt Teds Liste mit Dingen, für die er inzwischen zu alt ist?",
+      "options": [
+        "Die Murtaugh-Liste",
+        "Die Mosby-Liste",
+        "Die Rentner-Liste",
+        "Die Late-Night-Liste"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Benannt nach Roger Murtaugh aus „Lethal Weapon“, der ständig sagt, er sei zu alt für diesen Mist."
+    },
+    {
+      "id": "core.himym.m87",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer spielt Robins Kollegen Sandy Rivers und ist privat mit Lily-Darstellerin Alyson Hannigan verheiratet?",
+      "options": [
+        "David Boreanaz",
+        "Nicholas Brendon",
+        "Alexis Denisof",
+        "James Marsters"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Hannigan und Denisof lernten sich bei „Buffy“ kennen und sind seit 2003 verheiratet (Stand: 2025)."
+    },
+    {
+      "id": "core.himym.m89",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen zweiten Vornamen bekommt der erste Sohn von Marshall und Lily?",
+      "options": [
+        "Waitforit",
+        "Legendary",
+        "Barney",
+        "Awesome"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Marvin „Waitforit“ Eriksen – der Name ist eine Anspielung auf Barneys berühmtes „Legen… wait for it… dary“."
+    },
+    {
+      "id": "core.himym.m90",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "show_facts",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Buch aus der Serie wurde tatsächlich veröffentlicht?",
+      "options": [
+        "„The Mosby Guide to Architecture“",
+        "„Lily's Art Book“",
+        "„The Fiero Manual“",
+        "„The Bro Code“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„The Bro Code“ erschien 2008 unter Barney Stinsons Namen und wurde ein Bestseller."
+    },
+    {
+      "id": "core.himym.m91",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Kinder-TV-Serie trat Robin Sparkles mit Jessica Glitter auf?",
+      "options": [
+        "„Galaxy Girls“",
+        "„Star Kids“",
+        "„Space Teens“",
+        "„Mall Rats“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In „Space Teens“ lösten Robin und Jessica Glitter Rätsel – mit erstaunlich zweideutigen Liedtexten."
+    },
+    {
+      "id": "core.himym.e101",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist das Besondere an der Folge „Bedtime Stories“ aus der neunten Staffel?",
+      "options": [
+        "Die ganze Folge ist in Reimen erzählt",
+        "Die ganze Folge ist ein Musical",
+        "Die Handlung läuft rückwärts ab",
+        "In der Folge wird kein einziges Wort gesprochen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Marshall erzählt seinem kleinen Sohn im Bus Gutenachtgeschichten über die Clique – durchgehend in gereimten Versen."
+    },
+    {
+      "id": "core.himym.e102",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt die Clique Fremde, die einem von ihnen zum Verwechseln ähnlich sehen?",
+      "options": [
+        "Klone",
+        "Doppelgänger",
+        "Zwillinge",
+        "Spiegelbilder"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In der fünften Staffel entdecken die Freunde überall in New York Doppelgänger von sich selbst – ein Running Gag der ganzen Staffel."
+    },
+    {
+      "id": "core.himym.m92",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was passiert in der Folge „Arrivederci, Fiero“?",
+      "options": [
+        "Marshall verkauft sein Auto an Barney",
+        "Marshalls Auto wird in Chicago gestohlen",
+        "Marshalls Auto gibt kurz nach 200.000 Meilen den Geist auf",
+        "Ted fährt Marshalls Auto zu Schrott"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Pontiac Fiero knackt die 200.000-Meilen-Marke und geht kurz darauf endgültig kaputt. In Rückblenden erzählt die Folge, was die Freunde in dem Wagen erlebt haben."
+    },
+    {
+      "id": "core.himym.m93",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche nervige Angewohnheit wird Lily in der Folge „Spoiler Alert“ vorgehalten?",
+      "options": [
+        "Sie redet im Kino",
+        "Sie summt beim Essen",
+        "Sie kommt immer zu spät",
+        "Sie kaut laut"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Nachdem die Freunde Ted auf eine Macke seiner Freundin Cathy hingewiesen haben, fallen plötzlich allen die Marotten der anderen auf – und lassen sich nicht mehr übersehen."
+    },
+    {
+      "id": "core.himym.m94",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer spielt Robins strengen Vater Robin Scherbatsky Sr.?",
+      "options": [
+        "Kyle Chandler",
+        "Ray Wise",
+        "Tom Selleck",
+        "Ed Harris"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ray Wise wurde vor allem als Leland Palmer in David Lynchs „Twin Peaks“ bekannt."
+    },
+    {
+      "id": "core.himym.m95",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche britische Komikerin spielt in der neunten Staffel Robins Mutter Genevieve?",
+      "options": [
+        "Jennifer Saunders",
+        "Emma Thompson",
+        "Tracey Ullman",
+        "Julie Walters"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Tracey Ullman hatte in den USA eigene Sketch-Shows – in der „Tracey Ullman Show“ hatten einst die Simpsons ihre ersten Auftritte."
+    },
+    {
+      "id": "core.himym.m96",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer spielt Robins jüngere Schwester Katie, die Robin in New York besucht?",
+      "options": [
+        "Emma Roberts",
+        "Vanessa Hudgens",
+        "Hayden Panettiere",
+        "Lucy Hale"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Lucy Hale wurde kurz darauf als Aria Montgomery in „Pretty Little Liars“ bekannt."
+    },
+    {
+      "id": "core.himym.m97",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer spielt Teds Freundin Victoria?",
+      "options": [
+        "Ashley Williams",
+        "Ashley Judd",
+        "Michelle Williams",
+        "Kristen Bell"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ashley Williams spielt Victoria in der ersten Staffel und kehrt in der siebten Staffel noch einmal in die Serie zurück."
+    },
+    {
+      "id": "core.himym.m98",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer spielt Barneys Verlobte Quinn?",
+      "options": [
+        "Kristen Bell",
+        "Becki Newton",
+        "Jenna Fischer",
+        "Christina Hendricks"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Becki Newton war vorher als intrigante Amanda in „Alles Betty!“ („Ugly Betty“) zu sehen."
+    },
+    {
+      "id": "core.himym.m99",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer spielt Nora, mit der Barney in der sechsten und siebten Staffel eine ernsthafte Beziehung versucht?",
+      "options": [
+        "Freida Pinto",
+        "Golshifteh Farahani",
+        "Nazanin Boniadi",
+        "Sarah Shahi"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die britisch-iranische Schauspielerin Nazanin Boniadi spielte später unter anderem in „Homeland“ mit."
+    },
+    {
+      "id": "core.himym.m100",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer spielt Marshalls muskulösen Studienfreund Brad?",
+      "options": [
+        "Channing Tatum",
+        "Chris Pratt",
+        "Taylor Kitsch",
+        "Joe Manganiello"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Joe Manganiello wurde später als Werwolf Alcide in „True Blood“ und durch „Magic Mike“ bekannt."
+    },
+    {
+      "id": "core.himym.m101",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer spielt Teds Vater Alfred Mosby?",
+      "options": [
+        "Michael Gross",
+        "Alan Alda",
+        "Ted Danson",
+        "Fred Willard"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Michael Gross war in den 1980ern als Familienvater Steven Keaton in „Familienbande“ („Family Ties“) berühmt geworden."
+    },
+    {
+      "id": "core.himym.m102",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer spielt Teds Schwester Heather?",
+      "options": [
+        "Jenna Fischer",
+        "Busy Philipps",
+        "Kaley Cuoco",
+        "Zooey Deschanel"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Busy Philipps kannte man aus „Dawson's Creek“ und später aus „Cougar Town“."
+    },
+    {
+      "id": "core.himym.m103",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Brüder hat Marshall?",
+      "options": [
+        "Keinen",
+        "Einen",
+        "Zwei",
+        "Vier"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Marshall hat zwei Brüder, Marvin Jr. und Marcus. Bei Familienfeiern in Minnesota geht es entsprechend turbulent zu."
+    },
+    {
+      "id": "core.himym.m104",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Beruf hat Lilys Doppelgängerin, die die Freunde in der fünften Staffel entdecken?",
+      "options": [
+        "Polizistin",
+        "Nonne",
+        "Kellnerin",
+        "Stripperin"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Stripper Lily“ gehört zu den Doppelgängern der fünften Staffel – neben „Lesbian Robin“ und „Moustache Marshall“."
+    },
+    {
+      "id": "core.himym.m105",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wozu erstellt Barney in der Folge „The Bracket“ eine Turniertabelle mit früheren Eroberungen?",
+      "options": [
+        "Um herauszufinden, welche von ihnen ihn sabotiert",
+        "Um die schönste Frau seines Lebens zu küren",
+        "Für eine Wette mit Marshall um viel Geld",
+        "Um eine Gästeliste für seine Party zu erstellen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Eine Unbekannte vermasselt Barney ständig seine Flirts. Mit einer Tabelle im Stil des Basketball-Turniers „March Madness“ will er die Täterin finden."
+    },
+    {
+      "id": "core.himym.m106",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wo lernt Ted seine Freundin Victoria kennen?",
+      "options": [
+        "In einem Café, in dem sie Kellnerin ist",
+        "In einer Vorlesung an der Universität",
+        "Auf einer Hochzeit, für die sie die Torte gemacht hat",
+        "Im Wartezimmer einer Arztpraxis"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Victoria ist Konditorin und hat die Hochzeitstorte gemacht. Ted verbringt den Abend der Feier mit ihr."
+    },
+    {
+      "id": "core.himym.m107",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer spielt Barneys Halbschwester Carly?",
+      "options": [
+        "Ashley Tisdale",
+        "Shay Mitchell",
+        "Kaley Cuoco",
+        "Ashley Benson"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Carly ist die Tochter von Barneys Vater Jerome. Ashley Benson spielte Hanna in „Pretty Little Liars“."
+    },
+    {
+      "id": "core.himym.m108",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "episodes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was stellt Lily in der Folge „Jenkins“ über die Person namens Jenkins fest, von der Marshall aus dem Büro ständig erzählt?",
+      "options": [
+        "Jenkins ist eine attraktive Frau",
+        "Jenkins ist Marshalls neuer Chef",
+        "Jenkins ist Barneys Halbbruder",
+        "Jenkins ist erst 16 Jahre alt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Lily hatte sich unter Jenkins einen Mann vorgestellt. Als sie die Kollegin kennenlernt, ist es mit ihrer Gelassenheit vorbei."
+    },
+    {
+      "id": "core.himym.m109",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche spätere „Glee“-Darstellerin spielt Mary, die Barney Ted in der ersten Staffel als angebliche Prostituierte vorstellt?",
+      "options": [
+        "Lea Michele",
+        "Jayma Mays",
+        "Jane Lynch",
+        "Dianna Agron"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mary ist in Wahrheit Anwaltsgehilfin – daher der Folgentitel „Mary the Paralegal“. In „Glee“ spielte Jayma Mays die Vertrauenslehrerin Emma."
+    },
+    {
+      "id": "core.himym.m110",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer spielt Marshalls Mutter Judy?",
+      "options": [
+        "Kathy Bates",
+        "Swoosie Kurtz",
+        "Suzie Plakson",
+        "Jean Smart"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Suzie Plakson war vorher in „Star Trek: The Next Generation“ als Klingonin K'Ehleyr zu sehen."
+    },
+    {
+      "id": "core.himym.m111",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bei welchem Nachrichtensender arbeitet Robin ab der sechsten Staffel?",
+      "options": [
+        "Global Daily Network",
+        "Channel 5 New York",
+        "Atlantic News Today",
+        "World Wide News"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Robin fängt bei World Wide News als Rechercheurin an und arbeitet sich von dort weiter nach oben."
+    },
+    {
+      "id": "core.himym.m112",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was besagt Teds „Dobler-Dahmer-Theorie“?",
+      "options": [
+        "Eine große romantische Geste wirkt nur romantisch, wenn das Interesse gegenseitig ist – sonst wirkt sie unheimlich",
+        "Wer zuerst „Ich liebe dich“ sagt, hat in der Beziehung verloren",
+        "Ein Date ist nur gut, wenn es nach Mitternacht endet",
+        "Ex-Partner von Freunden sind nach zwei Jahren wieder erlaubt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Benannt ist die Theorie nach dem verliebten Lloyd Dobler aus „Teen Lover“ („Say Anything“) und dem Serienmörder Jeffrey Dahmer."
+    },
+    {
+      "id": "core.himym.m113",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "figures",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt Teds Mutter mit Vornamen?",
+      "options": [
+        "Margaret",
+        "Virginia",
+        "Eleanor",
+        "Dorothy"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Virginia Mosby wird von Cristine Rose gespielt, die man auch als Angela Petrelli aus „Heroes“ kennt."
+    },
+    {
+      "id": "core.himym.m114",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Film drehte der Ted-Darsteller 2010 als Drehbuchautor, Regisseur und Hauptdarsteller?",
+      "options": [
+        "„Garden State“",
+        "„(500) Days of Summer“",
+        "„Happythankyoumoreplease“",
+        "„Begin Again“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Josh Radnors Regiedebüt gewann 2010 beim Sundance Film Festival den Publikumspreis."
+    },
+    {
+      "id": "core.himym.m115",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Serie spielte die Darstellerin der Mutter 2024 die Gangsterin Sofia Falcone?",
+      "options": [
+        "„Peaky Blinders“",
+        "„Daredevil“",
+        "„Boardwalk Empire“",
+        "„The Penguin“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Cristin Milioti spielte in der HBO-Serie aus dem Batman-Universum an der Seite von Colin Farrell."
+    },
+    {
+      "id": "core.himym.m116",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "show_facts",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was enthält die DVD-Box der neunten Staffel als besonderes Extra?",
+      "options": [
+        "Ein alternatives Ende der Serie",
+        "Eine komplett animierte Bonusfolge",
+        "Eine Folge, in der Future Ted nur ohne Bild erzählt",
+        "Ein Musical-Special mit allen Darstellern"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nach der heftigen Kritik am Finale gibt es auf DVD eine Schnittfassung, die mit Teds Kennenlernen der Mutter endet."
+    },
+    {
+      "id": "core.himym.m117",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "show_facts",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Schauspielerin sollte 2014 die Hauptrolle im Spin-off „How I Met Your Dad“ spielen, das nie in Serie ging?",
+      "options": [
+        "Emma Stone",
+        "Greta Gerwig",
+        "Zooey Deschanel",
+        "Anna Kendrick"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "CBS bestellte nach dem Pilotfilm keine Staffel. Erst 2022 entstand mit „How I Met Your Father“ ein Spin-off mit anderer Besetzung."
+    },
+    {
+      "id": "core.himym.m118",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "places",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche echte Kneipe in Midtown Manhattan diente als Vorbild für die Stammkneipe der Clique?",
+      "options": [
+        "P. J. Clarke's",
+        "The Dead Rabbit",
+        "McGee's Pub",
+        "McSorley's Old Ale House"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Serienerfinder arbeiteten früher bei der „Late Show with David Letterman“ in der Nähe und verbrachten viele Abende im McGee's."
+    },
+    {
+      "id": "core.himym.m119",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "finale",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wobei sieht man das Gesicht der Mutter am Ende der achten Staffel zum ersten Mal?",
+      "options": [
+        "Bei einem Konzert ihrer Band",
+        "In einer Vorlesung",
+        "Beim Essen in einem Restaurant",
+        "Beim Kauf einer Fahrkarte"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Mit ihrem Bass-Koffer kauft sie ein Ticket nach Farhampton – erst danach beginnt die letzte Staffel."
+    },
+    {
+      "id": "core.himym.m120",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Broadway-Rolle gewann der Barney-Darsteller 2014 einen Tony Award?",
+      "options": [
+        "Hedwig in „Hedwig and the Angry Inch“",
+        "Der Conférencier in „Cabaret“",
+        "Max Bialystock in „The Producers“",
+        "Sweeney Todd in „Sweeney Todd“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Neil Patrick Harris spielte die Titelrolle des Rock-Musicals und wurde als bester Hauptdarsteller in einem Musical ausgezeichnet."
+    },
+    {
+      "id": "core.himym.m121",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Talkshow-Moderatorin spielt Daphne, mit der Marshall in der neunten Staffel im Mietwagen zur Hochzeit von Barney und Robin fährt?",
+      "options": [
+        "Whoopi Goldberg",
+        "Wanda Sykes",
+        "Sherri Shepherd",
+        "Queen Latifah"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sherri Shepherd war viele Jahre Co-Moderatorin der Talkshow „The View“."
+    },
+    {
+      "id": "core.himym.m122",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Kultserie über Highschool-Außenseiter spielte der Marshall-Darsteller 1999 den Schlagzeuger Nick?",
+      "options": [
+        "„Dawson's Creek“",
+        "„Die wilden Siebziger“",
+        "„Willkommen im Leben“",
+        "„Freaks and Geeks“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Serie von Paul Feig und Judd Apatow lief nur eine Staffel, machte aber auch Seth Rogen und James Franco bekannt."
+    }
+  ]
+}

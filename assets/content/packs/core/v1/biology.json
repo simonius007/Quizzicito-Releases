@@ -1,0 +1,4703 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "questions": [
+    {
+      "id": "core.biology.e01",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Organ pumpt das Blut durch den Körper?",
+      "options": [
+        "Herz",
+        "Lunge",
+        "Leber",
+        "Niere"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Herz schlägt in Ruhe etwa 60- bis 80-mal pro Minute – rund 100.000-mal am Tag."
+    },
+    {
+      "id": "core.biology.e02",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Zellorganell findet die Photosynthese statt?",
+      "options": [
+        "Mitochondrium",
+        "Chloroplast",
+        "Zellkern",
+        "Ribosom"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Chloroplasten enthalten das grüne Chlorophyll. Sie stammen vermutlich von einst freilebenden Cyanobakterien ab (Endosymbiontentheorie)."
+    },
+    {
+      "id": "core.biology.e03",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Gas nehmen Pflanzen für die Photosynthese aus der Luft auf?",
+      "options": [
+        "Sauerstoff",
+        "Stickstoff",
+        "Kohlenstoffdioxid",
+        "Wasserstoff"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Aus CO₂ und Wasser bauen Pflanzen mit Lichtenergie Traubenzucker auf – Sauerstoff entsteht dabei als Nebenprodukt."
+    },
+    {
+      "id": "core.biology.e04",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt der größte Knochen des menschlichen Körpers?",
+      "options": [
+        "Schienbein",
+        "Oberarmknochen",
+        "Wadenbein",
+        "Oberschenkelknochen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Oberschenkelknochen (Femur) ist der längste und stärkste Knochen. Der kleinste ist der Steigbügel im Mittelohr."
+    },
+    {
+      "id": "core.biology.e05",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "number_input",
+      "timeLimitSec": 20,
+      "prompt": "Aus wie vielen Hohlräumen (Vorhöfe und Kammern zusammen) besteht das menschliche Herz?",
+      "answer": {
+        "value": 4,
+        "tolerance": 0
+      },
+      "explanation": "Zwei Vorhöfe und zwei Kammern. Die linke Kammer pumpt Blut in den Körperkreislauf, die rechte in den Lungenkreislauf."
+    },
+    {
+      "id": "core.biology.e06",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches ist das größte heute lebende Tier?",
+      "options": [
+        "Blauwal",
+        "Afrikanischer Elefant",
+        "Walhai",
+        "Pottwal"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Blauwale werden bis etwa 30 m lang und deutlich über 100 Tonnen schwer. Der Walhai ist dagegen der größte Fisch."
+    },
+    {
+      "id": "core.biology.e07",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "number_input",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Beine hat ein ausgewachsenes Insekt?",
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "Insekten haben sechs Beine. Spinnen haben acht und gehören nicht zu den Insekten, sondern zu den Spinnentieren."
+    },
+    {
+      "id": "core.biology.e08",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "options": [
+        "Ribonukleinsäure",
+        "Desoxyaminosäure",
+        "Dinukleotidsäure",
+        "Desoxyribonukleinsäure"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Vom englischen „deoxyribonucleic acid“. Im Deutschen ist auch die Abkürzung DNS gebräuchlich."
+    },
+    {
+      "id": "core.biology.e09",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches ist das größte Organ des Menschen?",
+      "options": [
+        "Leber",
+        "Haut",
+        "Lunge",
+        "Gehirn"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Haut eines Erwachsenen bedeckt etwa 1,5–2 m². Die Leber ist das größte innere Organ."
+    },
+    {
+      "id": "core.biology.e10",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer veröffentlichte 1859 das Werk „Über die Entstehung der Arten“?",
+      "options": [
+        "Gregor Mendel",
+        "Louis Pasteur",
+        "Charles Darwin",
+        "Carl von Linné"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Alfred Russel Wallace kam unabhängig zu ähnlichen Ideen – beide Theorien wurden 1858 gemeinsam vorgestellt."
+    },
+    {
+      "id": "core.biology.e11",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Bestandteil des Blutes transportiert den größten Teil des Sauerstoffs?",
+      "options": [
+        "Weiße Blutkörperchen",
+        "Blutplättchen",
+        "Blutplasma",
+        "Rote Blutkörperchen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Rote Blutkörperchen (Erythrozyten) enthalten Hämoglobin, das Sauerstoff bindet und dem Blut seine rote Farbe gibt."
+    },
+    {
+      "id": "core.biology.e12",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Zu welcher Tiergruppe gehören Wale?",
+      "options": [
+        "Säugetiere",
+        "Fische",
+        "Reptilien",
+        "Amphibien"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wale atmen mit Lungen, sind gleichwarm und säugen ihre Jungen. Ihre nächsten Verwandten an Land sind Flusspferde."
+    },
+    {
+      "id": "core.biology.e13",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Säugetiere können aktiv fliegen?",
+      "options": [
+        "Gleithörnchen",
+        "Riesengleiter",
+        "Fledertiere (Fledermäuse und Flughunde)",
+        "Flugbeutler"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Fledertiere sind die einzigen Säugetiere mit echtem Schlagflug. Gleithörnchen, Riesengleiter und Flugbeutler können nur gleiten."
+    },
+    {
+      "id": "core.biology.e14",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man in der Ökologie Lebewesen, die ihre Nahrung durch Photosynthese selbst herstellen?",
+      "options": [
+        "Konsumenten",
+        "Produzenten",
+        "Destruenten",
+        "Parasiten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Produzenten bilden die Basis jeder Nahrungskette. Destruenten wie Pilze und Bakterien zersetzen tote Biomasse."
+    },
+    {
+      "id": "core.biology.e15",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Farbstoff macht Blätter grün?",
+      "options": [
+        "Chlorophyll",
+        "Carotin",
+        "Hämoglobin",
+        "Melanin"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Chlorophyll absorbiert vor allem rotes und blaues Licht und reflektiert grünes. Im Herbst wird es abgebaut – dann werden gelbe Carotinoide sichtbar."
+    },
+    {
+      "id": "core.biology.e16",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "number_input",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Zähne hat ein vollständiges bleibendes Gebiss eines Erwachsenen (mit Weisheitszähnen)?",
+      "answer": {
+        "value": 32,
+        "tolerance": 0
+      },
+      "explanation": "32 Zähne, davon 4 Weisheitszähne. Das Milchgebiss eines Kindes hat nur 20 Zähne."
+    },
+    {
+      "id": "core.biology.e17",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer entdeckte 1928 das Penicillin?",
+      "options": [
+        "Robert Koch",
+        "Louis Pasteur",
+        "Edward Jenner",
+        "Alexander Fleming"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Fleming bemerkte, dass ein Schimmelpilz (Penicillium) auf einer verunreinigten Petrischale die Bakterien abgetötet hatte."
+    },
+    {
+      "id": "core.biology.e18",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches ist das schnellste Landtier?",
+      "options": [
+        "Löwe",
+        "Gabelbock",
+        "Gepard",
+        "Springbock"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Geparden erreichen auf kurzen Sprints rund 100 km/h. Der Gabelbock kann hohes Tempo dafür viel länger durchhalten."
+    },
+    {
+      "id": "core.biology.e19",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Zellorganell wird oft als „Kraftwerk der Zelle“ bezeichnet?",
+      "options": [
+        "Golgi-Apparat",
+        "Mitochondrium",
+        "Lysosom",
+        "Zellkern"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mitochondrien erzeugen durch Zellatmung ATP. Sie besitzen eine eigene DNA, die beim Menschen praktisch nur über die Mutter vererbt wird."
+    },
+    {
+      "id": "core.biology.e20",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißen die kleinen Öffnungen auf der Blattunterseite, über die der Gasaustausch läuft?",
+      "options": [
+        "Spaltöffnungen",
+        "Lentizellen",
+        "Tracheen",
+        "Wurzelhaare"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Spaltöffnungen (Stomata) werden von zwei Schließzellen geöffnet und geschlossen. Über sie verdunstet auch Wasser (Transpiration)."
+    },
+    {
+      "id": "core.biology.e21",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die Umwandlung von der Raupe zum Schmetterling?",
+      "options": [
+        "Mitose",
+        "Mutation",
+        "Häutung",
+        "Metamorphose"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Schmetterlinge durchlaufen eine vollständige Metamorphose: Ei, Raupe, Puppe, Falter."
+    },
+    {
+      "id": "core.biology.e22",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Organ bildet das Hormon Insulin?",
+      "options": [
+        "Leber",
+        "Schilddrüse",
+        "Bauchspeicheldrüse",
+        "Milz"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Betazellen der Langerhans-Inseln in der Bauchspeicheldrüse geben Insulin ab, das den Blutzuckerspiegel senkt."
+    },
+    {
+      "id": "core.biology.e23",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Gestalt hat das DNA-Molekül?",
+      "options": [
+        "Einzelstrang",
+        "Doppelhelix",
+        "Dreifachhelix",
+        "Faltblatt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Watson und Crick beschrieben die Doppelhelix 1953 – entscheidend waren Röntgenaufnahmen von Rosalind Franklin."
+    },
+    {
+      "id": "core.biology.e24",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Vögel können als einzige gezielt rückwärts fliegen?",
+      "options": [
+        "Kolibris",
+        "Schwalben",
+        "Falken",
+        "Spechte"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Kolibris schlagen je nach Art bis zu rund 80-mal pro Sekunde mit den Flügeln – daher das typische Summen."
+    },
+    {
+      "id": "core.biology.e25",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man Tiere, die sowohl pflanzliche als auch tierische Nahrung fressen?",
+      "options": [
+        "Herbivoren",
+        "Karnivoren",
+        "Omnivoren",
+        "Detritivoren"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Allesfresser (Omnivoren) sind z. B. Bären, Wildschweine – und der Mensch."
+    },
+    {
+      "id": "core.biology.e26",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Organ filtert das Blut und bildet den Urin?",
+      "options": [
+        "Leber",
+        "Niere",
+        "Harnblase",
+        "Milz"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Nieren filtern täglich rund 180 Liter Primärharn, von dem nur etwa 1,5 Liter als Urin ausgeschieden werden."
+    },
+    {
+      "id": "core.biology.e27",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Womit atmen die meisten Fische?",
+      "options": [
+        "Lunge",
+        "Haut",
+        "Tracheen",
+        "Kiemen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Kiemen entziehen dem Wasser gelösten Sauerstoff. Lungenfische können zusätzlich Luft atmen."
+    },
+    {
+      "id": "core.biology.e28",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Pflanzenteil nimmt Wasser und Mineralstoffe aus dem Boden auf?",
+      "options": [
+        "Blatt",
+        "Stängel",
+        "Wurzel",
+        "Blüte"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Feine Wurzelhaare vergrößern die Oberfläche enorm – bei einer einzigen Roggenpflanze summieren sich die Wurzeln auf Hunderte Kilometer."
+    },
+    {
+      "id": "core.biology.e29",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer gilt mit seinen Kreuzungsversuchen an Erbsen als Begründer der Vererbungslehre?",
+      "options": [
+        "Gregor Mendel",
+        "Charles Darwin",
+        "Robert Hooke",
+        "Jean-Baptiste Lamarck"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Augustinermönch kreuzte in Brünn Tausende Erbsenpflanzen. Seine Regeln wurden erst um 1900 wiederentdeckt."
+    },
+    {
+      "id": "core.biology.e30",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Gegen welche Krankheitserreger wirken Antibiotika?",
+      "options": [
+        "Viren",
+        "Bakterien",
+        "Prionen",
+        "Allergene"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gegen Viren sind Antibiotika wirkungslos – deshalb helfen sie bei einer gewöhnlichen Erkältung nicht."
+    },
+    {
+      "id": "core.biology.e31",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Säugetiere legt Eier?",
+      "options": [
+        "Gürteltier",
+        "Faultier",
+        "Erdferkel",
+        "Schnabeltier"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Schnabeltier und Ameisenigel sind Kloakentiere – die einzigen eierlegenden Säugetiere."
+    },
+    {
+      "id": "core.biology.e32",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Sinnesorgan sitzen Stäbchen und Zapfen?",
+      "options": [
+        "Ohr",
+        "Nase",
+        "Auge",
+        "Zunge"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Zapfen in der Netzhaut ermöglichen das Farbsehen, die lichtempfindlicheren Stäbchen das Sehen in der Dämmerung."
+    },
+    {
+      "id": "core.biology.e33",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die Einheit aus Lebensraum und der darin lebenden Lebensgemeinschaft?",
+      "options": [
+        "Ökosystem",
+        "Population",
+        "Biotop",
+        "Art"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ökosystem = Biotop (unbelebter Lebensraum) + Biozönose (Lebensgemeinschaft)."
+    },
+    {
+      "id": "core.biology.e34",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Tiere ist ein Amphib (Lurch)?",
+      "options": [
+        "Eidechse",
+        "Frosch",
+        "Schildkröte",
+        "Krokodil"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Frösche leben als Kaulquappe im Wasser und atmen erwachsen auch an Land. Eidechse, Schildkröte und Krokodil sind Reptilien."
+    },
+    {
+      "id": "core.biology.e35",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Muskel ist der wichtigste Atemmuskel des Menschen?",
+      "options": [
+        "Bauchmuskel",
+        "Kaumuskel",
+        "Zwerchfell",
+        "Trapezmuskel"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Zwerchfell trennt Brust- und Bauchhöhle. Zieht es sich zusammen, flacht es ab, der Brustraum wird größer und Luft strömt in die Lunge."
+    },
+    {
+      "id": "core.biology.e36",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die Übertragung von Pollen auf die Narbe einer Blüte?",
+      "options": [
+        "Befruchtung",
+        "Keimung",
+        "Veredelung",
+        "Bestäubung"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bestäubung und Befruchtung sind nicht dasselbe: Erst nach der Bestäubung wächst ein Pollenschlauch zur Eizelle, wo die eigentliche Befruchtung stattfindet."
+    },
+    {
+      "id": "core.biology.e37",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man Tiere, deren Körpertemperatur sich weitgehend nach der Umgebung richtet, etwa Eidechsen?",
+      "options": [
+        "Wechselwarme Tiere",
+        "Gleichwarme Tiere",
+        "Warmblüter",
+        "Winterschläfer"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wechselwarme (ektotherme) Tiere wie Reptilien oder Insekten wärmen sich z. B. in der Sonne auf. Vögel und Säugetiere halten ihre Temperatur dagegen selbst konstant."
+    },
+    {
+      "id": "core.biology.e38",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wo werden beim Erwachsenen die roten Blutkörperchen gebildet?",
+      "options": [
+        "In der Milz",
+        "Im roten Knochenmark",
+        "Im Herzen",
+        "In der Lunge"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das rote Knochenmark sitzt beim Erwachsenen vor allem in platten Knochen wie Brustbein, Becken und Wirbeln. Es bildet pro Sekunde rund zwei Millionen rote Blutkörperchen."
+    },
+    {
+      "id": "core.biology.e39",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches ist das höchste heute lebende Landtier?",
+      "options": [
+        "Afrikanischer Elefant",
+        "Strauß",
+        "Giraffe",
+        "Elch"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Giraffenbullen werden bis zu etwa 5,5 m hoch. Trotz des langen Halses haben sie – wie fast alle Säugetiere – nur sieben Halswirbel."
+    },
+    {
+      "id": "core.biology.e40",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Mikroorganismus vergärt beim Bierbrauen Zucker zu Alkohol?",
+      "options": [
+        "Milchsäurebakterien",
+        "Grünalgen",
+        "Schimmelpilz Penicillium",
+        "Hefe"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Hefen sind einzellige Pilze. Bei der alkoholischen Gärung entstehen Ethanol und Kohlenstoffdioxid – das CO₂ lässt auch den Hefeteig aufgehen."
+    },
+    {
+      "id": "core.biology.e41",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "number_input",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Lungenflügel hat ein Mensch?",
+      "answer": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "Zwei Lungenflügel: Der rechte hat drei Lappen, der linke nur zwei, weil das Herz auf der linken Seite Platz braucht."
+    },
+    {
+      "id": "core.biology.e42",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wo befindet sich der weitaus größte Teil der DNA in einer menschlichen Körperzelle?",
+      "options": [
+        "In der Zellmembran",
+        "Im Zellkern",
+        "In den Ribosomen",
+        "Im Golgi-Apparat"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Im Zellkern liegt die DNA auf 46 Chromosomen verteilt. Ausgestreckt wäre die DNA einer einzigen Zelle rund zwei Meter lang."
+    },
+    {
+      "id": "core.biology.e43",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man versteinerte Überreste oder Spuren von Lebewesen aus der erdgeschichtlichen Vergangenheit?",
+      "options": [
+        "Kristalle",
+        "Sedimente",
+        "Fossilien",
+        "Meteoriten"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Fossilien entstehen meist, wenn Lebewesen rasch von Sediment bedeckt werden. Auch Fußspuren oder versteinerter Kot zählen dazu."
+    },
+    {
+      "id": "core.biology.e44",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser heimischen Tiere hält einen echten Winterschlaf?",
+      "options": [
+        "Reh",
+        "Fuchs",
+        "Wildschwein",
+        "Igel"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Im Winterschlaf sinkt die Körpertemperatur des Igels auf wenige Grad und sein Herz schlägt nur noch wenige Male pro Minute. Reh, Fuchs und Wildschwein bleiben im Winter aktiv."
+    },
+    {
+      "id": "core.biology.e45",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Teil einer Blüte bildet den Pollen?",
+      "options": [
+        "Staubblatt",
+        "Fruchtknoten",
+        "Narbe",
+        "Kelchblatt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Staubblätter sind die männlichen Blütenorgane. Der Pollen entsteht in den Staubbeuteln an ihrer Spitze."
+    },
+    {
+      "id": "core.biology.e46",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Organ bildet die Gallenflüssigkeit?",
+      "options": [
+        "Gallenblase",
+        "Leber",
+        "Magen",
+        "Milz"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Leber bildet täglich etwa einen halben bis einen Liter Galle. Die Gallenblase speichert und konzentriert sie nur und gibt sie zur Fettverdauung in den Darm ab."
+    },
+    {
+      "id": "core.biology.e47",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "number_input",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Flügel hat eine Honigbiene?",
+      "answer": {
+        "value": 4,
+        "tolerance": 0
+      },
+      "explanation": "Honigbienen haben zwei Flügelpaare. Im Flug koppeln winzige Häkchen Vorder- und Hinterflügel, sodass sie wie ein einziges Paar wirken."
+    },
+    {
+      "id": "core.biology.e48",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Sinnesorgan liegt auch das Gleichgewichtsorgan?",
+      "options": [
+        "Auge",
+        "Nase",
+        "Zunge",
+        "Ohr"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Gleichgewichtsorgan sitzt im Innenohr: Drei flüssigkeitsgefüllte Bogengänge registrieren Drehbewegungen des Kopfes."
+    },
+    {
+      "id": "core.biology.e49",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Zu welcher Organismengruppe gehören Schimmel?",
+      "options": [
+        "Pilze",
+        "Bakterien",
+        "Pflanzen",
+        "Viren"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Schimmel ist ein Sammelbegriff für Pilze, die sichtbare Geflechte bilden. Das meiste davon wächst unsichtbar tief im befallenen Lebensmittel."
+    },
+    {
+      "id": "core.biology.e50",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man eine Abfolge wie „Gras → Hase → Fuchs“, in der jedes Lebewesen dem nächsten als Nahrung dient?",
+      "options": [
+        "Stammbaum",
+        "Nahrungskette",
+        "Population",
+        "Wasserkreislauf"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Viele Nahrungsketten sind miteinander verknüpft und bilden zusammen ein Nahrungsnetz."
+    },
+    {
+      "id": "core.biology.e51",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche heute lebenden Tiere sind die nächsten Verwandten des Menschen?",
+      "options": [
+        "Gorillas",
+        "Orang-Utans",
+        "Schimpansen und Bonobos",
+        "Paviane"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Mensch stammt nicht vom Schimpansen ab: Beide gehen auf gemeinsame Vorfahren zurück, die vor etwa 6 bis 7 Millionen Jahren lebten."
+    },
+    {
+      "id": "core.biology.m01",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "number_input",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Chromosomen enthält eine normale menschliche Körperzelle?",
+      "answer": {
+        "value": 46,
+        "tolerance": 0
+      },
+      "explanation": "46 Chromosomen in 23 Paaren. Ei- und Samenzellen enthalten nur einen einfachen Satz von 23."
+    },
+    {
+      "id": "core.biology.m02",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Bestandteil besitzt eine Pflanzenzelle, eine Tierzelle aber nicht?",
+      "options": [
+        "Zellmembran",
+        "Mitochondrien",
+        "Zellwand",
+        "Ribosomen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Zellwand der Pflanzen besteht vor allem aus Cellulose. Typisch sind außerdem Chloroplasten und eine große Vakuole."
+    },
+    {
+      "id": "core.biology.m03",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Base kommt in der RNA anstelle von Thymin vor?",
+      "options": [
+        "Adenin",
+        "Cytosin",
+        "Guanin",
+        "Uracil"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In der DNA paart Adenin mit Thymin, in der RNA mit Uracil."
+    },
+    {
+      "id": "core.biology.m04",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Blutgruppe gilt bei roten Blutkörperchen als Universalspender?",
+      "options": [
+        "AB Rhesus-positiv",
+        "0 Rhesus-negativ",
+        "A Rhesus-negativ",
+        "B Rhesus-positiv"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ihre roten Blutkörperchen tragen weder A- noch B-Antigene noch das Rhesus-D-Antigen. AB positiv gilt dagegen als Universalempfänger."
+    },
+    {
+      "id": "core.biology.m05",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Knochen hat ein erwachsener Mensch ungefähr?",
+      "options": [
+        "106",
+        "206",
+        "306",
+        "406"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Rund 206. Neugeborene haben deutlich mehr Knochenanlagen, die im Laufe der Entwicklung teilweise miteinander verwachsen."
+    },
+    {
+      "id": "core.biology.m06",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Tier erreicht im Sturzflug die höchste gemessene Geschwindigkeit?",
+      "options": [
+        "Wanderfalke",
+        "Steinadler",
+        "Mauersegler",
+        "Fregattvogel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wanderfalken erreichen im Sturzflug über 300 km/h – damit sind sie das schnellste Tier überhaupt."
+    },
+    {
+      "id": "core.biology.m07",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Kontaktstelle, an der eine Nervenzelle ihr Signal an eine andere Zelle weitergibt?",
+      "options": [
+        "Axon",
+        "Dendrit",
+        "Synapse",
+        "Myelinscheide"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "An chemischen Synapsen überträgt ein Neurotransmitter das Signal über einen nur wenige Dutzend Nanometer breiten Spalt."
+    },
+    {
+      "id": "core.biology.m08",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche heute lebenden Tiere sind die nächsten Verwandten der Vögel?",
+      "options": [
+        "Eidechsen",
+        "Schildkröten",
+        "Schlangen",
+        "Krokodile"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Vögel sind Nachfahren theropoder Dinosaurier. Zusammen mit den Krokodilen bilden sie die Gruppe der Archosaurier."
+    },
+    {
+      "id": "core.biology.m09",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "biochemistry",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Enzym im Speichel beginnt bereits im Mund mit der Verdauung von Stärke?",
+      "options": [
+        "Pepsin",
+        "Amylase",
+        "Lipase",
+        "Trypsin"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Amylase spaltet Stärke in Zucker – deshalb schmeckt lange gekautes Brot süßlich. Pepsin spaltet Proteine, Lipase Fette."
+    },
+    {
+      "id": "core.biology.m10",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "marine",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches dieser Tiere besitzt drei Herzen?",
+      "options": [
+        "Seestern",
+        "Qualle",
+        "Krake (Oktopus)",
+        "Hummer"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zwei Kiemenherzen und ein Körperherz. Ihr Blut ist durch das kupferhaltige Hämocyanin bläulich."
+    },
+    {
+      "id": "core.biology.m11",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Woraus besteht ein Virus mindestens?",
+      "options": [
+        "Zellkern und Zellmembran",
+        "Ribosomen und Cytoplasma",
+        "Zellwand und Mitochondrien",
+        "Erbgut und Proteinhülle (Kapsid)"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Viren haben keinen eigenen Stoffwechsel und können sich nur in Wirtszellen vermehren. Manche tragen zusätzlich eine Lipidhülle."
+    },
+    {
+      "id": "core.biology.m12",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Flechten sind eine Lebensgemeinschaft aus Pilz und Alge bzw. Cyanobakterium zum gegenseitigen Nutzen. Wie heißt eine solche Beziehung?",
+      "options": [
+        "Symbiose",
+        "Parasitismus",
+        "Konkurrenz",
+        "Kommensalismus"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Pilz bietet Schutz und Wasser, der Photosynthese-Partner liefert Zucker – so besiedeln Flechten selbst nackten Fels."
+    },
+    {
+      "id": "core.biology.m13",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer führte die zweiteiligen wissenschaftlichen Artnamen (z. B. „Homo sapiens“) konsequent ein?",
+      "options": [
+        "Ernst Haeckel",
+        "Georges Cuvier",
+        "Carl von Linné",
+        "Alexander von Humboldt"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Linnés „Species Plantarum“ (1753) und die 10. Auflage seines „Systema Naturae“ (1758) gelten als Startpunkte der botanischen bzw. zoologischen Namensgebung."
+    },
+    {
+      "id": "core.biology.m14",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche erbsengroße Drüse an der Hirnbasis steuert viele andere Hormondrüsen?",
+      "options": [
+        "Schilddrüse",
+        "Hypophyse",
+        "Zirbeldrüse",
+        "Nebenniere"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Hirnanhangsdrüse (Hypophyse) steuert u. a. Schilddrüse, Nebennieren und Keimdrüsen – und wird selbst vom Hypothalamus kontrolliert."
+    },
+    {
+      "id": "core.biology.m15",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Zellteilung, bei der Keimzellen mit halbem Chromosomensatz entstehen?",
+      "options": [
+        "Meiose",
+        "Mitose",
+        "Zytokinese",
+        "Amitose"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bei der Meiose entstehen aus einer Zelle vier haploide Zellen. Durch Crossing-over wird das Erbgut dabei neu gemischt."
+    },
+    {
+      "id": "core.biology.m16",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Säugetier hat die längste Tragzeit?",
+      "options": [
+        "Blauwal",
+        "Giraffe",
+        "Nashorn",
+        "Afrikanischer Elefant"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Elefantenkühe sind rund 22 Monate trächtig. Beim viel größeren Blauwal dauert es nur knapp ein Jahr."
+    },
+    {
+      "id": "core.biology.m17",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was transportiert das Xylem (Holzteil) einer Pflanze?",
+      "options": [
+        "Zucker von den Blättern in die Wurzeln",
+        "Sauerstoff zu den Wurzeln",
+        "Wasser und Mineralsalze von den Wurzeln nach oben",
+        "Pollen zu den Blüten"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Wasser wird vor allem durch den Transpirationssog nach oben gezogen. Zucker transportiert das Phloem (Siebteil)."
+    },
+    {
+      "id": "core.biology.m18",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zwei mischerbige Eltern (Aa) werden gekreuzt, A ist dominant über a. In welchem Verhältnis treten die Phänotypen bei den Nachkommen auf?",
+      "options": [
+        "1 : 1",
+        "3 : 1",
+        "9 : 3 : 3 : 1",
+        "1 : 2 : 1"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Genotypen verteilen sich 1 AA : 2 Aa : 1 aa – drei davon zeigen das dominante Merkmal (Mendels Spaltungsregel)."
+    },
+    {
+      "id": "core.biology.m19",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "number_input",
+      "timeLimitSec": 25,
+      "prompt": "Aus wie vielen Abschnitten besteht der Magen eines Rindes?",
+      "answer": {
+        "value": 4,
+        "tolerance": 0
+      },
+      "explanation": "Pansen, Netzmagen, Blättermagen und Labmagen. Nur der Labmagen entspricht dem Drüsenmagen des Menschen."
+    },
+    {
+      "id": "core.biology.m20",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Teil des Gehirns koordiniert vor allem Bewegungsabläufe und Gleichgewicht?",
+      "options": [
+        "Kleinhirn",
+        "Großhirn",
+        "Hypothalamus",
+        "Balken"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Kleinhirn macht nur rund 10 % des Hirnvolumens aus, enthält aber mehr als die Hälfte aller Nervenzellen des Gehirns."
+    },
+    {
+      "id": "core.biology.m21",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "biochemistry",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Molekül dient in allen Zellen als universeller, kurzfristiger Energieträger?",
+      "options": [
+        "DNA",
+        "Glykogen",
+        "Cellulose",
+        "ATP"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Adenosintriphosphat wird ständig recycelt: Ein Mensch setzt pro Tag etwa so viel ATP um, wie er selbst wiegt."
+    },
+    {
+      "id": "core.biology.m22",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Vogelgruppe der Galápagos-Inseln gilt als Paradebeispiel für adaptive Radiation?",
+      "options": [
+        "Galápagos-Pinguine",
+        "Darwinfinken",
+        "Blaufußtölpel",
+        "Stummelkormorane"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Aus einer Stammform entstanden über ein Dutzend Arten mit Schnäbeln, die auf Samen, Insekten oder Kaktusblüten spezialisiert sind."
+    },
+    {
+      "id": "core.biology.m23",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Form haben Bakterien, die man als Kokken bezeichnet?",
+      "options": [
+        "Stäbchenförmig",
+        "Schraubenförmig",
+        "Kugelförmig",
+        "Kommaförmig"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Staphylokokken liegen in traubenförmigen Haufen, Streptokokken in Ketten."
+    },
+    {
+      "id": "core.biology.m24",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viel Blut hat ein erwachsener Mensch ungefähr?",
+      "options": [
+        "1–2 Liter",
+        "5–6 Liter",
+        "9–10 Liter",
+        "12–14 Liter"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Blutvolumen macht etwa 7–8 % des Körpergewichts aus."
+    },
+    {
+      "id": "core.biology.m25",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher heute lebende Vogel legt die größten Eier?",
+      "options": [
+        "Strauß",
+        "Emu",
+        "Kaiserpinguin",
+        "Albatros"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ein Straußenei wiegt etwa 1,5 kg. Im Verhältnis zur Körpergröße legt allerdings der Kiwi die größten Eier."
+    },
+    {
+      "id": "core.biology.m26",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man eine vom Menschen eingeschleppte Art, die sich stark ausbreitet und heimische Arten verdrängt?",
+      "options": [
+        "Endemit",
+        "Relikt",
+        "Kulturfolger",
+        "Invasive Art"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Beispiele in Mitteleuropa sind Waschbär, Nutria oder das Drüsige Springkraut. Endemiten kommen dagegen nur in einem eng begrenzten Gebiet vor."
+    },
+    {
+      "id": "core.biology.m27",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt eine Folge von drei Basen der mRNA, die für eine Aminosäure codiert?",
+      "options": [
+        "Intron",
+        "Promotor",
+        "Codon",
+        "Telomer"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Startcodon AUG codiert zugleich die Aminosäure Methionin."
+    },
+    {
+      "id": "core.biology.m28",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Vitamin kann die Haut mithilfe von Sonnenlicht selbst bilden?",
+      "options": [
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin K"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "UV-B-Strahlung wandelt in der Haut eine Cholesterin-Vorstufe um. Vitamin D ist wichtig für den Calciumhaushalt und die Knochen."
+    },
+    {
+      "id": "core.biology.m29",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Ameisen züchten in ihrem Bau Pilze als Nahrung?",
+      "options": [
+        "Blattschneiderameisen",
+        "Rote Waldameisen",
+        "Treiberameisen",
+        "Weberameisen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sie fressen die geschnittenen Blätter nicht selbst, sondern nutzen sie als Nährboden für einen Pilz, von dem sie leben."
+    },
+    {
+      "id": "core.biology.m30",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer impfte 1796 einen Jungen mit Kuhpocken gegen Pocken und begründete damit die wissenschaftliche Impfung?",
+      "options": [
+        "Robert Koch",
+        "Louis Pasteur",
+        "Paul Ehrlich",
+        "Edward Jenner"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Wort „Vakzine“ erinnert daran: Es kommt vom lateinischen „vacca“ für Kuh."
+    },
+    {
+      "id": "core.biology.m31",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man das gerichtete Wachstum einer Pflanze zum Licht hin?",
+      "options": [
+        "Gravitropismus",
+        "Nastie",
+        "Phototropismus",
+        "Chemotaxis"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Hormon Auxin sammelt sich auf der Schattenseite, die dadurch stärker wächst – der Spross krümmt sich zum Licht."
+    },
+    {
+      "id": "core.biology.m32",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "An welchen Zellbestandteilen werden Proteine aufgebaut?",
+      "options": [
+        "Ribosomen",
+        "Lysosomen",
+        "Zentriolen",
+        "Vakuolen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ribosomen bestehen aus rRNA und Proteinen. Viele sitzen am rauen endoplasmatischen Retikulum."
+    },
+    {
+      "id": "core.biology.m33",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "marine",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches dieser Meerestiere ist kein Fisch?",
+      "options": [
+        "Seepferdchen",
+        "Hai",
+        "Tintenfisch",
+        "Rochen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Tintenfische sind Weichtiere (Kopffüßer). Seepferdchen sind echte Knochenfische, Haie und Rochen Knorpelfische."
+    },
+    {
+      "id": "core.biology.m34",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Pflanze bildet die größte Einzelblüte der Welt?",
+      "options": [
+        "Titanenwurz",
+        "Rafflesia arnoldii",
+        "Riesenseerose",
+        "Sonnenblume"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Blüte der Rafflesia wird bis zu etwa 1 m breit und riecht nach Aas. Die noch größere Titanenwurz bildet dagegen einen Blütenstand aus vielen Einzelblüten."
+    },
+    {
+      "id": "core.biology.m35",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Baumart erreicht die größte Höhe?",
+      "options": [
+        "Riesenmammutbaum",
+        "Douglasie",
+        "Küstenmammutbaum",
+        "Rotbuche"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der höchste bekannte Baum, ein Küstenmammutbaum namens „Hyperion“ in Kalifornien, misst rund 116 m (Stand: 2025). Der Riesenmammutbaum ist dafür der voluminöseste Baum."
+    },
+    {
+      "id": "core.biology.m36",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man die Fähigkeit von Lebewesen wie Glühwürmchen, selbst Licht zu erzeugen?",
+      "options": [
+        "Fluoreszenz",
+        "Photosynthese",
+        "Phototaxis",
+        "Biolumineszenz"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Dabei oxidiert das Enzym Luciferase den Stoff Luciferin. Glühwürmchen sind übrigens keine Würmer, sondern Käfer."
+    },
+    {
+      "id": "core.biology.m37",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Blutbestandteile sind vor allem für die Blutgerinnung zuständig?",
+      "options": [
+        "Blutplättchen (Thrombozyten)",
+        "Rote Blutkörperchen (Erythrozyten)",
+        "Lymphozyten",
+        "Fresszellen (Makrophagen)"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Thrombozyten verkleben an einer verletzten Gefäßwand und lösen die Gerinnungskaskade aus, an deren Ende ein Netz aus Fibrin die Wunde verschließt."
+    },
+    {
+      "id": "core.biology.m38",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Abschnitt des Verdauungstrakts werden die meisten Nährstoffe ins Blut aufgenommen?",
+      "options": [
+        "Magen",
+        "Dünndarm",
+        "Dickdarm",
+        "Speiseröhre"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Darmzotten und Mikrovilli vergrößern die Oberfläche des Dünndarms um ein Vielfaches. Im Dickdarm wird vor allem noch Wasser entzogen."
+    },
+    {
+      "id": "core.biology.m39",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches dieser Merkmale bzw. Krankheitsbilder wird X-chromosomal-rezessiv vererbt und tritt deshalb viel häufiger bei Männern auf?",
+      "options": [
+        "Down-Syndrom",
+        "Mukoviszidose",
+        "Rot-Grün-Sehschwäche",
+        "Sichelzellanämie"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Männer haben nur ein X-Chromosom, ein defektes Allel wird also nicht ausgeglichen. In Europa sind rund 8 % der Männer, aber unter 1 % der Frauen betroffen."
+    },
+    {
+      "id": "core.biology.m40",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ist die Ursache des Down-Syndroms?",
+      "options": [
+        "Ein X-Chromosom fehlt",
+        "Eine Mutation im Hämoglobin-Gen",
+        "Eine Virusinfektion in der Schwangerschaft",
+        "Das Chromosom 21 liegt dreifach vor"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Man spricht von Trisomie 21. Der Zusammenhang wurde 1959 von Jérôme Lejeune und Kolleginnen entdeckt."
+    },
+    {
+      "id": "core.biology.m41",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was passiert mit roten Blutkörperchen, die in destilliertes Wasser gegeben werden?",
+      "options": [
+        "Sie nehmen Wasser auf und platzen",
+        "Sie schrumpfen",
+        "Sie teilen sich",
+        "Sie bleiben unverändert"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Durch Osmose strömt Wasser in die salzhaltigere Zelle. Tierzellen haben keine stabile Zellwand – deshalb nutzt man für Infusionen eine isotone Kochsalzlösung."
+    },
+    {
+      "id": "core.biology.m42",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man Organe mit gleichem Grundbauplan, aber unterschiedlicher Funktion, etwa Fledermausflügel und Menschenarm?",
+      "options": [
+        "Analoge Organe",
+        "Homologe Organe",
+        "Rudimentäre Organe",
+        "Atavismen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Homologie weist auf gemeinsame Abstammung hin. Analoge Organe wie Insekten- und Vogelflügel erfüllen dagegen dieselbe Funktion, sind aber unabhängig entstanden."
+    },
+    {
+      "id": "core.biology.m43",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Körperteil des Menschen gilt als rudimentäres Organ, also als Rest eines bei den Vorfahren größeren Organs?",
+      "options": [
+        "Kniescheibe",
+        "Schlüsselbein",
+        "Steißbein",
+        "Zungenbein"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Steißbein besteht aus verwachsenen Wirbeln und ist der Rest einer Schwanzwirbelsäule. Beim Embryo ist anfangs noch eine kleine Schwanzanlage sichtbar."
+    },
+    {
+      "id": "core.biology.m44",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ist die Hauptursache der Eutrophierung eines Sees?",
+      "options": [
+        "Saurer Regen",
+        "Zu niedrige Wassertemperaturen",
+        "Ein zu hoher Salzgehalt",
+        "Ein Überangebot an Nährstoffen wie Phosphat und Nitrat"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Nährstoffe lösen Algenblüten aus. Beim Abbau der abgestorbenen Algen wird so viel Sauerstoff verbraucht, dass Fische ersticken können."
+    },
+    {
+      "id": "core.biology.m45",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Organismen binden in den Wurzelknöllchen von Hülsenfrüchtlern Stickstoff aus der Luft?",
+      "options": [
+        "Knöllchenbakterien (Rhizobien)",
+        "Mykorrhizapilze",
+        "Milchsäurebakterien",
+        "Grünalgen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Bakterien erhalten Zucker von der Pflanze und liefern ihr dafür Ammonium. Deshalb düngen Klee oder Lupinen den Boden auf natürliche Weise."
+    },
+    {
+      "id": "core.biology.m46",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was besitzen Bakterien im Gegensatz zu Tier- und Pflanzenzellen nicht?",
+      "options": [
+        "Ribosomen",
+        "Einen Zellkern",
+        "Eine Zellmembran",
+        "DNA"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bakterien sind Prokaryoten: Ihre DNA liegt frei im Cytoplasma in einem Bereich, den man Nukleoid nennt."
+    },
+    {
+      "id": "core.biology.m47",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Warum fangen fleischfressende Pflanzen wie der Sonnentau Insekten?",
+      "options": [
+        "Weil sie keine Photosynthese betreiben können",
+        "Um Wasser aufzunehmen",
+        "Um an Stickstoff und andere Mineralstoffe zu gelangen",
+        "Um ihre Blüten bestäuben zu lassen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sie wachsen meist auf nährstoffarmen Böden wie in Mooren. Ihre Energie gewinnen sie trotzdem wie andere Pflanzen durch Photosynthese."
+    },
+    {
+      "id": "core.biology.m48",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Lurch kann verlorene Beine und sogar Teile von Herz und Rückenmark vollständig nachbilden?",
+      "options": [
+        "Erdkröte",
+        "Laubfrosch",
+        "Feuersalamander",
+        "Axolotl"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Axolotl stammt aus Seen bei Mexiko-Stadt und bleibt zeitlebens im Larvenstadium. Seine Regenerationsfähigkeit ist ein wichtiges Forschungsthema."
+    },
+    {
+      "id": "core.biology.m49",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Krankheit wird von einzelligen Parasiten der Gattung Plasmodium verursacht und von Stechmücken übertragen?",
+      "options": [
+        "Malaria",
+        "Gelbfieber",
+        "Dengue-Fieber",
+        "Pest"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Überträger sind Anopheles-Mücken. Gelbfieber und Dengue werden zwar ebenfalls von Mücken übertragen, aber von Viren verursacht."
+    },
+    {
+      "id": "core.biology.m50",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was speichern Kamele hauptsächlich in ihren Höckern?",
+      "options": [
+        "Wasser",
+        "Fett",
+        "Luft",
+        "Blut"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Dass die Höcker Wasser enthalten, ist ein Mythos. Kamele überstehen dafür große Wasserverluste und können in kurzer Zeit über 100 Liter trinken."
+    },
+    {
+      "id": "core.biology.h01",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "number_input",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele verschiedene Codons (Basentripletts) umfasst der genetische Code?",
+      "answer": {
+        "value": 64,
+        "tolerance": 0
+      },
+      "explanation": "4³ = 64. Davon codieren 61 für Aminosäuren, 3 sind Stoppcodons."
+    },
+    {
+      "id": "core.biology.h02",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "biochemistry",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele ATP liefert die Glykolyse netto pro Molekül Glucose?",
+      "options": [
+        "2",
+        "4",
+        "32",
+        "38"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "4 ATP werden gebildet, 2 vorher investiert. Zusätzlich entstehen 2 NADH."
+    },
+    {
+      "id": "core.biology.h03",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "biochemistry",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wo läuft der Citratzyklus (Krebszyklus) in eukaryotischen Zellen ab?",
+      "options": [
+        "Im Cytoplasma",
+        "In der Mitochondrienmatrix",
+        "Im Intermembranraum der Mitochondrien",
+        "Im Stroma der Chloroplasten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Einzige Ausnahme ist die Succinat-Dehydrogenase: Sie sitzt in der inneren Mitochondrienmembran und ist zugleich Komplex II der Atmungskette."
+    },
+    {
+      "id": "core.biology.h04",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Aufgabe haben Hox-Gene?",
+      "options": [
+        "Sie codieren die Antikörper des Immunsystems",
+        "Sie steuern die Reparatur von DNA-Schäden",
+        "Sie legen die Identität der Körperabschnitte entlang der Kopf-Schwanz-Achse fest",
+        "Sie bestimmen das Geschlecht"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bei der Taufliege führen Hox-Mutationen etwa zu Beinen an Stelle der Antennen (Antennapedia). Die Gen-Reihenfolge auf dem Chromosom entspricht der Abfolge im Körper."
+    },
+    {
+      "id": "core.biology.h05",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "biochemistry",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Enzym bindet im Calvin-Zyklus CO₂ an Ribulose-1,5-bisphosphat?",
+      "options": [
+        "ATP-Synthase",
+        "PEP-Carboxylase",
+        "Carboanhydrase",
+        "RuBisCO"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "RuBisCO gilt als das häufigste Protein der Erde – auch weil es sehr langsam arbeitet und Pflanzen große Mengen davon brauchen."
+    },
+    {
+      "id": "core.biology.h06",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welchen Ribosomentyp besitzen Bakterien?",
+      "options": [
+        "80S",
+        "70S",
+        "60S",
+        "50S"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "70S-Ribosomen bestehen aus einer 50S- und einer 30S-Untereinheit – Sedimentationskoeffizienten (Svedberg) addieren sich nicht. Viele Antibiotika greifen gezielt dort an."
+    },
+    {
+      "id": "core.biology.h07",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Enzym synthetisiert bei der DNA-Replikation die kurzen RNA-Primer?",
+      "options": [
+        "Helikase",
+        "Ligase",
+        "Primase",
+        "Topoisomerase"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "DNA-Polymerasen können einen Strang nicht neu beginnen, sondern nur an ein vorhandenes 3'-OH-Ende anknüpfen."
+    },
+    {
+      "id": "core.biology.h08",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Richtung verlängern DNA-Polymerasen einen neuen DNA-Strang?",
+      "options": [
+        "5' → 3'",
+        "3' → 5'",
+        "In beide Richtungen gleichzeitig",
+        "Abhängig vom Organismus"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Deshalb wird der Folgestrang diskontinuierlich in kurzen Okazaki-Fragmenten synthetisiert."
+    },
+    {
+      "id": "core.biology.h09",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Ionen strömen bei der Depolarisation eines Aktionspotenzials am Axon in die Nervenzelle ein?",
+      "options": [
+        "K⁺",
+        "Cl⁻",
+        "Ca²⁺",
+        "Na⁺"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Spannungsgesteuerte Natriumkanäle öffnen sich schlagartig. Die Repolarisation erfolgt durch den Ausstrom von K⁺."
+    },
+    {
+      "id": "core.biology.h10",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welchen Wert hat das Ruhemembranpotenzial einer typischen Nervenzelle ungefähr?",
+      "options": [
+        "etwa +30 mV",
+        "etwa −10 mV",
+        "etwa −70 mV",
+        "etwa −150 mV"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Es entsteht vor allem durch Kalium-Leckkanäle und wird von der Natrium-Kalium-Pumpe aufrechterhalten (3 Na⁺ hinaus, 2 K⁺ hinein)."
+    },
+    {
+      "id": "core.biology.h11",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was bewiesen Meselson und Stahl 1958 mit schwerem (¹⁵N) und leichtem (¹⁴N) Stickstoff?",
+      "options": [
+        "DNA ist der Träger der Erbinformation",
+        "Die DNA-Replikation verläuft semikonservativ",
+        "Ein Gen codiert jeweils ein Enzym",
+        "Der genetische Code besteht aus Tripletts"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nach einer Generation im ¹⁴N-Medium hatte die gesamte DNA eine mittlere Dichte: Jeder Doppelstrang bestand aus einem alten und einem neuen Strang."
+    },
+    {
+      "id": "core.biology.h12",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt der Proteinkomplex am Zentromer, an dem in der Mitose die Spindelfasern ansetzen?",
+      "options": [
+        "Kinetochor",
+        "Centrosom",
+        "Telomer",
+        "Nukleolus"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ein Kontrollpunkt (Spindel-Checkpoint) verhindert den Beginn der Anaphase, bis alle Kinetochore korrekt mit Spindelfasern verbunden sind."
+    },
+    {
+      "id": "core.biology.h13",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "biochemistry",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Bei welcher proteinogenen Aminosäure ist der α-Stickstoff Teil eines Rings (sekundäres Amin)?",
+      "options": [
+        "Histidin",
+        "Prolin",
+        "Tryptophan",
+        "Phenylalanin"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Weil dem Stickstoff in der Peptidbindung das Wasserstoffatom fehlt, unterbricht Prolin häufig α-Helices."
+    },
+    {
+      "id": "core.biology.h14",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Organ wird das Hormon Erythropoetin (EPO) beim Erwachsenen hauptsächlich gebildet?",
+      "options": [
+        "Knochenmark",
+        "Leber",
+        "Milz",
+        "Niere"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bei Sauerstoffmangel schüttet die Niere mehr EPO aus, das im Knochenmark die Bildung roter Blutkörperchen anregt. Beim Fetus bildet vor allem die Leber EPO."
+    },
+    {
+      "id": "core.biology.h15",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt das inaktivierte, kondensierte X-Chromosom im Zellkern weiblicher Säugetiere?",
+      "options": [
+        "Nukleolus",
+        "Polkörperchen",
+        "Barr-Körperchen",
+        "Chromozentrum"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Inaktivierung wird von der nicht-codierenden RNA Xist gesteuert. Weil sie zufällig erfolgt, entsteht das gescheckte Fell von Schildpattkatzen."
+    },
+    {
+      "id": "core.biology.h16",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches 2004 in der kanadischen Arktis entdeckte Fossil gilt als Übergangsform zwischen Fischen und Landwirbeltieren?",
+      "options": [
+        "Tiktaalik",
+        "Archaeopteryx",
+        "Ambulocetus",
+        "Australopithecus"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Tiktaalik lebte vor etwa 375 Mio. Jahren und hatte Kiemen, Lungen und Flossen mit handgelenkähnlichen Knochen."
+    },
+    {
+      "id": "core.biology.h17",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was beschreibt das Hardy-Weinberg-Gleichgewicht?",
+      "options": [
+        "Das Gleichgewicht zwischen Räuber- und Beutepopulationen",
+        "Die stabile Artenzahl auf Inseln",
+        "Das Verhältnis von Geburten- zu Sterberate",
+        "Konstante Allelfrequenzen in einer idealen Population ohne Evolutionsfaktoren"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Es gilt p² + 2pq + q² = 1. Abweichungen davon deuten darauf hin, dass z. B. Selektion, Mutation, Gendrift, Migration oder nicht-zufällige Partnerwahl wirken."
+    },
+    {
+      "id": "core.biology.h18",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wovon handeln die Lotka-Volterra-Regeln?",
+      "options": [
+        "Von der Artenzahl auf Inseln",
+        "Von der Populationsdynamik zwischen Räuber und Beute",
+        "Vom Energiefluss zwischen Trophiestufen",
+        "Vom Zusammenhang zwischen Körpergröße und Klima"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Populationsgrößen schwanken periodisch, wobei die Räuberkurve der Beutekurve zeitlich nachläuft. Körpergröße und Klima beschreibt die Bergmannsche Regel."
+    },
+    {
+      "id": "core.biology.h19",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie viel der Energie einer Trophiestufe gelangt nach der Faustregel ungefähr in die nächsthöhere Stufe?",
+      "options": [
+        "etwa 1 %",
+        "etwa 10 %",
+        "etwa 50 %",
+        "etwa 90 %"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Großteil geht vor allem als Wärme durch die Zellatmung verloren – deshalb haben Nahrungsketten selten mehr als vier bis fünf Glieder."
+    },
+    {
+      "id": "core.biology.h20",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Warum bleiben grampositive Bakterien bei der Gram-Färbung violett?",
+      "options": [
+        "Sie besitzen eine äußere Membran aus Lipopolysacchariden",
+        "Sie haben keine Zellwand",
+        "Ihre Zellwand enthält eine dicke Peptidoglykanschicht (Murein)",
+        "Sie sind von einer Schleimkapsel umgeben"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Gramnegative Bakterien haben nur eine dünne Mureinschicht plus äußere Membran; Alkohol wäscht den Farbstoff aus und sie erscheinen nach der Gegenfärbung rot."
+    },
+    {
+      "id": "core.biology.h21",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Mit welchem Enzym schreiben Retroviren wie HIV ihr RNA-Genom in DNA um?",
+      "options": [
+        "Reverse Transkriptase",
+        "RNA-Polymerase II",
+        "Integrase",
+        "Protease"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Integrase baut die entstandene DNA danach ins Wirtsgenom ein. Für die Entdeckung der Reversen Transkriptase (1970) gab es 1975 den Nobelpreis."
+    },
+    {
+      "id": "core.biology.h22",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches dieser Hormone wird in der Nebennierenrinde gebildet?",
+      "options": [
+        "Adrenalin",
+        "Noradrenalin",
+        "Melatonin",
+        "Cortisol"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Rinde bildet Steroidhormone wie Cortisol und Aldosteron. Adrenalin und Noradrenalin stammen aus dem Nebennierenmark, Melatonin aus der Zirbeldrüse."
+    },
+    {
+      "id": "core.biology.h23",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Aus welchen Elementen des Zytoskeletts besteht der Spindelapparat bei der Mitose?",
+      "options": [
+        "Aktinfilamente",
+        "Intermediärfilamente",
+        "Mikrotubuli",
+        "Kollagenfasern"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Mikrotubuli bestehen aus α- und β-Tubulin. Das Krebsmedikament Paclitaxel (Taxol) stabilisiert sie und blockiert so die Zellteilung."
+    },
+    {
+      "id": "core.biology.h24",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt das Herausschneiden der Introns aus der prä-mRNA?",
+      "options": [
+        "Capping",
+        "Spleißen",
+        "Polyadenylierung",
+        "Translation"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das erledigt das Spleißosom. Durch alternatives Spleißen kann ein einziges Gen mehrere verschiedene Proteine liefern."
+    },
+    {
+      "id": "core.biology.h25",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "biochemistry",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was treibt die ATP-Synthase in den Mitochondrien unmittelbar an?",
+      "options": [
+        "Die direkte Spaltung von Glucose",
+        "Ein Natriumgradient über die äußere Membran",
+        "Ein Protonengradient über die innere Mitochondrienmembran",
+        "Die Energie von Licht"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Peter Mitchell erhielt für diese chemiosmotische Theorie 1978 den Chemie-Nobelpreis. Die ATP-Synthase rotiert dabei wie ein molekularer Motor."
+    },
+    {
+      "id": "core.biology.h26",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "marine",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Zu welchem Tierstamm gehören Seesterne und Seeigel?",
+      "options": [
+        "Nesseltiere",
+        "Weichtiere",
+        "Ringelwürmer",
+        "Stachelhäuter"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Stachelhäuter haben bilateralsymmetrische Larven und werden erst als erwachsene Tiere fünfstrahlig. Wie die Wirbeltiere zählen sie zu den Neumündern."
+    },
+    {
+      "id": "core.biology.h27",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Zellen bilden im zentralen Nervensystem die Myelinscheiden?",
+      "options": [
+        "Oligodendrozyten",
+        "Schwann-Zellen",
+        "Astrozyten",
+        "Mikroglia"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Im peripheren Nervensystem übernehmen das die Schwann-Zellen. Bei Multipler Sklerose werden die Myelinscheiden im ZNS geschädigt."
+    },
+    {
+      "id": "core.biology.h28",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was kennzeichnet den CAM-Stoffwechsel, etwa bei Kakteen?",
+      "options": [
+        "Die Photosynthese läuft ganz ohne Licht ab",
+        "CO₂ wird nachts aufgenommen und als Äpfelsäure (Malat) zwischengespeichert",
+        "CO₂ wird über die Wurzeln aufgenommen",
+        "Chlorophyll wird nur nachts gebildet"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Tagsüber bleiben die Spaltöffnungen geschlossen, was viel Wasser spart. Der Name geht auf die Dickblattgewächse (Crassulaceae) zurück."
+    },
+    {
+      "id": "core.biology.h29",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer widerlegte um 1860 mit Schwanenhalskolben endgültig die Urzeugung von Mikroben?",
+      "options": [
+        "Robert Koch",
+        "Francesco Redi",
+        "Louis Pasteur",
+        "Lazzaro Spallanzani"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die abgekochte Nährlösung blieb steril, weil Keime im gebogenen Hals hängen blieben. Erst nach dem Abbrechen des Halses wuchsen Mikroben."
+    },
+    {
+      "id": "core.biology.h30",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Basenpaare umfasst ein einfacher (haploider) Chromosomensatz des Menschen ungefähr?",
+      "options": [
+        "3 Millionen",
+        "300 Millionen",
+        "3 Milliarden",
+        "300 Milliarden"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Nur etwa 1–2 % davon codieren Proteine – verteilt auf rund 20.000 proteincodierende Gene (Stand: 2025)."
+    },
+    {
+      "id": "core.biology.h31",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Säugetier erreicht nach heutigem Wissen das höchste Lebensalter?",
+      "options": [
+        "Asiatischer Elefant",
+        "Grönlandwal",
+        "Blauwal",
+        "Mensch"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Analysen der Augenlinsen ergaben über 200 Jahre. Noch älter wird vermutlich der Grönlandhai – ein Fisch – mit mehreren Jahrhunderten."
+    },
+    {
+      "id": "core.biology.h32",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Nach welchem Prinzip baut die Henle-Schleife der Niere ein Konzentrationsgefälle im Nierenmark auf?",
+      "options": [
+        "Gegenstromprinzip",
+        "Ultrafiltration",
+        "Kreuzstromprinzip",
+        "Osmotische Lyse"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ab- und aufsteigender Schenkel verlaufen gegenläufig und vervielfachen so das Gefälle. Wüstentiere wie Kängururatten haben besonders lange Henle-Schleifen."
+    },
+    {
+      "id": "core.biology.h33",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Zellen geben Antikörper in großen Mengen ins Blut ab?",
+      "options": [
+        "T-Helferzellen",
+        "Makrophagen",
+        "Natürliche Killerzellen",
+        "Plasmazellen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Plasmazellen sind ausdifferenzierte B-Lymphozyten und können Tausende Antikörpermoleküle pro Sekunde ausschütten."
+    },
+    {
+      "id": "core.biology.h34",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Domäne einzelliger Prokaryoten unterscheidet sich biochemisch grundlegend von den Bakterien und besiedelt oft extreme Lebensräume?",
+      "options": [
+        "Protisten",
+        "Cyanobakterien",
+        "Mykoplasmen",
+        "Archaeen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Carl Woese erkannte sie 1977 anhand ribosomaler RNA und schlug die Einteilung in drei Domänen vor: Bakterien, Archaeen und Eukaryoten."
+    },
+    {
+      "id": "core.biology.h35",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Einschlagkrater wird mit dem Aussterben der Nicht-Vogel-Dinosaurier vor rund 66 Millionen Jahren in Verbindung gebracht?",
+      "options": [
+        "Chicxulub-Krater",
+        "Nördlinger Ries",
+        "Barringer-Krater",
+        "Vredefort-Krater"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der rund 180 km große Krater liegt unter der mexikanischen Halbinsel Yucatán. Ein Hinweis war eine weltweit nachweisbare iridiumreiche Gesteinsschicht."
+    },
+    {
+      "id": "core.biology.h36",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "An welcher erdgeschichtlichen Grenze ereignete sich das größte bekannte Massenaussterben?",
+      "options": [
+        "Kreide-Paläogen-Grenze",
+        "Perm-Trias-Grenze",
+        "Ordovizium-Silur-Grenze",
+        "Trias-Jura-Grenze"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Vor etwa 252 Millionen Jahren verschwanden schätzungsweise rund 80–90 % der Meeresarten. Als Hauptursache gelten gewaltige Vulkanausbrüche in Sibirien."
+    },
+    {
+      "id": "core.biology.h37",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was beschreibt die Hayflick-Grenze?",
+      "options": [
+        "Die maximale Größe, die eine Zelle erreichen kann",
+        "Die Höchstlebensdauer einer Tierart",
+        "Die begrenzte Zahl von Teilungen normaler menschlicher Körperzellen in Kultur",
+        "Den Schwellenwert für ein Aktionspotenzial"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Leonard Hayflick zeigte 1961, dass sich menschliche Fibroblasten nur etwa 40- bis 60-mal teilen. Eine Ursache ist die Verkürzung der Telomere bei jeder Teilung."
+    },
+    {
+      "id": "core.biology.h38",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Protein schneidet bei der Genschere CRISPR die DNA an der Stelle, die eine Leit-RNA vorgibt?",
+      "options": [
+        "Taq-Polymerase",
+        "DNA-Ligase",
+        "Reverse Transkriptase",
+        "Cas9"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ursprünglich ist das System eine Abwehr von Bakterien gegen Viren. Emmanuelle Charpentier und Jennifer Doudna erhielten dafür 2020 den Chemie-Nobelpreis."
+    },
+    {
+      "id": "core.biology.h39",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was ist ein Operon?",
+      "options": [
+        "Eine Gruppe bakterieller Gene, die gemeinsam von einem Promotor und Operator gesteuert werden",
+        "Ein Enzym, das Introns herausschneidet",
+        "Ein Abschnitt am Chromosomenende",
+        "Ein Virus, das Bakterien befällt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das bekannteste Beispiel ist das lac-Operon von E. coli. François Jacob und Jacques Monod erhielten für dessen Aufklärung 1965 den Nobelpreis."
+    },
+    {
+      "id": "core.biology.h40",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "number_input",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Wasserstoffbrücken bilden Guanin und Cytosin in der DNA-Doppelhelix miteinander?",
+      "answer": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "G–C-Paare bilden drei, A–T-Paare nur zwei Wasserstoffbrücken. GC-reiche DNA-Abschnitte trennen sich deshalb erst bei höheren Temperaturen."
+    },
+    {
+      "id": "core.biology.h41",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was besagt die Allensche Regel?",
+      "options": [
+        "In kälteren Gebieten sind verwandte Tiere größer",
+        "Auf größeren Inseln leben mehr Arten",
+        "Bei verwandten gleichwarmen Tieren sind Körperanhänge wie Ohren in kälteren Gebieten kleiner",
+        "Nur etwa 10 % der Energie gelangen in die nächste Trophiestufe"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Kleine Ohren verringern den Wärmeverlust. Ein Beispiel ist der Vergleich von Polarfuchs und Wüstenfuchs (Fennek) mit seinen riesigen Ohren."
+    },
+    {
+      "id": "core.biology.h42",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie nennt man die Fortpflanzungsstrategie mit vielen Nachkommen, kurzer Lebensdauer und kaum Brutpflege?",
+      "options": [
+        "K-Strategie",
+        "Mimikry",
+        "Mutualismus",
+        "r-Strategie"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "r steht für die Wachstumsrate, K für die Kapazität des Lebensraums. K-Strategen wie Elefanten haben wenige Nachkommen mit intensiver Brutpflege."
+    },
+    {
+      "id": "core.biology.h43",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie nennt man es, wenn eine harmlose Art eine wehrhafte Art nachahmt, etwa die Schwebfliege eine Wespe?",
+      "options": [
+        "Batessche Mimikry",
+        "Müllersche Mimikry",
+        "Mimese",
+        "Konvergenz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Benannt nach Henry Walter Bates, der sie an Schmetterlingen im Amazonasgebiet beschrieb. Bei der Müllerschen Mimikry ähneln sich dagegen mehrere wehrhafte Arten."
+    },
+    {
+      "id": "core.biology.h44",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches 2022 beschriebene Bakterium bildet bis zu rund 2 cm lange, mit bloßem Auge sichtbare Zellen?",
+      "options": [
+        "Escherichia coli",
+        "Thiomargarita magnifica",
+        "Mycoplasma genitalium",
+        "Bacillus anthracis"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Es wurde in Mangrovensümpfen auf Guadeloupe entdeckt. Mycoplasma genitalium gehört dagegen zu den kleinsten bekannten Bakterien."
+    },
+    {
+      "id": "core.biology.h45",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Organismus bildet in Oregon ein einziges unterirdisches Geflecht von rund 9 km² Fläche?",
+      "options": [
+        "Eine Zitterpappel-Kolonie",
+        "Ein Küstenmammutbaum",
+        "Ein Hallimasch (Pilz)",
+        "Ein Seegras-Klon"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Dunkle Hallimasch (Armillaria ostoyae) gilt als eines der flächenmäßig größten Lebewesen. Sein Alter wird auf mehrere Tausend Jahre geschätzt."
+    },
+    {
+      "id": "core.biology.h46",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Neurotransmitter überträgt an der motorischen Endplatte das Signal vom Nerv auf den Skelettmuskel?",
+      "options": [
+        "Dopamin",
+        "Serotonin",
+        "GABA",
+        "Acetylcholin"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Pfeilgift Curare blockiert die Acetylcholin-Rezeptoren, Botulinumtoxin verhindert die Ausschüttung – beides lähmt die Muskulatur."
+    },
+    {
+      "id": "core.biology.h47",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was entsteht bei der doppelten Befruchtung der Blütenpflanzen aus der Verschmelzung des zweiten Spermakerns mit der Zentralzelle?",
+      "options": [
+        "Das Nährgewebe (Endosperm)",
+        "Der Embryo",
+        "Der Pollenschlauch",
+        "Die Samenschale"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Endosperm ist meist triploid. Beim Getreidekorn bildet es den Mehlkörper, von dem sich ein großer Teil der Menschheit ernährt."
+    },
+    {
+      "id": "core.biology.h48",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißen die Zellen, die Knochensubstanz abbauen?",
+      "options": [
+        "Osteoblasten",
+        "Osteoklasten",
+        "Osteozyten",
+        "Chondrozyten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Osteoblasten bauen Knochen auf, Osteoklasten bauen ihn ab. Durch dieses ständige Zusammenspiel wird das Skelett laufend umgebaut."
+    },
+    {
+      "id": "core.biology.h49",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Zu welcher Art gehört das 1974 in Äthiopien gefundene Skelett „Lucy“?",
+      "options": [
+        "Homo erectus",
+        "Homo habilis",
+        "Australopithecus afarensis",
+        "Paranthropus boisei"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Lucy lebte vor etwa 3,2 Millionen Jahren und ging bereits aufrecht. Ihren Namen erhielt sie nach dem Beatles-Song „Lucy in the Sky with Diamonds“."
+    },
+    {
+      "id": "core.biology.e52",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Gas geben Pflanzen bei der Photosynthese an die Luft ab?",
+      "options": [
+        "Sauerstoff",
+        "Stickstoff",
+        "Kohlenstoffdioxid",
+        "Methan"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bei der Photosynthese wird Wasser gespalten; der dabei frei werdende Sauerstoff entweicht über die Blätter in die Luft."
+    },
+    {
+      "id": "core.biology.e53",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches ist das schwerste heute lebende Landtier?",
+      "options": [
+        "Breitmaulnashorn",
+        "Afrikanischer Elefant",
+        "Flusspferd",
+        "Eisbär"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Afrikanische Steppenelefanten-Bullen können rund 6 Tonnen und mehr wiegen."
+    },
+    {
+      "id": "core.biology.e54",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "number_input",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Beine hat eine Spinne?",
+      "answer": {
+        "value": 8,
+        "tolerance": 0
+      },
+      "explanation": "Spinnen sind Spinnentiere und keine Insekten – sie haben acht Beine statt sechs."
+    },
+    {
+      "id": "core.biology.e55",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher dieser Vögel kann nicht fliegen?",
+      "options": [
+        "Albatros",
+        "Kranich",
+        "Pinguin",
+        "Schwalbe"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Flügel der Pinguine sind zu Flossen umgebildet, mit denen sie hervorragend schwimmen."
+    },
+    {
+      "id": "core.biology.e56",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man Säugetiere wie Kängurus und Koalas, deren Junge in einem Beutel heranwachsen?",
+      "options": [
+        "Kloakentiere",
+        "Nagetiere",
+        "Paarhufer",
+        "Beuteltiere"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Beuteltiere kommen sehr unentwickelt zur Welt und wachsen dann im Beutel der Mutter weiter heran."
+    },
+    {
+      "id": "core.biology.e57",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt der farbige Teil des Auges, der die Größe der Pupille regelt?",
+      "options": [
+        "Iris (Regenbogenhaut)",
+        "Netzhaut",
+        "Hornhaut",
+        "Linse"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Iris enthält Muskeln, die die Pupille bei hellem Licht verengen und bei Dunkelheit erweitern."
+    },
+    {
+      "id": "core.biology.e58",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die Blutgefäße, die das Blut zum Herzen zurückführen?",
+      "options": [
+        "Arterien",
+        "Venen",
+        "Kapillaren",
+        "Lymphgefäße"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Venen führen das Blut zum Herzen; viele von ihnen haben Klappen, die ein Zurückfließen verhindern."
+    },
+    {
+      "id": "core.biology.e59",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die größte Schlagader (Arterie) des Menschen?",
+      "options": [
+        "Halsschlagader",
+        "Lungenvene",
+        "Aorta",
+        "Hohlvene"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Aorta entspringt der linken Herzkammer und verteilt das sauerstoffreiche Blut in den Körperkreislauf."
+    },
+    {
+      "id": "core.biology.e60",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Ein Mangel an welchem Vitamin führt zur Krankheit Skorbut?",
+      "options": [
+        "Vitamin A",
+        "Vitamin B12",
+        "Vitamin K",
+        "Vitamin C"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Skorbut war früher bei Seeleuten gefürchtet; Zitrusfrüchte und Sauerkraut mit ihrem Vitamin C halfen dagegen."
+    },
+    {
+      "id": "core.biology.e61",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die Wissenschaft von den Pflanzen?",
+      "options": [
+        "Botanik",
+        "Zoologie",
+        "Mykologie",
+        "Ökologie"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Begriff stammt vom griechischen „botáne“ für Futterpflanze bzw. Kraut."
+    },
+    {
+      "id": "core.biology.e62",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die im Wasser lebende Larve eines Frosches?",
+      "options": [
+        "Made",
+        "Kaulquappe",
+        "Nymphe",
+        "Raupe"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Kaulquappen atmen zunächst mit Kiemen; bei der Umwandlung zum Frosch bilden sich Beine und Lungen."
+    },
+    {
+      "id": "core.biology.e63",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "An welchem Knochen setzen die meisten Rippen vorne an?",
+      "options": [
+        "Schlüsselbein",
+        "Schulterblatt",
+        "Brustbein",
+        "Becken"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die oberen sieben Rippenpaare sind über Knorpel direkt mit dem Brustbein verbunden."
+    },
+    {
+      "id": "core.biology.e64",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "number_input",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Rippenpaare hat ein Mensch normalerweise?",
+      "answer": {
+        "value": 12,
+        "tolerance": 0
+      },
+      "explanation": "Normalerweise sind es 12 Rippenpaare, also 24 Rippen; nur selten kommen zusätzliche Hals- oder Lendenrippen vor."
+    },
+    {
+      "id": "core.biology.e65",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Tiere ist ein Reptil?",
+      "options": [
+        "Feuersalamander",
+        "Kröte",
+        "Molch",
+        "Schildkröte"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Feuersalamander, Kröte und Molch sind Amphibien; Schildkröten gehören zu den Reptilien und haben eine verhornte, schuppige Haut."
+    },
+    {
+      "id": "core.biology.e66",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man Lebewesen wie Pilze und viele Bakterien, die abgestorbene Pflanzen und Tiere zersetzen?",
+      "options": [
+        "Destruenten",
+        "Produzenten",
+        "Konsumenten",
+        "Symbionten"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Destruenten bauen tote Biomasse zu Mineralstoffen ab, die Pflanzen wieder aufnehmen können."
+    },
+    {
+      "id": "core.biology.e67",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "marine",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Meerestiere ist ein Fisch?",
+      "options": [
+        "Delfin",
+        "Seepferdchen",
+        "Seekuh",
+        "Seehund"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Seepferdchen sind Knochenfische – und bei ihnen trägt das Männchen den Nachwuchs in einer Bruttasche aus."
+    },
+    {
+      "id": "core.biology.e68",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche dünne Hülle umgibt jede Zelle, auch jede Tierzelle?",
+      "options": [
+        "Zellwand",
+        "Zellkern",
+        "Zellmembran",
+        "Vakuole"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Zellmembran grenzt jede Zelle ab und kontrolliert, welche Stoffe hinein- und hinausgelangen."
+    },
+    {
+      "id": "core.biology.e69",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher deutsche Arzt entdeckte 1882 den Erreger der Tuberkulose?",
+      "options": [
+        "Rudolf Virchow",
+        "Paul Ehrlich",
+        "Emil von Behring",
+        "Robert Koch"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Für seine Tuberkulose-Forschung erhielt Robert Koch 1905 den Nobelpreis für Medizin."
+    },
+    {
+      "id": "core.biology.e70",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was gilt als kleinste Einheit, die alle Merkmale des Lebens zeigt?",
+      "options": [
+        "Die Zelle",
+        "Das Atom",
+        "Das Molekül",
+        "Das Organ"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zellen haben einen Stoffwechsel, vermehren sich und reagieren auf Reize – einzelne Moleküle können das nicht."
+    },
+    {
+      "id": "core.biology.e71",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Das zentrale Nervensystem besteht aus dem Gehirn und …?",
+      "options": [
+        "den Nieren",
+        "dem Rückenmark",
+        "dem Herzen",
+        "den Muskeln"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Rückenmark verläuft geschützt im Wirbelkanal und leitet Signale zwischen Gehirn und Körper weiter."
+    },
+    {
+      "id": "core.biology.e72",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher heimische Nadelbaum wirft im Herbst seine Nadeln ab?",
+      "options": [
+        "Fichte",
+        "Kiefer",
+        "Lärche",
+        "Tanne"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Lärche ist der einzige in Mitteleuropa heimische Nadelbaum, der im Winter kahl ist."
+    },
+    {
+      "id": "core.biology.e73",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Nährstoff speichert die Kartoffel vor allem in ihren Knollen?",
+      "options": [
+        "Eiweiß",
+        "Fett",
+        "Zellulose",
+        "Stärke"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Kartoffelknollen bestehen größtenteils aus Wasser, der Rest überwiegend aus Stärke."
+    },
+    {
+      "id": "core.biology.e74",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Tier baut Dämme aus Ästen und Schlamm, um Bäche aufzustauen?",
+      "options": [
+        "Biber",
+        "Fischotter",
+        "Bisamratte",
+        "Nutria"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Durch den Stau liegt der Eingang zu seinem Bau unter Wasser und ist so vor Feinden geschützt."
+    },
+    {
+      "id": "core.biology.e75",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Reptil ist dafür bekannt, seine Hautfarbe wechseln zu können?",
+      "options": [
+        "Krokodil",
+        "Chamäleon",
+        "Blindschleiche",
+        "Ringelnatter"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Chamäleons ändern ihre Farbe vor allem zur Kommunikation und Temperaturregelung, weniger zur Tarnung."
+    },
+    {
+      "id": "core.biology.e76",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Über welches Organ wird ein ungeborenes Kind im Mutterleib mit Nährstoffen und Sauerstoff versorgt?",
+      "options": [
+        "Gebärmutterhals",
+        "Eierstock",
+        "Plazenta (Mutterkuchen)",
+        "Fruchtblase"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Über die Nabelschnur ist das Kind mit der Plazenta verbunden, wo der Stoffaustausch mit dem Blut der Mutter stattfindet."
+    },
+    {
+      "id": "core.biology.e77",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man das Auswachsen eines Samens zu einer jungen Pflanze?",
+      "options": [
+        "Bestäubung",
+        "Befruchtung",
+        "Verholzung",
+        "Keimung"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Zum Keimen braucht ein Samen vor allem Wasser, Sauerstoff und eine passende Temperatur."
+    },
+    {
+      "id": "core.biology.e78",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Geschlechtschromosomen hat ein Mann normalerweise?",
+      "options": [
+        "XY",
+        "XX",
+        "YY",
+        "nur ein X"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Frauen haben normalerweise zwei X-Chromosomen; das Y-Chromosom trägt das Gen, das die männliche Entwicklung einleitet."
+    },
+    {
+      "id": "core.biology.e79",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Blutzellen bekämpfen vor allem Krankheitserreger?",
+      "options": [
+        "Rote Blutkörperchen",
+        "Weiße Blutkörperchen",
+        "Blutplättchen",
+        "Keine – das übernimmt das Blutplasma"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Weiße Blutkörperchen (Leukozyten) sind Teil des Immunsystems und vermehren sich bei Infektionen oft deutlich."
+    },
+    {
+      "id": "core.biology.e80",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche dieser Krankheiten wird durch ein Virus verursacht?",
+      "options": [
+        "Cholera",
+        "Malaria",
+        "Grippe (Influenza)",
+        "Scharlach"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Cholera und Scharlach werden von Bakterien ausgelöst, Malaria von Einzellern – die echte Grippe von Influenzaviren."
+    },
+    {
+      "id": "core.biology.e81",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Woran kann man bei einem gefällten Baum sein Alter ablesen?",
+      "options": [
+        "An der Dicke der Rinde",
+        "An der Zahl der Äste",
+        "An der Länge der Wurzeln",
+        "An den Jahresringen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In unseren Breiten bildet ein Baum pro Jahr einen hellen und einen dunklen Holzring, die man zählen kann."
+    },
+    {
+      "id": "core.biology.e82",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man Vögel, die im Herbst in wärmere Gebiete fliegen und im Frühjahr zurückkehren?",
+      "options": [
+        "Zugvögel",
+        "Standvögel",
+        "Strichvögel",
+        "Nestflüchter"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Typische Zugvögel sind Störche und Schwalben; Standvögel wie der Haussperling bleiben das ganze Jahr."
+    },
+    {
+      "id": "core.biology.e83",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißen die aus vielen Einzelaugen zusammengesetzten Augen von Insekten?",
+      "options": [
+        "Punktaugen",
+        "Facettenaugen",
+        "Lochaugen",
+        "Linsenaugen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Libellen haben pro Facettenauge zehntausende Einzelaugen und nehmen schnelle Bewegungen besonders gut wahr."
+    },
+    {
+      "id": "core.biology.e84",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Vogel legt seine Eier in die Nester anderer Vögel?",
+      "options": [
+        "Specht",
+        "Amsel",
+        "Kuckuck",
+        "Waldkauz"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der junge Kuckuck wirft oft die Eier oder Küken seiner Wirtseltern aus dem Nest und wird allein großgezogen."
+    },
+    {
+      "id": "core.biology.e85",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man ein Lebewesen, das auf Kosten eines anderen lebt und ihm schadet?",
+      "options": [
+        "Symbiont",
+        "Destruent",
+        "Produzent",
+        "Parasit"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Beispiele für Parasiten sind Zecken, Flöhe und Bandwürmer; bei einer Symbiose profitieren dagegen beide Partner."
+    },
+    {
+      "id": "core.biology.e86",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Metall ist Bestandteil des roten Blutfarbstoffs Hämoglobin?",
+      "options": [
+        "Eisen",
+        "Kupfer",
+        "Zink",
+        "Magnesium"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "An das Eisen im Hämoglobin bindet der Sauerstoff; Eisenmangel kann deshalb zu Blutarmut führen."
+    },
+    {
+      "id": "core.biology.e87",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die Kernteilung, aus der zwei erbgleiche Tochterzellen hervorgehen?",
+      "options": [
+        "Osmose",
+        "Mitose",
+        "Diffusion",
+        "Mutation"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Durch Mitose wächst der Körper und ersetzt alte Zellen; das Erbgut wird vorher genau verdoppelt."
+    },
+    {
+      "id": "core.biology.e88",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wovon ernährt sich der Große Panda hauptsächlich?",
+      "options": [
+        "Fisch",
+        "Insekten",
+        "Bambus",
+        "Beeren"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Obwohl er zu den Bären gehört und das Gebiss eines Raubtiers hat, frisst der Große Panda fast nur Bambus."
+    },
+    {
+      "id": "core.biology.e89",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Tiere ist ein Nagetier?",
+      "options": [
+        "Kaninchen",
+        "Maulwurf",
+        "Igel",
+        "Eichhörnchen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Kaninchen gehören zu den Hasenartigen, Maulwurf und Igel zu den Insektenfressern; das Eichhörnchen ist ein echtes Nagetier."
+    },
+    {
+      "id": "core.biology.e90",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Tiere gehört zu den Weichtieren?",
+      "options": [
+        "Schnecke",
+        "Regenwurm",
+        "Seestern",
+        "Flusskrebs"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zu den Weichtieren zählen Schnecken, Muscheln und Tintenfische."
+    },
+    {
+      "id": "core.biology.e91",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Organ verbindet den Rachen mit dem Magen?",
+      "options": [
+        "Luftröhre",
+        "Speiseröhre",
+        "Zwölffingerdarm",
+        "Kehlkopf"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Speiseröhre transportiert die Nahrung mit wellenförmigen Muskelbewegungen – das funktioniert sogar im Kopfstand."
+    },
+    {
+      "id": "core.biology.e92",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist die Hauptaufgabe des Dickdarms?",
+      "options": [
+        "Gallenflüssigkeit bilden",
+        "Eiweiß mit Magensäure aufspalten",
+        "Dem Speisebrei Wasser entziehen",
+        "Insulin herstellen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Im Dickdarm wird der Nahrungsrest durch Wasserentzug eingedickt; dort leben auch besonders viele Darmbakterien."
+    },
+    {
+      "id": "core.biology.e93",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Krankheit entsteht, wenn der Körper zu wenig Insulin bildet oder es nicht richtig wirkt?",
+      "options": [
+        "Gicht",
+        "Asthma",
+        "Rheuma",
+        "Diabetes mellitus"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ohne ausreichend wirksames Insulin gelangt Zucker schlecht in die Zellen, und der Blutzuckerspiegel steigt."
+    },
+    {
+      "id": "core.biology.e94",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Woraus bauen Honigbienen ihre Waben?",
+      "options": [
+        "Wachs",
+        "Harz",
+        "Lehm",
+        "Holzfasern"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Wachs scheiden junge Arbeiterinnen aus Drüsen an der Unterseite ihres Hinterleibs aus."
+    },
+    {
+      "id": "core.biology.e95",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Unter welchem Sammelbegriff fasst man Regenwürmer, Schnecken und Insekten zusammen, weil ihnen eine Wirbelsäule fehlt?",
+      "options": [
+        "Weichtiere",
+        "Wirbellose",
+        "Gliederfüßer",
+        "Ringelwürmer"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Über 95 % aller bekannten Tierarten sind Wirbellose – den größten Teil stellen die Insekten."
+    },
+    {
+      "id": "core.biology.e96",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die Abschnitte der DNA, die die Information für bestimmte Merkmale bzw. Proteine tragen?",
+      "options": [
+        "Enzyme",
+        "Ribosomen",
+        "Gene",
+        "Hormone"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Mensch besitzt rund 20.000 proteincodierende Gene (Stand: 2025)."
+    },
+    {
+      "id": "core.biology.e97",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Von welchem Wildtier stammt der Haushund ab?",
+      "options": [
+        "Fuchs",
+        "Schakal",
+        "Kojote",
+        "Wolf"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Hund wurde vor vielen Jahrtausenden aus dem Wolf domestiziert und gilt als ältestes Haustier des Menschen."
+    },
+    {
+      "id": "core.biology.e98",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wozu sind die Blätter der meisten Kakteen umgebildet?",
+      "options": [
+        "Dornen",
+        "Wurzeln",
+        "Ranken",
+        "Blüten"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Über Dornen verdunstet kaum Wasser; die Photosynthese übernimmt der grüne, verdickte Spross."
+    },
+    {
+      "id": "core.biology.e99",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was verbindet die Muskeln mit den Knochen?",
+      "options": [
+        "Bänder",
+        "Sehnen",
+        "Knorpel",
+        "Nerven"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Achillessehne ist die stärkste Sehne des Menschen; Bänder verbinden dagegen Knochen mit Knochen."
+    },
+    {
+      "id": "core.biology.e100",
+      "difficulty": "easy",
+      "category": "biology",
+      "subcategory": "marine",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Woraus besteht das Skelett von Haien?",
+      "options": [
+        "Knochen",
+        "Kalk",
+        "Knorpel",
+        "Chitin"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Haie und Rochen bilden die Gruppe der Knorpelfische; ihr Skelett ist leichter und biegsamer als Knochen."
+    },
+    {
+      "id": "core.biology.h50",
+      "difficulty": "hard",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Theorie, nach der Mitochondrien und Chloroplasten von einst frei lebenden Bakterien abstammen?",
+      "options": [
+        "Zelltheorie",
+        "Keimblatttheorie",
+        "Panspermie-Hypothese",
+        "Endosymbiontentheorie"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Belege sind unter anderem die eigene ringförmige DNA, die Doppelmembran und die bakterienähnlichen 70S-Ribosomen dieser Organellen."
+    },
+    {
+      "id": "core.biology.m51",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Herzklappe zwischen dem linken Vorhof und der linken Herzkammer?",
+      "options": [
+        "Mitralklappe",
+        "Trikuspidalklappe",
+        "Aortenklappe",
+        "Pulmonalklappe"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Mitralklappe hat zwei Segel und erinnert an eine Bischofsmütze (Mitra). Rechts liegt die dreisegelige Trikuspidalklappe."
+    },
+    {
+      "id": "core.biology.m52",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Blutgefäß führt sauerstoffarmes Blut vom Herzen zur Lunge?",
+      "options": [
+        "Lungenvene",
+        "Aorta",
+        "Obere Hohlvene",
+        "Lungenarterie"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Arterien führen vom Herzen weg – die Lungenarterie ist deshalb die einzige große Arterie mit sauerstoffarmem Blut."
+    },
+    {
+      "id": "core.biology.m53",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches ist der kleinste Knochen des menschlichen Körpers?",
+      "options": [
+        "Hammer",
+        "Amboss",
+        "Steigbügel",
+        "Erbsenbein"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Steigbügel im Mittelohr ist nur rund 3 mm groß und überträgt den Schall auf das Innenohr."
+    },
+    {
+      "id": "core.biology.m54",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Hormon der Bauchspeicheldrüse erhöht den Blutzuckerspiegel?",
+      "options": [
+        "Insulin",
+        "Glukagon",
+        "Thyroxin",
+        "Oxytocin"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Glukagon ist der Gegenspieler des Insulins: Es lässt die Leber gespeichertes Glykogen zu Glucose abbauen."
+    },
+    {
+      "id": "core.biology.m55",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Hormon der Zirbeldrüse steuert maßgeblich den Schlaf-Wach-Rhythmus?",
+      "options": [
+        "Serotonin",
+        "Melatonin",
+        "Cortisol",
+        "Dopamin"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Melatonin wird vor allem bei Dunkelheit ausgeschüttet und signalisiert dem Körper, dass es Nacht ist."
+    },
+    {
+      "id": "core.biology.m56",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Spurenelement benötigt die Schilddrüse, um ihre Hormone zu bilden?",
+      "options": [
+        "Iod",
+        "Eisen",
+        "Zink",
+        "Fluor"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Schilddrüsenhormone T3 und T4 enthalten drei bzw. vier Iodatome. Deshalb wird Speisesalz oft iodiert."
+    },
+    {
+      "id": "core.biology.m57",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Halswirbel hat eine Giraffe?",
+      "options": [
+        "12",
+        "18",
+        "25",
+        "7"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Wie fast alle Säugetiere hat die Giraffe sieben Halswirbel – sie sind nur jeweils bis zu rund 25 cm lang."
+    },
+    {
+      "id": "core.biology.m58",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Kombination von Geschlechtschromosomen liegt beim Klinefelter-Syndrom vor?",
+      "options": [
+        "X0",
+        "XYY",
+        "XXY",
+        "XXX"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Männer mit Klinefelter-Syndrom haben ein zusätzliches X-Chromosom. X0 kennzeichnet dagegen das Turner-Syndrom."
+    },
+    {
+      "id": "core.biology.m59",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Zellorganellen enthalten Verdauungsenzyme und bauen nicht mehr benötigte Zellbestandteile ab?",
+      "options": [
+        "Golgi-Apparat",
+        "Endoplasmatisches Retikulum",
+        "Lysosomen",
+        "Zentriolen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Lysosomen sind von einer Membran umschlossene Bläschen mit saurem Inneren, in dem ihre Enzyme am besten arbeiten."
+    },
+    {
+      "id": "core.biology.m61",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Stoff besteht die Zellwand von Pilzen hauptsächlich?",
+      "options": [
+        "Chitin",
+        "Cellulose",
+        "Murein",
+        "Lignin"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Chitin bildet auch den Panzer von Insekten. Pflanzenzellwände bestehen dagegen vor allem aus Cellulose."
+    },
+    {
+      "id": "core.biology.m62",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "biochemistry",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Enzym beginnt im Magen mit der Verdauung von Eiweißen?",
+      "options": [
+        "Amylase",
+        "Lipase",
+        "Maltase",
+        "Pepsin"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Pepsin arbeitet im stark sauren Magensaft am besten und spaltet Proteine in kleinere Bruchstücke."
+    },
+    {
+      "id": "core.biology.m63",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "biochemistry",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Enzym fehlt oder ist zu schwach aktiv, wenn jemand Milchzucker schlecht verträgt?",
+      "options": [
+        "Lipase",
+        "Saccharase",
+        "Amylase",
+        "Laktase"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Laktase spaltet Milchzucker in Glucose und Galactose. Bei den meisten Erwachsenen weltweit lässt ihre Bildung nach dem Abstillen nach."
+    },
+    {
+      "id": "core.biology.m64",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Stoff entsteht verstärkt in Muskeln, wenn sie bei starker Belastung ohne ausreichend Sauerstoff Energie gewinnen?",
+      "options": [
+        "Harnstoff",
+        "Ethanol",
+        "Milchsäure (Laktat)",
+        "Glycerin"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bei der Milchsäuregärung wird Glucose ohne Sauerstoff abgebaut. Ethanol entsteht dagegen bei der alkoholischen Gärung der Hefe."
+    },
+    {
+      "id": "core.biology.m65",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Als welcher Stoff wird überschüssiger Stickstoff aus dem Eiweißabbau beim Menschen hauptsächlich mit dem Urin ausgeschieden?",
+      "options": [
+        "Glukose",
+        "Harnstoff",
+        "Albumin",
+        "Cholesterin"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Leber wandelt giftiges Ammoniak in Harnstoff um, den die Nieren dann ausscheiden."
+    },
+    {
+      "id": "core.biology.m66",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Leitgewebe transportiert in Pflanzen den Zucker aus den Blättern in andere Pflanzenteile?",
+      "options": [
+        "Phloem (Siebteil)",
+        "Xylem (Holzteil)",
+        "Kork",
+        "Epidermis"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Im Phloem fließt Zuckersaft in alle Richtungen – Blattläuse zapfen genau diese Leitbahnen an."
+    },
+    {
+      "id": "core.biology.m67",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt das Bildungsgewebe, das bei Bäumen das Dickenwachstum des Stammes bewirkt?",
+      "options": [
+        "Kambium",
+        "Borke",
+        "Mark",
+        "Bast"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Kambium bildet nach innen Holz und nach außen Bast. Aus dem jahreszeitlich schwankenden Wachstum entstehen die Jahresringe."
+    },
+    {
+      "id": "core.biology.m68",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Methode, Holz anhand der Abfolge seiner Jahresringe zu datieren?",
+      "options": [
+        "Radiokarbonmethode",
+        "Stratigraphie",
+        "Palynologie",
+        "Dendrochronologie"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Durch Vergleich mit langen Ringbreiten-Kalendern lassen sich Hölzer oft auf das Jahr genau datieren."
+    },
+    {
+      "id": "core.biology.m69",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche dieser Pflanzen gehört botanisch zu den Süßgräsern?",
+      "options": [
+        "Palme",
+        "Banane",
+        "Bambus",
+        "Schachtelhalm"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bambus ist ein Süßgras – manche Arten wachsen an einem Tag fast einen Meter."
+    },
+    {
+      "id": "core.biology.m70",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche dieser Früchte ist botanisch gesehen eine Beere?",
+      "options": [
+        "Erdbeere",
+        "Banane",
+        "Himbeere",
+        "Kirsche"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Banane ist eine Beere. Die Erdbeere ist eine Sammelnussfrucht, die Himbeere eine Sammelsteinfrucht und die Kirsche eine Steinfrucht."
+    },
+    {
+      "id": "core.biology.m71",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche dieser Pflanzengruppen bildet weder Blüten noch Samen, sondern vermehrt sich über Sporen?",
+      "options": [
+        "Nadelbäume",
+        "Farne",
+        "Gräser",
+        "Kakteen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Farne tragen ihre Sporen meist in braunen Häufchen auf der Blattunterseite."
+    },
+    {
+      "id": "core.biology.m72",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zu welcher Tiergruppe gehören Zecken?",
+      "options": [
+        "Spinnentiere",
+        "Insekten",
+        "Krebstiere",
+        "Tausendfüßer"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Erwachsene Zecken haben wie alle Spinnentiere acht Beine; sie gehören zu den Milben."
+    },
+    {
+      "id": "core.biology.m73",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zu welcher Tiergruppe gehören Kellerasseln?",
+      "options": [
+        "Insekten",
+        "Spinnentiere",
+        "Würmer",
+        "Krebstiere"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Asseln sind Krebstiere, die das Landleben erobert haben. Sie brauchen aber feuchte Verstecke, weil sie leicht austrocknen."
+    },
+    {
+      "id": "core.biology.m74",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welchem Sinnesorgan spüren Klapperschlangen die Körperwärme ihrer Beute?",
+      "options": [
+        "Jacobson-Organ",
+        "Seitenlinienorgan",
+        "Grubenorgan",
+        "Lorenzinische Ampullen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Grubenorgane zwischen Auge und Nasenloch nehmen Infrarotstrahlung wahr – so jagen Grubenottern auch im Dunkeln."
+    },
+    {
+      "id": "core.biology.m75",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Säugetier gehört neben dem Schnabeltier zu den eierlegenden Kloakentieren?",
+      "options": [
+        "Gürteltier",
+        "Schuppentier",
+        "Ameisenigel",
+        "Nacktmull"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ameisenigel legen ein Ei in einen Bauchbeutel und brüten es dort aus."
+    },
+    {
+      "id": "core.biology.m76",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "marine",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zu welcher Tiergruppe gehören Korallen?",
+      "options": [
+        "Schwämme",
+        "Nesseltiere",
+        "Weichtiere",
+        "Stachelhäuter"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Korallen sind wie Quallen Nesseltiere. Riffbildende Arten leben in Symbiose mit einzelligen Algen."
+    },
+    {
+      "id": "core.biology.m77",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "marine",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer trägt bei Seepferdchen die Jungen bis zur Geburt aus?",
+      "options": [
+        "Das Männchen",
+        "Das Weibchen",
+        "Beide Eltern abwechselnd",
+        "Niemand – die Eier treiben frei im Wasser"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Weibchen legt die Eier in die Bruttasche des Männchens, das die Jungtiere später „gebiert“."
+    },
+    {
+      "id": "core.biology.m78",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "marine",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches ist der größte Fisch der Welt?",
+      "options": [
+        "Weißer Hai",
+        "Riesenhai",
+        "Mondfisch",
+        "Walhai"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Walhai wird über 12 m lang und ernährt sich trotzdem von Plankton und kleinen Fischen."
+    },
+    {
+      "id": "core.biology.m79",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "marine",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wovon ernähren sich Blauwale hauptsächlich?",
+      "options": [
+        "Fischschwärmen",
+        "Robben",
+        "Tintenfischen",
+        "Krill"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ein Blauwal kann pro Tag mehrere Tonnen der kleinen Leuchtgarnelen fressen, die er mit seinen Barten aus dem Wasser filtert."
+    },
+    {
+      "id": "core.biology.m80",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Fossil aus dem Solnhofener Plattenkalk gilt als berühmte Übergangsform zwischen Dinosauriern und Vögeln?",
+      "options": [
+        "Tyrannosaurus",
+        "Pterodactylus",
+        "Archaeopteryx",
+        "Ichthyosaurus"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Archaeopteryx hatte Federn wie ein Vogel, aber auch Zähne, Krallen an den Flügeln und einen langen Knochenschwanz."
+    },
+    {
+      "id": "core.biology.m81",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Mechanismus beschrieb Charles Darwin als Haupttriebkraft der Evolution?",
+      "options": [
+        "Vererbung erworbener Eigenschaften",
+        "Natürliche Selektion",
+        "Urzeugung",
+        "Wiederholte Naturkatastrophen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Individuen mit vorteilhaften Merkmalen hinterlassen mehr Nachkommen. Die Vererbung erworbener Eigenschaften war dagegen Lamarcks Idee."
+    },
+    {
+      "id": "core.biology.m82",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Naturforscher entwickelte unabhängig von Darwin eine Theorie der Evolution durch natürliche Selektion?",
+      "options": [
+        "Alfred Russel Wallace",
+        "Jean-Baptiste de Lamarck",
+        "Ernst Haeckel",
+        "Alexander von Humboldt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wallace’ Brief aus dem Malaiischen Archipel bewog Darwin, die Theorie 1858 gemeinsam mit ihm vorzustellen."
+    },
+    {
+      "id": "core.biology.m83",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "evolution",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In der Nähe welcher Stadt wurde 1856 das Skelett gefunden, das dem Neandertaler seinen Namen gab?",
+      "options": [
+        "Düsseldorf",
+        "Heidelberg",
+        "Leipzig",
+        "Stuttgart"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Fund stammt aus dem Neandertal zwischen Düsseldorf und Mettmann. Bei Heidelberg wurde dagegen der Unterkiefer des Homo heidelbergensis entdeckt."
+    },
+    {
+      "id": "core.biology.m84",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "ecology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der Vorgang, bei dem Bakterien Nitrat zu gasförmigem Stickstoff umwandeln, der in die Luft entweicht?",
+      "options": [
+        "Nitrifikation",
+        "Ammonifikation",
+        "Denitrifikation",
+        "Stickstofffixierung"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Denitrifikation schließt den Stickstoffkreislauf. Bei der Nitrifikation wird dagegen Ammonium zu Nitrat oxidiert."
+    },
+    {
+      "id": "core.biology.m85",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche dieser durch Zecken übertragenen Krankheiten wird von Bakterien verursacht?",
+      "options": [
+        "FSME (Frühsommer-Meningoenzephalitis)",
+        "Borreliose",
+        "Krim-Kongo-Fieber",
+        "Babesiose"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Borreliose lässt sich mit Antibiotika behandeln. Gegen das FSME-Virus gibt es eine Impfung, aber kein Antibiotikum."
+    },
+    {
+      "id": "core.biology.m86",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Bakterium lebt natürlicherweise im menschlichen Darm und ist einer der wichtigsten Modellorganismen der Forschung?",
+      "options": [
+        "Staphylococcus aureus",
+        "Escherichia coli",
+        "Bacillus subtilis",
+        "Streptococcus pneumoniae"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "E. coli lässt sich leicht züchten und teilt sich unter guten Bedingungen etwa alle 20 Minuten."
+    },
+    {
+      "id": "core.biology.m87",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "microbiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was sind Bakteriophagen?",
+      "options": [
+        "Viren, die Bakterien befallen",
+        "Bakterien, die Viren abbauen",
+        "Immunzellen, die Bakterien fressen",
+        "Pilze, die Antibiotika bilden"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Phagen vermehren sich in Bakterien und lassen sie oft platzen; sie werden auch gegen antibiotikaresistente Keime erforscht."
+    },
+    {
+      "id": "core.biology.m88",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer beobachtete im 17. Jahrhundert als Erster Bakterien mit einem selbst gebauten Mikroskop?",
+      "options": [
+        "Robert Hooke",
+        "Robert Koch",
+        "Louis Pasteur",
+        "Antoni van Leeuwenhoek"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Tuchhändler aus Delft schliff winzige Linsen und beschrieb die „Tierchen“ in Briefen an die Royal Society."
+    },
+    {
+      "id": "core.biology.m89",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche beiden Forscher veröffentlichten 1953 das Doppelhelix-Modell der DNA?",
+      "options": [
+        "Alfred Hershey und Martha Chase",
+        "Matthias Schleiden und Theodor Schwann",
+        "James Watson und Francis Crick",
+        "Matthew Meselson und Franklin Stahl"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ihr Modell stützte sich wesentlich auf Röntgenbeugungsbilder von Rosalind Franklin."
+    },
+    {
+      "id": "core.biology.m90",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie hieß das erste Säugetier, das aus einer erwachsenen Körperzelle geklont wurde?",
+      "options": [
+        "Laika",
+        "Dolly",
+        "Ham",
+        "Knut"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Schaf Dolly kam 1996 in Schottland zur Welt. Laika war dagegen eine Weltraumhündin, Ham ein Weltraum-Schimpanse."
+    },
+    {
+      "id": "core.biology.m91",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Knochen des Menschen bildet als einziger mit keinem anderen Knochen ein Gelenk?",
+      "options": [
+        "Zungenbein",
+        "Steißbein",
+        "Schlüsselbein",
+        "Brustbein"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das hufeisenförmige Zungenbein hängt nur an Muskeln und Bändern im Hals."
+    },
+    {
+      "id": "core.biology.m92",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "human_body",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ist der „blinde Fleck“ im menschlichen Auge?",
+      "options": [
+        "Die Stelle des schärfsten Sehens",
+        "Eine Trübung der Augenlinse",
+        "Ein Pigmentfleck in der Iris",
+        "Die Stelle, an der der Sehnerv die Netzhaut verlässt"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Dort fehlen Sinneszellen. Wir bemerken die Lücke nicht, weil das Gehirn sie mit Informationen aus der Umgebung auffüllt."
+    },
+    {
+      "id": "core.biology.m93",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "physiology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Hormon schüttet das Nebennierenmark bei akutem Stress aus?",
+      "options": [
+        "Insulin",
+        "Melatonin",
+        "Östrogen",
+        "Adrenalin"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Adrenalin beschleunigt Herzschlag und Atmung und stellt schnell Energie bereit – die „Kampf-oder-Flucht“-Reaktion."
+    },
+    {
+      "id": "core.biology.m94",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein Elternteil hat Blutgruppe AB, das andere Blutgruppe 0. Welche Blutgruppen können ihre Kinder haben?",
+      "options": [
+        "Nur AB oder 0",
+        "A, B, AB oder 0",
+        "Nur A oder B",
+        "Nur AB"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Kind erbt entweder A oder B vom einen Elternteil und immer 0 vom anderen – also A0 (Blutgruppe A) oder B0 (Blutgruppe B)."
+    },
+    {
+      "id": "core.biology.m95",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Tier hat das schwerste Gehirn?",
+      "options": [
+        "Blauwal",
+        "Pottwal",
+        "Afrikanischer Elefant",
+        "Mensch"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Gehirn eines Pottwals wiegt rund 8 kg – etwa fünfmal so viel wie ein menschliches."
+    },
+    {
+      "id": "core.biology.m96",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches ist das größte heute lebende Reptil?",
+      "options": [
+        "Leistenkrokodil",
+        "Komodowaran",
+        "Netzpython",
+        "Lederschildkröte"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Männliche Leistenkrokodile können über 6 m lang und mehr als eine Tonne schwer werden. Sie leben auch im Salzwasser."
+    },
+    {
+      "id": "core.biology.m97",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "records",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Vogel hat die größte Flügelspannweite?",
+      "options": [
+        "Wanderalbatros",
+        "Andenkondor",
+        "Weißkopfseeadler",
+        "Marabu"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wanderalbatrosse erreichen bis zu etwa 3,5 m Spannweite und segeln tagelang fast ohne Flügelschlag über das Südpolarmeer."
+    },
+    {
+      "id": "core.biology.m98",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "zoology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zu welcher Tiergruppe gehört die Blindschleiche?",
+      "options": [
+        "Schlangen",
+        "Lurche",
+        "Ringelwürmer",
+        "Echsen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Blindschleiche ist eine beinlose Echse. Anders als Schlangen hat sie bewegliche Augenlider und kann ihren Schwanz abwerfen."
+    },
+    {
+      "id": "core.biology.m99",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "cell_biology",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Zellorganell verändert und sortiert Proteine und verschickt sie in Bläschen an ihren Bestimmungsort?",
+      "options": [
+        "Lysosom",
+        "Golgi-Apparat",
+        "Zentriol",
+        "Vakuole"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Golgi-Apparat ist ein Stapel flacher Membransäckchen. Er übernimmt Proteine vom endoplasmatischen Retikulum, verändert sie und verschickt sie in Vesikeln."
+    },
+    {
+      "id": "core.biology.m100",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "botany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches gasförmige Pflanzenhormon lässt Früchte wie Bananen und Äpfel nachreifen?",
+      "options": [
+        "Auxin",
+        "Gibberellin",
+        "Ethylen (Ethen)",
+        "Abscisinsäure"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Reife Äpfel geben Ethylen ab. Legt man sie neben grüne Bananen, reifen diese schneller."
+    },
+    {
+      "id": "core.biology.m102",
+      "difficulty": "medium",
+      "category": "biology",
+      "subcategory": "genetics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der Vorgang, bei dem die Information eines Gens von der DNA in mRNA umgeschrieben wird?",
+      "options": [
+        "Translation",
+        "Replikation",
+        "Mutation",
+        "Transkription"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bei der Transkription baut die RNA-Polymerase eine mRNA-Kopie des Gens. Erst bei der anschließenden Translation an den Ribosomen entsteht das Protein."
+    }
+  ]
+}

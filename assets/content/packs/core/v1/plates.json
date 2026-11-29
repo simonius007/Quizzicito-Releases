@@ -1,0 +1,4758 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "questions": [
+    {
+      "id": "core.plates.e01",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „M“?",
+      "options": [
+        "Magdeburg",
+        "München",
+        "Mainz",
+        "Mannheim"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "M steht für München. Magdeburg fährt mit MD, Mainz mit MZ und Mannheim mit MA."
+    },
+    {
+      "id": "core.plates.e02",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Kürzel hat Hamburg?",
+      "options": [
+        "H",
+        "HB",
+        "HH",
+        "HM"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "HH steht für „Hansestadt Hamburg“. H ist Hannover, HB Bremen und HM Hameln-Pyrmont."
+    },
+    {
+      "id": "core.plates.e03",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „B“?",
+      "options": [
+        "Berlin",
+        "Bremen",
+        "Bonn",
+        "Bochum"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "B ist Berlin. Bonn hat BN, Bochum BO – und Bremen fährt als Hansestadt mit HB."
+    },
+    {
+      "id": "core.plates.e04",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „K“?",
+      "options": [
+        "Kassel",
+        "Koblenz",
+        "Kiel",
+        "Köln"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "K steht für Köln. Kassel fährt mit KS, Koblenz mit KO und Kiel mit KI."
+    },
+    {
+      "id": "core.plates.e05",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „F“?",
+      "options": [
+        "Freiburg",
+        "Frankfurt am Main",
+        "Fulda",
+        "Flensburg"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "F ist Frankfurt am Main. Freiburg hat FR, Fulda FD und Flensburg FL – Frankfurt (Oder) fährt mit FF."
+    },
+    {
+      "id": "core.plates.e06",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „S“?",
+      "options": [
+        "Saarbrücken",
+        "Schwerin",
+        "Stuttgart",
+        "Siegen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "S steht für Stuttgart. Saarbrücken hat SB, Schwerin SN und Siegen SI."
+    },
+    {
+      "id": "core.plates.e07",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „HB“?",
+      "options": [
+        "Hamburg",
+        "Heilbronn",
+        "Halberstadt",
+        "Bremen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "HB bedeutet „Hansestadt Bremen“ – auch Bremerhaven nutzt es. Heilbronn hat HN, Halberstadt HBS."
+    },
+    {
+      "id": "core.plates.e08",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „H“?",
+      "options": [
+        "Hannover",
+        "Hamburg",
+        "Heidelberg",
+        "Halle (Saale)"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "H ist Hannover. Hamburg hat HH, Heidelberg HD und Halle HAL."
+    },
+    {
+      "id": "core.plates.e09",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „D“?",
+      "options": [
+        "Dresden",
+        "Dortmund",
+        "Düsseldorf",
+        "Duisburg"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "D steht für Düsseldorf. Dresden fährt mit DD, Dortmund mit DO und Duisburg mit DU."
+    },
+    {
+      "id": "core.plates.e10",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „L“?",
+      "options": [
+        "Lübeck",
+        "Leipzig",
+        "Ludwigshafen",
+        "Lüneburg"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "L ist Leipzig (Stadt und Landkreis). Lübeck hat HL für „Hansestadt Lübeck“, Ludwigshafen LU, Lüneburg LG."
+    },
+    {
+      "id": "core.plates.e11",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet ein „H“ am Ende eines deutschen Kennzeichens?",
+      "options": [
+        "Hybridfahrzeug",
+        "Hauptuntersuchung fällig",
+        "Historisches Fahrzeug (Oldtimer)",
+        "Halter ist Handwerker"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das H-Kennzeichen gibt es für gut erhaltene Fahrzeuge, die mindestens 30 Jahre alt sind – mit pauschaler Kfz-Steuer (Stand: 2025)."
+    },
+    {
+      "id": "core.plates.e12",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet ein „E“ am Ende eines deutschen Kennzeichens?",
+      "options": [
+        "Elektrofahrzeug",
+        "Exportfahrzeug",
+        "Einsatzfahrzeug",
+        "Erstzulassung"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das E-Kennzeichen gibt es seit 2015 für E-Autos und bestimmte Plug-in-Hybride (Stand: 2025). Kommunen können damit z. B. Parkvorteile gewähren."
+    },
+    {
+      "id": "core.plates.e13",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer fährt mit Kennzeichen, die mit „Y“ beginnen?",
+      "options": [
+        "Bundespolizei",
+        "Technisches Hilfswerk",
+        "Zoll",
+        "Bundeswehr"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Y-Kennzeichen gehören der Bundeswehr. Statt eines Ortskürzels folgt direkt die Nummer, z. B. „Y-123 456“."
+    },
+    {
+      "id": "core.plates.e14",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt ein Kennzeichen mit grüner Schrift auf weißem Grund an?",
+      "options": [
+        "Elektroauto",
+        "Kfz-steuerbefreites Fahrzeug",
+        "Fahrschulauto",
+        "Diplomatenfahrzeug"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Grüne Kennzeichen tragen steuerbefreite Fahrzeuge, etwa Traktoren in der Land- und Forstwirtschaft."
+    },
+    {
+      "id": "core.plates.e15",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „DD“?",
+      "options": [
+        "Duisburg",
+        "Darmstadt",
+        "Dessau",
+        "Dresden"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "DD ist Dresden. Darmstadt hat DA, Duisburg DU und Dessau-Roßlau DE."
+    },
+    {
+      "id": "core.plates.e16",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt das blaue Feld am linken Rand eines deutschen Kennzeichens?",
+      "options": [
+        "Das Bundesland",
+        "Das Jahr der Erstzulassung",
+        "Den EU-Sternenkranz und „D“ für Deutschland",
+        "Die Fahrzeugklasse"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Euro-Feld mit Sternenkranz und Länderkennung ersetzt innerhalb der EU den ovalen „D“-Aufkleber."
+    },
+    {
+      "id": "core.plates.e17",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „N“?",
+      "options": [
+        "Neuss",
+        "Nürnberg",
+        "Neubrandenburg",
+        "Nordhausen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "N steht für Nürnberg. Neuss hat NE, Neubrandenburg NB und Nordhausen NDH."
+    },
+    {
+      "id": "core.plates.e18",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „A“?",
+      "options": [
+        "Australien",
+        "Österreich",
+        "Albanien",
+        "Andorra"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "A steht für „Austria“, also Österreich. Australien hat AUS, Albanien AL und Andorra AND."
+    },
+    {
+      "id": "core.plates.e19",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „CH“?",
+      "options": [
+        "Chile",
+        "Tschechien",
+        "Schweiz",
+        "Kroatien"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "CH steht für „Confoederatio Helvetica“, den lateinischen Namen der Schweiz. Chile hat RCH, Tschechien CZ, Kroatien HR."
+    },
+    {
+      "id": "core.plates.e20",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „F“?",
+      "options": [
+        "Frankreich",
+        "Finnland",
+        "Färöer",
+        "Fidschi"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "F steht für Frankreich. Finnland hat FIN, die Färöer FO und Fidschi FJI."
+    },
+    {
+      "id": "core.plates.e21",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „NL“?",
+      "options": [
+        "Neuseeland",
+        "Norwegen",
+        "Nepal",
+        "Niederlande"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "NL steht für „Nederland“. Neuseeland hat NZ, Norwegen N und Nepal NEP."
+    },
+    {
+      "id": "core.plates.e22",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „I“?",
+      "options": [
+        "Irland",
+        "Island",
+        "Italien",
+        "Indien"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "I steht für Italien. Irland hat IRL, Island IS und Indien IND."
+    },
+    {
+      "id": "core.plates.e23",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „E“?",
+      "options": [
+        "Estland",
+        "Spanien",
+        "Ägypten",
+        "Ecuador"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "E steht für „España“, also Spanien. Estland hat EST, Ägypten ET und Ecuador EC."
+    },
+    {
+      "id": "core.plates.e24",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „PL“?",
+      "options": [
+        "Polen",
+        "Portugal",
+        "Philippinen",
+        "Peru"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "PL steht für Polen („Polska“). Portugal hat P, die Philippinen RP und Peru PE."
+    },
+    {
+      "id": "core.plates.e25",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „DK“?",
+      "options": [
+        "Deutschland",
+        "Dominikanische Republik",
+        "Dänemark",
+        "Dschibuti"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "DK steht für Dänemark („Danmark“). Deutschland hat D, die Dominikanische Republik DOM."
+    },
+    {
+      "id": "core.plates.e26",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „B“?",
+      "options": [
+        "Bulgarien",
+        "Brasilien",
+        "Bosnien und Herzegowina",
+        "Belgien"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "B steht für Belgien. Bulgarien hat BG, Brasilien BR und Bosnien und Herzegowina BIH."
+    },
+    {
+      "id": "core.plates.e27",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „L“?",
+      "options": [
+        "Litauen",
+        "Luxemburg",
+        "Lettland",
+        "Libanon"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "L steht für Luxemburg. Litauen hat LT, Lettland LV und der Libanon RL."
+    },
+    {
+      "id": "core.plates.e28",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „CZ“?",
+      "options": [
+        "Tschechien",
+        "Zypern",
+        "Kroatien",
+        "Slowakei"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "CZ steht für „Czechia“, also Tschechien. Zypern hat CY, Kroatien HR und die Slowakei SK."
+    },
+    {
+      "id": "core.plates.e29",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „S“?",
+      "options": [
+        "Spanien",
+        "Slowenien",
+        "Schweiz",
+        "Schweden"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "S steht für Schweden („Sverige“). Spanien hat E, Slowenien SLO und die Schweiz CH."
+    },
+    {
+      "id": "core.plates.e30",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_code",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches internationale Unterscheidungszeichen hat Deutschland?",
+      "options": [
+        "DE",
+        "GER",
+        "D",
+        "DEU"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Auf dem Kennzeichen steht nur „D“. DE und DEU sind ISO-Ländercodes, GER kennt man aus dem Sport."
+    },
+    {
+      "id": "core.plates.e31",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „P“?",
+      "options": [
+        "Polen",
+        "Portugal",
+        "Paraguay",
+        "Panama"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "P steht für Portugal. Polen hat PL, Paraguay PY und Panama PA."
+    },
+    {
+      "id": "core.plates.e32",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „GR“?",
+      "options": [
+        "Griechenland",
+        "Georgien",
+        "Guatemala",
+        "Ghana"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "GR steht für Griechenland. Georgien hat GE, Guatemala GCA und Ghana GH."
+    },
+    {
+      "id": "core.plates.e33",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „N“?",
+      "options": [
+        "Niederlande",
+        "Neuseeland",
+        "Norwegen",
+        "Nigeria"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "N steht für Norwegen („Norge“). Die Niederlande haben NL, Neuseeland NZ und Nigeria WAN."
+    },
+    {
+      "id": "core.plates.e34",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_code",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Unterscheidungszeichen tragen britische Autos seit 2021 im Ausland?",
+      "options": [
+        "GB",
+        "UK",
+        "GBR",
+        "ENG"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Seit dem 28. September 2021 gilt „UK“ statt des jahrzehntelang genutzten „GB“."
+    },
+    {
+      "id": "core.plates.m01",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „HRO“?",
+      "options": [
+        "Hohenroda",
+        "Rothenburg ob der Tauber",
+        "Rostock",
+        "Horb am Neckar"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "HRO steht für „Hansestadt Rostock“. Hohenroda liegt im Kreis Hersfeld-Rotenburg (HEF), Rothenburg ob der Tauber im Kreis Ansbach (AN) und Horb am Neckar im Kreis Freudenstadt (FDS)."
+    },
+    {
+      "id": "core.plates.m02",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „HL“?",
+      "options": [
+        "Hildesheim",
+        "Lübeck",
+        "Halle (Saale)",
+        "Lüneburg"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "HL steht für „Hansestadt Lübeck“. Hildesheim fährt mit HI, Halle (Saale) mit HAL und Lüneburg mit LG."
+    },
+    {
+      "id": "core.plates.m03",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „HGW“?",
+      "options": [
+        "Greifswald",
+        "Hagenow",
+        "Güstrow",
+        "Wolgast"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "HGW steht für „Hansestadt Greifswald“ (heute Altkennzeichen im Kreis Vorpommern-Greifswald). Hagenow und Güstrow tragen LUP bzw. LRO, Wolgast VG."
+    },
+    {
+      "id": "core.plates.m04",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „KA“?",
+      "options": [
+        "Kassel",
+        "Kaiserslautern",
+        "Kamenz",
+        "Karlsruhe"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "KA steht für Karlsruhe. Kassel hat KS, Kaiserslautern KL und Kamenz KM."
+    },
+    {
+      "id": "core.plates.m05",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „MZ“?",
+      "options": [
+        "Merzig",
+        "Mainz",
+        "Magdeburg",
+        "Marburg"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "MZ steht für Mainz und den Kreis Mainz-Bingen. Merzig hat MZG, Magdeburg MD und Marburg MR."
+    },
+    {
+      "id": "core.plates.m06",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „MD“?",
+      "options": [
+        "Marburg",
+        "Meißen",
+        "Minden",
+        "Magdeburg"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "MD steht für Magdeburg, die Landeshauptstadt von Sachsen-Anhalt. Marburg hat MR, Meißen MEI und Minden MI."
+    },
+    {
+      "id": "core.plates.m07",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „KI“?",
+      "options": [
+        "Kiel",
+        "Kitzingen",
+        "Kleve",
+        "Kempten"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "KI steht für Kiel. Kitzingen hat KT, Kleve KLE und Kempten KE."
+    },
+    {
+      "id": "core.plates.m08",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „EF“?",
+      "options": [
+        "Essen",
+        "Erftstadt",
+        "Erfurt",
+        "Elsfleth"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "EF steht für Erfurt, die Landeshauptstadt Thüringens. Essen hat E, Erlangen ER und Emden EMD."
+    },
+    {
+      "id": "core.plates.m09",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wem gehören Fahrzeuge mit dem Kennzeichen „THW“?",
+      "options": [
+        "Thüringer Wasserwacht",
+        "Technisches Hilfswerk",
+        "Transport- und Handelswesen",
+        "Technischer Hauptwerkstattdienst"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "THW ist das Technische Hilfswerk, die Katastrophenschutz-Organisation des Bundes – getragen vor allem von Ehrenamtlichen."
+    },
+    {
+      "id": "core.plates.m10",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wofür steht das Kennzeichen „BP“ heute?",
+      "options": [
+        "Bundespresseamt",
+        "Bundespräsident",
+        "Bundesparlament",
+        "Bundespolizei"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "BP steht für die Bundespolizei. Bis 2005 hieß sie Bundesgrenzschutz."
+    },
+    {
+      "id": "core.plates.m11",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeuten die beiden kleinen Zahlen rechts auf einem Saisonkennzeichen, z. B. „04/10“?",
+      "options": [
+        "Erster und letzter Monat der Zulassung",
+        "Baujahr und Zulassungsjahr",
+        "Anzahl der Sitze und Achsen",
+        "Nummer der Zulassungsstelle"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„04/10“ heißt: Das Fahrzeug darf von April bis Oktober fahren – beliebt bei Motorrädern und Cabrios."
+    },
+    {
+      "id": "core.plates.m12",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wofür werden rote Kennzeichen mit der Nummer „06…“ verwendet?",
+      "options": [
+        "Für Feuerwehrfahrzeuge",
+        "Für Probe- und Überführungsfahrten von Kfz-Händlern",
+        "Für Mietwagen",
+        "Für Fahrzeuge ohne Versicherung"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Händler und Werkstätten nutzen das rote 06er-Kennzeichen wechselnd an verschiedenen Fahrzeugen. Rote 07er-Kennzeichen gibt es für Oldtimer-Sammler."
+    },
+    {
+      "id": "core.plates.m13",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus wie vielen Buchstaben besteht ein deutsches Ortskürzel (Unterscheidungszeichen) höchstens?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "3"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ortskürzel haben 1 bis 3 Buchstaben – von B (Berlin) bis z. B. GAP (Garmisch-Partenkirchen)."
+    },
+    {
+      "id": "core.plates.m14",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was zeigt die runde, farbige Plakette mit Jahreszahl auf dem hinteren Kennzeichen?",
+      "options": [
+        "Die gezahlte Kfz-Steuer",
+        "Die Umweltzonen-Klasse",
+        "Den Termin der nächsten Hauptuntersuchung",
+        "Die Versicherung"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die HU-Plakette zeigt in der Mitte das Jahr; der Monat steht oben, also auf „12 Uhr“."
+    },
+    {
+      "id": "core.plates.m15",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie oft braucht ein Mofa oder E-Scooter ein neues Versicherungskennzeichen?",
+      "options": [
+        "Jedes Jahr",
+        "Alle zwei Jahre",
+        "Alle fünf Jahre",
+        "Nur einmal beim Kauf"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Versicherungsjahr beginnt am 1. März, und die Farbe des kleinen Schilds wechselt jährlich (Stand: 2025)."
+    },
+    {
+      "id": "core.plates.m16",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „WOB“?",
+      "options": [
+        "Worms",
+        "Wolfenbüttel",
+        "Wolfsburg",
+        "Wolgast"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "WOB steht für Wolfsburg, den Sitz von Volkswagen. Worms hat WO, Wolfenbüttel WF und Wolgast WLG."
+    },
+    {
+      "id": "core.plates.m17",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „AC“?",
+      "options": [
+        "Augsburg",
+        "Aachen",
+        "Ansbach",
+        "Aschaffenburg"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "AC steht für Aachen. Augsburg hat A, Ansbach AN und Aschaffenburg AB."
+    },
+    {
+      "id": "core.plates.m18",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „H“?",
+      "options": [
+        "Hongkong",
+        "Haiti",
+        "Niederlande",
+        "Ungarn"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "H steht für „Hungary“, also Ungarn. Hongkong hat HK, Haiti RH und die Niederlande NL."
+    },
+    {
+      "id": "core.plates.m19",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „SLO“?",
+      "options": [
+        "Slowakei",
+        "Slowenien",
+        "Somalia",
+        "Singapur"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "SLO ist Slowenien. Die Verwechslungsgefahr ist groß: Die Slowakei hat SK."
+    },
+    {
+      "id": "core.plates.m20",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „SK“?",
+      "options": [
+        "Slowakei",
+        "Südkorea",
+        "Slowenien",
+        "Schweden"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "SK steht für die Slowakei. Slowenien hat SLO, Südkorea ROK und Schweden S."
+    },
+    {
+      "id": "core.plates.m21",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „LT“?",
+      "options": [
+        "Lettland",
+        "Liechtenstein",
+        "Litauen",
+        "Luxemburg"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "LT steht für Litauen („Lietuva“). Lettland hat LV, Liechtenstein FL und Luxemburg L."
+    },
+    {
+      "id": "core.plates.m22",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „LV“?",
+      "options": [
+        "Litauen",
+        "Luxemburg",
+        "Libanon",
+        "Lettland"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "LV steht für Lettland („Latvija“). Litauen hat LT, Luxemburg L und der Libanon RL."
+    },
+    {
+      "id": "core.plates.m23",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „EST“?",
+      "options": [
+        "Äthiopien",
+        "Estland",
+        "Ecuador",
+        "Eswatini"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "EST steht für Estland („Eesti“). Äthiopien hat ETH, Ecuador EC und Ägypten ET."
+    },
+    {
+      "id": "core.plates.m24",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „IRL“?",
+      "options": [
+        "Island",
+        "Iran",
+        "Irland",
+        "Israel"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "IRL steht für Irland („Ireland“). Island hat IS, der Iran IR und Israel IL."
+    },
+    {
+      "id": "core.plates.m25",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „IS“?",
+      "options": [
+        "Island",
+        "Israel",
+        "Irland",
+        "Indien"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "IS steht für Island („Ísland“). Israel hat IL, Irland IRL und Indien IND."
+    },
+    {
+      "id": "core.plates.m26",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „FIN“?",
+      "options": [
+        "Fidschi",
+        "Fürstentum Liechtenstein",
+        "Färöer",
+        "Finnland"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "FIN steht für Finnland. Fidschi hat FJI, Frankreich F und die Färöer FO."
+    },
+    {
+      "id": "core.plates.m27",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „HR“?",
+      "options": [
+        "Ungarn",
+        "Kroatien",
+        "Hongkong",
+        "Haiti"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "HR steht für „Hrvatska“, den kroatischen Namen Kroatiens. Ungarn hat H, Hongkong HK und Haiti RH."
+    },
+    {
+      "id": "core.plates.m28",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „BG“?",
+      "options": [
+        "Belgien",
+        "Bangladesch",
+        "Bulgarien",
+        "Bosnien und Herzegowina"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "BG steht für Bulgarien. Belgien hat B, Bangladesch BD und Bosnien und Herzegowina BIH."
+    },
+    {
+      "id": "core.plates.m29",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „RO“?",
+      "options": [
+        "Rumänien",
+        "Russland",
+        "Ruanda",
+        "Republik Moldau"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "RO steht für Rumänien („România“). Russland hat RUS, Ruanda RWA und die Republik Moldau MD."
+    },
+    {
+      "id": "core.plates.m30",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „SRB“?",
+      "options": [
+        "Slowenien",
+        "San Marino",
+        "Slowakische Republik",
+        "Serbien"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "SRB steht für Serbien („Srbija“). Slowenien hat SLO, San Marino RSM und Schweden S."
+    },
+    {
+      "id": "core.plates.m31",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „TR“?",
+      "options": [
+        "Tunesien",
+        "Türkei",
+        "Turkmenistan",
+        "Thailand"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "TR steht für die Türkei. Tunesien hat TN, Turkmenistan TM und Thailand T."
+    },
+    {
+      "id": "core.plates.m32",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „AND“?",
+      "options": [
+        "Antigua und Barbuda",
+        "Albanien",
+        "Andorra",
+        "Algerien"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "AND ist Andorra, der Zwergstaat in den Pyrenäen. Angola hat ANG, Albanien AL und Algerien DZ."
+    },
+    {
+      "id": "core.plates.m33",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „M“?",
+      "options": [
+        "Malta",
+        "Monaco",
+        "Montenegro",
+        "Nordmazedonien"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "M steht für Malta. Monaco hat MC, Montenegro MNE und Nordmazedonien NMK."
+    },
+    {
+      "id": "core.plates.h01",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „GAP“?",
+      "options": [
+        "Gars am Inn",
+        "Gaildorf",
+        "Gardelegen",
+        "Garmisch-Partenkirchen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "GAP ist der Landkreis Garmisch-Partenkirchen mit der Zugspitze. Orte wie Gappenheim oder Gars am Perlsee sind frei erfunden."
+    },
+    {
+      "id": "core.plates.h02",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „TÖL“?",
+      "options": [
+        "Töging am Inn",
+        "Bad Tölz-Wolfratshausen",
+        "Teltow-Ölsnitz",
+        "Torgau-Öschingen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "TÖL steht für den oberbayerischen Kreis Bad Tölz-Wolfratshausen. Töging gehört zu Altötting (AÖ)."
+    },
+    {
+      "id": "core.plates.h03",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „BGL“?",
+      "options": [
+        "Berchtesgadener Land",
+        "Burgkunstadt-Geiselwind",
+        "Bad Gandersheim-Leine",
+        "Bergisch Gladbach-Land"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "BGL ist das Berchtesgadener Land am Watzmann. Bergisch Gladbach fährt mit GL."
+    },
+    {
+      "id": "core.plates.h04",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „MTK“?",
+      "options": [
+        "Märkisch-Treuenbrietzen",
+        "Main-Tauber-Kreis",
+        "Main-Taunus-Kreis",
+        "Mittelrheintal-Kassel"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "MTK ist der Main-Taunus-Kreis bei Frankfurt. Der Main-Tauber-Kreis hat TBB."
+    },
+    {
+      "id": "core.plates.h05",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „HSK“?",
+      "options": [
+        "Hersfeld-Sontra-Kreis",
+        "Hassberge-Steigerwald",
+        "Hochtaunuskreis",
+        "Hochsauerlandkreis"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "HSK ist der Hochsauerlandkreis rund um Winterberg. Der Hochtaunuskreis hat HG."
+    },
+    {
+      "id": "core.plates.h06",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „EN“?",
+      "options": [
+        "Enger-Nord",
+        "Ennepe-Ruhr-Kreis",
+        "Ems-Niederrhein",
+        "Enzkreis-Nord"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "EN ist der Ennepe-Ruhr-Kreis im Ruhrgebiet (Schwelm, Witten, Hattingen). Der Enzkreis hat PF."
+    },
+    {
+      "id": "core.plates.h07",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „RÜD“?",
+      "options": [
+        "Rheingau-Taunus-Kreis",
+        "Rhein-Hunsrück-Kreis",
+        "Rhein-Lahn-Kreis",
+        "Rüdersdorf bei Berlin"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "RÜD kommt von Rüdesheim am Rhein und steht für den Rheingau-Taunus-Kreis. Rügen hat RÜG, Rüdersdorf MOL."
+    },
+    {
+      "id": "core.plates.h08",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „FFB“?",
+      "options": [
+        "Frankenberg-Friedberg",
+        "Freudenstadt-Baiersbronn",
+        "Fürstenfeldbruck",
+        "Falkensee-Falkenrehde"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "FFB ist Fürstenfeldbruck westlich von München. Freudenstadt hat FDS, Frankenberg KB."
+    },
+    {
+      "id": "core.plates.h09",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „DAH“?",
+      "options": [
+        "Dahme-Altheide",
+        "Dahn am Hunsrück",
+        "Dahlenburg-Harburg",
+        "Dachau"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "DAH ist Dachau bei München. Dahme-Spreewald hat LDS."
+    },
+    {
+      "id": "core.plates.h10",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „NF“?",
+      "options": [
+        "Neumünster-Flintbek",
+        "Nordfriesland",
+        "Nordhausen-Friesack",
+        "Nienburg-Franken"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "NF ist Nordfriesland mit Husum und Sylt. Nordhausen hat NDH, Nienburg NI."
+    },
+    {
+      "id": "core.plates.h11",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „RD“?",
+      "options": [
+        "Radolfzell am Damm",
+        "Rodewisch-Dresden",
+        "Rendsburg-Eckernförde",
+        "Rheinsberg-Dossow"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "RD steht für Rendsburg(-Eckernförde) am Nord-Ostsee-Kanal in Schleswig-Holstein."
+    },
+    {
+      "id": "core.plates.h12",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „LDS“?",
+      "options": [
+        "Dahme-Spreewald",
+        "Lahn-Dill-Süd",
+        "Ludwigslust-Dömitz-Schwerin",
+        "Landshut-Dingolfing-Süd"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "LDS steht für den Landkreis Dahme-Spreewald in Brandenburg. Die anderen Namen klingen ähnlich, sind aber erfunden."
+    },
+    {
+      "id": "core.plates.h13",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „OHZ“?",
+      "options": [
+        "Ostholstein-Zarnekau",
+        "Oberhavel-Zehdenick",
+        "Oldenburg-Hundsmühlen-Zentrum",
+        "Osterholz"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "OHZ steht für Osterholz(-Scharmbeck) bei Bremen. Ostholstein hat OH, Oberhavel OHV."
+    },
+    {
+      "id": "core.plates.h14",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „MSP“?",
+      "options": [
+        "Mansfeld-Sangerhausen-Pfeifenkopf",
+        "Main-Spessart",
+        "Mecklenburg-Stargard-Peene",
+        "Miesbach-Schliersee-Partnach"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "MSP ist der unterfränkische Kreis Main-Spessart (Karlstadt/Lohr). Mansfeld-Südharz hat MSH."
+    },
+    {
+      "id": "core.plates.h15",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „SÜW“?",
+      "options": [
+        "Südwestpfalz-Wörth",
+        "Saarbrücken-Überherrn-Warndt",
+        "Südliche Weinstraße",
+        "Schleswig-Ütersen-Wesselburen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "SÜW ist der Kreis Südliche Weinstraße rund um Landau in der Pfalz. Die Südwestpfalz hat PS."
+    },
+    {
+      "id": "core.plates.h16",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Fahrzeuge erkennt man daran, dass ihr Kennzeichen statt mit einem Ortskürzel mit einer „0“ beginnt?",
+      "options": [
+        "Polizeifahrzeug",
+        "Taxi",
+        "Mietwagen",
+        "Fahrzeug einer diplomatischen Vertretung"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Diplomatenkennzeichen beginnen mit 0; die folgende Zahl verrät, zu welcher Botschaft das Auto gehört."
+    },
+    {
+      "id": "core.plates.h17",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie lange gilt ein Kurzzeitkennzeichen (gelber Streifen mit Datum) höchstens?",
+      "options": [
+        "24 Stunden",
+        "5 Tage",
+        "30 Tage",
+        "1 Jahr"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Kurzzeitkennzeichen gelten bis zu 5 Tage, etwa für Überführungen (Stand: 2025). Das Ablaufdatum steht im gelben Feld rechts."
+    },
+    {
+      "id": "core.plates.h18",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „FL“?",
+      "options": [
+        "Finnland",
+        "Fidschi",
+        "Liechtenstein",
+        "Frankreich"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "FL steht für „Fürstentum Liechtenstein“. Finnland hat FIN, Fidschi FJI und Frankreich F."
+    },
+    {
+      "id": "core.plates.h19",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „V“?",
+      "options": [
+        "Vatikanstadt",
+        "Venezuela",
+        "Vietnam",
+        "Vereinigte Arabische Emirate"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "V steht für die Vatikanstadt, den kleinsten Staat der Welt. Venezuela hat YV, Vietnam VN."
+    },
+    {
+      "id": "core.plates.h20",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „RA“?",
+      "options": [
+        "Russland",
+        "Ruanda",
+        "Rumänien",
+        "Argentinien"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "RA steht für „República Argentina“. Das R für „Republik“ steckt in vielen Kürzeln, z. B. RCH für Chile."
+    },
+    {
+      "id": "core.plates.h21",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „ZA“?",
+      "options": [
+        "Sambia",
+        "Südafrika",
+        "Simbabwe",
+        "Tansania"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "ZA kommt vom niederländischen „Zuid-Afrika“. Sambia hat Z, Simbabwe ZW und Tansania EAT."
+    },
+    {
+      "id": "core.plates.h22",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „MC“?",
+      "options": [
+        "Montenegro",
+        "Marokko",
+        "Monaco",
+        "Malta"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "MC steht für Monaco. Montenegro hat MNE, Marokko MA und Malta M."
+    },
+    {
+      "id": "core.plates.h23",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „RSM“?",
+      "options": [
+        "San Marino",
+        "Russland",
+        "Republik Moldau",
+        "Serbien und Montenegro"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "RSM steht für „Repubblica di San Marino“, eine der ältesten Republiken der Welt. Russland hat RUS, Ruanda RWA und Senegal SN."
+    },
+    {
+      "id": "core.plates.h24",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „MNE“?",
+      "options": [
+        "Mongolei",
+        "Monaco",
+        "Malta",
+        "Montenegro"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "MNE steht für Montenegro, seit 2006 unabhängig. Die Mongolei hat MGL, Monaco MC und Malta M."
+    },
+    {
+      "id": "core.plates.h25",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „BIH“?",
+      "options": [
+        "Belarus",
+        "Bosnien und Herzegowina",
+        "Bhutan",
+        "Bahrain"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "BIH steht für „Bosna i Hercegovina“. Belarus hat BY, Bahrain BRN."
+    },
+    {
+      "id": "core.plates.h26",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „NMK“?",
+      "options": [
+        "Namibia",
+        "Niger",
+        "Nordmazedonien",
+        "Norwegen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "NMK steht für Nordmazedonien, das sich 2019 umbenannte. Namibia hat NAM, Niger RN und Norwegen N."
+    },
+    {
+      "id": "core.plates.h27",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „CY“?",
+      "options": [
+        "Zypern",
+        "Kuba",
+        "Chile",
+        "Kamerun"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "CY steht für „Cyprus“, also Zypern. Kuba hat C und Chile RCH."
+    },
+    {
+      "id": "core.plates.h28",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „MA“?",
+      "options": [
+        "Malawi",
+        "Madagaskar",
+        "Mali",
+        "Marokko"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "MA steht für Marokko („Maroc“). Malawi hat MW, Madagaskar RM und Mali RMM."
+    },
+    {
+      "id": "core.plates.h29",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „RL“?",
+      "options": [
+        "Libyen",
+        "Libanon",
+        "Liberia",
+        "Lettland"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "RL steht für „République Libanaise“, also den Libanon. Libyen hat LAR, Liberia LB und Lettland LV."
+    },
+    {
+      "id": "core.plates.h30",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „IL“?",
+      "options": [
+        "Island",
+        "Irland",
+        "Israel",
+        "Indien"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "IL steht für Israel. Island hat IS, Irland IRL und Indien IND."
+    },
+    {
+      "id": "core.plates.h31",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „RCH“?",
+      "options": [
+        "Chile",
+        "China",
+        "Kolumbien",
+        "Kuba"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "RCH steht für „República de Chile“. Kolumbien hat CO und Kuba C."
+    },
+    {
+      "id": "core.plates.h32",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „J“?",
+      "options": [
+        "Jamaika",
+        "Jordanien",
+        "Jemen",
+        "Japan"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "J steht für Japan. Jamaika hat JA und Jordanien HKJ für „Haschemitisches Königreich Jordanien“."
+    },
+    {
+      "id": "core.plates.h33",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „WAN“?",
+      "options": [
+        "Gambia",
+        "Nigeria",
+        "Sierra Leone",
+        "Ghana"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "WAN steht für „West Africa Nigeria“ – ein Überbleibsel der britischen Kolonialzeit, wie WAG (Gambia) und WAL (Sierra Leone)."
+    },
+    {
+      "id": "core.plates.e35",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „DO“?",
+      "options": [
+        "Dorsten",
+        "Donauwörth",
+        "Dortmund",
+        "Dormagen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "DO steht für Dortmund. Dorsten fährt mit RE (Kreis Recklinghausen), Donauwörth mit DON und Dormagen mit NE."
+    },
+    {
+      "id": "core.plates.e36",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „E“?",
+      "options": [
+        "Erfurt",
+        "Essen",
+        "Erlangen",
+        "Emden"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "E steht für Essen, nach Dortmund die zweitgrößte Stadt des Ruhrgebiets (Stand: 2024). Erfurt hat EF, Erlangen ER und Emden EMD."
+    },
+    {
+      "id": "core.plates.e37",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „HD“?",
+      "options": [
+        "Heidenheim an der Brenz",
+        "Hildesheim",
+        "Hameln",
+        "Heidelberg"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "HD steht für Heidelberg (und den Rhein-Neckar-Kreis). Heidenheim fährt mit HDH, Hildesheim mit HI und Hameln mit HM."
+    },
+    {
+      "id": "core.plates.e38",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „BN“?",
+      "options": [
+        "Bonn",
+        "Bernau bei Berlin",
+        "Bautzen",
+        "Brandenburg an der Havel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "BN steht für Bonn, die frühere Bundeshauptstadt. Bernau gehört zum Barnim (BAR), Bautzen hat BZ und Brandenburg an der Havel BRB."
+    },
+    {
+      "id": "core.plates.e39",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „MS“?",
+      "options": [
+        "Meißen",
+        "Miesbach",
+        "Münster",
+        "Mosbach"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "MS steht für Münster in Westfalen. Meißen hat MEI, Miesbach MB und Mosbach MOS."
+    },
+    {
+      "id": "core.plates.e40",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „BI“?",
+      "options": [
+        "Bitburg",
+        "Bielefeld",
+        "Biberach",
+        "Bingen am Rhein"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "BI steht für Bielefeld. Bitburg hat BIT, Biberach BC – und Bingen fährt mit MZ für den Kreis Mainz-Bingen."
+    },
+    {
+      "id": "core.plates.e41",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „WI“?",
+      "options": [
+        "Wittenberg",
+        "Wismar",
+        "Wilhelmshaven",
+        "Wiesbaden"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "WI steht für Wiesbaden, die hessische Landeshauptstadt. Wittenberg hat WB, Wilhelmshaven WHV – und Wismar fährt als Hansestadt mit HWI."
+    },
+    {
+      "id": "core.plates.e42",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „KS“?",
+      "options": [
+        "Konstanz",
+        "Kassel",
+        "Kusel",
+        "Krefeld"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "KS steht für Kassel. Konstanz hat KN, Kusel KUS und Krefeld KR."
+    },
+    {
+      "id": "core.plates.e43",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „AUS“?",
+      "options": [
+        "Österreich",
+        "Argentinien",
+        "Australien",
+        "Aserbaidschan"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "AUS steht für Australien. Österreich (Austria) hat nur A, Argentinien RA und Aserbaidschan AZ."
+    },
+    {
+      "id": "core.plates.e44",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „USA“?",
+      "options": [
+        "Uruguay",
+        "Vereinigte Staaten",
+        "Usbekistan",
+        "Vereinigte Arabische Emirate"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "USA steht für die Vereinigten Staaten von Amerika. Uruguay hat ROU, Usbekistan UZ und die Emirate UAE."
+    },
+    {
+      "id": "core.plates.e45",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „RUS“?",
+      "options": [
+        "Rumänien",
+        "Ruanda",
+        "Russland",
+        "Republik Moldau"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "RUS steht für Russland. Rumänien hat RO, Ruanda RWA und die Republik Moldau MD."
+    },
+    {
+      "id": "core.plates.e46",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „IND“?",
+      "options": [
+        "Indien",
+        "Indonesien",
+        "Island",
+        "Irak"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "IND steht für Indien. Indonesien fährt mit RI („Republik Indonesia“), Island mit IS."
+    },
+    {
+      "id": "core.plates.e47",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „NZ“?",
+      "options": [
+        "Niederlande",
+        "Nicaragua",
+        "Namibia",
+        "Neuseeland"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "NZ steht für „New Zealand“, also Neuseeland. Die Niederlande haben NL und Namibia NAM."
+    },
+    {
+      "id": "core.plates.e48",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Fahrzeuge haben in Deutschland nur hinten ein Kennzeichen?",
+      "options": [
+        "Lkw",
+        "Motorräder",
+        "Wohnmobile",
+        "Busse"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Krafträder tragen nur hinten ein Kennzeichen – vorne wäre es bei einem Sturz gefährlich und hätte kaum Platz."
+    },
+    {
+      "id": "core.plates.e49",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie alt muss ein Fahrzeug mindestens sein, um ein H-Kennzeichen zu bekommen?",
+      "options": [
+        "20 Jahre",
+        "25 Jahre",
+        "40 Jahre",
+        "30 Jahre"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ab 30 Jahren kann ein gut erhaltenes Fahrzeug als Oldtimer ein H-Kennzeichen bekommen (Stand: 2025). Dafür braucht es ein spezielles Gutachten."
+    },
+    {
+      "id": "core.plates.e50",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Farbe hat die Umweltplakette für die sauberste Schadstoffgruppe?",
+      "options": [
+        "Grün",
+        "Gelb",
+        "Rot",
+        "Blau"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die grüne Plakette steht für Schadstoffgruppe 4. Gelb (3) und Rot (2) dürfen in vielen Umweltzonen nicht mehr fahren (Stand: 2025)."
+    },
+    {
+      "id": "core.plates.e51",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Plakette klebt auf beiden Kennzeichen, vorne wie hinten?",
+      "options": [
+        "Die HU-Plakette",
+        "Die Umweltplakette",
+        "Die Stempelplakette der Zulassungsstelle",
+        "Die Versicherungsplakette"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Stempelplakette mit Landeswappen zeigt, dass das Kennzeichen amtlich zugelassen ist. Die HU-Plakette klebt nur hinten, die Umweltplakette an der Windschutzscheibe."
+    },
+    {
+      "id": "core.plates.m34",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „HAM“?",
+      "options": [
+        "Hameln",
+        "Hammelburg",
+        "Hanau",
+        "Hamm"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "HAM steht für Hamm in Westfalen. Hameln hat HM, Hanau HU und Hammelburg gehört zum Kreis Bad Kissingen (KG)."
+    },
+    {
+      "id": "core.plates.m35",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „GE“?",
+      "options": [
+        "Gelsenkirchen",
+        "Gera",
+        "Geldern",
+        "Gießen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "GE steht für Gelsenkirchen. Gera fährt mit G, Gießen mit GI und Geldern gehört zum Kreis Kleve (KLE)."
+    },
+    {
+      "id": "core.plates.m36",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „OS“?",
+      "options": [
+        "Oschatz",
+        "Osnabrück",
+        "Osterode am Harz",
+        "Oldenburg"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "OS steht für Osnabrück. Oldenburg hat OL, Osterode OHA und Oschatz gehört zum Kreis Nordsachsen (TO)."
+    },
+    {
+      "id": "core.plates.m37",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „RE“?",
+      "options": [
+        "Regensburg",
+        "Remscheid",
+        "Recklinghausen",
+        "Reutlingen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "RE steht für Recklinghausen im Ruhrgebiet. Regensburg fährt mit R, Remscheid mit RS und Reutlingen mit RT."
+    },
+    {
+      "id": "core.plates.m38",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „PB“?",
+      "options": [
+        "Pinneberg",
+        "Passau",
+        "Peine",
+        "Paderborn"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "PB steht für Paderborn. Pinneberg hat PI, Passau PA und Peine PE."
+    },
+    {
+      "id": "core.plates.m39",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „GÖ“?",
+      "options": [
+        "Görlitz",
+        "Göttingen",
+        "Göppingen",
+        "Gotha"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "GÖ steht für Göttingen, die Universitätsstadt in Südniedersachsen. Görlitz hat GR, Göppingen GP und Gotha GTH."
+    },
+    {
+      "id": "core.plates.m40",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Kennzeichen „TÜ“?",
+      "options": [
+        "Türkheim",
+        "Tuttlingen",
+        "Tüßling",
+        "Tübingen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "TÜ steht für Tübingen am Neckar. Tuttlingen hat TUT; Türkheim (Unterallgäu, MN) und Tüßling (Altötting, AÖ) haben kein eigenes Kürzel."
+    },
+    {
+      "id": "core.plates.m41",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer fährt mit dem Sonderkennzeichen „BD“?",
+      "options": [
+        "Die Bundesdruckerei",
+        "Bundestag, Bundesrat und Bundesregierung",
+        "Die Deutsche Bahn",
+        "Der Bundesdatenschutzbeauftragte"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "BD steht für „Bund“ und ist Bundesorganen wie Bundestag, Bundesrat und Bundesregierung vorbehalten."
+    },
+    {
+      "id": "core.plates.m42",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wem gehören Fahrzeuge mit Kennzeichen, die mit „X“ beginnen?",
+      "options": [
+        "Versuchsfahrzeugen der Autohersteller",
+        "Dem Zoll",
+        "NATO-Dienststellen in Deutschland",
+        "Exportfahrzeugen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "X-Kennzeichen tragen Fahrzeuge der NATO-Hauptquartiere in Deutschland. Die Bundeswehr fährt mit Y."
+    },
+    {
+      "id": "core.plates.m43",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Fahrzeuge dürfen sich ein Wechselkennzeichen teilen?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "Beliebig viele"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ein Wechselkennzeichen gilt für zwei Fahrzeuge derselben Klasse (Stand: 2025). Fahren darf immer nur das, an dem gerade das vollständige Kennzeichen hängt."
+    },
+    {
+      "id": "core.plates.m44",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Ziffern darf ein deutsches Kennzeichen höchstens haben?",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Zahl hinter den Buchstaben reicht von 1 bis 9999 – also höchstens vier Ziffern."
+    },
+    {
+      "id": "core.plates.m45",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Nach wie vielen Jahren wiederholt sich die Farbe der HU-Plakette?",
+      "options": [
+        "4",
+        "5",
+        "8",
+        "6"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die HU-Plakette wechselt jedes Jahr die Farbe – in einem festen Zyklus aus sechs Farben (Stand: 2025). So erkennt die Polizei überfällige Plaketten schon von Weitem."
+    },
+    {
+      "id": "core.plates.m46",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Woran erkennt man ein deutsches Ausfuhrkennzeichen?",
+      "options": [
+        "Gelbes Feld rechts mit Ablaufdatum",
+        "Rotes Feld rechts mit Ablaufdatum",
+        "Rote Schrift auf weißem Grund",
+        "Grüne Schrift auf weißem Grund"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ausfuhrkennzeichen für Fahrzeuge, die ins Ausland gebracht werden, haben rechts ein rotes Feld mit Ablaufdatum. Ein gelbes Feld trägt das Kurzzeitkennzeichen."
+    },
+    {
+      "id": "core.plates.m47",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „CDN“?",
+      "options": [
+        "Kolumbien",
+        "Kamerun",
+        "Kanada",
+        "Dominikanische Republik"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "CDN steht für „Canada Dominion“, also Kanada. Kolumbien hat CO und die Dominikanische Republik DOM."
+    },
+    {
+      "id": "core.plates.m48",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „UA“?",
+      "options": [
+        "Uruguay",
+        "Ukraine",
+        "Vereinigte Arabische Emirate",
+        "Usbekistan"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "UA steht für die Ukraine. Uruguay hat ROU, die Emirate UAE und Usbekistan UZ."
+    },
+    {
+      "id": "core.plates.m49",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „BY“?",
+      "options": [
+        "Belgien",
+        "Bolivien",
+        "Brunei",
+        "Belarus"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "BY steht für Belarus (Weißrussland). Belgien hat B und Bolivien BOL."
+    },
+    {
+      "id": "core.plates.m50",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „ROK“?",
+      "options": [
+        "Rumänien",
+        "Südkorea",
+        "Nordkorea",
+        "Republik Kongo"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "ROK steht für „Republic of Korea“, also Südkorea. Rumänien hat RO, die Republik Kongo RCB."
+    },
+    {
+      "id": "core.plates.h34",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wem gehören Fahrzeuge mit dem Sonderkennzeichen „BW“?",
+      "options": [
+        "Der Bundeswehr",
+        "Dem Land Baden-Württemberg",
+        "Der Wasserstraßen- und Schifffahrtsverwaltung des Bundes",
+        "Dem Bundeswirtschaftsministerium"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "BW steht für die Bundeswasserstraßen-Verwaltung. Die Bundeswehr fährt mit Y, Landesbehörden in Baden-Württemberg mit BWL."
+    },
+    {
+      "id": "core.plates.h35",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer fährt in Deutschland mit dem Kennzeichen „0-1“?",
+      "options": [
+        "Der Bundeskanzler",
+        "Der Bundestagspräsident",
+        "Der Präsident des Bundesverfassungsgerichts",
+        "Der Bundespräsident"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„0-1“ ist dem Bundespräsidenten vorbehalten, „0-2“ dem Bundeskanzler. Die 0 am Anfang kennt man sonst von Diplomatenfahrzeugen."
+    },
+    {
+      "id": "core.plates.h36",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Mit welchem Kennzeichen fährt die Landespolizei in Baden-Württemberg?",
+      "options": [
+        "BWL",
+        "BW",
+        "BAW",
+        "BWP"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "BWL steht für Landesbehörden Baden-Württembergs, darunter die Polizei. BW ist dagegen der Bundeswasserstraßen-Verwaltung vorbehalten."
+    },
+    {
+      "id": "core.plates.h37",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „PAF“?",
+      "options": [
+        "Pfarrkirchen",
+        "Pfaffenhofen an der Ilm",
+        "Paffrath",
+        "Freising"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "PAF steht für Pfaffenhofen an der Ilm in Oberbayern. Pfarrkirchen gehört zu Rottal-Inn (PAN), Freising hat FS."
+    },
+    {
+      "id": "core.plates.h38",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „KÜN“?",
+      "options": [
+        "Künzing",
+        "Kühlungsborn",
+        "Künzelsau",
+        "Kulmbach"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "KÜN steht für Künzelsau, den Sitz des Hohenlohekreises. Kulmbach hat KU; Künzing liegt im Kreis Deggendorf (DEG)."
+    },
+    {
+      "id": "core.plates.h39",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „SLF“?",
+      "options": [
+        "Saalfeld-Rudolstadt",
+        "Schleswig",
+        "Selfkant",
+        "Schlüchtern"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "SLF ist der Thüringer Landkreis Saalfeld-Rudolstadt. Schleswig gehört zu Schleswig-Flensburg (SL), Selfkant zum Kreis Heinsberg (HS)."
+    },
+    {
+      "id": "core.plates.h40",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „WUN“?",
+      "options": [
+        "Wunstorf",
+        "Wuppertal",
+        "Würzburg",
+        "Wunsiedel"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "WUN steht für Wunsiedel im Fichtelgebirge. Wunstorf gehört zur Region Hannover (H), Wuppertal hat W und Würzburg WÜ."
+    },
+    {
+      "id": "core.plates.h41",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „NOM“?",
+      "options": [
+        "Nordenham",
+        "Northeim",
+        "Neumarkt in der Oberpfalz",
+        "Nördlingen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "NOM steht für Northeim in Niedersachsen. Nordenham fährt mit BRA (Wesermarsch), Neumarkt i. d. OPf. mit NM und Nördlingen mit DON bzw. NÖ."
+    },
+    {
+      "id": "core.plates.h42",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „VER“?",
+      "options": [
+        "Verden",
+        "Verl",
+        "Vechta",
+        "Viersen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "VER steht für Verden an der Aller. Verl gehört zum Kreis Gütersloh (GT), Vechta hat VEC und Viersen VIE."
+    },
+    {
+      "id": "core.plates.h43",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „AUR“?",
+      "options": [
+        "Auerbach",
+        "Augsburg",
+        "Aurich",
+        "Aurach"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "AUR steht für Aurich in Ostfriesland. Augsburg hat A, Aurach gehört zum Kreis Ansbach (AN)."
+    },
+    {
+      "id": "core.plates.h44",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches internationale Kennzeichen führen Fahrzeuge aus Gibraltar?",
+      "options": [
+        "GBZ",
+        "GBG",
+        "GBJ",
+        "GBM"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gibraltar fährt mit GBZ. GBG ist Guernsey, GBJ Jersey und GBM die Isle of Man."
+    },
+    {
+      "id": "core.plates.h45",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches internationale Kennzeichen führen Fahrzeuge aus Taiwan (Republik China)?",
+      "options": [
+        "RC",
+        "RCA",
+        "RCB",
+        "RCH"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "RC steht für „Republic of China“, den offiziellen Namen Taiwans. RCA ist die Zentralafrikanische Republik, RCB die Republik Kongo und RCH Chile."
+    },
+    {
+      "id": "core.plates.h46",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „EAK“?",
+      "options": [
+        "Kenia",
+        "Kamerun",
+        "Tansania",
+        "Komoren"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "EAK steht für „East Africa Kenya“. Tansania fährt mit EAT, Kamerun mit CAM und die Komoren mit COM."
+    },
+    {
+      "id": "core.plates.h47",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land hat das internationale Kennzeichen „Q“?",
+      "options": [
+        "Kuwait",
+        "Kasachstan",
+        "Katar",
+        "Kirgisistan"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Q steht für Katar („Qatar“). Kuwait hat KWT, Kasachstan KZ und Kirgisistan KS."
+    },
+    {
+      "id": "core.plates.h48",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Zeichen (Buchstaben und Ziffern) darf ein deutsches Kennzeichen höchstens haben – ohne H oder E am Ende?",
+      "options": [
+        "7",
+        "10",
+        "9",
+        "8"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ortskürzel, Buchstaben und Ziffern dürfen zusammen höchstens 8 Zeichen lang sein. Ein H- oder E-Zusatz kommt noch hinzu."
+    },
+    {
+      "id": "core.plates.h49",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Schrift, die seit 2000 auf deutschen Kennzeichen verwendet wird?",
+      "options": [
+        "DIN-Mittelschrift",
+        "FE-Schrift",
+        "Helvetica",
+        "Futura"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die FE-Schrift („fälschungserschwerend“) ersetzte die DIN-Mittelschrift: Ihre Zeichen lassen sich kaum umkleben, etwa ein P zu einem R."
+    },
+    {
+      "id": "core.plates.e52",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „DU“?",
+      "options": [
+        "Düren",
+        "Duisburg",
+        "Düsseldorf",
+        "Duderstadt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "DU steht für Duisburg. Düren fährt mit DN, Düsseldorf mit D und Duderstadt mit DUD."
+    },
+    {
+      "id": "core.plates.e53",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „BO“?",
+      "options": [
+        "Bottrop",
+        "Borken",
+        "Bonn",
+        "Bochum"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "BO steht für Bochum. Bottrop hat BOT, Borken BOR und Bonn BN."
+    },
+    {
+      "id": "core.plates.e54",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „OB“?",
+      "options": [
+        "Oberhausen",
+        "Offenbach am Main",
+        "Oldenburg",
+        "Oberursel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "OB steht für Oberhausen. Offenbach hat OF, Oldenburg OL; Oberstdorf fährt mit OA für den Landkreis Oberallgäu."
+    },
+    {
+      "id": "core.plates.e55",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „KR“?",
+      "options": [
+        "Kronach",
+        "Kempten",
+        "Krefeld",
+        "Kreuztal"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "KR steht für Krefeld. Kronach hat KC, Kempten KE; Kreuztal gehört zum Kreis Siegen-Wittgenstein (SI)."
+    },
+    {
+      "id": "core.plates.e56",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „MG“?",
+      "options": [
+        "Magdeburg",
+        "Mönchengladbach",
+        "Marburg",
+        "Meiningen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "MG steht für Mönchengladbach. Magdeburg hat MD, Marburg MR und Meiningen MGN."
+    },
+    {
+      "id": "core.plates.e57",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „WÜ“?",
+      "options": [
+        "Wuppertal",
+        "Wunsiedel",
+        "Würselen",
+        "Würzburg"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "WÜ steht für Würzburg. Wuppertal hat W, Wunsiedel WUN; Würselen gehört zur Städteregion Aachen (AC)."
+    },
+    {
+      "id": "core.plates.e58",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „W“?",
+      "options": [
+        "Wuppertal",
+        "Wiesbaden",
+        "Würzburg",
+        "Weimar"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "W steht für Wuppertal. Wiesbaden fährt mit WI, Würzburg mit WÜ und Weimar mit WE."
+    },
+    {
+      "id": "core.plates.e59",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „A“?",
+      "options": [
+        "Aachen",
+        "Aschaffenburg",
+        "Augsburg",
+        "Amberg"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "A steht für Augsburg. Aachen hat AC, Aschaffenburg AB und Amberg AM."
+    },
+    {
+      "id": "core.plates.e60",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „R“?",
+      "options": [
+        "Rosenheim",
+        "Regensburg",
+        "Reutlingen",
+        "Rostock"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "R steht für Regensburg. Rosenheim hat RO, Reutlingen RT und Rostock HRO."
+    },
+    {
+      "id": "core.plates.e61",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „SB“?",
+      "options": [
+        "Schwabach",
+        "Siegburg",
+        "Sangerhausen",
+        "Saarbrücken"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "SB steht für Saarbrücken. Schwabach hat SC, Siegburg fährt mit SU (Rhein-Sieg-Kreis) und Sangerhausen mit SGH."
+    },
+    {
+      "id": "core.plates.e62",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „KO“?",
+      "options": [
+        "Koblenz",
+        "Konstanz",
+        "Köln",
+        "Korbach"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "KO steht für Koblenz. Konstanz hat KN, Köln K und Korbach KB."
+    },
+    {
+      "id": "core.plates.e63",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „HN“?",
+      "options": [
+        "Hanau",
+        "Hannover",
+        "Heilbronn",
+        "Heidenheim an der Brenz"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "HN steht für Heilbronn. Hanau hat HU, Hannover H und Heidenheim HDH."
+    },
+    {
+      "id": "core.plates.e64",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „PF“?",
+      "options": [
+        "Pfaffenhofen an der Ilm",
+        "Pforzheim",
+        "Pfarrkirchen",
+        "Passau"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "PF steht für Pforzheim und den Enzkreis. Pfaffenhofen hat PAF, Pfarrkirchen PAN und Passau PA."
+    },
+    {
+      "id": "core.plates.e65",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „ER“?",
+      "options": [
+        "Erfurt",
+        "Essen",
+        "Erding",
+        "Erlangen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "ER steht für Erlangen. Erfurt hat EF, Essen E und Erding ED."
+    },
+    {
+      "id": "core.plates.e66",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „FR“?",
+      "options": [
+        "Freiburg im Breisgau",
+        "Frankfurt am Main",
+        "Friedberg (Hessen)",
+        "Freising"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "FR steht für Freiburg im Breisgau. Frankfurt hat F, Friedberg FB und Freising FS."
+    },
+    {
+      "id": "core.plates.e67",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „SN“?",
+      "options": [
+        "Solingen",
+        "Stendal",
+        "Schwerin",
+        "Sonneberg"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "SN steht für Schwerin, die Landeshauptstadt Mecklenburg-Vorpommerns. Solingen hat SG, Stendal SDL und Sonneberg SON."
+    },
+    {
+      "id": "core.plates.e68",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „P“?",
+      "options": [
+        "Passau",
+        "Potsdam",
+        "Pirna",
+        "Plauen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "P steht für Potsdam. Passau hat PA, Pirna PIR und Plauen PL."
+    },
+    {
+      "id": "core.plates.e69",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Kennzeichen hat Halle (Saale)?",
+      "options": [
+        "HA",
+        "HL",
+        "HE",
+        "HAL"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Halle (Saale) fährt mit HAL. HA steht für Hagen, HL für Lübeck und HE für Helmstedt."
+    },
+    {
+      "id": "core.plates.e70",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „BS“?",
+      "options": [
+        "Braunschweig",
+        "Bremerhaven",
+        "Bad Salzuflen",
+        "Brandenburg an der Havel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "BS steht für Braunschweig. Bremerhaven fährt wie Bremen mit HB, Bad Salzuflen mit LIP (Kreis Lippe) und Brandenburg mit BRB."
+    },
+    {
+      "id": "core.plates.e71",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „CB“?",
+      "options": [
+        "Coburg",
+        "Celle",
+        "Cottbus",
+        "Cloppenburg"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "CB steht für Cottbus. Coburg hat CO, Celle CE und Cloppenburg CLP."
+    },
+    {
+      "id": "core.plates.e72",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „TR“?",
+      "options": [
+        "Traunstein",
+        "Trier",
+        "Tuttlingen",
+        "Tübingen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "TR steht für Trier. Traunstein hat TS, Tuttlingen TUT und Tübingen TÜ."
+    },
+    {
+      "id": "core.plates.e73",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Kennzeichen hat Leverkusen?",
+      "options": [
+        "LER",
+        "LEO",
+        "LU",
+        "LEV"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Leverkusen fährt mit LEV. LER steht für Leer, LEO für Leonberg und LU für Ludwigshafen."
+    },
+    {
+      "id": "core.plates.e74",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „DA“?",
+      "options": [
+        "Darmstadt",
+        "Dachau",
+        "Dannenberg (Elbe)",
+        "Daun"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "DA steht für Darmstadt. Dachau hat DAH, Dannenberg DAN und Daun DAU."
+    },
+    {
+      "id": "core.plates.e75",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „IN“?",
+      "options": [
+        "Ingelheim am Rhein",
+        "Immenstadt im Allgäu",
+        "Ingolstadt",
+        "Ilmenau"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "IN steht für Ingolstadt. Ingelheim gehört zum Kreis Mainz-Bingen (MZ), Immenstadt zum Oberallgäu (OA) und Ilmenau hat IL."
+    },
+    {
+      "id": "core.plates.e76",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „FÜ“?",
+      "options": [
+        "Füssen",
+        "Fürth",
+        "Fürstenfeldbruck",
+        "Fulda"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "FÜ steht für Fürth. Füssen hat FÜS, Fürstenfeldbruck FFB und Fulda FD."
+    },
+    {
+      "id": "core.plates.e77",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „BA“?",
+      "options": [
+        "Bayreuth",
+        "Backnang",
+        "Baden-Baden",
+        "Bamberg"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "BA steht für Bamberg. Bayreuth hat BT, Backnang BK und Baden-Baden BAD."
+    },
+    {
+      "id": "core.plates.e78",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht das Kennzeichen „Z“?",
+      "options": [
+        "Zwickau",
+        "Zittau",
+        "Zeitz",
+        "Zweibrücken"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Z steht für Zwickau. Zittau hat ZI, Zeitz ZZ und Zweibrücken ZW."
+    },
+    {
+      "id": "core.plates.e79",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „BR“?",
+      "options": [
+        "Bahrain",
+        "Brunei",
+        "Brasilien",
+        "Belarus"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "BR steht für Brasilien. Bahrain hat BRN, Brunei BRU und Belarus BY."
+    },
+    {
+      "id": "core.plates.e80",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „ET“?",
+      "options": [
+        "Äthiopien",
+        "Ägypten",
+        "Estland",
+        "Eritrea"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "ET steht für Ägypten (Égypte). Äthiopien hat ETH, Estland EST und Eritrea ER."
+    },
+    {
+      "id": "core.plates.e81",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „T“?",
+      "options": [
+        "Tunesien",
+        "Türkei",
+        "Tansania",
+        "Thailand"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "T steht für Thailand. Tunesien hat TN, die Türkei TR und Tansania EAT."
+    },
+    {
+      "id": "core.plates.e82",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land hat das internationale Kennzeichen „IR“?",
+      "options": [
+        "Iran",
+        "Irak",
+        "Irland",
+        "Israel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "IR steht für den Iran. Der Irak hat IRQ, Irland IRL und Israel IL."
+    },
+    {
+      "id": "core.plates.e83",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_code",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches internationale Kennzeichen hat Mexiko?",
+      "options": [
+        "MX",
+        "ME",
+        "MEX",
+        "MXC"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Mexiko fährt mit MEX, also den ersten drei Buchstaben des Landesnamens."
+    },
+    {
+      "id": "core.plates.e84",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Behörde teilt einem Auto in Deutschland sein Kennzeichen zu?",
+      "options": [
+        "Das Finanzamt",
+        "Die Kfz-Zulassungsstelle",
+        "Der TÜV",
+        "Die Polizei"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Zulassungsstelle von Stadt oder Kreis vergibt das Kennzeichen; das Schild selbst prägt ein Schilderdienst."
+    },
+    {
+      "id": "core.plates.e85",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt ein Kennzeichen, dessen Buchstaben und Ziffern man sich selbst aussucht?",
+      "options": [
+        "Saisonkennzeichen",
+        "Wechselkennzeichen",
+        "Kurzzeitkennzeichen",
+        "Wunschkennzeichen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Gegen eine kleine Gebühr kann man ein Wunschkennzeichen reservieren, etwa mit den eigenen Initialen."
+    },
+    {
+      "id": "core.plates.e86",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchen Farben ist ein normales deutsches Kennzeichen gehalten?",
+      "options": [
+        "Schwarze Schrift auf weißem Grund",
+        "Weiße Schrift auf schwarzem Grund",
+        "Schwarze Schrift auf gelbem Grund",
+        "Blaue Schrift auf weißem Grund"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Normale deutsche Kennzeichen tragen schwarze Schrift auf weißem Grund, umrahmt von einem schwarzen Rand."
+    },
+    {
+      "id": "core.plates.e87",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Buchstaben dürfen auf einem deutschen Kennzeichen nach dem Ortskürzel höchstens stehen?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Nach dem Ortskürzel folgen ein oder zwei Buchstaben und danach bis zu vier Ziffern, z. B. „M-AB 1234“."
+    },
+    {
+      "id": "core.plates.e88",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt die runde Stempelplakette der Zulassungsstelle auf dem Kennzeichen?",
+      "options": [
+        "Den Termin der nächsten Hauptuntersuchung",
+        "Das Wappen des Bundeslandes",
+        "Die Schadstoffklasse",
+        "Das Jahr der Erstzulassung"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Stempelplakette trägt das Landeswappen und den Namen der Zulassungsbehörde. Ohne sie ist das Kennzeichen nicht gültig."
+    },
+    {
+      "id": "core.plates.e89",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wofür stehen die Buchstaben am Anfang eines deutschen Kennzeichens?",
+      "options": [
+        "Für das Bundesland",
+        "Für den Fahrzeughersteller",
+        "Für das Baujahr",
+        "Für den Zulassungsbezirk (Stadt oder Kreis)"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Unterscheidungszeichen nennt den Zulassungsbezirk, also die Stadt oder den Landkreis, in dem das Auto zugelassen ist."
+    },
+    {
+      "id": "core.plates.e90",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Darf man in Deutschland bei einem Umzug in einen anderen Kreis sein Kennzeichen behalten?",
+      "options": [
+        "Ja, das ist seit 2015 bundesweit erlaubt",
+        "Nein, man muss immer ein neues Kennzeichen beantragen",
+        "Nur innerhalb desselben Bundeslandes",
+        "Nur bei Oldtimern mit H-Kennzeichen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Seit 2015 gilt die bundesweite Kennzeichenmitnahme: Wer umzieht, darf sein bisheriges Kennzeichen behalten (Stand: 2025)."
+    },
+    {
+      "id": "core.plates.e91",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Fahrzeuge fahren in Deutschland mit einem kleinen Versicherungskennzeichen bzw. einer Versicherungsplakette statt einem normalen Nummernschild?",
+      "options": [
+        "Motorräder über 125 cm³",
+        "Traktoren",
+        "Mofas, Mopeds bis 45 km/h und E-Scooter",
+        "Wohnwagen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Kleinkrafträder und Elektrokleinstfahrzeuge brauchen keine Zulassung, sondern nur ein Versicherungskennzeichen."
+    },
+    {
+      "id": "core.plates.e92",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wofür steht ein ovales „CD“-Schild an einem Auto?",
+      "options": [
+        "Carsharing-Dienst",
+        "Corps diplomatique",
+        "Chauffeur-Dienst",
+        "Club-Dienstwagen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "CD steht für Corps diplomatique und kennzeichnet Fahrzeuge von Diplomaten."
+    },
+    {
+      "id": "core.plates.e93",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Nachbarland Deutschlands haben Autokennzeichen einen gelben Grund?",
+      "options": [
+        "Belgien",
+        "Österreich",
+        "Polen",
+        "Niederlande"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Niederländische Kennzeichen sind gelb mit schwarzer Schrift. In Belgien ist die Schrift rot auf weißem Grund."
+    },
+    {
+      "id": "core.plates.e94",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Farbe hat das hintere Kennzeichen in Großbritannien?",
+      "options": [
+        "Gelb",
+        "Weiß",
+        "Blau",
+        "Schwarz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In Großbritannien ist das vordere Kennzeichen weiß und das hintere gelb."
+    },
+    {
+      "id": "core.plates.e95",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigen die beiden Buchstaben am Anfang eines Schweizer Kennzeichens?",
+      "options": [
+        "Die Gemeinde",
+        "Die Fahrzeugart",
+        "Den Kanton",
+        "Das Zulassungsjahr"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Schweizer Kennzeichen beginnen mit dem Kantonskürzel, z. B. BE für Bern oder GE für Genf."
+    },
+    {
+      "id": "core.plates.e96",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wofür steht „ZH“ auf einem Schweizer Kennzeichen?",
+      "options": [
+        "Zug",
+        "Zürich",
+        "Zermatt",
+        "Zofingen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "ZH steht für den Kanton Zürich. Zug hat ZG; Zermatt liegt im Wallis (VS), Zofingen im Aargau (AG)."
+    },
+    {
+      "id": "core.plates.e97",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht „W“ auf einem österreichischen Kennzeichen?",
+      "options": [
+        "Wels",
+        "Weiz",
+        "Wolfsberg",
+        "Wien"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "W steht für Wien. Wels hat WE, Weiz WZ und Wolfsberg WO."
+    },
+    {
+      "id": "core.plates.e98",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Stadt steht „L“ auf einem österreichischen Kennzeichen?",
+      "options": [
+        "Linz",
+        "Leoben",
+        "Lienz",
+        "Liezen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "L steht für Linz. Leoben hat LE, Lienz LZ und Liezen LI."
+    },
+    {
+      "id": "core.plates.e99",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigt die Zahl am rechten Rand eines französischen Kennzeichens?",
+      "options": [
+        "Das Zulassungsjahr",
+        "Die Zahl der Vorbesitzer",
+        "Die Nummer eines Départements",
+        "Den Hubraum"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Rechts stehen ein Regionslogo und eine Départementnummer, z. B. 75 für Paris."
+    },
+    {
+      "id": "core.plates.e100",
+      "difficulty": "easy",
+      "category": "plates",
+      "subcategory": "intl_rules",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was steht auf Kennzeichen in den USA meist groß geschrieben?",
+      "options": [
+        "Der Name des Halters",
+        "Der Name des Bundesstaats",
+        "Der Name der Stadt",
+        "Die Automarke"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In den USA vergibt jeder Bundesstaat eigene Kennzeichen, deshalb steht sein Name meist gut sichtbar darauf."
+    },
+    {
+      "id": "core.plates.h50",
+      "difficulty": "hard",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „NES“?",
+      "options": [
+        "Neustadt an der Weinstraße",
+        "Neuss",
+        "Bad Neustadt an der Saale",
+        "Neustadt an der Aisch"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "NES steht für den Landkreis Rhön-Grabfeld mit Sitz in Bad Neustadt an der Saale. Neustadt an der Weinstraße hat NW, Neuss NE und Neustadt an der Aisch NEA."
+    },
+    {
+      "id": "core.plates.m51",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „RO“?",
+      "options": [
+        "Rostock",
+        "Rotenburg (Wümme)",
+        "Rottweil",
+        "Rosenheim"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "RO steht für Rosenheim. Rostock fährt mit HRO (Hansestadt Rostock), Rotenburg (Wümme) mit ROW und Rottweil mit RW."
+    },
+    {
+      "id": "core.plates.m52",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „LU“?",
+      "options": [
+        "Ludwigshafen am Rhein",
+        "Ludwigsburg",
+        "Lüneburg",
+        "Lübeck"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "LU steht für Ludwigshafen. Ludwigsburg hat LB, Lüneburg LG und Lübeck HL."
+    },
+    {
+      "id": "core.plates.m53",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „FD“?",
+      "options": [
+        "Freudenstadt",
+        "Friedrichshafen",
+        "Fulda",
+        "Fürth"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "FD steht für Fulda. Freudenstadt fährt mit FDS, Friedrichshafen mit FN (Bodenseekreis) und Fürth mit FÜ."
+    },
+    {
+      "id": "core.plates.m54",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „GT“?",
+      "options": [
+        "Gotha",
+        "Göttingen",
+        "Güstrow",
+        "Gütersloh"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "GT steht für Gütersloh. Gotha hat GTH, Göttingen GÖ und Güstrow gehört zum Landkreis Rostock (LRO)."
+    },
+    {
+      "id": "core.plates.m55",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „WAF“?",
+      "options": [
+        "Warendorf",
+        "Waiblingen",
+        "Wolfhagen",
+        "Warburg"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "WAF steht für den Kreis Warendorf. Waiblingen fährt mit WN (Rems-Murr-Kreis), Warburg mit HX (Höxter) und Walsrode mit HK (Heidekreis)."
+    },
+    {
+      "id": "core.plates.m57",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „ME“?",
+      "options": [
+        "Meißen",
+        "Memmingen",
+        "Mettmann",
+        "Merseburg"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "ME steht für den Kreis Mettmann. Meißen fährt mit MEI, Memmingen mit MM und Merseburg mit SK (Saalekreis)."
+    },
+    {
+      "id": "core.plates.m58",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „WES“?",
+      "options": [
+        "Westerwaldkreis",
+        "Wesermarsch",
+        "Westerstede",
+        "Wesel"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "WES steht für den Kreis Wesel. Der Westerwaldkreis hat WW, die Wesermarsch BRA und Westerstede WST (Ammerland)."
+    },
+    {
+      "id": "core.plates.m59",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „NOH“?",
+      "options": [
+        "Nordhorn (Grafschaft Bentheim)",
+        "Nordhausen",
+        "Northeim",
+        "Nordenham"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "NOH steht für die Grafschaft Bentheim mit Sitz in Nordhorn. Nordhausen hat NDH, Northeim NOM und Nordenham BRA (Wesermarsch)."
+    },
+    {
+      "id": "core.plates.m60",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „EMS“?",
+      "options": [
+        "Emsland",
+        "Rhein-Lahn-Kreis (Bad Ems)",
+        "Emden",
+        "Emmendingen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "EMS steht für den Rhein-Lahn-Kreis mit Sitz in Bad Ems. Das Emsland fährt mit EL, Emden mit EMD und Emmendingen mit EM."
+    },
+    {
+      "id": "core.plates.m61",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „VS“?",
+      "options": [
+        "Viersen",
+        "Vechta",
+        "Villingen-Schwenningen",
+        "Völklingen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "VS steht für den Schwarzwald-Baar-Kreis mit Sitz in Villingen-Schwenningen. Viersen hat VIE, Vechta VEC und Völklingen SB."
+    },
+    {
+      "id": "core.plates.m62",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „LÖ“?",
+      "options": [
+        "Löbau",
+        "Löningen",
+        "Lohr am Main",
+        "Lörrach"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "LÖ steht für Lörrach. Löbau gehört zum Landkreis Görlitz (GR), Löningen zu Cloppenburg (CLP) und Lohr zum Landkreis Main-Spessart (MSP)."
+    },
+    {
+      "id": "core.plates.m63",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_old",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „SOG“?",
+      "options": [
+        "Schongau",
+        "Soest",
+        "Solingen",
+        "Sonneberg"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "SOG ist das Altkennzeichen für Schongau, das seit der Kennzeichenliberalisierung im Landkreis Weilheim-Schongau wieder vergeben wird (Stand: 2025). Soest hat SO, Solingen SG und Sonneberg SON."
+    },
+    {
+      "id": "core.plates.m64",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Seit wann dürfen in Deutschland abgeschaffte Altkennzeichen (z. B. von Altkreisen) wieder vergeben werden?",
+      "options": [
+        "Seit 1994",
+        "Seit 2012",
+        "Seit 2005",
+        "Seit 2017"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mit der Kennzeichenliberalisierung Ende 2012 dürfen Kreise auf Antrag wieder alte Unterscheidungszeichen ausgeben. Seitdem sind Hunderte Altkennzeichen zurückgekehrt (Stand: 2025)."
+    },
+    {
+      "id": "core.plates.m67",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city_reverse",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Kennzeichen hat Kaiserslautern?",
+      "options": [
+        "KA",
+        "KL",
+        "KU",
+        "KS"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Kaiserslautern hat KL. KA steht für Karlsruhe, KU für Kulmbach und KS für Kassel."
+    },
+    {
+      "id": "core.plates.m69",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city_reverse",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Kennzeichen hat Ulm?",
+      "options": [
+        "UM",
+        "UN",
+        "UE",
+        "UL"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ulm (und der Alb-Donau-Kreis) hat UL. UM steht für die Uckermark, UN für Unna und UE für Uelzen."
+    },
+    {
+      "id": "core.plates.m73",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „MD“?",
+      "options": [
+        "Republik Moldau",
+        "Madagaskar",
+        "Malediven",
+        "Mongolei"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "MD steht für die Republik Moldau. Madagaskar fährt mit RM, die Malediven mit MV und die Mongolei mit MGL."
+    },
+    {
+      "id": "core.plates.m74",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „AL“?",
+      "options": [
+        "Algerien",
+        "Albanien",
+        "Aserbaidschan",
+        "Armenien"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "AL steht für Albanien. Algerien hat DZ, Aserbaidschan AZ und Armenien AM."
+    },
+    {
+      "id": "core.plates.m75",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „GE“?",
+      "options": [
+        "Gabun",
+        "Ghana",
+        "Georgien",
+        "Grenada"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "GE steht für Georgien. Gabun fährt mit G, Ghana mit GH und Grenada mit WG."
+    },
+    {
+      "id": "core.plates.m76",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „PE“?",
+      "options": [
+        "Philippinen",
+        "Pakistan",
+        "Panama",
+        "Peru"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "PE steht für Peru. Die Philippinen haben RP, Pakistan PK und Panama PA."
+    },
+    {
+      "id": "core.plates.m77",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „RI“?",
+      "options": [
+        "Indonesien",
+        "Ruanda",
+        "Rumänien",
+        "Indien"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "RI steht für Indonesien (Republik Indonesia). Ruanda fährt mit RWA, Rumänien mit RO und Indien mit IND."
+    },
+    {
+      "id": "core.plates.m78",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "special",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Bundesland nutzt das Kennzeichen „LSA“ für Fahrzeuge seiner Landesbehörden und Polizei?",
+      "options": [
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Saarland"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "LSA steht für „Land Sachsen-Anhalt“. Einige Länder haben eigene Kürzel für Landesfahrzeuge, etwa BWL in Baden-Württemberg oder NRW in Nordrhein-Westfalen."
+    },
+    {
+      "id": "core.plates.m79",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "special",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welchem Kennzeichen fährt die Polizei in Nordrhein-Westfalen?",
+      "options": [
+        "NW",
+        "NR",
+        "NRW",
+        "POL"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Polizei in NRW fährt mit dem Kürzel NRW. NW steht für Neustadt an der Weinstraße und NR für Neuwied; POL gibt es nicht."
+    },
+    {
+      "id": "core.plates.m80",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Buchstabenkombination wird in Deutschland grundsätzlich nicht als Kennzeichen vergeben?",
+      "options": [
+        "AA",
+        "TT",
+        "MM",
+        "SS"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Kombinationen mit Bezug zum Nationalsozialismus wie SS, SA, KZ, HJ oder NS werden von den Zulassungsstellen nicht vergeben."
+    },
+    {
+      "id": "core.plates.m81",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wo dürfen Umlaute (Ä, Ö, Ü) auf einem deutschen Kennzeichen stehen?",
+      "options": [
+        "Nur im Ortskürzel",
+        "Nur in der Buchstabengruppe nach der Plakette",
+        "Überall auf dem Schild",
+        "Nirgends"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Umlaute gibt es nur im Unterscheidungszeichen, etwa TÜ oder GÖ. In der Erkennungsnummer dahinter sind sie nicht zulässig."
+    },
+    {
+      "id": "core.plates.m82",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welcher Ziffer darf die Zahlengruppe eines normalen deutschen Kennzeichens nicht beginnen?",
+      "options": [
+        "1",
+        "0",
+        "5",
+        "9"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Zahlengruppe reicht von 1 bis 9999, eine führende Null gibt es nicht. Kennzeichen, die mit 0 beginnen, sind Diplomaten vorbehalten."
+    },
+    {
+      "id": "core.plates.m84",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Seit welchem Jahr gibt es in der Bundesrepublik Kennzeichen mit Ortskürzeln wie „M“ oder „HH“?",
+      "options": [
+        "1949",
+        "1968",
+        "1975",
+        "1956"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das System mit Unterscheidungszeichen der Zulassungsbezirke wurde am 1. Juli 1956 eingeführt und löste die Kennzeichen der Besatzungszonen ab."
+    },
+    {
+      "id": "core.plates.m85",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Seit welchem Jahr gibt es in Deutschland das E-Kennzeichen für Elektroautos?",
+      "options": [
+        "2015",
+        "2009",
+        "2012",
+        "2019"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das E-Kennzeichen kam 2015 mit dem Elektromobilitätsgesetz. Damit können Kommunen E-Autos z. B. beim Parken bevorzugen (Stand: 2025)."
+    },
+    {
+      "id": "core.plates.m86",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Seit welchem Jahr gibt es in Deutschland das H-Kennzeichen für Oldtimer?",
+      "options": [
+        "1987",
+        "1997",
+        "2003",
+        "2007"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das H-Kennzeichen wurde 1997 eingeführt. Es bringt historischen Fahrzeugen eine pauschale Kfz-Steuer und erlaubt die Fahrt in Umweltzonen (Stand: 2025)."
+    },
+    {
+      "id": "core.plates.m87",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „OL“?",
+      "options": [
+        "Oldenburg (Oldb)",
+        "Olpe",
+        "Oberursel (Taunus)",
+        "Oelde"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„OL“ steht für die Stadt und den Landkreis Oldenburg in Niedersachsen. Olpe fährt mit „OE“, Oldenburg in Holstein liegt im Kreis Ostholstein („OH“)."
+    },
+    {
+      "id": "core.plates.m88",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „ES“?",
+      "options": [
+        "Essen",
+        "Esslingen am Neckar",
+        "Eschwege",
+        "Espelkamp"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„ES“ ist das Kürzel des Landkreises Esslingen bei Stuttgart. Essen hat das Einbuchstaben-Kürzel „E“, Eschwege „ESW“."
+    },
+    {
+      "id": "core.plates.m89",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „RT“?",
+      "options": [
+        "Rottweil",
+        "Rastatt",
+        "Reutlingen",
+        "Rathenow"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„RT“ steht für Reutlingen am Rand der Schwäbischen Alb. Rottweil fährt mit „RW“, Rastatt mit „RA“."
+    },
+    {
+      "id": "core.plates.m90",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „BB“?",
+      "options": [
+        "Bamberg",
+        "Bernburg (Saale)",
+        "Bad Berleburg",
+        "Böblingen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„BB“ ist das Kürzel des Landkreises Böblingen südwestlich von Stuttgart. Bamberg hat „BA“, Bernburg gehört zum Salzlandkreis („SLK“)."
+    },
+    {
+      "id": "core.plates.m91",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „WN“?",
+      "options": [
+        "Waiblingen",
+        "Weinheim",
+        "Wangen im Allgäu",
+        "Weiden in der Oberpfalz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„WN“ steht für Waiblingen, die Kreisstadt des Rems-Murr-Kreises. Weiden in der Oberpfalz fährt mit „WEN“."
+    },
+    {
+      "id": "core.plates.m92",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „NE“?",
+      "options": [
+        "Neumünster",
+        "Neuss",
+        "Neuwied",
+        "Neustadt an der Weinstraße"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„NE“ ist das Kürzel des Rhein-Kreises Neuss. Neumünster hat „NMS“, Neuwied „NR“ und Neustadt an der Weinstraße „NW“."
+    },
+    {
+      "id": "core.plates.m93",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_district",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „MK“?",
+      "options": [
+        "Main-Kinzig-Kreis",
+        "Märkisch-Oderland",
+        "Märkischer Kreis",
+        "Mansfeld-Südharz"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„MK“ steht für den Märkischen Kreis im Sauerland mit Sitz in Lüdenscheid. Der Main-Kinzig-Kreis fährt mit „MKK“, Märkisch-Oderland mit „MOL“."
+    },
+    {
+      "id": "core.plates.m94",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „ROW“?",
+      "options": [
+        "Rotenburg an der Fulda",
+        "Rothenburg ob der Tauber",
+        "Rottweil",
+        "Rotenburg (Wümme)"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„ROW“ steht für Rotenburg an der Wümme in Niedersachsen – das „W“ unterscheidet es vom hessischen Rotenburg an der Fulda (früher „ROF“)."
+    },
+    {
+      "id": "core.plates.m95",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „HOM“?",
+      "options": [
+        "Homburg (Saarpfalz-Kreis)",
+        "Bad Homburg vor der Höhe",
+        "Homberg (Efze)",
+        "Holzminden"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„HOM“ ist das Kürzel des Saarpfalz-Kreises mit Sitz in Homburg (Saar). Bad Homburg im Hochtaunuskreis fährt mit „HG“, Holzminden mit „HOL“."
+    },
+    {
+      "id": "core.plates.m96",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_city",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „FFO“?",
+      "options": [
+        "Frankfurt am Main",
+        "Frankfurt (Oder)",
+        "Fürstenfeldbruck",
+        "Forst (Lausitz)"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„FFO“ steht für Frankfurt an der Oder in Brandenburg. Frankfurt am Main hat das Einbuchstaben-Kürzel „F“, Fürstenfeldbruck „FFB“."
+    },
+    {
+      "id": "core.plates.m97",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_old",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welche Stadt steht das Altkennzeichen „LEO“?",
+      "options": [
+        "Leopoldshöhe",
+        "Lennestadt",
+        "Leopoldsburg",
+        "Leonberg"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Leonberg bei Stuttgart war bis zur Kreisreform 1973 Sitz eines eigenen Landkreises. Das Kürzel „LEO“ wird heute wieder ausgegeben (Stand: 2025); Leer fährt mit „LER“."
+    },
+    {
+      "id": "core.plates.m98",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „BÜS“?",
+      "options": [
+        "Büsingen am Hochrhein",
+        "Büsum",
+        "Bützow",
+        "Büdingen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Büsingen ist eine deutsche Exklave, die vollständig von der Schweiz umschlossen ist und zum Schweizer Zollgebiet gehört. Deshalb hat der Ort ein eigenes Kürzel „BÜS“, obwohl er zum Landkreis Konstanz gehört."
+    },
+    {
+      "id": "core.plates.m99",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „C“?",
+      "options": [
+        "Chile",
+        "Kuba",
+        "Kanada",
+        "Costa Rica"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„C“ steht für Cuba, die spanische Schreibweise von Kuba. Chile fährt mit „RCH“, Kanada mit „CDN“ und Costa Rica mit „CR“."
+    },
+    {
+      "id": "core.plates.m100",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „PK“?",
+      "options": [
+        "Papua-Neuguinea",
+        "Philippinen",
+        "Pakistan",
+        "Panama"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„PK“ ist das Kürzel für Pakistan. Die Philippinen fahren mit „RP“, Panama mit „PA“."
+    },
+    {
+      "id": "core.plates.m101",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „SGP“?",
+      "options": [
+        "Senegal",
+        "Sri Lanka",
+        "Saudi-Arabien",
+        "Singapur"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„SGP“ steht für Singapur. Der Senegal fährt mit „SN“, Sri Lanka – nach dem alten Namen Ceylon – mit „CL“."
+    },
+    {
+      "id": "core.plates.m102",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_country",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat das internationale Kennzeichen „AZ“?",
+      "options": [
+        "Aserbaidschan",
+        "Armenien",
+        "Algerien",
+        "Afghanistan"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„AZ“ steht für Aserbaidschan (englisch Azerbaijan). Armenien fährt mit „ARM“, Algerien mit „DZ“ und Afghanistan mit „AFG“."
+    },
+    {
+      "id": "core.plates.m103",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_special",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wofür sind rote Kennzeichen mit der Nummer „07…“ gedacht?",
+      "options": [
+        "Für Fahrzeuge der Feuerwehr",
+        "Für Fahrschulfahrzeuge",
+        "Für Oldtimer von Sammlern",
+        "Für Fahrzeuge von Autovermietungen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Mit dem roten 07-Kennzeichen dürfen Sammler ihre Oldtimer ohne eigene Zulassung zu Veranstaltungen, Werkstätten sowie auf Prüf- und Probefahrten bewegen. Die „06“ ist dagegen den Kfz-Händlern vorbehalten."
+    },
+    {
+      "id": "core.plates.m104",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Teil eines Wechselkennzeichens bleibt dauerhaft am jeweiligen Fahrzeug?",
+      "options": [
+        "Das ganze Schild – nur die Plaketten werden umgeklebt",
+        "Der Teil mit dem Ortskürzel und dem Stempel",
+        "Nur die Umweltplakette",
+        "Ein kleines Teilschild mit dem letzten Zeichen und der HU-Plakette"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ein Wechselkennzeichen besteht aus einem gemeinsamen Teil, der umgesteckt wird, und einem fahrzeugbezogenen Teil. Dieser zeigt das letzte Zeichen der Nummer und trägt die HU-Plakette des jeweiligen Autos."
+    },
+    {
+      "id": "core.plates.m105",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Woran liest man auf der HU-Plakette den Monat der nächsten Hauptuntersuchung ab?",
+      "options": [
+        "An der Zahl, die oben (auf „12 Uhr“) steht",
+        "An der Zahl in der Mitte",
+        "An der Farbe der Plakette",
+        "An einem Loch, das in den Monat gestanzt ist"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Plakette wird so aufgeklebt, dass der Fälligkeitsmonat oben steht. In der Mitte steht das Jahr, die Farbe wechselt jährlich."
+    },
+    {
+      "id": "core.plates.m106",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "de_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was braucht man, wenn ein Fahrradträger auf der Anhängerkupplung das hintere Kennzeichen verdeckt?",
+      "options": [
+        "Ein rotes Kurzzeitkennzeichen",
+        "Ein drittes Kennzeichen mit derselben Nummer am Träger",
+        "Nichts – das ist erlaubt",
+        "Ein selbst beschriftetes Pappschild"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Am Träger muss ein sogenanntes Wiederholungskennzeichen hängen, das genauso aussieht wie das eigentliche Kennzeichen, aber ohne Plaketten. Selbstgemachte Schilder sind nicht zulässig."
+    },
+    {
+      "id": "core.plates.m107",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Schriftfarbe haben Kennzeichen in Belgien?",
+      "options": [
+        "Schwarz",
+        "Blau",
+        "Rot",
+        "Grün"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Belgische Kennzeichen haben eine dunkelrote Schrift auf weißem Grund. Außerdem bleibt das Kennzeichen in Belgien beim Halter und nicht beim Auto."
+    },
+    {
+      "id": "core.plates.m108",
+      "difficulty": "medium",
+      "category": "plates",
+      "subcategory": "intl_rules",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Buchstaben kommen auf neuen spanischen Kennzeichen (seit 2000) nicht vor?",
+      "options": [
+        "Die Buchstaben X, Y und Z",
+        "Doppelte Buchstaben wie „BB“",
+        "Alle Buchstaben nach M",
+        "Vokale"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Spanische Kennzeichen haben das Format „1234 BCD“ ohne Provinzkürzel. Vokale werden weggelassen, damit keine Wörter entstehen; auch Ñ und Q fehlen."
+    }
+  ]
+}

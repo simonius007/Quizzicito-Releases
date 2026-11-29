@@ -1,0 +1,4758 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "questions": [
+    {
+      "id": "core.marvel.e01",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lautet der bürgerliche Name der freundlichen Spinne aus der Nachbarschaft (Spider-Man)?",
+      "options": [
+        "Peter Parker",
+        "Bruce Wayne",
+        "Clark Kent",
+        "Barry Allen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Peter Parker ist der bürgerliche Name von Spider-Man. Bruce Wayne ist Batman, Clark Kent Superman und Barry Allen Flash (alle DC)."
+    },
+    {
+      "id": "core.marvel.e02",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schauspieler verkörperte Tony Stark / Iron Man im MCU von 2008 bis 2019?",
+      "options": [
+        "Chris Evans",
+        "Robert Downey Jr.",
+        "Chris Hemsworth",
+        "Mark Ruffalo"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Robert Downey Jr. prägte die Rolle von Tony Stark/Iron Man ab dem Start des MCU 2008. Chris Evans spielte Captain America, Chris Hemsworth Thor und Mark Ruffalo den Hulk."
+    },
+    {
+      "id": "core.marvel.e03",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "items",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem fiktiven, schwingungsabsorbierenden Metall besteht Captain Americas Schild überwiegend?",
+      "options": [
+        "Kryptonit",
+        "Mithril",
+        "Vibranium",
+        "Beskar"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Captain Americas Schild besteht aus Vibranium aus Wakanda. Kryptonit stammt aus Superman, Mithril aus Herr der Ringe und Beskar aus Star Wars."
+    },
+    {
+      "id": "core.marvel.e04",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "items",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt der legendäre verzauberte Hammer des Donnergottes Thor?",
+      "options": [
+        "Excalibur",
+        "Mjölnir",
+        "Stormbreaker",
+        "Gungnir"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Thors ursprünglicher Hammer heißt Mjölnir. Stormbreaker ist seine spätere Axt, Gungnir Odins Speer und Excalibur das Schwert von König Artus."
+    },
+    {
+      "id": "core.marvel.e05",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher geniale Wissenschaftler verwandelt sich bei Wut oder Stress in den grünen Hulk?",
+      "options": [
+        "Stephen Strange",
+        "Tony Stark",
+        "Bruce Banner",
+        "Hank Pym"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Dr. Bruce Banner verwandelte sich nach einem Gammastrahlungs-Unfall in den Hulk. Hank Pym ist der Erfinder der Pym-Partikel."
+    },
+    {
+      "id": "core.marvel.e06",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "locations",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem hochtechnologisierten, vor der Welt verborgenen afrikanischen Königreich stammt Black Panther?",
+      "options": [
+        "Genosha",
+        "Latveria",
+        "Sokovia",
+        "Wakanda"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Wakanda ist die Heimat von Black Panther. Latveria wird von Doctor Doom beherrscht und Sokovia wurde in Avengers 2 zerstört."
+    },
+    {
+      "id": "core.marvel.e07",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher galaktische Titan sammelt die sechs Infinity-Steine, um das halbe Universum auszulöschen?",
+      "options": [
+        "Galactus",
+        "Thanos",
+        "Ultron",
+        "Loki"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Thanos, der „Mad Titan“, löscht in Avengers: Infinity War mit einem Fingerschnippen die Hälfte allen Lebens im Universum aus."
+    },
+    {
+      "id": "core.marvel.e08",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchen drei Worten besteht fast der gesamte Wortschatz des baumartigen Guardians Groot?",
+      "options": [
+        "„Wir sind eins“",
+        "„Ich bin Groot“",
+        "„Hilfe naht bald“",
+        "„Ich beschütze dich“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Groot kann seine Gedanken und Gefühle nur mit der Variation der Worte „Ich bin Groot“ (im Original „I am Groot“) ausdrücken."
+    },
+    {
+      "id": "core.marvel.e09",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lautet der bürgerliche Name der Spionin und Avenger-Heldin Black Widow?",
+      "options": [
+        "Yelena Belova",
+        "Wanda Maximoff",
+        "Natasha Romanoff",
+        "Maria Hill"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Black Widow heißt mit bürgerlichem Namen Natasha Romanoff (Natalia Romanova). Yelena Belova ist ihre „Ziehschwester“."
+    },
+    {
+      "id": "core.marvel.e10",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher S.H.I.E.L.D.-Direktor mit Augenklappe initiierte das Avengers-Projekt?",
+      "options": [
+        "Phil Coulson",
+        "Alexander Pierce",
+        "Nick Fury",
+        "Happy Hogan"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Nick Fury, gespielt von Samuel L. Jackson, rief die Avengers-Initiative ins Leben, um Helden für Bedrohungen zu vereinen."
+    },
+    {
+      "id": "core.marvel.e11",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "creators",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Comic-Legende erfand u. a. Spider-Man, die X-Men und Iron Man und hatte unzählige Kult-Cameos in Marvel-Filmen?",
+      "options": [
+        "Stan Lee",
+        "Bob Kane",
+        "Alan Moore",
+        "Frank Miller"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Stan Lee (1922–2018) war das Gesicht von Marvel Comics und trat in fast jedem MCU-Film bis Avengers: Endgame in kleinen Gastrollen auf."
+    },
+    {
+      "id": "core.marvel.e12",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Jugendfreund von Steve Rogers überlebt einen Sturz im Zweiten Weltkrieg und wird als Attentäter mit Metallarm reaktiviert?",
+      "options": [
+        "Sam Wilson",
+        "James „Bucky“ Barnes",
+        "Clint Barton",
+        "Peggy Carter"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bucky Barnes stürzte von einem Zug, wurde von Hydra gerettet, kybernetisch aufgerüstet und zum willenlosen „Winter Soldier“ umprogrammiert."
+    },
+    {
+      "id": "core.marvel.e13",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher meisterhafte Bogenschütze gehört zum ursprünglichen Sechser-Team der Avengers von 2012?",
+      "options": [
+        "Green Arrow",
+        "Robin Hood",
+        "Hawkeye",
+        "Deadpool"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Clint Barton alias Hawkeye, gespielt von Jeremy Renner, gehört neben Iron Man, Cap, Thor, Hulk und Black Widow zu den ursprünglichen sechs Avengers."
+    },
+    {
+      "id": "core.marvel.e14",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen heldenhaften Codenamen gab sich Peter Quill selbst als Anführer der Guardians of the Galaxy?",
+      "options": [
+        "Space-Lord",
+        "Star-Lord",
+        "Galaxy-Knight",
+        "Nova-Prime"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Peter Quill nennt sich stolz „Star-Lord“, muss die Galaxis anfangs aber immer wieder daran erinnern, wer er überhaupt ist."
+    },
+    {
+      "id": "core.marvel.e15",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "locations",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die goldene Götterwelt und Heimat von Thor und Odin?",
+      "options": [
+        "Olymp",
+        "Atlantis",
+        "Asgard",
+        "Elysium"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Asgard ist eines der Neun Reiche der nordischen Mythologie und die Heimat der Asen rund um Thor und Odin."
+    },
+    {
+      "id": "core.marvel.e16",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Gott des Schabernacks und Adoptivbruder von Thor ist der Hauptbösewicht in „The Avengers“ (2012)?",
+      "options": [
+        "Loki",
+        "Hela",
+        "Surtur",
+        "Malekith"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Loki (gespielt von Tom Hiddleston) führte im Auftrag von Thanos eine Chitauri-Armee an, um die Erde in New York zu unterwerfen."
+    },
+    {
+      "id": "core.marvel.e17",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher geniale Neurochirurg wendet sich nach einem Autounfall den mystischen Künsten zu?",
+      "options": [
+        "Dr. Victor von Doom",
+        "Dr. Stephen Strange",
+        "Dr. Otto Octavius",
+        "Dr. Curt Connors"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Dr. Stephen Strange suchte nach einer Handverletzung Heilung in Kamar-Taj und stieg dort zum Meister der mystischen Künste auf."
+    },
+    {
+      "id": "core.marvel.e18",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Superheld kann dank spezieller Partikel seine Körpergröße auf Insektenmaße schrumpfen oder riesig vergrößern?",
+      "options": [
+        "Ant-Man",
+        "Atom",
+        "Spider-Man",
+        "Falcon"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Scott Lang (sowie sein Vorgänger Hank Pym) nutzt als Ant-Man Pym-Partikel, um die Abstände zwischen seinen Molekülen zu verändern."
+    },
+    {
+      "id": "core.marvel.e19",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_lore",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie hieß die künstliche Intelligenz von Tony Stark, bevor sie in den Körper von Vision integriert wurde?",
+      "options": [
+        "K.A.R.E.N.",
+        "F.R.I.D.A.Y.",
+        "J.A.R.V.I.S.",
+        "E.D.I.T.H."
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "J.A.R.V.I.S. (Just A Rather Very Intelligent System), gesprochen von Paul Bettany, war Tonys erste KI und wurde die Basis für Vision."
+    },
+    {
+      "id": "core.marvel.e20",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "origin",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie erhielt Peter Parker in den klassischen Comics seine übermenschlichen Spinnenkräfte?",
+      "options": [
+        "Durch den Biss einer radioaktiven Spinne",
+        "Durch einen Blitzschlag im Chemielabor",
+        "Als Erbe von fremden Aliens",
+        "Durch ein Gen-Experiment an sich selbst"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In den Comics von 1962 beißt ihn auf einer Wissenschaftsausstellung eine radioaktiv verstrahlte Spinne. In manchen Filmen ist es stattdessen eine genmanipulierte Spinne."
+    },
+    {
+      "id": "core.marvel.e21",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Mutant der X-Men besitzt ausfahrbare Krallen, Selbstheilungskräfte und ein unzerstörbares Adamantium-Skelett?",
+      "options": [
+        "Cyclops",
+        "Wolverine",
+        "Beast",
+        "Colossus"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Logan alias Wolverine (gespielt von Hugh Jackman) ist für seine Adamantium-Klauen und seine fast unbegrenzte Heilkraft berühmt."
+    },
+    {
+      "id": "core.marvel.e22",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "items",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher blau leuchtende kosmische Würfel enthält im MCU den Raumstein?",
+      "options": [
+        "Das Auge von Agamotto",
+        "Der Tesserakt",
+        "Der Äther",
+        "Die Machtkugel"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Tesserakt ist die würfelförmige Hülle um den blauen Raumstein und war das Ziel von Red Skull und Loki."
+    },
+    {
+      "id": "core.marvel.e23",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Air-Force-Pilotin wird nach einer Tesserakt-Explosion zur mächtigen Heldin Captain Marvel?",
+      "options": [
+        "Carol Danvers",
+        "Peggy Carter",
+        "Jane Foster",
+        "Sharon Carter"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Carol Danvers (gespielt von Brie Larson) absorbiert kosmische Energie und kämpft als Captain Marvel an vorderster Front."
+    },
+    {
+      "id": "core.marvel.e24",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "locations",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches markante New Yorker Hochhaus von Tony Stark dient in den ersten Filmen als Hauptquartier der Avengers?",
+      "options": [
+        "Baxter Building",
+        "Stark Tower",
+        "Daily Bugle",
+        "Oscorp Tower"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Stark Tower in Manhattan wurde nach der Schlacht von New York mit dem ikonischen „A“-Symbol zum Avengers Tower."
+    },
+    {
+      "id": "core.marvel.e25",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer zog Peter Parker nach dem frühen Verlust seiner leiblichen Eltern liebevoll in Queens groß?",
+      "options": [
+        "Tante May und Onkel Ben",
+        "Seine Großeltern",
+        "Tony Stark",
+        "Professor X"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Tante May und Onkel Ben Parker adoptierten Peter und brachten ihm die moralischen Werte bei, die ihn zu Spider-Man machten."
+    },
+    {
+      "id": "core.marvel.e26",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches beflügelte Insekt ist die Superhelden-Identität von Hope van Dyne an der Seite von Ant-Man?",
+      "options": [
+        "Black Widow",
+        "The Wasp (Die Wespe)",
+        "Mantis",
+        "Firefly"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Hope van Dyne (Evangeline Lilly) schrumpft und fliegt als „The Wasp“ mit Blastern an den Flügeln."
+    },
+    {
+      "id": "core.marvel.e27",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche finstere Organisation mit dem Tintenfisch-Symbol und dem Gruß „Hail ...“ bekämpft Captain America seit den 1940ern?",
+      "options": [
+        "A.I.M.",
+        "Spectre",
+        "Hydra",
+        "Die Zehn Ringe"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Hydra unter Führung von Red Skull spaltete sich im Zweiten Weltkrieg ab und infiltrierte später jahrzehntelang S.H.I.E.L.D."
+    },
+    {
+      "id": "core.marvel.e28",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "items",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die mächtige Streitaxt, die Thor in „Avengers: Infinity War“ auf Nidavellir schmiedet?",
+      "options": [
+        "Stormbreaker",
+        "Mjölnir",
+        "Bloodaxe",
+        "Dragonfang"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nachdem Mjölnir von Hela zerstört wurde, lässt Thor auf Nidavellir die mächtige Königswaffe Stormbreaker schmieden."
+    },
+    {
+      "id": "core.marvel.e29",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist die getigerte „Katze“ Goose aus dem Film „Captain Marvel“ in Wahrheit?",
+      "options": [
+        "Ein Flerken",
+        "Ein Kree",
+        "Ein Skrull",
+        "Ein Chitauri"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Goose sieht aus wie eine Katze, ist aber ein Flerken mit riesigen Tentakeln im Schlund und kratzte Nick Fury das linke Auge aus."
+    },
+    {
+      "id": "core.marvel.e30",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche grünhäutige Attentäterin ist die Adoptivtochter von Thanos und schließt sich den Guardians of the Galaxy an?",
+      "options": [
+        "Nebula",
+        "Gamora",
+        "Mantis",
+        "Hela"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gamora (gespielt von Zoe Saldana) wandte sich gegen ihren Ziehvater Thanos und fand bei Peter Quill und den Guardians ein neues Zuhause."
+    },
+    {
+      "id": "core.marvel.e31",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher blinde Anwalt aus Hell's Kitchen verteidigt tagsüber Recht und bekämpft nachts als Daredevil das Verbrechen?",
+      "options": [
+        "Matt Murdock",
+        "Foggy Nelson",
+        "Luke Cage",
+        "Danny Rand"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Matt Murdock verlor als Kind durch Chemikalien sein Augenlicht, schärfte jedoch seine restlichen Sinne zu übermenschlicher Wahrnehmung."
+    },
+    {
+      "id": "core.marvel.e32",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer ist der cholerische Chefredakteur des „Daily Bugle“, der Spider-Man unerbittlich als Bedrohung verleumdet?",
+      "options": [
+        "J. Jonah Jameson",
+        "Norman Osborn",
+        "Otto Octavius",
+        "Robbie Robertson"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "J. Jonah Jameson (ikonisch verkörpert von J.K. Simmons) verlangt ständig „Bilder von Spider-Man!“ und hasst maskierte Vigilanten."
+    },
+    {
+      "id": "core.marvel.e33",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "items",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Infinity-Stein steckte in Lokis Zepter und wurde später in die Stirn des Androiden Vision eingepflanzt?",
+      "options": [
+        "Zeitstein",
+        "Gedankenstein",
+        "Seelenstein",
+        "Realitätsstein"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der gelbe Gedankenstein (Mind Stone) befand sich in Lokis Zepter und erweckte später Ultron und Vision zum Leben."
+    },
+    {
+      "id": "core.marvel.m01",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche geheime Organisation überwacht in der Serie „Loki“ den sogenannten „Wahren Zeitstrahl“?",
+      "options": [
+        "S.W.O.R.D.",
+        "TVA (Time Variance Authority)",
+        "Damage Control",
+        "Illuminati"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Time Variance Authority (TVA) stutzt abweichende Zeitlinien und wurde von „Jener, der bleibt“ gegründet."
+    },
+    {
+      "id": "core.marvel.m02",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher sokovianische Taktiker stachelt die Avengers in „Captain America: Civil War“ gegeneinander auf, ohne Superkräfte zu besitzen?",
+      "options": [
+        "Brock Rumlow",
+        "Baron Helmut Zemo",
+        "Alexander Pierce",
+        "Arnim Zola"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Helmut Zemo verlor seine Familie bei der Zerstörung von Sokovia und zerstörte die Avengers von innen, indem er den Mord an Tonys Eltern aufdeckte."
+    },
+    {
+      "id": "core.marvel.m03",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zu welchem Jackson-5-Hit tanzt Baby Groot im Blumentopf in der Endszene von „Guardians of the Galaxy“ (2014)?",
+      "options": [
+        "„ABC“",
+        "„I Want You Back“",
+        "„Blame It on the Boogie“",
+        "„Rockin' Robin“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Baby Groot tanzt heimlich zu „I Want You Back“, friert aber immer sofort ein, sobald Drax sich umdreht."
+    },
+    {
+      "id": "core.marvel.m04",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt T'Challas jüngere Schwester, die in Wakanda als geniale Erfinderin arbeitet und später selbst das Black-Panther-Kostüm anlegt?",
+      "options": [
+        "Okoye",
+        "Nakia",
+        "Shuri",
+        "Ramonda"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Prinzessin Shuri (gespielt von Letitia Wright) leitet die Technologieentwicklung von Wakanda und übernimmt nach T'Challas Tod den Mantel."
+    },
+    {
+      "id": "core.marvel.m05",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Schauspieler glänzte als charismatischer Schurke Erik Killmonger in Ryan Cooglers „Black Panther“ (2018)?",
+      "options": [
+        "Chadwick Boseman",
+        "Michael B. Jordan",
+        "Daniel Kaluuya",
+        "Winston Duke"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Michael B. Jordan spielte N'Jadaka alias Erik Stevens / Killmonger, T'Challas Cousin, der den Thron von Wakanda herausforderte."
+    },
+    {
+      "id": "core.marvel.m06",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "lore",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem extrem dichten Metall besteht das künstlich verstärkte Skelett von Wolverine (im Gegensatz zu Cap's Schild)?",
+      "options": [
+        "Vibranium",
+        "Adamantium",
+        "Carbonadium",
+        "Uru"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Wolverines Krallen und Knochen wurden im Waffe-X-Programm mit flüssigem Adamantium überzogen, einem unzerstörbaren Metall."
+    },
+    {
+      "id": "core.marvel.m07",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche legendären Worte flüstert Sam Wilson Steve Rogers über Funk ins Ohr, kurz bevor die Magie-Portale in „Endgame“ aufbrechen?",
+      "options": [
+        "„Avengers assemble“",
+        "„On your left“",
+        "„I can do this all day“",
+        "„Here comes the cavalry“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„On your left“ (dt. „Zu deiner Linken“) zitiert den Running-Gag aus Captain America: The Winter Soldier beim gemeinsamen Joggen in Washington."
+    },
+    {
+      "id": "core.marvel.m08",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Avenger opfert in „Avengers: Endgame“ sein Leben auf dem Planeten Vormir, damit Hawkeye den Seelenstein erhält?",
+      "options": [
+        "Nebula",
+        "Natasha Romanoff",
+        "Gamora",
+        "Clint Barton"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Natasha Romanoff stürzt sich auf Vormir in den Abgrund („Eine Seele für eine Seele“), damit Clint Barton den Stein zur Erde bringen kann."
+    },
+    {
+      "id": "core.marvel.m09",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "origin",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem New Yorker Stadtteil stammt der schmächtige junge Steve Rogers vor seiner Serum-Verwandlung?",
+      "options": [
+        "Queens",
+        "Brooklyn",
+        "The Bronx",
+        "Manhattan"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Steve Rogers betont oft: „Ich bin nur ein Junge aus Brooklyn.“ (Peter Parker antwortet in Civil War stolz: „Queens!“)."
+    },
+    {
+      "id": "core.marvel.m10",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher frühere Stark-Mitarbeiter täuscht in „Spider-Man: Far From Home“ als Mysterio Heldentum mithilfe von Projektionsdrohnen vor?",
+      "options": [
+        "Adrian Toomes",
+        "Quentin Beck",
+        "Norman Osborn",
+        "Mac Gargan"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Quentin Beck (Jake Gyllenhaal) erfand die holografische B.A.R.F.-Technologie bei Stark Industries und inszenierte sich als Mysterio."
+    },
+    {
+      "id": "core.marvel.m11",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Hexe entpuppt sich in „WandaVision“ hinter der scheinbar netten Nachbarin Agnes als heimliche Drahtzieherin?",
+      "options": [
+        "Morgan le Fay",
+        "Clea",
+        "Agatha Harkness",
+        "Enchantress"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Agatha Harkness (Kathryn Hahn) enthüllt ihre Identität im kultigen Ohrwurm-Song „It Was Agatha All Along“."
+    },
+    {
+      "id": "core.marvel.m12",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der von Peter Dinklage gespielte riesige Zwergenkönig von Nidavellir, der Thors Waffe Stormbreaker fertigt?",
+      "options": [
+        "Sindri",
+        "Brokk",
+        "Eitri",
+        "Mimir"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "König Eitri überlebte als einziger Zwerg auf Nidavellir, nachdem Thanos ihm zur Strafe die Hände mit geschmolzenem Metall versiegelte."
+    },
+    {
+      "id": "core.marvel.m13",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchem Planeten taucht der Hulk wieder auf, nachdem er am Ende von „Avengers: Age of Ultron“ mit einem Quinjet verschwunden ist?",
+      "options": [
+        "Sakaar",
+        "Xandar",
+        "Titan",
+        "Vormir"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wohin der Hulk fliegt, bleibt in „Age of Ultron“ offen. Erst „Thor: Tag der Entscheidung“ zeigt: Er landete auf Sakaar und wurde Gladiator des Grandmasters."
+    },
+    {
+      "id": "core.marvel.m14",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welchem eingängigen Rocksong auf Kassette tanzt Peter Quill durch die Ruinen des Planeten Morag im Intro von „Guardians Vol. 1“?",
+      "options": [
+        "„Hooked on a Feeling“",
+        "„Come and Get Your Love“",
+        "„Cherry Bomb“",
+        "„Spirit in the Sky“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Peter Quill schaltet seinen Sony Walkman ein und tanzt zu „Come and Get Your Love“ von Redbone, während er Echsen als Mikrofon nutzt."
+    },
+    {
+      "id": "core.marvel.m15",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche düstere, rachsüchtige Schwertkämpfer-Identität nimmt Clint Barton nach dem Verlust seiner Familie in „Endgame“ an?",
+      "options": [
+        "Ronin",
+        "Goliath",
+        "Trickshot",
+        "Ghost"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Als Ronin jagte Clint Barton weltweit Drogenkartelle und Yakuza, weil er es ungerecht fand, dass Kriminelle den Schnipser überlebten."
+    },
+    {
+      "id": "core.marvel.m16",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wem übergibt der gealterte Steve Rogers am Seeufer am Ende von „Avengers: Endgame“ seinen ikonischen Schild?",
+      "options": [
+        "Bucky Barnes",
+        "Sam Wilson (Falcon)",
+        "James Rhodes (War Machine)",
+        "Peter Parker"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Steve überreicht Sam Wilson den Schild, der in der Disney+-Serie „The Falcon and the Winter Soldier“ zum neuen Captain America wird."
+    },
+    {
+      "id": "core.marvel.m17",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Marvel-Held leidet an einer dissoziativen Identitätsstörung und dient als Avatar des ägyptischen Mondgottes Khonshu?",
+      "options": [
+        "Black Knight",
+        "Moon Knight",
+        "Doctor Voodoo",
+        "Werewolf by Night"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Marc Spector alias Moon Knight (gespielt von Oscar Isaac) teilt sich seinen Körper u.a. mit der sanftmütigen Identität Steven Grant."
+    },
+    {
+      "id": "core.marvel.m18",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Außerirdische mit empathischen Fühlern schließt sich in „Guardians of the Galaxy Vol. 2“ dem Team an?",
+      "options": [
+        "Mantis",
+        "Phyla-Vell",
+        "Moondragon",
+        "Cosmo"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Mantis (Pom Klementieff) kann durch Berührung Gefühle wahrnehmen und verändern und diente zunächst Peters Vater Ego als Einschlafhilfe."
+    },
+    {
+      "id": "core.marvel.m19",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher radikale Kree-Fanatiker mit riesigem Kriegshammer ist der Gegenspieler im ersten „Guardians of the Galaxy“-Film?",
+      "options": [
+        "Korath der Verfolger",
+        "Ronan der Ankläger",
+        "Yon-Rogg",
+        "Talos"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ronan der Ankläger (Lee Pace) will den Planeten Xandar mithilfe des violetten Machtsteins vernichten."
+    },
+    {
+      "id": "core.marvel.m20",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher einäugige Hund begleitet Kate Bishop und Clint Barton in der Serie „Hawkeye“?",
+      "options": [
+        "Eine Eule namens Hoot",
+        "Ein Golden Retriever namens Pizza Dog (Lucky)",
+        "Eine Katze namens Chewie",
+        "Ein Falke namens Redwing"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Pizza Dog (im Comic „Lucky“) liebt Pizza und wird treuer Begleiter von Kate Bishop und Clint Barton."
+    },
+    {
+      "id": "core.marvel.m21",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Jahr startete das Marvel Cinematic Universe mit dem ersten „Iron Man“-Film in den Kinos?",
+      "options": [
+        "2006",
+        "2008",
+        "2010",
+        "2012"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Iron Man unter Regie von Jon Favreau feierte im Mai 2008 Premiere und legte den Grundstein für das Milliarden-Franchise."
+    },
+    {
+      "id": "core.marvel.m22",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Action-Star lieh dem Baum-Wesen Groot in der englischen Originalfassung seine tiefe Stimme?",
+      "options": [
+        "Dwayne Johnson",
+        "Vin Diesel",
+        "Sylvester Stallone",
+        "Dave Bautista"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Vin Diesel sprach „I am Groot“ in zahlreichen Tonlagen und sogar in mehreren Weltsprachen selbst ein."
+    },
+    {
+      "id": "core.marvel.m23",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche zweifache Oscar-Preisträgerin spielte die finstere Todesgöttin Hela in „Thor: Ragnarok“?",
+      "options": [
+        "Cate Blanchett",
+        "Charlize Theron",
+        "Nicole Kidman",
+        "Tilda Swinton"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Cate Blanchett verkörperte Odins erstgeborene Tochter Hela, die Mjölnir mit bloßen Händen zerschmetterte."
+    },
+    {
+      "id": "core.marvel.m24",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher furchteinflößende Unterweltboss von New York City wird von Vincent D'Onofrio in „Daredevil“ und „Hawkeye“ verkörpert?",
+      "options": [
+        "Hammerhead",
+        "Tombstone",
+        "Wilson Fisk (Kingpin)",
+        "Silvio Manfredi"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Wilson Fisk alias Kingpin kontrolliert das organisierte Verbrechen und pflegt eine tiefsitzende Rivalität mit Daredevil."
+    },
+    {
+      "id": "core.marvel.m25",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "species",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches außerirdische Volk von Gestaltwandlern mit grüner Haut wird von General Talos im MCU angeführt?",
+      "options": [
+        "Kree",
+        "Skrulls",
+        "Chitauri",
+        "Sovereign"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Skrulls können jede beliebige Person bis auf die DNS-Ebene optisch imitieren und suchten in Captain Marvel eine Zuflucht."
+    },
+    {
+      "id": "core.marvel.m26",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "items",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches uralte, verderbte Zauberbuch nutzt Wanda Maximoff in „Multiverse of Madness“, um ihre Söhne zu finden?",
+      "options": [
+        "Buch der Vishanti",
+        "Darkhold",
+        "Necronomicon",
+        "Buch von Cagliostro"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Darkhold korrumpiert den Geist seines Lesers und verlieh Wanda die Macht zum gefährlichen „Traumwandeln“ im Multiversum."
+    },
+    {
+      "id": "core.marvel.m27",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "creators",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Regisseur schrieb und inszenierte alle drei Teile der „Guardians of the Galaxy“-Trilogie im MCU?",
+      "options": [
+        "Taika Waititi",
+        "James Gunn",
+        "Peyton Reed",
+        "Jon Watts"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "James Gunn prägte den Humor, die Musik und die Herzlichkeit der Guardians, bevor er Chef der DC Studios wurde."
+    },
+    {
+      "id": "core.marvel.m28",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt Peter Parkers hochintelligente Schulfreundin MJ im MCU mit vollem Rollennamen (gespielt von Zendaya)?",
+      "options": [
+        "Mary Jane Watson",
+        "Michelle Jones-Watson",
+        "Mayday Parker",
+        "Martha Jamison"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Im MCU ist MJ eine originelle Neuinterpretation namens Michelle Jones-Watson, die ihren Namen selbst zu „MJ“ abkürzt."
+    },
+    {
+      "id": "core.marvel.m29",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Zahl nennt Tony Starks kleine Tochter Morgan in „Avengers: Endgame“ als Maßstab für ihre Liebe zu ihm?",
+      "options": [
+        "1000",
+        "3000",
+        "10.000",
+        "Eine Million"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Ich liebe dich mal 3000“ (im Original „I love you 3000“) wurde zu einem der emotionalsten Zitate der gesamten Marvel-Saga."
+    },
+    {
+      "id": "core.marvel.m30",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche zeitlose, finstere Entität zwingt Doctor Strange mit den Worten „Ich bin gekommen, um zu verhandeln“ in eine Endlosschleife?",
+      "options": [
+        "Shuma-Gorath",
+        "Dormammu",
+        "Mephisto",
+        "Chthon"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Dormammu, Herrscher der Dunklen Dimension, wird durch den Zeitstein zermürbt, bis er einwilligt, die Erde in Ruhe zu lassen."
+    },
+    {
+      "id": "core.marvel.m31",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die muslimische Teenagerin aus Jersey City, die als riesiger Captain-Marvel-Fan selbst zu Ms. Marvel wird?",
+      "options": [
+        "Riri Williams",
+        "Kamala Khan",
+        "America Chavez",
+        "Echo"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Kamala Khan (Iman Vellani) schaltet durch einen uralten Armreif ihrer Großmutter kosmische Hartlicht-Kräfte frei."
+    },
+    {
+      "id": "core.marvel.m32",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer ermordete am 16. Dezember 1991 Tony Starks Eltern Howard und Maria auf einer einsamen Landstraße?",
+      "options": [
+        "Obadiah Stane",
+        "Der Winter Soldier (Bucky Barnes)",
+        "Helmut Zemo",
+        "Crossbones"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bucky Barnes tötete die Starks unter Hydra-Gedankenkontrolle, um das Super-Soldaten-Serum zu stehlen, was in Civil War zur Eskalation führt."
+    },
+    {
+      "id": "core.marvel.m33",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche letzten Worte erwidert Tony Stark in „Avengers: Endgame“ auf Thanos' Satz „Ich bin unausweichlich“?",
+      "options": [
+        "„Wir sind die Avengers“",
+        "„Und ich ... bin Iron Man“",
+        "„Das ist mein letzter Tanz“",
+        "„Für Peter“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Tony Stark antwortet „And I ... am Iron Man“, schnipst mit den Steinen in seiner Rüstung und rettet das Universum mit seinem Leben."
+    },
+    {
+      "id": "core.marvel.h01",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_first",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Comic-Heft feierte Spider-Man im August 1962 sein historisches Debüt?",
+      "options": [
+        "Action Comics #1",
+        "Amazing Fantasy #15",
+        "Tales of Suspense #39",
+        "Journey into Mystery #83"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Amazing Fantasy #15 war die letzte Ausgabe der Reihe und enthielt Stan Lees und Steve Ditkos ersten Spider-Man-Auftritt."
+    },
+    {
+      "id": "core.marvel.h02",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_creators",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher zurückgezogen lebende Zeichner und Autor erschuf gemeinsam mit Stan Lee das Kostüm und visuelle Design von Spider-Man und Doctor Strange?",
+      "options": [
+        "Jack Kirby",
+        "Steve Ditko",
+        "John Romita Sr.",
+        "Todd McFarlane"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Steve Ditko (1927–2018) entwarf das Spinnennetz-Kostüm, die Web-Shooter sowie die psychedelischen Welten von Doctor Strange."
+    },
+    {
+      "id": "core.marvel.h03",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "multiverse",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Unter welcher Dimensionsnummer wird das klassische Marvel-Hauptuniversum in den Comics offiziell geführt?",
+      "options": [
+        "Earth-199999",
+        "Earth-616",
+        "Earth-1610",
+        "Earth-838"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Earth-616 ist das primäre Comic-Universum (der Name geht auf Alan Moore zurück). Earth-1610 ist das Ultimate-Universum, Earth-838 kennt man aus „Doctor Strange in the Multiverse of Madness“."
+    },
+    {
+      "id": "core.marvel.h04",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_events",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem bahnbrechenden Comic-Crossover von 1984/85 entführte das Wesen „Beyonder“ Helden und Schurken auf die künstliche Welt Battleworld?",
+      "options": [
+        "Secret Wars",
+        "Infinity Gauntlet",
+        "Crisis on Infinite Earths",
+        "Secret Invasion"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Secret Wars (12 Ausgaben von Jim Shooter und Mike Zeck) war das erste große Mega-Crossover der Comic-Geschichte."
+    },
+    {
+      "id": "core.marvel.h05",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_creators",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Comic-Autor und Zeichner schuf Thanos, Drax den Zerstörer, Gamora und schrieb die Vorlage „The Infinity Gauntlet“?",
+      "options": [
+        "Jim Starlin",
+        "Roy Thomas",
+        "Chris Claremont",
+        "Gerry Conway"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Jim Starlin ist der unangefochtene Vater des kosmischen Marvel-Universums und erfand Thanos Anfang der 1970er-Jahre."
+    },
+    {
+      "id": "core.marvel.h06",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_events",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Woher stammte Spider-Mans legendäres schwarzes Kostüm in den Comics ursprünglich, bevor es als Venom bekannt wurde?",
+      "options": [
+        "Aus einem Labor von Oscorp",
+        "Aus einer Alien-Kapsel auf Battleworld während Secret Wars",
+        "Von einem Meteoriten in New York",
+        "Aus der Negativzone"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In Secret Wars #8 nutzt Peter Parker eine außerirdische Reparaturmaschine auf Battleworld, die ihm den lebenden Symbioten als Anzug verpasst."
+    },
+    {
+      "id": "core.marvel.h07",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher berühmten Comic-Ausgabe von 1973 stirbt Peter Parkers Freundin Gwen Stacy an der George-Washington-Brücke?",
+      "options": [
+        "The Amazing Spider-Man #121",
+        "The Amazing Spider-Man #300",
+        "Spectacular Spider-Man #50",
+        "Spider-Man #1"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„The Night Gwen Stacy Died“ in Amazing Spider-Man #121 gilt als historischer Wendepunkt, der das Ende des harmlosen Silver Age einläutete."
+    },
+    {
+      "id": "core.marvel.h08",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_lore",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher pferdeähnliche Alien-Krieger vom Volk der Korbiniten erwies sich in den Comics als würdig für Mjölnir und erhielt den Hammer Stormbreaker?",
+      "options": [
+        "Beta Ray Bill",
+        "Ronan",
+        "Korg",
+        "Gladiator"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Beta Ray Bill besiegte Thor im fairen Zweikampf, schonte ihn jedoch edelmütig, woraufhin Odin ihm den eigenen Hammer Stormbreaker schmieden ließ."
+    },
+    {
+      "id": "core.marvel.h09",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_lore",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Kind von Reed Richards und Sue Storm besitzt Kräfte zur Realitätsmanipulation auf Omega-Level und schuf ganze Taschenuniversen?",
+      "options": [
+        "Franklin Richards",
+        "Valeria Richards",
+        "Nathaniel Richards",
+        "Tommy Shepherd"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Franklin Richards ist einer der mächtigsten Mutanten aller Zeiten und schuf nach dem Onslaught-Event das Heroes Reborn-Universum."
+    },
+    {
+      "id": "core.marvel.h10",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "events",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche legendäre Comic-Saga von Chris Claremont und John Byrne (1980) endet mit dem tragischen Selbstmord von Jean Grey auf dem Mond?",
+      "options": [
+        "Days of Future Past",
+        "The Dark Phoenix Saga",
+        "Age of Apocalypse",
+        "Inferno"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In der Dark Phoenix Saga vernichtet Jean Grey im Blutrausch ein Sonnensystem und tötet sich auf dem Mond selbst, um das Universum zu schützen."
+    },
+    {
+      "id": "core.marvel.h11",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_lore",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie lautet der wahre Geburtsname des X-Men-Antagonisten Magneto, der den Holocaust in Auschwitz überlebte?",
+      "options": [
+        "Erik Lehnsherr",
+        "Max Eisenhardt",
+        "Pietro Lensherr",
+        "David Haller"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Magneto wurde als deutscher Jude unter dem Namen Max Eisenhardt geboren; Erik Lehnsherr war eine spätere Identität."
+    },
+    {
+      "id": "core.marvel.h12",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_lore",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gehörte in den Comics NICHT zu den ursprünglichen sechs Mitgliedern des Geheimbunds „Illuminati“?",
+      "options": [
+        "Professor Charles Xavier",
+        "Namor der Sub-Mariner",
+        "Peter Parker (Spider-Man)",
+        "Black Bolt"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Illuminati bestanden aus Iron Man, Mr. Fantastic, Namor, Black Bolt, Doctor Strange und Professor X. Spider-Man war nie Mitglied."
+    },
+    {
+      "id": "core.marvel.h13",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_events",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Mit welchen drei verhängnisvollen Worten beraubt eine traumatisierte Wanda Maximoff in „House of M“ (2005) 90 % aller Mutanten ihrer Kräfte?",
+      "options": [
+        "„Nie wieder Mutanten“ („No more mutants“)",
+        "„Frieden für alle“",
+        "„Alles wird vergessen“",
+        "„Keine Kräfte mehr“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„No more mutants“ führte zum sogenannten M-Day, an dem von Millionen Mutanten weltweit nur rund 198 ihre Fähigkeiten behielten."
+    },
+    {
+      "id": "core.marvel.h14",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "lore",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Aus dem abgetrennten Kopf eines Wesens welcher kosmischen Rasse entstand der Ort „Knowhere“?",
+      "options": [
+        "Celestials (Himmlische)",
+        "Eternals",
+        "Deviants",
+        "Watcher"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Knowhere (im MCU und Comic) ist der abgetrennte Kopf eines uralten Celestials, in dessen Hirnmasse Bergbau betrieben wird."
+    },
+    {
+      "id": "core.marvel.h15",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_events",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches umstrittene Gesetz spaltet in der Comic-Vorlage von „Civil War“ (2006) die Superhelden in zwei verfeindete Lager?",
+      "options": [
+        "Sokovia-Abkommen",
+        "Superhuman Registration Act",
+        "Mutant Registration Act",
+        "Weapon X Directive"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Superhuman Registration Act (SHRA) zwang Helden, ihre Identität offenzulegen und für die US-Regierung zu arbeiten."
+    },
+    {
+      "id": "core.marvel.h16",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_first",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Gründungsmitglied schlug im allerersten Avengers-Heft von 1963 den Namen „The Avengers“ für das Team vor?",
+      "options": [
+        "Tony Stark",
+        "The Wasp (Janet Van Dyne)",
+        "Thor",
+        "Hank Pym"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Janet Van Dyne (The Wasp) schlug den Namen vor: „Es sollte etwas Dramatisches sein, wie... The Avengers!“ – und alle stimmten zu."
+    },
+    {
+      "id": "core.marvel.h17",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Held besitzt die Macht von „einer Million explodierenden Sonnen“, leidet aber unter dem bösartigen Schatten-Alter-Ego „The Void“?",
+      "options": [
+        "Sentry (Robert Reynolds)",
+        "Hyperion",
+        "Gladiator",
+        "Captain Atom"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Sentry gehört zu den mächtigsten Wesen des Marvel-Universums, fürchtet jedoch stets das Erwachen seiner bösen Nemesis, des Void."
+    },
+    {
+      "id": "core.marvel.h18",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_events",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher insektoide Herrscher der Negativzone startet im Kosmos-Event „Annihilation“ (2006) einen verheerenden Vernichtungszug?",
+      "options": [
+        "Blastaar",
+        "Annihilus",
+        "Fin Fang Foom",
+        "Magus"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Annihilus überrannte mit seiner Annihilation Wave das Nova Corps und zerstörte unzählige Planetensysteme im Andromeda-Sektor."
+    },
+    {
+      "id": "core.marvel.h19",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_creators",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Zeichner erschuf den Söldner Deadpool zusammen mit Autor Fabian Nicieza in „The New Mutants #98“ (1991)?",
+      "options": [
+        "Rob Liefeld",
+        "Jim Lee",
+        "Marc Silvestri",
+        "Erik Larsen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Rob Liefeld entwarf Wade Wilson/Deadpool ursprünglich als Hommage/Parodie auf DC-Attentäter Deathstroke (Slade Wilson)."
+    },
+    {
+      "id": "core.marvel.h20",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_first",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Comicheft hatte Wolverine im Jahr 1974 seinen allerersten vollständigen Auftritt als kanadischer Regierungsagent?",
+      "options": [
+        "Giant-Size X-Men #1",
+        "The Incredible Hulk #181",
+        "Uncanny X-Men #94",
+        "Daredevil #115"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Wolverine wurde von Len Wein und John Romita Sr. als Gegenspieler des Hulk in Incredible Hulk #181 eingeführt."
+    },
+    {
+      "id": "core.marvel.h21",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "lore",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt Matt Murdocks blinder Kampfsport-Meister, der auch die Heldin Elektra ausbildete?",
+      "options": [
+        "Stick",
+        "Stone",
+        "Shaft",
+        "Master Izo"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Stick führt den uralten Ninja-Orden „The Chaste“ an und brachte Matt Murdock bei, sein Sonar-Gehör im Nahkampf einzusetzen."
+    },
+    {
+      "id": "core.marvel.h22",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "species",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche kybernetische Entität beherrscht das Volk der Kree und vereint die Gehirne der klügsten Kree-Gelehrten?",
+      "options": [
+        "Die Supreme Intelligence (Oberste Intelligenz)",
+        "Worldmind",
+        "Ultron Prime",
+        "Cerebro"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Supreme Intelligence (auch Supremor genannt) ist ein organischer Supercomputer, der seit Jahrmillionen das Schicksal des Kree-Imperiums bestimmt."
+    },
+    {
+      "id": "core.marvel.h23",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_villains",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche zukünftige, weise Inkarnation von Kang dem Eroberer herrscht über das Reich Limbo und dient den Time-Keepers?",
+      "options": [
+        "Iron Lad",
+        "Immortus",
+        "Rama-Tut",
+        "Scarlet Centurion"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nathaniel Richards existiert in zahllosen Varianten: Als Teenager ist er Iron Lad, im alten Ägypten Pharao Rama-Tut, im Alter der Zauberer Immortus."
+    },
+    {
+      "id": "core.marvel.h24",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Mutantin und Söldnerin besitzt die unterbewusste Fähigkeit, Wahrscheinlichkeiten zu ihren Gunsten zu manipulieren („Glück“)?",
+      "options": [
+        "Domino (Neena Thurman)",
+        "Black Cat",
+        "Dazzler",
+        "Psylocke"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Dominos telekinetische Tachy-Psyche sorgt dafür, dass Dinge in ihrem Sichtfeld stets zu ihren Gunsten ausgehen (wie in Deadpool 2 zu sehen)."
+    },
+    {
+      "id": "core.marvel.h25",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_lore",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer spricht in der Original-Ausgabe Amazing Fantasy #15 (1962) den Satz „With great power there must also come -- great responsibility!“?",
+      "options": [
+        "Onkel Ben",
+        "Der Textkasten des Erzählers",
+        "Peter Parker",
+        "Tante May"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In Amazing Fantasy #15 sagt Onkel Ben den Satz gar nicht; er steht im letzten Textkasten des Erzählers. Erst später wurde er Onkel Ben in den Mund gelegt."
+    },
+    {
+      "id": "core.marvel.h26",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_characters",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie lautet der Name von Peter Parkers Klon, der in den 1990er-Jahren als „Scarlet Spider“ im roten Pullover kämpfte?",
+      "options": [
+        "Ben Reilly",
+        "Kaine Parker",
+        "Miles Warren",
+        "Otto Octavius"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ben Reilly (benannt nach Onkel Bens Vorname und Tante Mays Mädchenname) wurde vom Schurken Schakal geklont."
+    },
+    {
+      "id": "core.marvel.h27",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_lore",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher olympische Gott des Krieges trat in den 2000ern den Mighty Avengers und später Norman Osborns Dark Avengers bei?",
+      "options": [
+        "Ares",
+        "Herkules",
+        "Hermes",
+        "Zeus"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ares kämpfte jahrzehntelang als Held an der Seite der Avengers mit Streitaxt und Maschinengewehr, bis Sentry ihn in „Siege“ entzweiriss."
+    },
+    {
+      "id": "core.marvel.h28",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_lore",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie hieß der Heimatplanet des Weltenverschlingers Galactus, bevor das Universum vor dem Urknall unterging?",
+      "options": [
+        "Taa",
+        "Xandar",
+        "Ego",
+        "Hala"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Galactus war einst ein Sterblicher namens Galan auf dem Planeten Taa im vorherigen Kosmos, bevor er mit der Schöpfungskraft verschmolz."
+    },
+    {
+      "id": "core.marvel.h29",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Mit welchem psychopathischen Serienmörder verband sich der rote Nachkomme des Venom-Symbioten zu Carnage?",
+      "options": [
+        "Cletus Kasady",
+        "Mac Gargan",
+        "Eddie Brock",
+        "Lee Price"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Cletus Kasady teilte sich eine Gefängniszelle mit Eddie Brock; als Venoms Brut sich mit Kasadys Blutbahn verband, entstand Carnage."
+    },
+    {
+      "id": "core.marvel.h30",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "music",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher legendäre Hollywood-Komponist schuf das weltberühmte musikalische Hauptthema der Avengers-Reihe?",
+      "options": [
+        "Hans Zimmer",
+        "John Williams",
+        "Alan Silvestri",
+        "Danny Elfman"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Alan Silvestri (auch bekannt für Zurück in die Zukunft und Forrest Gump) komponierte die epische Fanfare für The Avengers und Endgame."
+    },
+    {
+      "id": "core.marvel.h31",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_species",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Zu welcher uralten kosmischen Gruppierung langlebiger Überlebender gehören der Grandmaster (En Dwi Gast) und der Collector (Taneleer Tivan)?",
+      "options": [
+        "Elders of the Universe (Älteste des Universums)",
+        "Celestials",
+        "Herald of Galactus",
+        "Watchers"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Elders of the Universe sind die jeweils letzten Überlebenden der ersten Spezies nach dem Urknall und widmen sich ewigen Obsessionen."
+    },
+    {
+      "id": "core.marvel.h32",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "events",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Aus welcher Comic-Storyline von 1981 stammt die dystopische Zukunft des Jahres 2013, in der Sentinels Mutanten in Konzentrationslagern halten?",
+      "options": [
+        "Days of Future Past",
+        "Age of Apocalypse",
+        "Mutant Massacre",
+        "House of M"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In Uncanny X-Men #141–142 reist Kitty Pryde geistig in die Vergangenheit zurück, um das Attentat auf Senator Kelly zu verhindern."
+    },
+    {
+      "id": "core.marvel.h33",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_creators",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher legendäre Comic-Autor und Zeichner übernahm 1983 Thor, erfand Beta Ray Bill und das Epos um den Feuerdämon Surtur?",
+      "options": [
+        "Walt Simonson",
+        "John Byrne",
+        "Frank Miller",
+        "George Pérez"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Walt Simonsons Thor-Run (1983–1987) gilt bis heute als die einflussreichste und epischste Ära der Figur in den Comics."
+    },
+    {
+      "id": "core.marvel.e34",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schauspieler verkörperte Steve Rogers / Captain America im MCU?",
+      "options": [
+        "Chris Evans",
+        "Chris Pine",
+        "Chris Pratt",
+        "Chris Hemsworth"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Chris Evans spielte Captain America von „The First Avenger“ (2011) bis „Avengers: Endgame“ (2019). Zuvor war er bereits als Human Torch in „Fantastic Four“ (2005) zu sehen."
+    },
+    {
+      "id": "core.marvel.e35",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher australische Schauspieler spielt den Donnergott Thor im MCU?",
+      "options": [
+        "Hugh Jackman",
+        "Chris Hemsworth",
+        "Tom Hiddleston",
+        "Liam Hemsworth"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Chris Hemsworth ist seit „Thor“ (2011) der MCU-Thor (Stand: 2025). Sein jüngerer Bruder Liam war ebenfalls für die Rolle im Gespräch."
+    },
+    {
+      "id": "core.marvel.e36",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer spielt Peter Quill alias Star-Lord in den „Guardians of the Galaxy“-Filmen?",
+      "options": [
+        "Chris Evans",
+        "Ryan Reynolds",
+        "Chris Pratt",
+        "Paul Rudd"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Chris Pratt wurde durch „Guardians of the Galaxy“ (2014) zum Actionstar; bekannt war er zuvor vor allem aus der Sitcom „Parks and Recreation“."
+    },
+    {
+      "id": "core.marvel.e37",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Schauspielerin verkörperte Natasha Romanoff / Black Widow im MCU?",
+      "options": [
+        "Elizabeth Olsen",
+        "Brie Larson",
+        "Natalie Portman",
+        "Scarlett Johansson"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Scarlett Johansson spielte Black Widow erstmals in „Iron Man 2“ (2010) und bekam 2021 mit „Black Widow“ einen eigenen Film."
+    },
+    {
+      "id": "core.marvel.e38",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher britische Schauspieler spielt Spider-Man in „Homecoming“, „Far From Home“ und „No Way Home“?",
+      "options": [
+        "Tom Holland",
+        "Andrew Garfield",
+        "Tom Hiddleston",
+        "Tobey Maguire"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Tom Holland hatte seinen ersten Auftritt als Spider-Man in „Captain America: Civil War“ (2016). Maguire und Garfield spielten die Figur in früheren Reihen."
+    },
+    {
+      "id": "core.marvel.e39",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher 2020 verstorbene Schauspieler verkörperte T'Challa in „Black Panther“ (2018)?",
+      "options": [
+        "Michael B. Jordan",
+        "Chadwick Boseman",
+        "Daniel Kaluuya",
+        "Winston Duke"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Chadwick Boseman starb 2020 an Darmkrebs. Die Fortsetzung „Black Panther: Wakanda Forever“ (2022) ist ihm gewidmet."
+    },
+    {
+      "id": "core.marvel.e40",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer spielt Bruce Banner / Hulk seit „The Avengers“ (2012) im MCU?",
+      "options": [
+        "Edward Norton",
+        "Eric Bana",
+        "Mark Ruffalo",
+        "Jeremy Renner"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Mark Ruffalo übernahm die Rolle 2012. In „Der unglaubliche Hulk“ (2008) hatte noch Edward Norton Bruce Banner gespielt."
+    },
+    {
+      "id": "core.marvel.e41",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schauspieler verkörpert Thors Adoptivbruder Loki im MCU?",
+      "options": [
+        "Benedict Cumberbatch",
+        "Tom Hardy",
+        "Paul Bettany",
+        "Tom Hiddleston"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Tom Hiddleston spielt Loki seit „Thor“ (2011) und trägt seit 2021 auch die eigene Disney+-Serie „Loki“ (Stand: 2025)."
+    },
+    {
+      "id": "core.marvel.e42",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schauspieler verkörpert Doctor Strange im MCU?",
+      "options": [
+        "Benedict Cumberbatch",
+        "Tom Hiddleston",
+        "Mads Mikkelsen",
+        "Chiwetel Ejiofor"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Seit „Doctor Strange“ (2016) spielt Benedict Cumberbatch den Magier (Stand: 2025). Mads Mikkelsen war dort der Gegenspieler Kaecilius."
+    },
+    {
+      "id": "core.marvel.e43",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer spielt Scott Lang / Ant-Man im MCU?",
+      "options": [
+        "Michael Douglas",
+        "Paul Rudd",
+        "Chris Pratt",
+        "Jeremy Renner"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Seit „Ant-Man“ (2015) ist Paul Rudd Scott Lang (Stand: 2025). Michael Douglas spielt Hank Pym, den ersten Ant-Man."
+    },
+    {
+      "id": "core.marvel.e44",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schauspieler spielt Nick Fury im MCU?",
+      "options": [
+        "Laurence Fishburne",
+        "Don Cheadle",
+        "Samuel L. Jackson",
+        "Idris Elba"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Samuel L. Jackson tauchte erstmals in der Abspannszene von „Iron Man“ (2008) als Nick Fury auf. Don Cheadle spielt War Machine, Idris Elba Heimdall."
+    },
+    {
+      "id": "core.marvel.e45",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Oscar-Preisträgerin spielt Carol Danvers in „Captain Marvel“ (2019)?",
+      "options": [
+        "Emma Stone",
+        "Jennifer Lawrence",
+        "Emily Blunt",
+        "Brie Larson"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Brie Larson gewann 2016 den Oscar für „Raum“ und spielte 2019 die erste weibliche Titelheldin eines MCU-Films."
+    },
+    {
+      "id": "core.marvel.e46",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schauspieler spielt den Titanen Thanos per Motion-Capture in „Infinity War“ und „Endgame“?",
+      "options": [
+        "Josh Brolin",
+        "Dave Bautista",
+        "Javier Bardem",
+        "Benicio del Toro"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Josh Brolin spielte Thanos und im selben Jahr (2018) auch Cable in „Deadpool 2“."
+    },
+    {
+      "id": "core.marvel.e47",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "film_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schauspieler spielt den Söldner Deadpool in den gleichnamigen Filmen?",
+      "options": [
+        "Ryan Gosling",
+        "Ryan Reynolds",
+        "Chris Pratt",
+        "Jake Gyllenhaal"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ryan Reynolds spielt Deadpool seit 2016 (Stand: 2025). Eine frühe Version der Figur hatte er bereits 2009 in „X-Men Origins: Wolverine“ gespielt."
+    },
+    {
+      "id": "core.marvel.e48",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "film_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schauspieler spielte Wolverine in den „X-Men“-Filmen und in „Logan“?",
+      "options": [
+        "Russell Crowe",
+        "Liev Schreiber",
+        "Hugh Jackman",
+        "Gerard Butler"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Hugh Jackman verkörpert Wolverine seit „X-Men“ (2000) und kehrte 2024 für „Deadpool & Wolverine“ zurück."
+    },
+    {
+      "id": "core.marvel.e49",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Konzern kaufte 2009 Marvel Entertainment für rund 4 Milliarden US-Dollar?",
+      "options": [
+        "Warner Bros.",
+        "Sony",
+        "Universal",
+        "Disney"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Disney übernahm Marvel 2009. Warner Bros. gehört dagegen DC, Sony hält weiterhin die Filmrechte an Spider-Man (Stand: 2025)."
+    },
+    {
+      "id": "core.marvel.e50",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welchem Streamingdienst erscheinen MCU-Serien wie „Loki“ und „WandaVision“?",
+      "options": [
+        "Disney+",
+        "Netflix",
+        "Amazon Prime Video",
+        "Apple TV+"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Seit 2021 erscheinen die MCU-Serien von Marvel Studios auf Disney+. Die früheren Marvel-Serien wie „Daredevil“ liefen dagegen auf Netflix."
+    },
+    {
+      "id": "core.marvel.e51",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lautet der bürgerliche Name von Black Panther im MCU-Film von 2018?",
+      "options": [
+        "T'Chaka",
+        "T'Challa",
+        "M'Baku",
+        "N'Jadaka"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "T'Challa ist König von Wakanda. T'Chaka war sein Vater, M'Baku ist Anführer der Jabari und N'Jadaka der Geburtsname von Killmonger."
+    },
+    {
+      "id": "core.marvel.e52",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_lore",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Gerät baut sich Tony Stark im ersten „Iron Man“-Film in die Brust, um die Granatsplitter von seinem Herzen fernzuhalten?",
+      "options": [
+        "Ein Herzschrittmacher",
+        "Ein Tesserakt-Splitter",
+        "Ein Arc-Reaktor",
+        "Ein Nanoroboter-Schwarm"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Arc-Reaktor betreibt einen Elektromagneten, der Granatsplitter von Tonys Herz fernhält, und versorgt zugleich den Anzug mit Energie."
+    },
+    {
+      "id": "core.marvel.e53",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welcher Geste löscht Thanos am Ende von „Avengers: Infinity War“ die Hälfte allen Lebens aus?",
+      "options": [
+        "Mit einem Faustschlag auf den Boden",
+        "Mit einem Kopfnicken",
+        "Mit einem Händeklatschen",
+        "Mit einem Fingerschnippen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Mit allen Infinity-Steinen im Handschuh genügt Thanos ein Fingerschnippen. Fans nennen das Ereignis „The Snap“ oder „The Blip“."
+    },
+    {
+      "id": "core.marvel.e54",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "items",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt der goldene Handschuh, in den Thanos die Infinity-Steine einsetzt?",
+      "options": [
+        "Infinity-Handschuh",
+        "Kosmischer Panzerhandschuh",
+        "Titanenfaust",
+        "Ewigkeitsklaue"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Infinity-Handschuh (Infinity Gauntlet) wird im MCU auf Nidavellir geschmiedet. Der Name stammt aus der gleichnamigen Comic-Saga von 1991."
+    },
+    {
+      "id": "core.marvel.e55",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie überdauert Steve Rogers im MCU die Zeit vom Zweiten Weltkrieg bis in die Gegenwart?",
+      "options": [
+        "Er reist mit dem Tesserakt durch die Zeit",
+        "Er ist im arktischen Eis eingefroren",
+        "Er altert dank des Serums nicht",
+        "Er liegt in einem Kryotank von Hydra"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Steve stürzt am Ende von „The First Avenger“ mit einem Hydra-Bomber ins Eis und wird rund 70 Jahre später geborgen."
+    },
+    {
+      "id": "core.marvel.e56",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_lore",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was verleiht in Wakanda dem jeweiligen Black Panther seine übermenschlichen Kräfte?",
+      "options": [
+        "Ein Vibranium-Implantat",
+        "Ein Supersoldaten-Serum",
+        "Ein herzförmiges Kraut",
+        "Ein Infinity-Stein"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das herzförmige Kraut wächst, durch Vibranium verändert, nur in Wakanda. Wer es trinkt, erhält Kraft, Schnelligkeit und Verbindung zu den Ahnen."
+    },
+    {
+      "id": "core.marvel.e57",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Tier ist der Guardian Rocket ursprünglich?",
+      "options": [
+        "Ein Fuchs",
+        "Ein Otter",
+        "Ein Eichhörnchen",
+        "Ein Waschbär"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Rocket ist ein genetisch und kybernetisch veränderter Waschbär, wie „Guardians of the Galaxy Vol. 3“ ausführlich zeigt. Er selbst hasst es, so genannt zu werden."
+    },
+    {
+      "id": "core.marvel.e58",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher ehemalige Wrestler spielt Drax den Zerstörer in den „Guardians of the Galaxy“-Filmen?",
+      "options": [
+        "Dave Bautista",
+        "Dwayne Johnson",
+        "John Cena",
+        "Randy Orton"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Dave Bautista war mehrfacher WWE-Champion, bevor er ins Schauspiel wechselte. Er spielte Drax von 2014 bis 2023."
+    },
+    {
+      "id": "core.marvel.e59",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Bösewicht mit mechanischem Flügelanzug ist der Gegenspieler in „Spider-Man: Homecoming“ (2017)?",
+      "options": [
+        "Mysterio",
+        "Vulture",
+        "Green Goblin",
+        "Electro"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Michael Keaton spielt Adrian Toomes alias Vulture, einen Bergungsunternehmer, der Alien-Technologie verwertet. Pikant: Keaton war einst auch Batman."
+    },
+    {
+      "id": "core.marvel.e60",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "films",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche früheren Spider-Man-Darsteller kehren in „Spider-Man: No Way Home“ (2021) zurück?",
+      "options": [
+        "Tobey Maguire und Jake Gyllenhaal",
+        "Andrew Garfield und Shameik Moore",
+        "Tobey Maguire und Andrew Garfield",
+        "Andrew Garfield und James Franco"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In „No Way Home“ treffen drei Spider-Men aufeinander: Tom Holland, Tobey Maguire (2002–2007) und Andrew Garfield (2012–2014)."
+    },
+    {
+      "id": "core.marvel.e61",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer erschafft in „Avengers: Age of Ultron“ die künstliche Intelligenz Ultron?",
+      "options": [
+        "Hank Pym und Janet van Dyne",
+        "Thanos und Ebony Maw",
+        "Hydra unter Baron Strucker",
+        "Tony Stark und Bruce Banner"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Tony Stark und Bruce Banner nutzen den Gedankenstein aus Lokis Zepter, um ein Friedensprogramm zu bauen. Das Ergebnis gerät außer Kontrolle."
+    },
+    {
+      "id": "core.marvel.e62",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt der schnelle Zwillingsbruder von Wanda Maximoff?",
+      "options": [
+        "Pietro",
+        "Vision",
+        "Billy",
+        "Erik"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Pietro Maximoff alias Quicksilver stirbt in „Age of Ultron“. Billy und Tommy sind Wandas Söhne in „WandaVision“."
+    },
+    {
+      "id": "core.marvel.e63",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schauspieler spielt Sam Wilson / Falcon im MCU?",
+      "options": [
+        "Don Cheadle",
+        "Anthony Mackie",
+        "Sebastian Stan",
+        "Chadwick Boseman"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Seit „The Return of the First Avenger“ (2014) ist Anthony Mackie Sam Wilson (Stand: 2025). Sebastian Stan spielt Bucky Barnes."
+    },
+    {
+      "id": "core.marvel.e64",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welchem Streamingdienst lief die Serie „Daredevil“ ab 2015 ursprünglich?",
+      "options": [
+        "Disney+",
+        "Hulu",
+        "Netflix",
+        "Amazon Prime Video"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Daredevil“ startete 2015 auf Netflix und war der Auftakt mehrerer Marvel-Netflix-Serien. 2025 folgte „Daredevil: Born Again“ auf Disney+."
+    },
+    {
+      "id": "core.marvel.e65",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Marvel-Heldin mit Superkraft arbeitet in einer Netflix-Serie als zynische Privatdetektivin in Hell's Kitchen?",
+      "options": [
+        "Elektra Natchios",
+        "Karen Page",
+        "Misty Knight",
+        "Jessica Jones"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Jessica Jones“ lief von 2015 bis 2019 auf Netflix. Krysten Ritter spielte die übermenschlich starke Detektivin."
+    },
+    {
+      "id": "core.marvel.e66",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Held aus Harlem hat in seiner Netflix-Serie kugelsichere Haut?",
+      "options": [
+        "Luke Cage",
+        "Iron Fist",
+        "Blade",
+        "Falcon"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Luke Cage erhielt seine nahezu unverwundbare Haut durch ein Gefängnisexperiment. Mike Colter spielte ihn in mehreren Netflix-Serien."
+    },
+    {
+      "id": "core.marvel.e67",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Unter welchem Namen tun sich Daredevil, Jessica Jones, Luke Cage und Iron Fist in der Netflix-Miniserie von 2017 zusammen?",
+      "options": [
+        "The New Avengers",
+        "The Defenders",
+        "The Thunderbolts",
+        "Heroes for Hire"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„The Defenders“ (2017) vereinte die vier Netflix-Helden gegen die Ninja-Organisation „The Hand“."
+    },
+    {
+      "id": "core.marvel.e68",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lautet der bürgerliche Name des Punishers?",
+      "options": [
+        "Frank Miller",
+        "Matt Murdock",
+        "Frank Castle",
+        "Wilson Fisk"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Frank Castle wird zum Punisher, nachdem seine Familie getötet wurde. Jon Bernthal spielte ihn in „Daredevil“ und der eigenen Netflix-Serie."
+    },
+    {
+      "id": "core.marvel.e69",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Im Stil welches Fernsehgenres ist die Disney+-Serie „WandaVision“ über weite Strecken inszeniert?",
+      "options": [
+        "Seifenoper",
+        "Krimiserie",
+        "Reality-Show",
+        "Sitcom"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Folgen zitieren Sitcoms verschiedener Jahrzehnte, von den Schwarz-Weiß-Serien der 1950er bis zu modernen Mockumentarys."
+    },
+    {
+      "id": "core.marvel.e70",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher telepathisch begabte Mutant im Rollstuhl leitet die X-Men?",
+      "options": [
+        "Professor Charles Xavier",
+        "Magneto",
+        "Cyclops",
+        "Beast"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Professor X gründete eine Schule für Mutanten. In den Filmen spielten ihn Patrick Stewart und James McAvoy."
+    },
+    {
+      "id": "core.marvel.e71",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Fähigkeit besitzt der X-Men-Gegenspieler Magneto?",
+      "options": [
+        "Er kann Gedanken lesen",
+        "Er kontrolliert Magnetfelder und Metall",
+        "Er kann sich teleportieren",
+        "Er heilt sich selbst"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Magneto beherrscht Magnetismus und damit alles Metall. Gedankenlesen ist die Kraft seines Freundes und Rivalen Charles Xavier."
+    },
+    {
+      "id": "core.marvel.e72",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Fähigkeit besitzt die X-Men-Heldin Storm?",
+      "options": [
+        "Sie kann durch Wände gehen",
+        "Sie erzeugt Eis",
+        "Sie kontrolliert das Wetter",
+        "Sie absorbiert Kräfte durch Berührung"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Storm (Ororo Munroe) kann Wind, Blitze und Regen steuern. Rogue absorbiert Kräfte, Kitty Pryde geht durch Wände, Iceman erzeugt Eis."
+    },
+    {
+      "id": "core.marvel.e73",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Mitglied der Fantastischen Vier besteht aus orangefarbenem Gestein?",
+      "options": [
+        "Mister Fantastic",
+        "Die Fackel",
+        "Die Unsichtbare",
+        "Das Ding"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Ding (Ben Grimm) wurde wie die anderen durch kosmische Strahlung verwandelt. Sein Kampfruf lautet „It's clobberin' time!“"
+    },
+    {
+      "id": "core.marvel.e74",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wessen Herold ist der Silver Surfer, der auf einem Brett durchs All fliegt?",
+      "options": [
+        "Galactus",
+        "Thanos",
+        "Dormammu",
+        "Ego"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Silver Surfer (Norrin Radd) sucht für den Weltenverschlinger Galactus Planeten zur Nahrung, um seine eigene Heimatwelt zu retten."
+    },
+    {
+      "id": "core.marvel.e75",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "film_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schauspieler spielt Eddie Brock in den „Venom“-Filmen ab 2018?",
+      "options": [
+        "Tom Holland",
+        "Tom Hardy",
+        "Tom Hiddleston",
+        "Woody Harrelson"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Tom Hardy spielt Eddie Brock und leiht auch dem Symbionten Venom die Stimme. Woody Harrelson spielte Cletus Kasady."
+    },
+    {
+      "id": "core.marvel.e76",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Marvel-Held fährt mit einem brennenden Totenschädel als Kopf auf einem Motorrad?",
+      "options": [
+        "Blade",
+        "Moon Knight",
+        "Ghost Rider",
+        "Punisher"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ghost Rider ist ein dämonischer Rächer. Im Kino spielte ihn Nicolas Cage (2007 und 2011)."
+    },
+    {
+      "id": "core.marvel.e77",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "items",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Symbol prangt in der Mitte von Captain Americas rundem Schild?",
+      "options": [
+        "Ein Weißkopfseeadler",
+        "Ein großes „A“",
+        "Ein Wappen mit Streifen",
+        "Ein weißer Stern"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der runde Schild zeigt rote und weiße Ringe mit einem weißen Stern auf blauem Grund. Das große „A“ trägt Cap auf seinem Helm."
+    },
+    {
+      "id": "core.marvel.e78",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Oscar-Preisträger spielt Thors Vater Odin im MCU?",
+      "options": [
+        "Anthony Hopkins",
+        "Ian McKellen",
+        "Michael Caine",
+        "Christopher Plummer"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sir Anthony Hopkins spielte Odin in drei Thor-Filmen von 2011 bis 2017. Den Oscar gewann er u. a. für „Das Schweigen der Lämmer“."
+    },
+    {
+      "id": "core.marvel.e79",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "creators",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Brüderpaar führte bei „Avengers: Infinity War“ und „Avengers: Endgame“ Regie?",
+      "options": [
+        "Joel und Ethan Coen",
+        "Anthony und Joe Russo",
+        "Lana und Lilly Wachowski",
+        "Ridley und Tony Scott"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Russo-Brüder drehten auch „The Return of the First Avenger“ und „Civil War“. „Endgame“ zählt zu den erfolgreichsten Filmen aller Zeiten (Stand: 2025)."
+    },
+    {
+      "id": "core.marvel.e80",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Durch welche Dimension reisen die Avengers in „Avengers: Endgame“ in die Vergangenheit?",
+      "options": [
+        "Die Dunkle Dimension",
+        "Das Spiegeluniversum",
+        "Das Quantenreich",
+        "Die Negativzone"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Idee kommt von Scott Lang, der fünf Jahre im Quantenreich festsaß. Dort vergeht die Zeit anders als in der normalen Welt."
+    },
+    {
+      "id": "core.marvel.e81",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer wird im MCU zum Mentor von Peter Parker und schenkt ihm einen High-Tech-Anzug?",
+      "options": [
+        "Nick Fury",
+        "Steve Rogers",
+        "Happy Hogan",
+        "Tony Stark"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Tony Stark rekrutiert Peter in „Civil War“ und betreut ihn in „Homecoming“. Happy Hogan ist dabei sein genervter Aufpasser."
+    },
+    {
+      "id": "core.marvel.e82",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer aus Peters Schule findet in „Spider-Man: Homecoming“ als Erster heraus, dass Peter Spider-Man ist?",
+      "options": [
+        "Ned",
+        "Flash",
+        "Harry",
+        "Miles"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ned Leeds (Jacob Batalon) entdeckt in „Homecoming“, dass Peter Spider-Man ist, und wird sein „Mann im Stuhl“."
+    },
+    {
+      "id": "core.marvel.e83",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "items",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche mächtigen Armreifen verleihen Shang-Chis Vater Wenwu seit Jahrhunderten Unsterblichkeit?",
+      "options": [
+        "Die Sechs Steine",
+        "Die Zehn Ringe",
+        "Die Neun Reifen",
+        "Die Drei Kronen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Shang-Chi and the Legend of the Ten Rings“ (2021) erklärt die Herkunft der Organisation „Zehn Ringe“, die schon im ersten „Iron Man“ auftauchte."
+    },
+    {
+      "id": "core.marvel.e84",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lautet der bürgerliche Name von Deadpool?",
+      "options": [
+        "Wade Winston",
+        "Walter Wilson",
+        "Wade Wilson",
+        "Wesley Walker"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Wade Wilson erhält seine Selbstheilungskräfte durch ein Experiment, das ihn zugleich entstellt."
+    },
+    {
+      "id": "core.marvel.e85",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wofür ist Deadpool in Comics und Filmen besonders bekannt?",
+      "options": [
+        "Er kann nicht sprechen",
+        "Er trägt nie eine Maske",
+        "Er kämpft nur mit Pfeil und Bogen",
+        "Er spricht direkt mit dem Publikum"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Deadpool durchbricht ständig die „vierte Wand“: Er weiß, dass er eine Comic- bzw. Filmfigur ist, und kommentiert das Geschehen für die Zuschauer."
+    },
+    {
+      "id": "core.marvel.e86",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "comic_history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wen schlägt Captain America auf dem Cover von „Captain America Comics #1“ (1940/41) nieder?",
+      "options": [
+        "Adolf Hitler",
+        "Benito Mussolini",
+        "Red Skull",
+        "Baron Zemo"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Captain America Comics #1“ erschien im März 1941, noch vor dem Kriegseintritt der USA. Das Cover mit dem Schlag gegen Hitler ist legendär."
+    },
+    {
+      "id": "core.marvel.e87",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "comic_creators",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Zeichner erschuf gemeinsam mit Stan Lee die Fantastic Four, den Hulk, Thor und die X-Men?",
+      "options": [
+        "Steve Ditko",
+        "Jack Kirby",
+        "John Romita Sr.",
+        "Frank Miller"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Jack Kirby, der „King of Comics“, prägte das Marvel-Universum der 1960er. Steve Ditko war Lees Partner bei Spider-Man und Doctor Strange."
+    },
+    {
+      "id": "core.marvel.e88",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "items",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Infinity-Stein steckt im MCU im Auge von Agamotto von Doctor Strange?",
+      "options": [
+        "Der Seelenstein",
+        "Der Realitätsstein",
+        "Der Zeitstein",
+        "Der Machtstein"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Strange nutzt den Zeitstein, um Dormammu in einer Zeitschleife zu fangen. In „Infinity War“ übergibt er ihn schließlich an Thanos."
+    },
+    {
+      "id": "core.marvel.e89",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "items",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt der rote Umhang, der Doctor Strange fliegen lässt und ein Eigenleben hat?",
+      "options": [
+        "Umhang des Raumes",
+        "Mantel von Kamar-Taj",
+        "Robe der Vishanti",
+        "Mantel der Levitation"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Mantel der Levitation (Cloak of Levitation) sucht sich Strange in „Doctor Strange“ (2016) selbst aus und greift auch eigenständig ein."
+    },
+    {
+      "id": "core.marvel.e90",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Avenger schwingt im Endkampf von „Avengers: Endgame“ überraschend Thors Hammer Mjölnir?",
+      "options": [
+        "Captain America",
+        "Iron Man",
+        "Captain Marvel",
+        "Hulk"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In „Age of Ultron“ hatte sich der Hammer bei Steve schon leicht bewegt. In „Endgame“ erweist er sich als würdig, und Thor ruft: „Ich wusste es!“"
+    },
+    {
+      "id": "core.marvel.e91",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt Gamoras blauhäutige, kybernetisch umgebaute Adoptivschwester?",
+      "options": [
+        "Mantis",
+        "Nebula",
+        "Proxima Midnight",
+        "Yondu"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nebula wurde von Thanos nach jeder Niederlage gegen Gamora mit Maschinenteilen „verbessert“. Karen Gillan spielt sie im MCU."
+    },
+    {
+      "id": "core.marvel.e92",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "history",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer ist seit 2007 Präsident von Marvel Studios und gilt als Architekt des MCU?",
+      "options": [
+        "Stan Lee",
+        "Jon Favreau",
+        "Kevin Feige",
+        "Bob Iger"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Kevin Feige plant die Phasen und Verknüpfungen des MCU (Stand: 2025). Jon Favreau führte bei „Iron Man“ Regie, Bob Iger war Disney-Chef."
+    },
+    {
+      "id": "core.marvel.e93",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Gericht essen die Avengers schweigend in der Abspannszene von „The Avengers“ (2012)?",
+      "options": [
+        "Pizza",
+        "Hotdogs",
+        "Burger",
+        "Schawarma"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Tony Stark schlägt nach der Schlacht um New York vor, Schawarma zu probieren. Die Szene wurde erst nach der Premiere gedreht."
+    },
+    {
+      "id": "core.marvel.e94",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher S.H.I.E.L.D.-Agent wird in „The Avengers“ (2012) von Loki getötet und kehrt in der Serie „Marvel's Agents of S.H.I.E.L.D.“ zurück?",
+      "options": [
+        "Phil Coulson",
+        "Maria Hill",
+        "Jasper Sitwell",
+        "Brock Rumlow"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Phil Coulson (Clark Gregg) wird im Film erstochen und in der Serie mithilfe außerirdischer Medizin wiederbelebt."
+    },
+    {
+      "id": "core.marvel.e95",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Agentin, Steve Rogers' große Liebe, bekam 2015 eine eigene Marvel-Serie?",
+      "options": [
+        "Sharon Carter",
+        "Peggy Carter",
+        "Maria Hill",
+        "Melinda May"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Marvel's Agent Carter“ zeigt Peggy Carter (Hayley Atwell) im New York der Nachkriegszeit. Sharon Carter ist ihre Großnichte."
+    },
+    {
+      "id": "core.marvel.e96",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches kosmische Wesen kommentiert in der Disney+-Animationsserie „What If…?“ alternative Zeitlinien?",
+      "options": [
+        "Der Collector",
+        "Kang der Eroberer",
+        "Der Watcher (Beobachter)",
+        "Das Lebende Tribunal"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Watcher (Uatu) beobachtet das Multiversum und darf eigentlich nicht eingreifen – ein Schwur, den er in der Serie bricht."
+    },
+    {
+      "id": "core.marvel.e97",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Beziehung steht Jennifer Walters alias She-Hulk zu Bruce Banner?",
+      "options": [
+        "Sie ist seine Schwester",
+        "Sie ist seine Tochter",
+        "Sie ist seine Ex-Frau",
+        "Sie ist seine Cousine"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In „She-Hulk: Die Anwältin“ (2022) kommt Jennifer bei einem Unfall mit Bruces Blut in Kontakt und erhält ähnliche Kräfte."
+    },
+    {
+      "id": "core.marvel.e98",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "films",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Teenager aus Brooklyn ist die Hauptfigur des Animationsfilms „Spider-Man: A New Universe“ (2018)?",
+      "options": [
+        "Miles Morales",
+        "Peter B. Parker",
+        "Gwen Stacy",
+        "Ben Reilly"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Miles Morales wird von einer radioaktiven Spinne gebissen. Der Film gewann 2019 den Oscar als bester Animationsfilm."
+    },
+    {
+      "id": "core.marvel.e99",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Industrielle verbirgt sich hinter dem Spider-Man-Schurken Green Goblin?",
+      "options": [
+        "Otto Octavius",
+        "Norman Osborn",
+        "Max Dillon",
+        "Adrian Toomes"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Norman Osborn ist der Vater von Peters Freund Harry. Im Film spielte ihn Willem Dafoe, der 2021 in „No Way Home“ zurückkehrte."
+    },
+    {
+      "id": "core.marvel.e100",
+      "difficulty": "easy",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Schauspielerin spielt die Astrophysikerin Jane Foster in den Thor-Filmen?",
+      "options": [
+        "Kat Dennings",
+        "Rachel McAdams",
+        "Natalie Portman",
+        "Scarlett Johansson"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Natalie Portman spielt Jane Foster, die in „Thor: Love and Thunder“ (2022) selbst zur Mighty Thor wird. Kat Dennings spielt ihre Assistentin Darcy."
+    },
+    {
+      "id": "core.marvel.h34",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Unter welchem Namen gründete Martin Goodman 1939 den Verlag, aus dem später Marvel Comics hervorging?",
+      "options": [
+        "Timely Comics",
+        "Atlas Comics",
+        "National Comics",
+        "Fawcett Comics"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Timely Comics brachte 1939 „Marvel Comics #1“ heraus. In den 1950ern firmierte der Verlag als Atlas, ab 1961 setzte sich der Name Marvel durch."
+    },
+    {
+      "id": "core.marvel.h35",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "mcu_lore",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Unter welcher New Yorker Adresse liegt das Sanctum Sanctorum von Doctor Strange?",
+      "options": [
+        "221B Baker Street",
+        "177A Bleecker Street",
+        "10880 Malibu Point",
+        "890 Fifth Avenue"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Adresse 177A Bleecker Street in Greenwich Village stammt aus den Comics und gilt auch im MCU. 10880 Malibu Point ist Tony Starks Villa."
+    },
+    {
+      "id": "core.marvel.h36",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_first",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Comicheft (Cover-Datum März 1963) hatte Iron Man seinen ersten Auftritt?",
+      "options": [
+        "Journey into Mystery #83",
+        "Tales to Astonish #27",
+        "Tales of Suspense #39",
+        "Strange Tales #110"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Iron Man debütierte im März 1963 in „Tales of Suspense #39“. In „Journey into Mystery #83“ erschien Thor, in „Strange Tales #110“ Doctor Strange."
+    },
+    {
+      "id": "core.marvel.h37",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Hautfarbe hatte der Hulk bei seinem allerersten Comic-Auftritt 1962?",
+      "options": [
+        "Grün",
+        "Rot",
+        "Blau",
+        "Grau"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In „The Incredible Hulk #1“ war der Hulk grau. Wegen Druckproblemen mit dem Grau wurde er bereits ab Heft #2 grün."
+    },
+    {
+      "id": "core.marvel.h38",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gehörte NICHT zu den fünf ursprünglichen X-Men im ersten Comicheft von 1963?",
+      "options": [
+        "Storm",
+        "Cyclops",
+        "Iceman",
+        "Beast"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die ersten X-Men waren Cyclops, Iceman, Beast, Angel und Marvel Girl (Jean Grey). Storm kam erst 1975 in „Giant-Size X-Men #1“ dazu."
+    },
+    {
+      "id": "core.marvel.h39",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_first",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Comicheft hatte Black Panther 1966 seinen ersten Auftritt?",
+      "options": [
+        "Avengers #1",
+        "Fantastic Four #52",
+        "Tales of Suspense #58",
+        "Daredevil #1"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Stan Lee und Jack Kirby führten T'Challa in „Fantastic Four #52“ (1966) ein – als ersten schwarzen Superhelden im Mainstream-Comic."
+    },
+    {
+      "id": "core.marvel.h40",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Schauspieler lieh im MCU erst der KI J.A.R.V.I.S. seine Stimme und spielte später den Androiden Vision?",
+      "options": [
+        "James Spader",
+        "Michael Sheen",
+        "Paul Bettany",
+        "Tom Hiddleston"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Paul Bettany sprach J.A.R.V.I.S. ab „Iron Man“ (2008) und wurde in „Age of Ultron“ zu Vision. James Spader sprach Ultron."
+    },
+    {
+      "id": "core.marvel.h41",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Schauspieler spielt Red Skull in „Captain America: The First Avenger“ (2011)?",
+      "options": [
+        "Ross Marquand",
+        "Mads Mikkelsen",
+        "Christoph Waltz",
+        "Hugo Weaving"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Hugo Weaving (Agent Smith in „Matrix“) spielte Red Skull 2011. In „Infinity War“ übernahm Ross Marquand die Rolle als Wächter des Seelensteins."
+    },
+    {
+      "id": "core.marvel.h42",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Schauspielerin verkörpert in „Captain Marvel“ (2019) die Kree-Wissenschaftlerin Mar-Vell alias Dr. Wendy Lawson?",
+      "options": [
+        "Annette Bening",
+        "Glenn Close",
+        "Michelle Pfeiffer",
+        "Cate Blanchett"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Annette Bening spielt Mar-Vell, die Carol Danvers inspiriert, und zugleich die Gestalt, in der die Oberste Intelligenz Carol erscheint."
+    },
+    {
+      "id": "core.marvel.h43",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_history",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Comic-Linie debütierte Miles Morales 2011 als neuer Spider-Man?",
+      "options": [
+        "In der Hauptkontinuität Earth-616",
+        "Im Ultimate-Universum",
+        "Im Marvel-2099-Universum",
+        "Im Age-of-Apocalypse-Universum"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Miles Morales erschien 2011 im Ultimate-Universum, nachdem der dortige Peter Parker gestorben war. Erschaffen haben ihn Brian Michael Bendis und Sara Pichelli."
+    },
+    {
+      "id": "core.marvel.h44",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_creators",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Autor schrieb die Comics, in denen Jane Foster Mitte der 2010er-Jahre zur neuen Thor wurde?",
+      "options": [
+        "Brian Michael Bendis",
+        "Jonathan Hickman",
+        "Jason Aaron",
+        "Ed Brubaker"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Jason Aarons Thor-Lauf mit Zeichner Russell Dauterman („The Mighty Thor“) diente als Vorlage für „Thor: Love and Thunder“ (2022)."
+    },
+    {
+      "id": "core.marvel.h45",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_lore",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wodurch erhält Kamala Khan in den Comics (im Gegensatz zur Serie) ihre Kräfte?",
+      "options": [
+        "Durch einen magischen Armreif ihrer Urgroßmutter",
+        "Durch einen Unfall mit Pym-Partikeln",
+        "Durch Gammastrahlung",
+        "Durch die Terrigen-Nebel, die ihre Inhuman-Gene aktivieren"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In den Comics ist Kamala eine Inhuman, deren Kräfte durch die Terrigen-Nebel erwachen. In der Serie „Ms. Marvel“ (2022) löst ein Armreif sie aus."
+    },
+    {
+      "id": "core.marvel.h46",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_lore",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer erschafft in den Comics (anders als im Film) den Roboter Ultron?",
+      "options": [
+        "Hank Pym",
+        "Tony Stark",
+        "Bruce Banner",
+        "Reed Richards"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In den Comics baute Hank Pym Ultron (erster Auftritt 1968). Im Film „Age of Ultron“ übernehmen Tony Stark und Bruce Banner diese Rolle."
+    },
+    {
+      "id": "core.marvel.h47",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "comic_lore",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche kosmische Entität versucht Thanos in den klassischen Comics mit seinen Taten zu beeindrucken und für sich zu gewinnen?",
+      "options": [
+        "Die Ewigkeit (Eternity)",
+        "Den Tod (Mistress Death)",
+        "Das Lebende Tribunal",
+        "Die Unendlichkeit (Infinity)"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Thanos ist in den Comics in die Personifikation des Todes verliebt. Im Film wurde sein Motiv zu einer Ideologie gegen Überbevölkerung umgeschrieben."
+    },
+    {
+      "id": "core.marvel.h48",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Von wie vielen Ländern wurden die Sokovia-Abkommen in „Captain America: Civil War“ laut Thaddeus Ross gebilligt?",
+      "options": [
+        "193",
+        "88",
+        "117",
+        "54"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ross nennt 117 Staaten, die das Abkommen zur UN-Kontrolle der Avengers gebilligt haben. Der Streit darüber spaltet das Team."
+    },
+    {
+      "id": "core.marvel.h49",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wodurch verliert Nick Fury laut dem Film „Captain Marvel“ (2019) sein Auge?",
+      "options": [
+        "Durch einen Granatsplitter im Kalten Krieg",
+        "Durch einen Angriff eines Skrull",
+        "Durch ein Duell mit Hydra-Agenten",
+        "Durch einen Kratzer des Flerken Goose"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Goose kratzt Fury in den 1990ern das Auge aus. In „The Return of the First Avenger“ hatte Fury noch angedeutet, er habe es verloren, weil er jemandem vertraut hatte."
+    },
+    {
+      "id": "core.marvel.h50",
+      "difficulty": "hard",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Staffeln hat die Serie „Marvel's Agents of S.H.I.E.L.D.“ (2013–2020)?",
+      "options": [
+        "7",
+        "5",
+        "4",
+        "9"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die ABC-Serie lief sieben Staffeln und über 130 Folgen lang und war damit die langlebigste Marvel-Realserie im Umfeld des MCU (Stand: 2025)."
+    },
+    {
+      "id": "core.marvel.m34",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Schauspielerin verkörpert Wanda Maximoff / Scarlet Witch im MCU?",
+      "options": [
+        "Elizabeth Olsen",
+        "Emily Blunt",
+        "Dakota Fanning",
+        "Brie Larson"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Seit „Avengers: Age of Ultron“ (2015) spielt Elizabeth Olsen Wanda (Stand: 2025) – sie ist die jüngere Schwester der Olsen-Zwillinge."
+    },
+    {
+      "id": "core.marvel.m35",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Film hat Tom Holland seinen ersten Auftritt als Spider-Man im MCU?",
+      "options": [
+        "„Spider-Man: Homecoming“",
+        "„Avengers: Age of Ultron“",
+        "„Avengers: Infinity War“",
+        "„Captain America: Civil War“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Spider-Man stieß 2016 in „Civil War“ auf Tony Starks Seite dazu – sein erster Solofilm „Homecoming“ folgte 2017."
+    },
+    {
+      "id": "core.marvel.m36",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "items",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Infinity-Stein verbirgt sich im Film „Thor – The Dark Kingdom“ als rote Flüssigkeit namens Äther?",
+      "options": [
+        "Der Machtstein",
+        "Der Seelenstein",
+        "Der Realitätsstein",
+        "Der Zeitstein"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Äther ist der Realitätsstein in flüssiger Form; er landet am Ende beim Collector."
+    },
+    {
+      "id": "core.marvel.m37",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "items",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Infinity-Stein steckt in dem Orb, den Peter Quill zu Beginn von „Guardians of the Galaxy“ auf Morag stiehlt?",
+      "options": [
+        "Der Raumstein",
+        "Der Machtstein",
+        "Der Gedankenstein",
+        "Der Realitätsstein"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Orb enthält den Machtstein. Die Guardians halten ihn am Ende gemeinsam fest, ohne zu sterben, und übergeben ihn dem Nova Corps."
+    },
+    {
+      "id": "core.marvel.m38",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer bewacht im MCU auf dem Planeten Vormir den Seelenstein?",
+      "options": [
+        "Der Collector",
+        "Red Skull",
+        "Heimdall",
+        "Der Grandmaster"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Red Skull (Johann Schmidt) wurde in „The First Avenger“ vom Tesserakt fortgerissen und dient seither als Wächter des Seelensteins."
+    },
+    {
+      "id": "core.marvel.m39",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_lore",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die KI, die Tony Stark nach J.A.R.V.I.S. als neue Assistentin einsetzt?",
+      "options": [
+        "F.R.I.D.A.Y.",
+        "E.D.I.T.H.",
+        "K.A.R.E.N.",
+        "H.O.M.E.R."
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "F.R.I.D.A.Y. übernimmt ab „Age of Ultron“, nachdem J.A.R.V.I.S. in Vision aufgegangen ist. K.A.R.E.N. steckt in Peters Anzug."
+    },
+    {
+      "id": "core.marvel.m40",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_lore",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wofür steht die Abkürzung der KI-Brille E.D.I.T.H., die Peter Parker in „Spider-Man: Far From Home“ von Tony erbt?",
+      "options": [
+        "„Every Defense In The House“",
+        "„Enhanced Digital Intelligence Tactical Helper“",
+        "„Earth's Defense Integrated Targeting Hub“",
+        "„Even Dead I'm The Hero“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Even Dead I'm The Hero“ – ein typischer Tony-Stark-Scherz. Mysterio versucht im Film, sich die Brille zu erschleichen."
+    },
+    {
+      "id": "core.marvel.m41",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "locations",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt das verborgene mystische Dorf, aus dem Shang-Chis Mutter stammt?",
+      "options": [
+        "K'un-Lun",
+        "Kamar-Taj",
+        "Ta Lo",
+        "Shangri-La"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ta Lo liegt in einem magischen Wald in einer anderen Dimension; dort leben Fabelwesen wie der Große Beschützer."
+    },
+    {
+      "id": "core.marvel.m43",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele mögliche Zukünfte sieht sich Doctor Strange in „Avengers: Infinity War“ an, bevor er die eine siegreiche findet?",
+      "options": [
+        "1.400.605",
+        "14.000.605",
+        "14.605",
+        "140.000.605"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Strange sieht 14.000.605 Zukünfte – nur in einer einzigen gewinnen die Avengers."
+    },
+    {
+      "id": "core.marvel.m44",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wen opfert Thanos in „Avengers: Infinity War“ auf Vormir, um den Seelenstein zu bekommen?",
+      "options": [
+        "Gamora",
+        "Nebula",
+        "Ebony Maw",
+        "Proxima Midnight"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Seelenstein verlangt ein geliebtes Wesen – Thanos stößt seine Adoptivtochter Gamora in die Tiefe."
+    },
+    {
+      "id": "core.marvel.m45",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Avenger trägt in „Avengers: Endgame“ den neuen Infinity-Handschuh und holt mit dem Schnipsen die Verschwundenen zurück?",
+      "options": [
+        "Thor",
+        "Captain Marvel",
+        "War Machine",
+        "Hulk"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Hulk trägt den Handschuh, weil er die Gammastrahlung der Steine am ehesten aushält – sein Arm wird dabei schwer verletzt."
+    },
+    {
+      "id": "core.marvel.m46",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welches Jahr reisen Tony, Steve, Scott und Bruce in „Avengers: Endgame“, um während der Schlacht um New York drei Steine zu holen?",
+      "options": [
+        "2013",
+        "2010",
+        "2014",
+        "2012"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Beim „Zeitraub“ kehren sie in das Jahr 2012 zurück, als die Avengers in New York gegen Loki und die Chitauri kämpften."
+    },
+    {
+      "id": "core.marvel.m47",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welcher Alien-Armee greift Loki in „The Avengers“ (2012) New York an?",
+      "options": [
+        "Den Skrulls",
+        "Den Kree",
+        "Den Chitauri",
+        "Den Badoon"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Chitauri kommen durch ein vom Tesserakt geöffnetes Portal über dem Stark Tower."
+    },
+    {
+      "id": "core.marvel.m48",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie lange hat Steve Rogers laut Nick Fury im Eis geschlafen, bevor er in der Gegenwart erwacht?",
+      "options": [
+        "Rund 50 Jahre",
+        "Fast 70 Jahre",
+        "Rund 30 Jahre",
+        "Fast 100 Jahre"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Steve stürzte 1945 mit dem Hydra-Flugzeug ins arktische Eis und wurde erst Jahrzehnte später gefunden."
+    },
+    {
+      "id": "core.marvel.m49",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt das UN-Abkommen, das die Avengers in „Captain America: Civil War“ unter staatliche Kontrolle stellen soll?",
+      "options": [
+        "Sokovia-Abkommen",
+        "Wakanda-Vertrag",
+        "Lagos-Protokoll",
+        "New-York-Akte"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Sokovia-Abkommen folgen auf die Zerstörung Sokovias in „Age of Ultron“ und spalten das Team in zwei Lager."
+    },
+    {
+      "id": "core.marvel.m50",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Figur aus Steinen spricht Regisseur Taika Waititi in „Thor: Ragnarok“ selbst?",
+      "options": [
+        "Korg",
+        "Miek",
+        "Skurge",
+        "Surtur"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Taika Waititi gab dem freundlichen Kronaner Korg seine Stimme und Bewegungen."
+    },
+    {
+      "id": "core.marvel.m52",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt T'Challas Vater, der in „Captain America: Civil War“ bei einem Anschlag in Wien stirbt?",
+      "options": [
+        "M'Baku",
+        "N'Jadaka",
+        "T'Chaka",
+        "Zuri"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "König T'Chaka stirbt bei der Bombe auf die UN-Konferenz. N'Jadaka ist Killmongers wakandischer Name."
+    },
+    {
+      "id": "core.marvel.m53",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "locations",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt das Unterwasserreich von Namor im Film „Black Panther: Wakanda Forever“?",
+      "options": [
+        "Atlantis",
+        "Talokan",
+        "Lemuria",
+        "Attilan"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Im Film ist Namors Reich Talokan von der Maya-Kultur inspiriert – in den Comics herrscht er dagegen über Atlantis."
+    },
+    {
+      "id": "core.marvel.m54",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bei welcher Eiscreme-Kette arbeitet Scott Lang in „Ant-Man“ nach seiner Haftentlassung kurz, bis er gefeuert wird?",
+      "options": [
+        "Ben & Jerry's",
+        "Baskin-Robbins",
+        "Häagen-Dazs",
+        "Dairy Queen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Sein Chef entdeckt Scotts Vorstrafe: „Baskin-Robbins findet es immer heraus.“"
+    },
+    {
+      "id": "core.marvel.m55",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Schurken spielt Willem Dafoe erneut in „Spider-Man: No Way Home“?",
+      "options": [
+        "Green Goblin",
+        "Doctor Octopus",
+        "Sandman",
+        "Electro"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Dafoe war schon in Sam Raimis „Spider-Man“ (2002) Norman Osborn alias Green Goblin."
+    },
+    {
+      "id": "core.marvel.m56",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der Schauspieler, der in „Iron Man 3“ den Mandarin nur vorspielt?",
+      "options": [
+        "Aldrich Killian",
+        "Justin Hammer",
+        "Ivan Vanko",
+        "Trevor Slattery"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ben Kingsley spielt den britischen Schauspieler Trevor Slattery, den Aldrich Killian als falschen Mandarin anheuert."
+    },
+    {
+      "id": "core.marvel.m57",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Figur taucht in der Post-Credit-Szene von „Iron Man“ (2008) auf und erwähnt die „Avengers-Initiative“?",
+      "options": [
+        "Phil Coulson",
+        "Maria Hill",
+        "Nick Fury",
+        "Thor"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Samuel L. Jacksons Kurzauftritt als Nick Fury gilt als Startschuss für das vernetzte Marvel Cinematic Universe."
+    },
+    {
+      "id": "core.marvel.m58",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Regisseur der ersten beiden „Iron Man“-Filme spielt auch Tonys Fahrer Happy Hogan?",
+      "options": [
+        "Joss Whedon",
+        "Shane Black",
+        "Jon Favreau",
+        "Jon Watts"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Jon Favreau führte bei „Iron Man“ und „Iron Man 2“ Regie und spielt Happy bis in die Spider-Man-Filme."
+    },
+    {
+      "id": "core.marvel.m59",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen russischen Supersoldaten und Ersatzvater spielt David Harbour in „Black Widow“?",
+      "options": [
+        "Taskmaster",
+        "Red Guardian",
+        "Crimson Dynamo",
+        "Winter Soldier"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Alexei Shostakov alias Red Guardian ist das sowjetische Gegenstück zu Captain America."
+    },
+    {
+      "id": "core.marvel.m60",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Hunde-Variante von Deadpool in „Deadpool & Wolverine“ (2024)?",
+      "options": [
+        "Dogpool",
+        "Pawpool",
+        "Puppool",
+        "Barkpool"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Dogpool wurde von der Hündin Peggy gespielt, die zuvor als „hässlichster Hund Großbritanniens“ bekannt war."
+    },
+    {
+      "id": "core.marvel.m61",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wessen Zwillingsschwester ist die Schurkin Cassandra Nova in „Deadpool & Wolverine“?",
+      "options": [
+        "Erik Lehnsherr",
+        "Jean Grey",
+        "Wade Wilson",
+        "Charles Xavier"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Cassandra Nova ist die vergessene Zwillingsschwester von Professor X und herrscht über die Leere."
+    },
+    {
+      "id": "core.marvel.m62",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "mcu_plot",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Unter welchem Namen werden die Thunderbolts am Ende von „Thunderbolts*“ (2025) der Öffentlichkeit präsentiert?",
+      "options": [
+        "Die Dark Avengers",
+        "Die Young Avengers",
+        "Die Secret Avengers",
+        "Die New Avengers"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Valentina de Fontaine stellt das Team als „New Avengers“ vor – das erklärt das Sternchen im Titel."
+    },
+    {
+      "id": "core.marvel.m63",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche kosmische Figur verkörpert Julia Garner in „The Fantastic Four: First Steps“?",
+      "options": [
+        "Nova",
+        "Quasar",
+        "Silver Surfer",
+        "Moondragon"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Im Film ist der Silver Surfer die Heroldin Shalla-Bal, die Galactus Welten aufspürt."
+    },
+    {
+      "id": "core.marvel.m64",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Schauspieler spielt den Gedankenkontrolleur Kilgrave in „Marvel's Jessica Jones“?",
+      "options": [
+        "Matt Smith",
+        "David Tennant",
+        "Benedict Cumberbatch",
+        "Tom Hiddleston"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der frühere „Doctor Who“-Darsteller David Tennant spielt Kilgrave, der Menschen mit Worten Befehle erteilt."
+    },
+    {
+      "id": "core.marvel.m65",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem New Yorker Stadtteil spielt die Netflix-Serie „Marvel's Luke Cage“ hauptsächlich?",
+      "options": [
+        "Harlem",
+        "Hell's Kitchen",
+        "Bronx",
+        "Brooklyn"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Luke Cage arbeitet in einem Barbershop in Harlem und kämpft gegen Gangster wie Cottonmouth."
+    },
+    {
+      "id": "core.marvel.m67",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Schauspieler spielt Frank Castle alias Punisher in den Netflix-Serien „Daredevil“ und „The Punisher“?",
+      "options": [
+        "Thomas Jane",
+        "Dolph Lundgren",
+        "Ray Stevenson",
+        "Jon Bernthal"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Jon Bernthal übernahm die Rolle 2016; die anderen drei spielten den Punisher in früheren Kinofilmen."
+    },
+    {
+      "id": "core.marvel.m68",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welcher mystischen Stadt bringt Danny Rand in der Netflix-Serie „Iron Fist“ seine Kräfte mit?",
+      "options": [
+        "Ta Lo",
+        "Kamar-Taj",
+        "K'un-Lun",
+        "Shamballa"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Danny wuchs nach einem Flugzeugabsturz in K'un-Lun auf und besiegte dort den Drachen Shou-Lao."
+    },
+    {
+      "id": "core.marvel.m69",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Anwaltskanzlei, die Matt Murdock mit seinem besten Freund in „Marvel's Daredevil“ gründet?",
+      "options": [
+        "Murdock & Page",
+        "Nelson & Murdock",
+        "Hogarth, Chao & Benowitz",
+        "Murdock & Partner"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Matt und Foggy Nelson eröffnen eine kleine Kanzlei in Hell's Kitchen; Karen Page wird ihre Sekretärin."
+    },
+    {
+      "id": "core.marvel.m70",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches politische Amt übernimmt Wilson Fisk in der Disney+-Serie „Daredevil: Born Again“?",
+      "options": [
+        "Gouverneur von New York",
+        "Bürgermeister von New York",
+        "Polizeichef von New York",
+        "US-Senator"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Fisk wird zum Bürgermeister gewählt und baut eine eigene Anti-Selbstjustiz-Einheit auf."
+    },
+    {
+      "id": "core.marvel.m72",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wen setzt die US-Regierung in „The Falcon and the Winter Soldier“ als neuen Captain America ein?",
+      "options": [
+        "Isaiah Bradley",
+        "Joaquin Torres",
+        "Lemar Hoskins",
+        "John Walker"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "John Walker bekommt den Schild – und tötet mit ihm vor laufenden Kameras einen Gegner. Später wird er U.S. Agent."
+    },
+    {
+      "id": "core.marvel.m73",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer entpuppt sich am Ende von „The Falcon and the Winter Soldier“ als der geheimnisvolle Power Broker von Madripoor?",
+      "options": [
+        "Valentina Allegra de Fontaine",
+        "Karli Morgenthau",
+        "Sharon Carter",
+        "Helmut Zemo"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sharon Carter, Peggys Großnichte, lebte nach den Sokovia-Abkommen auf der Flucht und baute sich ein Imperium auf."
+    },
+    {
+      "id": "core.marvel.m74",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt sich die weibliche Loki-Variante, die in der ersten Staffel von „Loki“ die TVA bekämpft?",
+      "options": [
+        "Amora",
+        "Lorelei",
+        "Sylvie",
+        "Sigyn"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sylvie (Sophia Di Martino) wurde schon als Kind von der TVA gejagt und tötet in Staffel 1 Er, der bleibt."
+    },
+    {
+      "id": "core.marvel.m75",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Kleinstadt in New Jersey erschafft Wanda in „WandaVision“ ihre Sitcom-Realität?",
+      "options": [
+        "Eastwood",
+        "Westview",
+        "Sunnyvale",
+        "Pleasantville"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Wanda legt ein Hex-Kraftfeld um Westview, wo Vision ihr einst ein gemeinsames Grundstück gekauft hatte."
+    },
+    {
+      "id": "core.marvel.m76",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißen Wandas Zwillingssöhne in „WandaVision“?",
+      "options": [
+        "Billy und Tommy",
+        "Pietro und Jimmy",
+        "Charles und Erik",
+        "Tommy und Teddy"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Billy und Tommy entstehen in Wandas Hex; in den Comics werden sie später zu Wiccan und Speed."
+    },
+    {
+      "id": "core.marvel.m77",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer ist die Figur Rio Vidal (Aubrey Plaza) in der Serie „Agatha All Along“ in Wahrheit?",
+      "options": [
+        "Die Älteste",
+        "Morgan le Fay",
+        "Die Zauberin Amora",
+        "Der Tod"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Rio Vidal ist die Personifikation des Todes und Agathas frühere Geliebte."
+    },
+    {
+      "id": "core.marvel.m79",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer erhält in der ersten Folge von „What If…?“ anstelle von Steve Rogers das Supersoldaten-Serum?",
+      "options": [
+        "Bucky Barnes",
+        "Peggy Carter",
+        "Howard Stark",
+        "Sharon Carter"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Als Captain Carter trägt Peggy einen Schild mit britischer Flagge und kämpft gegen Hydra."
+    },
+    {
+      "id": "core.marvel.m80",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt Howard Starks Butler, der Peggy in der Serie „Marvel's Agent Carter“ zur Seite steht?",
+      "options": [
+        "Edwin Jarvis",
+        "Alfred Pennyworth",
+        "Harold Hogan",
+        "Anton Vanko"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Edwin Jarvis stand später Pate für Tony Starks KI J.A.R.V.I.S."
+    },
+    {
+      "id": "core.marvel.m81",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Figur sagt im MCU immer wieder trotzig „I can do this all day“ („Ich könnte das den ganzen Tag machen“)?",
+      "options": [
+        "Steve Rogers",
+        "Peter Parker",
+        "Bucky Barnes",
+        "Clint Barton"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Satz stammt aus Steves Schulhof-Raufereien in „The First Avenger“ und kehrt in „Endgame“ zurück, als er sich selbst bekämpft."
+    },
+    {
+      "id": "core.marvel.m82",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches „Geheimnis“ verrät Bruce Banner in „The Avengers“ (2012) Captain America, bevor er sich auf Kommando verwandelt?",
+      "options": [
+        "„Ich bin nie wütend.“",
+        "„Ich zähle bis zehn.“",
+        "„Der Hulk hört auf mich.“",
+        "„Ich bin immer wütend.“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„That's my secret, Cap: I'm always angry“ – danach schlägt der Hulk einen Leviathan nieder."
+    },
+    {
+      "id": "core.marvel.m83",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ruft Steve Rogers Sam Wilson beim Joggen in „The Return of the First Avenger“ jedes Mal zu, wenn er ihn überholt?",
+      "options": [
+        "„Keep up.“",
+        "„Watch your six.“",
+        "„On your left.“",
+        "„Try harder.“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Aus dem Joggen-Gag wird eine Freundschaft – in „Endgame“ erwidert Sam den Satz per Funk."
+    },
+    {
+      "id": "core.marvel.m84",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie beschreibt sich Tony Stark in „The Avengers“, als Steve fragt, was er ohne seinen Anzug sei?",
+      "options": [
+        "„Erfinder, Unternehmer, Held, Legende“",
+        "„Genie, Milliardär, Playboy, Philanthrop“",
+        "„Genie, Ingenieur, Rebell, Retter“",
+        "„Milliardär, Visionär, Pilot, Philosoph“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Genius, billionaire, playboy, philanthropist“ ist eines der bekanntesten Tony-Zitate."
+    },
+    {
+      "id": "core.marvel.m85",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "characters",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie steuert Yondu in den „Guardians of the Galaxy“-Filmen seinen tödlichen Yaka-Pfeil?",
+      "options": [
+        "Durch Gedankenkraft",
+        "Durch Pfeifen",
+        "Mit einem Handschuh",
+        "Durch Zurufe"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Yondu lenkt den Pfeil mit Pfiffen; später bekommt er dafür eine Kopfflosse als Implantat."
+    },
+    {
+      "id": "core.marvel.m86",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "villains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer hat Rocket Raccoon laut „Guardians of the Galaxy Vol. 3“ genetisch verändert?",
+      "options": [
+        "Der High Evolutionary",
+        "Der Collector",
+        "Der Grandmaster",
+        "Ego"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der High Evolutionary experimentierte an Rocket, um eine „perfekte“ Gesellschaft zu erschaffen."
+    },
+    {
+      "id": "core.marvel.m87",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "comic_history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gehörte in den Comics NICHT zu den Gründungsmitgliedern der Avengers in „The Avengers #1“ (1963)?",
+      "options": [
+        "Thor",
+        "Ant-Man",
+        "Captain America",
+        "Wasp"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Gründer waren Iron Man, Thor, Hulk, Ant-Man und Wasp. Captain America wurde erst in Heft 4 im Eis gefunden."
+    },
+    {
+      "id": "core.marvel.m89",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "comic_history",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welchem Superheldenteam begann 1961 das „Marvel-Zeitalter“ von Stan Lee und Jack Kirby?",
+      "options": [
+        "Avengers",
+        "Fantastic Four",
+        "X-Men",
+        "Defenders"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„The Fantastic Four #1“ (November 1961) gilt als Startschuss des modernen Marvel-Universums."
+    },
+    {
+      "id": "core.marvel.m94",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "comic_characters",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie lautet der bürgerliche Name des ursprünglichen Silver Surfer in den Comics?",
+      "options": [
+        "Shalla-Bal",
+        "Norrin Radd",
+        "Frankie Raye",
+        "Tyros"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Norrin Radd vom Planeten Zenn-La bot sich Galactus als Herold an, um seine Welt zu retten. Shalla-Bal ist seine Geliebte."
+    },
+    {
+      "id": "core.marvel.m95",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "comic_characters",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer trug in den Comics ab 1977 als Erste den Heldennamen „Ms. Marvel“?",
+      "options": [
+        "Carol Danvers",
+        "Kamala Khan",
+        "Monica Rambeau",
+        "Sharon Ventura"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Carol Danvers war von 1977 an Ms. Marvel und wurde erst 2012 zu Captain Marvel; Kamala Khan übernahm danach den Namen."
+    },
+    {
+      "id": "core.marvel.m97",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "comic_creators",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Autor holte Bucky Barnes 2005 in den Comics als „Winter Soldier“ zurück?",
+      "options": [
+        "Mark Millar",
+        "Brian Michael Bendis",
+        "Jonathan Hickman",
+        "Ed Brubaker"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ed Brubakers „Winter Soldier“-Saga war die Vorlage für den gleichnamigen MCU-Film von 2014."
+    },
+    {
+      "id": "core.marvel.m98",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "comic_events",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit wem schließen Peter Parker und Mary Jane in der Comic-Story „One More Day“ (2007) einen Pakt, der ihre Ehe auslöscht?",
+      "options": [
+        "Dormammu",
+        "Doctor Strange",
+        "Mephisto",
+        "Loki"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Um Tante May zu retten, opfern sie ihre Ehe – eine der umstrittensten Spider-Man-Geschichten."
+    },
+    {
+      "id": "core.marvel.m99",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Schauspieler spielt den TVA-Agenten Mobius in der Disney+-Serie „Loki“?",
+      "options": [
+        "Owen Wilson",
+        "Woody Harrelson",
+        "Ethan Hawke",
+        "Matthew McConaughey"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Owen Wilson spielt Mobius M. Mobius, einen Ermittler der TVA, der sich mit Loki anfreundet. Mobius ist ein großer Fan von Jetskis."
+    },
+    {
+      "id": "core.marvel.m100",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche ungewöhnliche Loki-Variante trifft Loki in der ersten Staffel von „Loki“ im Exil am Ende der Zeit?",
+      "options": [
+        "Ein Oktopus",
+        "Ein Alligator",
+        "Eine Katze",
+        "Ein Pferd"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der „Alligator-Loki“ gehört zu einer Gruppe von Loki-Varianten in der Leere. Angeblich wurde er verbannt, weil er die falsche Katze gefressen hat."
+    },
+    {
+      "id": "core.marvel.m101",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Als was arbeitet Steven Grant zu Beginn der Serie „Moon Knight“?",
+      "options": [
+        "Als Wachmann in einem Pariser Museum",
+        "Als Taxifahrer in Kairo",
+        "Als Verkäufer im Souvenirladen eines Londoner Museums",
+        "Als Archäologe bei Ausgrabungen in Ägypten"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Steven Grant verkauft Andenken in einem Londoner Museum und weiß anfangs nichts von seiner zweiten Persönlichkeit Marc Spector. Gespielt werden beide von Oscar Isaac."
+    },
+    {
+      "id": "core.marvel.m102",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wodurch werden die Kräfte der Heldin in der Disney+-Serie „Ms. Marvel“ geweckt?",
+      "options": [
+        "Durch einen Unfall mit Kree-Technologie",
+        "Durch eine Bluttransfusion einer Heldin",
+        "Durch ein Experiment mit Pym-Partikeln",
+        "Durch einen Armreif aus dem Familienerbe"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Armreif stammt von ihrer Urgroßmutter Aisha und wird ihr von der Großmutter aus Pakistan geschickt. Die Serie wich damit bewusst von der Comic-Herkunft ab."
+    },
+    {
+      "id": "core.marvel.m103",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Besonderheit hat Maya Lopez alias Echo, die in „Hawkeye“ eingeführt wird und später eine eigene Serie bekommt?",
+      "options": [
+        "Sie ist gehörlos",
+        "Sie ist blind",
+        "Sie ist stumm geboren",
+        "Sie hat keinen Geruchssinn"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Maya Lopez ist gehörlos und kommuniziert in Gebärdensprache; auch Darstellerin Alaqua Cox ist gehörlos. Echo kann Bewegungen anderer perfekt nachahmen."
+    },
+    {
+      "id": "core.marvel.m104",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zu welcher Zeit im Jahr spielt die Disney+-Serie „Hawkeye“ (2021)?",
+      "options": [
+        "In den Sommerferien",
+        "In der Weihnachtszeit",
+        "Rund um Halloween",
+        "Rund um Thanksgiving"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Clint Barton will eigentlich nur rechtzeitig zu Weihnachten bei seiner Familie sein. Die Serie erschien passend dazu im November und Dezember 2021."
+    },
+    {
+      "id": "core.marvel.m105",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Schauspielerin spielt Kate Bishop in „Hawkeye“ und spricht im Original Gwen Stacy in den „Spider-Verse“-Filmen?",
+      "options": [
+        "Florence Pugh",
+        "Iman Vellani",
+        "Hailee Steinfeld",
+        "Zendaya"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Hailee Steinfeld ist sowohl Kate Bishop als auch die Stimme von Spider-Gwen. Bekannt wurde sie mit „True Grit“ (2010), für den sie eine Oscar-Nominierung erhielt."
+    },
+    {
+      "id": "core.marvel.m106",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "films",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche geheime Schurkenidentität hat Onkel Aaron in „Spider-Man: A New Universe“ (2018)?",
+      "options": [
+        "Der Prowler",
+        "Kraven der Jäger",
+        "Der Scorpion",
+        "Der Schocker"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Aaron Davis arbeitet als Prowler für Kingpin. Im Original spricht ihn Oscar-Preisträger Mahershala Ali."
+    },
+    {
+      "id": "core.marvel.m107",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "films",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer leitet in „Spider-Man: Across the Spider-Verse“ (2023) die multiversale Spider-Society?",
+      "options": [
+        "Jessica Drew",
+        "Hobie Brown",
+        "Pavitr Prabhakar",
+        "Miguel O'Hara"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Miguel O'Hara ist Spider-Man 2099 und will mit der Spider-Society sogenannte Kanon-Ereignisse schützen. Hobie Brown ist Spider-Punk, Pavitr Prabhakar der Spider-Man aus Mumbattan."
+    },
+    {
+      "id": "core.marvel.m108",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "series",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche S.W.O.R.D.-Agentin, die man als Kind schon aus „Captain Marvel“ (2019, spielt 1995) kennt, erhält in „WandaVision“ Superkräfte?",
+      "options": [
+        "Darcy Lewis",
+        "Monica Rambeau",
+        "Maria Hill",
+        "Jimmy Woo"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Monica Rambeau ist die Tochter von Maria Rambeau. Beim Durchqueren von Wandas Barriere verändert sich ihr Körper, sodass sie Energie sehen und absorbieren kann."
+    },
+    {
+      "id": "core.marvel.m109",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Schauspieler spielt den blinden Anwalt in den Serien „Daredevil“ und „Daredevil: Born Again“?",
+      "options": [
+        "Finn Jones",
+        "Mike Colter",
+        "Charlie Cox",
+        "Jamie Dornan"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Charlie Cox spielte Daredevil zuerst 2015 bei Netflix und kehrte später in „Spider-Man: No Way Home“ und bei Disney+ zurück. Finn Jones war Iron Fist, Mike Colter Luke Cage."
+    },
+    {
+      "id": "core.marvel.m110",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "film_actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Schauspieler spielt Doctor Octopus in „Spider-Man 2“ (2004) und erneut in „Spider-Man: No Way Home“?",
+      "options": [
+        "Alfred Molina",
+        "Jamie Foxx",
+        "Thomas Haden Church",
+        "Rhys Ifans"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Alfred Molina spielte Otto Octavius in Sam Raimis „Spider-Man 2“. Jamie Foxx war Electro, Thomas Haden Church Sandman und Rhys Ifans der Lizard."
+    },
+    {
+      "id": "core.marvel.m111",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "actors",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Figur spielt Florence Pugh in „Black Widow“ (2021) und „Thunderbolts*“ (2025)?",
+      "options": [
+        "Ava Starr",
+        "Melina Vostokoff",
+        "Antonia Dreykov",
+        "Yelena Belova"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Yelena Belova wuchs wie Natasha im Red Room auf und sieht sie als ihre Schwester. In „Thunderbolts*“ ist sie die Hauptfigur."
+    }
+  ]
+}

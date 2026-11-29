@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "core.logic.h01",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Wie viele Quadrate (jeder Größe) enthält dieses 4 × 4-Gitter?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='3'><rect x='10' y='10' width='180' height='180'/><line x1='55' y1='10' x2='55' y2='190'/><line x1='100' y1='10' x2='100' y2='190'/><line x1='145' y1='10' x2='145' y2='190'/><line x1='10' y1='55' x2='190' y2='55'/><line x1='10' y1='100' x2='190' y2='100'/><line x1='10' y1='145' x2='190' y2='145'/></g></svg>"
+      },
+      "options": [
+        "16",
+        "25",
+        "30",
+        "36"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "1×1: 16, 2×2: 9, 3×3: 4, 4×4: 1 → 16 + 9 + 4 + 1 = 30."
+    },
+    {
+      "id": "core.logic.h02",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Wie geht diese Folge weiter?\n1, 11, 21, 1211, 111221, ?",
+      "options": [
+        "312211",
+        "1112221",
+        "211231",
+        "13112221"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Look-and-say“-Folge: Man liest die vorige Zahl vor. 111221 = „drei Einsen, zwei Zweien, eine Eins“ → 31 22 11."
+    },
+    {
+      "id": "core.logic.h03",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Spielshow: Hinter einer von 3 Türen steht ein Auto, hinter den anderen Ziegen. Du wählst eine Tür. Der Moderator weiß, wo das Auto ist, öffnet immer eine andere Tür mit einer Ziege und bietet dir einen Wechsel an.\nWie hoch ist deine Gewinnchance, wenn du wechselst?",
+      "options": [
+        "1/3",
+        "1/2",
+        "2/3",
+        "3/4"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Deine erste Wahl trifft nur mit 1/3 das Auto. In den anderen 2/3 der Fälle führt der Wechsel garantiert zum Auto (Ziegenproblem)."
+    },
+    {
+      "id": "core.logic.h04",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Wie viele Personen müssen mindestens in einem Raum sein, damit mit einer Wahrscheinlichkeit von über 50 % zwei von ihnen am selben Tag Geburtstag haben? (365 Tage, gleichverteilt)",
+      "answer": {
+        "value": 23,
+        "tolerance": 0
+      },
+      "explanation": "Geburtstagsparadoxon: Bei 23 Personen gibt es 253 Paare – die Wahrscheinlichkeit liegt bei ca. 50,7 %."
+    },
+    {
+      "id": "core.logic.h05",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Ein Zug fährt 60 km mit 30 km/h und dieselben 60 km zurück mit 90 km/h.\nWie hoch ist die Durchschnittsgeschwindigkeit in km/h?",
+      "answer": {
+        "value": 45,
+        "tolerance": 0
+      },
+      "explanation": "Hinweg 2 h, Rückweg 2/3 h → 120 km in 8/3 h = 45 km/h (nicht 60!)."
+    },
+    {
+      "id": "core.logic.h06",
+      "category": "logic",
+      "subcategory": "liars",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Jede Person lügt entweder immer oder sagt immer die Wahrheit.\nA: „Genau einer von uns dreien lügt.“\nB: „Genau zwei von uns dreien lügen.“\nC: „Wir alle drei lügen.“\nWer sagt die Wahrheit?",
+      "options": [
+        "Nur A",
+        "Nur B",
+        "Nur C",
+        "A und B"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "C kann nicht ehrlich sein (sonst wäre C ein Lügner). Wäre A ehrlich, wäre nur C ein Lügner – dann müsste B ehrlich sein, sagt aber „zwei“. Bleibt: B ehrlich, A und C lügen – genau zwei Lügner, passt."
+    },
+    {
+      "id": "core.logic.h07",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Wie viele Dreiecke enthält die Figur?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linejoin='round'><rect x='10' y='10' width='180' height='180'/><line x1='10' y1='10' x2='190' y2='190'/><line x1='190' y1='10' x2='10' y2='190'/></g></svg>"
+      },
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "4 kleine Dreiecke um den Mittelpunkt + 4 große (jede Diagonale teilt das Quadrat in 2 Hälften) = 8."
+    },
+    {
+      "id": "core.logic.h08",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Auf wie viele Nullen endet die Zahl 100! (100 Fakultät)?",
+      "answer": {
+        "value": 24,
+        "tolerance": 0
+      },
+      "explanation": "Jede Null am Ende entsteht aus 2 · 5. Zweien gibt es reichlich, also zählt man die Fünfen: 20 Zahlen bis 100 sind durch 5 teilbar, und 4 davon (25, 50, 75, 100) liefern sogar eine zweite 5. Zusammen: 20 + 4 = 24."
+    },
+    {
+      "id": "core.physics.h01",
+      "category": "physics",
+      "subcategory": "constants",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welchen Wert hat das Plancksche Wirkungsquantum h ungefähr?",
+      "options": [
+        "6,626 · 10⁻³⁴ J·s",
+        "1,381 · 10⁻²³ J/K",
+        "6,674 · 10⁻¹¹ m³/(kg·s²)",
+        "1,602 · 10⁻¹⁹ C"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "h ≈ 6,626 · 10⁻³⁴ J·s. Die anderen: Boltzmann-Konstante, Gravitationskonstante, Elementarladung."
+    },
+    {
+      "id": "core.physics.h03",
+      "category": "physics",
+      "subcategory": "constants",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welchen Wert hat die Feinstrukturkonstante α ungefähr?",
+      "options": [
+        "1/42",
+        "1/137",
+        "1/273",
+        "1/1836"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "α ≈ 1/137,036. (1836 ist das Massenverhältnis Proton/Elektron.)"
+    },
+    {
+      "id": "core.physics.h04",
+      "category": "physics",
+      "subcategory": "particles",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Aus welchen Valenzquarks besteht ein Proton?",
+      "options": [
+        "u u d",
+        "u d d",
+        "u d s",
+        "u ū d"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "2 · (+2/3) + (−1/3) = +1. Das Neutron besteht aus u d d."
+    },
+    {
+      "id": "core.physics.h06",
+      "category": "physics",
+      "subcategory": "statistical",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Statistik gehorchen Elektronen?",
+      "options": [
+        "Bose-Einstein",
+        "Maxwell-Boltzmann",
+        "Fermi-Dirac",
+        "Planck"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Elektronen sind Fermionen (Spin ½) und unterliegen dem Pauli-Prinzip → Fermi-Dirac-Statistik."
+    },
+    {
+      "id": "core.physics.h07",
+      "category": "physics",
+      "subcategory": "theory",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was besagt das Noether-Theorem?",
+      "options": [
+        "Zu jeder kontinuierlichen Symmetrie gehört eine Erhaltungsgröße",
+        "Die Entropie eines abgeschlossenen Systems nimmt nie ab",
+        "Ort und Impuls sind nicht gleichzeitig beliebig genau messbar",
+        "Die Lichtgeschwindigkeit ist in allen Inertialsystemen gleich"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Emmy Noether (1918): z. B. Zeittranslation → Energieerhaltung, Raumtranslation → Impulserhaltung."
+    },
+    {
+      "id": "core.physics.h08",
+      "category": "physics",
+      "subcategory": "astronomy",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wo liegt ungefähr die Chandrasekhar-Grenze (maximale Masse eines Weißen Zwergs)?",
+      "options": [
+        "0,5 Sonnenmassen",
+        "1,4 Sonnenmassen",
+        "3 Sonnenmassen",
+        "8 Sonnenmassen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Etwa 1,4 Sonnenmassen. Darüber kann der Entartungsdruck der Elektronen den Kollaps nicht mehr aufhalten."
+    },
+    {
+      "id": "core.search.h01",
+      "category": "search",
+      "subcategory": "person",
+      "type": "find_object",
+      "timeLimitSec": 90,
+      "prompt": "Beim Stadtfest: Finde die Person mit grüner Mütze, Brille und Rucksack!",
+      "scene": {
+        "generator": "wimmel",
+        "theme": "street_festival",
+        "crowd": 80,
+        "props": 40,
+        "target": {
+          "kind": "character",
+          "attrs": {
+            "headwear": "beanie",
+            "headwearColor": "green",
+            "glasses": true,
+            "backpack": true
+          }
+        },
+        "decoys": {
+          "nearMiss": 10
+        },
+        "minVisiblePct": 70,
+        "zoom": true,
+        "worldScale": 1.6
+      },
+      "answer": {
+        "toleranceDp": 6,
+        "maxMisses": 3,
+        "missPenaltySec": 5
+      },
+      "explanation": "Zehn Personen stimmten in zwei von drei Merkmalen überein – nur eine in allen drei."
+    },
+    {
+      "id": "core.search.h02",
+      "category": "search",
+      "subcategory": "object",
+      "type": "find_object",
+      "timeLimitSec": 90,
+      "prompt": "Am Bahnhof: Jemand hat seinen Schlüsselbund verloren. Finde ihn!",
+      "scene": {
+        "generator": "wimmel",
+        "theme": "station",
+        "crowd": 70,
+        "props": 80,
+        "target": {
+          "kind": "object",
+          "sprite": "keyring",
+          "scale": 0.5
+        },
+        "decoys": {
+          "nearMiss": 0
+        },
+        "minVisiblePct": 60,
+        "zoom": true,
+        "worldScale": 1.6
+      },
+      "answer": {
+        "toleranceDp": 6,
+        "maxMisses": 3,
+        "missPenaltySec": 5
+      },
+      "explanation": "Klein und halb verdeckt – ein typischer Wimmelbild-Fund."
+    },
+    {
+      "id": "core.search.h03",
+      "category": "search",
+      "subcategory": "object",
+      "type": "find_object",
+      "timeLimitSec": 90,
+      "prompt": "In der Bibliothek: Finde das Buch, das auf dem Kopf im Regal steht!",
+      "scene": {
+        "generator": "wimmel",
+        "theme": "library",
+        "crowd": 15,
+        "props": 150,
+        "target": {
+          "kind": "object",
+          "sprite": "book",
+          "attrs": {
+            "upsideDown": true
+          }
+        },
+        "decoys": {
+          "nearMiss": 0
+        },
+        "minVisiblePct": 100,
+        "zoom": true,
+        "worldScale": 1.4
+      },
+      "answer": {
+        "toleranceDp": 6,
+        "maxMisses": 3,
+        "missPenaltySec": 5
+      },
+      "explanation": "Am Buchrücken erkennbar: Die Schrift steht auf dem Kopf."
+    },
+    {
+      "id": "core.search.h04",
+      "category": "search",
+      "subcategory": "animal",
+      "type": "find_object",
+      "timeLimitSec": 90,
+      "prompt": "Im Park in der Abenddämmerung: Finde die schwarze Katze!",
+      "scene": {
+        "generator": "wimmel",
+        "theme": "park",
+        "lighting": "dusk",
+        "crowd": 50,
+        "props": 40,
+        "target": {
+          "kind": "animal",
+          "sprite": "cat",
+          "attrs": {
+            "color": "black"
+          }
+        },
+        "decoys": {
+          "nearMiss": 4,
+          "similarSprites": [
+            "dog_small"
+          ]
+        },
+        "minVisiblePct": 70,
+        "zoom": true,
+        "worldScale": 1.6
+      },
+      "answer": {
+        "toleranceDp": 6,
+        "maxMisses": 3,
+        "missPenaltySec": 5
+      },
+      "explanation": "Wenig Kontrast im Dämmerlicht – und andersfarbige Katzen als Ablenkung."
+    },
+    {
+      "id": "core.estimate.h01",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie groß ist die Masse der Erde?",
+      "unit": "kg",
+      "input": {
+        "mode": "log_slider",
+        "min": 1000000000000000.0,
+        "max": 1e+35
+      },
+      "answer": {
+        "value": 5.97e+24
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.2,
+        "zeroBeyondFactor": 100
+      },
+      "explanation": "Etwa 5,97 · 10²⁴ kg. Herleitbar aus g = G·M/R²."
+    },
+    {
+      "id": "core.estimate.h03",
+      "category": "estimate",
+      "subcategory": "astronomy",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Mit welcher Geschwindigkeit bewegt sich die Erde auf ihrer Bahn um die Sonne?",
+      "unit": "km/s",
+      "input": {
+        "mode": "log_slider",
+        "min": 0.01,
+        "max": 100000
+      },
+      "answer": {
+        "value": 29.8
+      },
+      "scoring": {
+        "mode": "log",
+        "fullWithinFactor": 1.1,
+        "zeroBeyondFactor": 10
+      },
+      "explanation": "Etwa 30 km/s: 2π · 150 Mio. km ÷ 1 Jahr."
+    },
+    {
+      "id": "core.estimate.h04",
+      "category": "estimate",
+      "subcategory": "geography",
+      "type": "estimate",
+      "timeLimitSec": 40,
+      "prompt": "Wie tief ist der Marianengraben an seiner tiefsten Stelle (Challenger-Tief)?",
+      "unit": "m",
+      "input": {
+        "mode": "number",
+        "min": 0,
+        "max": 100000,
+        "decimals": 0
+      },
+      "answer": {
+        "value": 10935
+      },
+      "scoring": {
+        "mode": "relative",
+        "fullWithinPct": 3,
+        "zeroBeyondPct": 40
+      },
+      "explanation": "Knapp 11.000 m – tiefer, als der Mount Everest hoch ist (8.849 m)."
+    }
+  ]
+}

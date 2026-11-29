@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "title": "Grundpaket",
+  "locale": "de",
+  "files": [
+    "easy.json",
+    "medium.json",
+    "hard.json",
+    "logic.json",
+    "physics.json",
+    "geography.json",
+    "biology.json",
+    "estimate.json",
+    "dragrace.json",
+    "plates.json",
+    "crossword.json",
+    "marvel.json",
+    "ladygaga.json",
+    "himym.json",
+    "politics.json",
+    "map.json",
+    "flags.json",
+    "traffic.json"
+  ]
+}
