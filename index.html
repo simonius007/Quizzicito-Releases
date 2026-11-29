@@ -35,7 +35,7 @@
   <title>Quizzicito</title>
   <style>
     html, body { background: #251A4D; margin: 0; }
-    /* iPhone/iPad in Safari: Hinweis „Zum Home-Bildschirm" (iOS hat keinen eigenen Installieren-Dialog) */
+    /* iPhone/iPad in Safari: Hinweis „Zum Home-Bildschirm“ (iOS hat keinen eigenen Installieren-Dialog) */
     #ios-install {
       position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom));
       z-index: 10; display: none; align-items: center; gap: 12px;
@@ -65,7 +65,7 @@
   <div id="ios-install" role="dialog" aria-label="Quizzicito installieren">
     <div>Als App installieren: unten auf <b>Teilen</b>
       <svg class="share" viewBox="0 0 16 18" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11V1M4.5 4.5 8 1l3.5 3.5M5 7H3v10h10V7h-2"/></svg>
-      tippen, dann <b>„Zum Home-Bildschirm"</b>.</div>
+      tippen, dann <b style="white-space: nowrap">„Zum Home-Bildschirm“</b>.</div>
     <button type="button" id="ios-install-close">OK</button>
   </div>
   <script>
