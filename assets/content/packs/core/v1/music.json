@@ -1,0 +1,4898 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "questions": [
+    {
+      "id": "core.music.e01",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "notation_treble",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "G4"
+      },
+      "options": [
+        "g'",
+        "a'",
+        "f'",
+        "e''"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Violinschlüssel (G-Schlüssel) legt das g' auf die zweite Linie von unten – um sie windet sich seine Spirale."
+    },
+    {
+      "id": "core.music.e02",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "notation_treble",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C4"
+      },
+      "options": [
+        "d'",
+        "a",
+        "c'",
+        "e'"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das c' steht im Violinschlüssel auf der ersten Hilfslinie unter dem Notensystem."
+    },
+    {
+      "id": "core.music.e03",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "notation_treble",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "A4"
+      },
+      "options": [
+        "g'",
+        "h'",
+        "f'",
+        "a'"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Im zweiten Zwischenraum von unten liegt das a' – der Stimmton mit 440 Hz."
+    },
+    {
+      "id": "core.music.e04",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "notation_treble",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "F5"
+      },
+      "options": [
+        "e''",
+        "f''",
+        "g''",
+        "d''"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die oberste Linie im Violinschlüssel ist das f''. Die Linien heißen von unten e' – g' – h' – d'' – f''."
+    },
+    {
+      "id": "core.music.e05",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "notation_treble",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "E4"
+      },
+      "options": [
+        "e'",
+        "f'",
+        "d'",
+        "g'"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die unterste Linie im Violinschlüssel ist das e'. Eine Stufe darunter, direkt unter dem System, folgt das d'."
+    },
+    {
+      "id": "core.music.e06",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "notation_treble",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "D5"
+      },
+      "options": [
+        "h'",
+        "c''",
+        "d''",
+        "e''"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das d'' steht auf der vierten Linie von unten, also direkt unter der obersten Linie (f'')."
+    },
+    {
+      "id": "core.music.e07",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "notation_bass",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "bass",
+        "notes": "F3"
+      },
+      "options": [
+        "a",
+        "d",
+        "g",
+        "f"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Bassschlüssel heißt auch F-Schlüssel: Seine zwei Punkte umschließen die vierte Linie – dort steht das kleine f."
+    },
+    {
+      "id": "core.music.e08",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "notation_bass",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "bass",
+        "notes": "C3"
+      },
+      "options": [
+        "e",
+        "c",
+        "a",
+        "G"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Im Bassschlüssel liegt das kleine c im zweiten Zwischenraum von unten. Die Zwischenräume heißen von unten A – c – e – g."
+    },
+    {
+      "id": "core.music.e09",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "notation_bass",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "bass",
+        "notes": "A3"
+      },
+      "options": [
+        "a",
+        "f",
+        "g",
+        "c'"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die oberste Linie im Bassschlüssel ist das kleine a. Die Linien heißen von unten G – H – d – f – a."
+    },
+    {
+      "id": "core.music.e10",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "notation_treble",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "F#4"
+      },
+      "options": [
+        "f'",
+        "fes'",
+        "fis'",
+        "g'"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Note im ersten Zwischenraum ist f'. Das Kreuz (♯) erhöht sie um einen Halbton – an den Namen wird „-is“ angehängt: fis'."
+    },
+    {
+      "id": "core.music.e11",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "notation_values",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Notenwert ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "B4/h"
+      },
+      "options": [
+        "Ganze Note",
+        "Viertelnote",
+        "Achtelnote",
+        "Halbe Note"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ein hohler Notenkopf mit Hals ist eine halbe Note. Die ganze Note hat keinen Hals, die Viertelnote einen ausgefüllten Kopf."
+    },
+    {
+      "id": "core.music.e12",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "notation_values",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Pause steht am Taktende?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "time": "4/4",
+        "notes": "C5/q D5/q E5/q rq"
+      },
+      "options": [
+        "Achtelpause",
+        "Viertelpause",
+        "Halbe Pause",
+        "Ganze Pause"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Viertelpause ist das gezackte, senkrechte Zeichen. Sie dauert so lange wie eine Viertelnote."
+    },
+    {
+      "id": "core.music.e13",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "terms_dynamics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet die Vortragsbezeichnung „forte“ (f)?",
+      "options": [
+        "laut",
+        "leise",
+        "schnell",
+        "gebunden"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„forte“ ist italienisch für „stark“ und bedeutet laut. Das Gegenteil ist „piano“ (p) = leise."
+    },
+    {
+      "id": "core.music.e14",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "terms_dynamics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet „piano“ (p) in den Noten?",
+      "options": [
+        "laut",
+        "langsam",
+        "leise",
+        "mit Klavierbegleitung"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„piano“ heißt auf Italienisch „sanft, leise“. Das Klavier verdankt diesem Wort seinen Namen (Pianoforte = leise und laut spielbar)."
+    },
+    {
+      "id": "core.music.e15",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "terms_dynamics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet „crescendo“ (cresc.)?",
+      "options": [
+        "allmählich leiser werden",
+        "allmählich schneller werden",
+        "allmählich langsamer werden",
+        "allmählich lauter werden"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„crescendo“ heißt „wachsend“: Die Lautstärke nimmt nach und nach zu. Als Zeichen dient eine sich öffnende Gabel (<)."
+    },
+    {
+      "id": "core.music.e16",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "terms_dynamics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet „diminuendo“ (dim.)?",
+      "options": [
+        "allmählich lauter werden",
+        "allmählich leiser werden",
+        "allmählich langsamer werden",
+        "kurz und abgestoßen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„diminuendo“ heißt „vermindernd“ – die Lautstärke nimmt ab, gleichbedeutend mit „decrescendo“. Zeichen: sich schließende Gabel (>)."
+    },
+    {
+      "id": "core.music.e17",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "terms_dynamics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet „mezzoforte“ (mf)?",
+      "options": [
+        "mittellaut",
+        "sehr laut",
+        "sehr leise",
+        "plötzlich laut"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„mezzo“ heißt „halb“: mf ist halblaut bzw. mittellaut – etwas leiser als forte, lauter als mezzopiano (mp)."
+    },
+    {
+      "id": "core.music.e18",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "terms_tempo",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet die Tempobezeichnung „Allegro“?",
+      "options": [
+        "langsam, ruhig",
+        "gehend, mäßig langsam",
+        "schnell, munter",
+        "sehr breit"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„allegro“ heißt „fröhlich, heiter“. Als Tempo bedeutet es schnell und lebhaft."
+    },
+    {
+      "id": "core.music.e19",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "terms_tempo",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet die Tempobezeichnung „Adagio“?",
+      "options": [
+        "schnell",
+        "äußerst schnell",
+        "allmählich schneller",
+        "langsam"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„adagio“ heißt „gemächlich, bequem“ und steht für ein langsames Tempo."
+    },
+    {
+      "id": "core.music.e20",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "terms_tempo",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet „ritardando“ (rit.)?",
+      "options": [
+        "allmählich schneller werden",
+        "allmählich langsamer werden",
+        "allmählich leiser werden",
+        "zurück zum alten Tempo"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„ritardare“ heißt „verzögern“: Das Tempo wird nach und nach langsamer, oft am Ende eines Stücks."
+    },
+    {
+      "id": "core.music.e21",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "terms_expression",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie singt man Töne, über oder unter denen „staccato“ steht (Punkte an den Noten)?",
+      "options": [
+        "kurz und abgestoßen",
+        "gebunden und fließend",
+        "besonders laut",
+        "lang ausgehalten"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„staccato“ heißt „abgetrennt“: Die Töne werden kurz gesungen, mit kleinen Lücken dazwischen. Notiert wird es mit Punkten über oder unter den Notenköpfen."
+    },
+    {
+      "id": "core.music.e22",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "terms_expression",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet „legato“?",
+      "options": [
+        "kurz und abgestoßen",
+        "sehr leise",
+        "gebunden, ohne Absetzen",
+        "frei im Tempo"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„legato“ heißt „gebunden“: Die Töne gehen nahtlos ineinander über. Ein Bogen über mehreren Noten zeigt das an."
+    },
+    {
+      "id": "core.music.e23",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "terms_expression",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet eine Fermate (Halbkreis mit Punkt) über einer Note?",
+      "options": [
+        "Den Ton kurz abstoßen",
+        "Den Ton besonders laut singen",
+        "Den Ton weglassen",
+        "Den Ton länger aushalten als notiert"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Fermate („Halt“) verlängert Note oder Pause nach Ermessen der Dirigentin bzw. des Dirigenten. Im Choral markiert sie oft das Zeilenende."
+    },
+    {
+      "id": "core.music.e24",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "terms_expression",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet „Da capo“ (D.C.)?",
+      "options": [
+        "Vom Zeichen an wiederholen",
+        "Von Anfang an wiederholen",
+        "Zum Schluss springen",
+        "Eine Oktave höher singen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„da capo“ heißt „vom Kopf“: Man springt zurück an den Anfang des Stücks."
+    },
+    {
+      "id": "core.music.e25",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 40,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "C4",
+      "semitones": 7,
+      "direction": "up",
+      "choices": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        12
+      ],
+      "explanation": "Reine Quinte aufwärts (7 Halbtöne). Eselsbrücke: „Morgen kommt der Weihnachtsmann“ (Sprung von „Mor-gen“ zu „kommt der“)."
+    },
+    {
+      "id": "core.music.e26",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 40,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "F4",
+      "semitones": 2,
+      "direction": "up",
+      "choices": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        12
+      ],
+      "explanation": "Große Sekunde aufwärts (2 Halbtöne). Eselsbrücke: „Alle meine Entchen“."
+    },
+    {
+      "id": "core.music.e27",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 40,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "G3",
+      "semitones": 12,
+      "direction": "up",
+      "choices": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        12
+      ],
+      "explanation": "Oktave aufwärts (12 Halbtöne). Eselsbrücke: „Somewhere Over the Rainbow“ („Some-where“)."
+    },
+    {
+      "id": "core.music.e28",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 40,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "A3",
+      "semitones": 4,
+      "direction": "up",
+      "explanation": "Große Terz aufwärts (4 Halbtöne). Eselsbrücke: „Alle Vögel sind schon da“ (auch „Oh, When the Saints“)."
+    },
+    {
+      "id": "core.music.e29",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 40,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "D4",
+      "semitones": 5,
+      "direction": "up",
+      "choices": [
+        2,
+        4,
+        5,
+        7,
+        9,
+        12
+      ],
+      "explanation": "Reine Quarte aufwärts (5 Halbtöne). Eselsbrücke: „O Tannenbaum“ (auch „Amazing Grace“)."
+    },
+    {
+      "id": "core.music.e30",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 40,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "E4",
+      "semitones": 3,
+      "direction": "up",
+      "choices": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        12
+      ],
+      "explanation": "Kleine Terz aufwärts (3 Halbtöne). Eselsbrücke: „Greensleeves“."
+    },
+    {
+      "id": "core.music.e31",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 40,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "Bb3",
+      "semitones": 7,
+      "direction": "up",
+      "choices": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        12
+      ],
+      "explanation": "Reine Quinte aufwärts (7 Halbtöne). Eselsbrücke: „Morgen kommt der Weihnachtsmann“ (Sprung von „Mor-gen“ zu „kommt der“)."
+    },
+    {
+      "id": "core.music.e32",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 40,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "G4",
+      "semitones": 4,
+      "direction": "up",
+      "choices": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        12
+      ],
+      "explanation": "Große Terz aufwärts (4 Halbtöne). Eselsbrücke: „Alle Vögel sind schon da“ (auch „Oh, When the Saints“)."
+    },
+    {
+      "id": "core.music.e33",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 40,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "F3",
+      "semitones": 5,
+      "direction": "up",
+      "choices": [
+        2,
+        4,
+        5,
+        7,
+        9,
+        12
+      ],
+      "explanation": "Reine Quarte aufwärts (5 Halbtöne). Eselsbrücke: „O Tannenbaum“ (auch „Amazing Grace“)."
+    },
+    {
+      "id": "core.music.e34",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 40,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "D4",
+      "semitones": 12,
+      "direction": "up",
+      "choices": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        12
+      ],
+      "explanation": "Oktave aufwärts (12 Halbtöne). Eselsbrücke: „Somewhere Over the Rainbow“ („Some-where“)."
+    },
+    {
+      "id": "core.music.e35",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 40,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "Eb4",
+      "semitones": 2,
+      "direction": "up",
+      "choices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "explanation": "Große Sekunde aufwärts (2 Halbtöne). Eselsbrücke: „Alle meine Entchen“."
+    },
+    {
+      "id": "core.music.e36",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 40,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "C5",
+      "semitones": 0,
+      "direction": "up",
+      "choices": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        12
+      ],
+      "explanation": "Prime (0 Halbtöne): Beide Töne sind gleich hoch. Eselsbrücke: „Jingle Bells“ – die ersten Töne bleiben auf derselben Höhe."
+    },
+    {
+      "id": "core.music.e37",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 40,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "A4",
+      "semitones": 3,
+      "direction": "up",
+      "choices": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        12
+      ],
+      "explanation": "Kleine Terz aufwärts (3 Halbtöne). Eselsbrücke: „Greensleeves“."
+    },
+    {
+      "id": "core.music.e38",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 40,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "E4",
+      "semitones": 9,
+      "direction": "up",
+      "choices": [
+        4,
+        5,
+        7,
+        9,
+        12
+      ],
+      "explanation": "Große Sexte aufwärts (9 Halbtöne). Eselsbrücke: „Ein Prosit der Gemütlichkeit“ (auch „My Bonnie Is Over the Ocean“)."
+    },
+    {
+      "id": "core.music.e39",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 40,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "C4",
+      "chord": "major/0",
+      "options": [
+        "major/0",
+        "minor/0"
+      ],
+      "explanation": "Dur-Dreiklang C-Dur in Grundstellung: c – e – g (große Terz unten, kleine Terz oben)."
+    },
+    {
+      "id": "core.music.e40",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 40,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "A3",
+      "chord": "minor/0",
+      "options": [
+        "major/0",
+        "minor/0"
+      ],
+      "explanation": "Moll-Dreiklang a-Moll in Grundstellung: a – c – e (kleine Terz unten, große Terz oben)."
+    },
+    {
+      "id": "core.music.e41",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 40,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "F4",
+      "chord": "major/0",
+      "options": [
+        "minor/0",
+        "major/0"
+      ],
+      "explanation": "Dur-Dreiklang F-Dur in Grundstellung: f – a – c (große Terz unten, kleine Terz oben)."
+    },
+    {
+      "id": "core.music.e42",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 40,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "D4",
+      "chord": "minor/0",
+      "options": [
+        "minor/0",
+        "major/0"
+      ],
+      "explanation": "Moll-Dreiklang d-Moll in Grundstellung: d – f – a (kleine Terz unten, große Terz oben)."
+    },
+    {
+      "id": "core.music.e43",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 40,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "G3",
+      "chord": "major/0",
+      "options": [
+        "major/0",
+        "minor/0"
+      ],
+      "explanation": "Dur-Dreiklang G-Dur in Grundstellung: g – h – d (große Terz unten, kleine Terz oben)."
+    },
+    {
+      "id": "core.music.e44",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 40,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "E4",
+      "chord": "minor/0",
+      "options": [
+        "major/0",
+        "minor/0"
+      ],
+      "explanation": "Moll-Dreiklang e-Moll in Grundstellung: e – g – h (kleine Terz unten, große Terz oben)."
+    },
+    {
+      "id": "core.music.e45",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_hear",
+      "timeLimitSec": 40,
+      "prompt": "Welchen Rhythmus hast du gehört?",
+      "rhythm": "q q h",
+      "time": "4/4",
+      "tempo": 80,
+      "options": [
+        "q q h",
+        "h q q",
+        "q h q",
+        "q q q q"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zwei Viertel auf 1 und 2, dann eine halbe Note, die über 3 und 4 klingt."
+    },
+    {
+      "id": "core.music.e46",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_hear",
+      "timeLimitSec": 40,
+      "prompt": "Welchen Rhythmus hast du gehört?",
+      "rhythm": "h q",
+      "time": "3/4",
+      "tempo": 90,
+      "options": [
+        "q h",
+        "h q",
+        "q q q",
+        "h."
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Eine halbe Note auf 1–2, dann eine Viertel auf 3."
+    },
+    {
+      "id": "core.music.e47",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_hear",
+      "timeLimitSec": 40,
+      "prompt": "Welchen Rhythmus hast du gehört?",
+      "rhythm": "e e q",
+      "time": "2/4",
+      "tempo": 76,
+      "options": [
+        "q e e",
+        "q q",
+        "e e q",
+        "h"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zwei Achtel teilen die Zählzeit 1 („1 und“), danach folgt eine Viertel auf 2."
+    },
+    {
+      "id": "core.music.e48",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_read",
+      "timeLimitSec": 40,
+      "prompt": "Welcher der vier Rhythmen ist notiert?",
+      "rhythm": "q e e q q",
+      "time": "4/4",
+      "tempo": 84,
+      "options": [
+        "q q e e q",
+        "e e q q q",
+        "q q q e e",
+        "q e e q q"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Viertel auf 1, zwei Achtel auf „2 und“, dann Viertel auf 3 und 4."
+    },
+    {
+      "id": "core.music.e49",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_read",
+      "timeLimitSec": 40,
+      "prompt": "Welcher der vier Rhythmen ist notiert?",
+      "rhythm": "q h",
+      "time": "3/4",
+      "tempo": 72,
+      "options": [
+        "q h",
+        "q q q",
+        "h q",
+        "h."
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Erst eine Viertel auf 1, dann eine halbe Note auf 2–3."
+    },
+    {
+      "id": "core.music.e50",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_dictation",
+      "timeLimitSec": 60,
+      "prompt": "Notiere den Rhythmus, den du hörst.",
+      "rhythm": "h q q",
+      "time": "4/4",
+      "tempo": 70,
+      "explanation": "Eine halbe Note auf 1–2, dann Viertel auf 3 und 4."
+    },
+    {
+      "id": "core.music.e51",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_dictation",
+      "timeLimitSec": 60,
+      "prompt": "Notiere den Rhythmus, den du hörst.",
+      "rhythm": "q e e q",
+      "time": "3/4",
+      "tempo": 88,
+      "explanation": "Viertel auf 1, zwei Achtel auf „2 und“, Viertel auf 3."
+    },
+    {
+      "id": "core.music.e52",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_dictation",
+      "timeLimitSec": 60,
+      "prompt": "Notiere den Rhythmus, den du hörst.",
+      "rhythm": "q e e | q q",
+      "time": "2/4",
+      "tempo": 96,
+      "explanation": "Takt 1: Viertel, dann zwei Achtel. Takt 2: zwei Viertel."
+    },
+    {
+      "id": "core.music.e53",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Intervall ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C4 G4"
+      },
+      "options": [
+        "reine Quinte",
+        "reine Quarte",
+        "große Sexte",
+        "große Terz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "c' bis g' umfasst fünf Stufen (c–d–e–f–g) und 7 Halbtöne: eine reine Quinte. Eselsbrücke aufwärts: „Morgen kommt der Weihnachtsmann“."
+    },
+    {
+      "id": "core.music.e54",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Intervall erklingt hier zusammen?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C4+E4"
+      },
+      "options": [
+        "kleine Terz",
+        "große Terz",
+        "reine Quarte",
+        "große Sekunde"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "c' und e' liegen drei Stufen auseinander, mit 4 Halbtönen: große Terz. Eselsbrücke aufwärts: „Alle Vögel sind schon da“ oder „Oh When the Saints“."
+    },
+    {
+      "id": "core.music.e55",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Intervall ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "D4 E4"
+      },
+      "options": [
+        "kleine Sekunde",
+        "kleine Terz",
+        "große Sekunde",
+        "Prime"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "d' und e' sind benachbarte Stufen im Ganztonabstand (2 Halbtöne): große Sekunde. Eselsbrücke aufwärts: „Alle meine Entchen“."
+    },
+    {
+      "id": "core.music.e56",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Intervall ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C4 F4"
+      },
+      "options": [
+        "reine Quinte",
+        "große Terz",
+        "kleine Sexte",
+        "reine Quarte"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Von c' bis f' sind es vier Stufen und 5 Halbtöne: reine Quarte. Eselsbrücke aufwärts: „O Tannenbaum“ oder „Amazing Grace“."
+    },
+    {
+      "id": "core.music.e57",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Intervall ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C4 C5"
+      },
+      "options": [
+        "Oktave",
+        "große Septime",
+        "Prime",
+        "große Sexte"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Beide Töne heißen c, liegen aber acht Stufen (12 Halbtöne) auseinander: eine Oktave. Eselsbrücke aufwärts: „Somewhere over the Rainbow“ („Some-where“)."
+    },
+    {
+      "id": "core.music.e58",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus wie vielen Halbtönen besteht eine reine Quinte?",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die reine Quinte, z. B. c–g, umfasst 7 Halbtöne; 5 wären eine Quarte, 6 ein Tritonus. Eselsbrücke aufwärts: „Morgen kommt der Weihnachtsmann“."
+    },
+    {
+      "id": "core.music.e59",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Intervall liegt zwischen e und f?",
+      "options": [
+        "große Sekunde",
+        "kleine Terz",
+        "kleine Sekunde",
+        "Prime"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zwischen e und f gibt es keine schwarze Taste – es ist ein Halbtonschritt, also eine kleine Sekunde. Eselsbrücke aufwärts: das Hai-Motiv aus „Der weiße Hai“."
+    },
+    {
+      "id": "core.music.e60",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Intervall ist hier abwärts notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "G4 E4"
+      },
+      "options": [
+        "große Terz",
+        "große Sekunde",
+        "reine Quarte",
+        "kleine Terz"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Von g' abwärts nach e' sind es drei Stufen und 3 Halbtöne: kleine Terz. Eselsbrücke abwärts: „Kuckuck, Kuckuck, ruft's aus dem Wald“."
+    },
+    {
+      "id": "core.music.e61",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchen Tönen besteht der C-Dur-Dreiklang?",
+      "options": [
+        "c – e – g",
+        "c – es – g",
+        "c – f – a",
+        "c – e – a"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ein Durdreiklang besteht aus Grundton, großer Terz und reiner Quinte – bei C-Dur also c, e und g."
+    },
+    {
+      "id": "core.music.e62",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie ist ein Durdreiklang (in Grundstellung) von unten nach oben aufgebaut?",
+      "options": [
+        "kleine Terz + große Terz",
+        "große Terz + kleine Terz",
+        "große Terz + große Terz",
+        "kleine Terz + kleine Terz"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Dur: unten die große Terz (z. B. c–e), darüber die kleine Terz (e–g). Bei Moll ist es umgekehrt."
+    },
+    {
+      "id": "core.music.e63",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Dreiklang ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "A4+C5+E5"
+      },
+      "options": [
+        "A-Dur",
+        "C-Dur",
+        "a-Moll",
+        "e-Moll"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "a–c–e: Über dem Grundton a liegt die kleine Terz c und die reine Quinte e – das ist a-Moll."
+    },
+    {
+      "id": "core.music.e64",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Dreiklang ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "G4+B4+D5"
+      },
+      "options": [
+        "g-Moll",
+        "h-Moll",
+        "D-Dur",
+        "G-Dur"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "g–h–d: große Terz g–h, darüber kleine Terz h–d – ein G-Dur-Dreiklang in Grundstellung."
+    },
+    {
+      "id": "core.music.e65",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt der Ton, nach dem ein Dreiklang benannt ist und auf dem er in Terzen aufgebaut wird?",
+      "options": [
+        "Grundton",
+        "Leitton",
+        "Basston",
+        "Spitzenton"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Grundton gibt dem Akkord den Namen. Er liegt nur in der Grundstellung auch im Bass – bei Umkehrungen nicht."
+    },
+    {
+      "id": "core.music.e66",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wann steht ein Dreiklang in Grundstellung?",
+      "options": [
+        "Wenn die Quinte der tiefste Ton ist",
+        "Wenn der Grundton der tiefste Ton ist",
+        "Wenn die Terz der höchste Ton ist",
+        "Wenn der Akkord in enger Lage steht"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In der Grundstellung liegt der Grundton im Bass, z. B. c–e–g. Liegt die Terz oder Quinte unten, spricht man von Umkehrungen."
+    },
+    {
+      "id": "core.music.e67",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "scales",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus wie vielen verschiedenen Tönen besteht eine pentatonische Tonleiter?",
+      "options": [
+        "6",
+        "7",
+        "4",
+        "5"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Penta“ heißt fünf: Die Pentatonik hat fünf Töne pro Oktave und keine Halbtonschritte, z. B. c–d–e–g–a."
+    },
+    {
+      "id": "core.music.e68",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "scales",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Tonleiter ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C4/q D4/q E4/q F4/q G4/q A4/q B4/q C5/q"
+      },
+      "options": [
+        "C-Dur",
+        "a-Moll",
+        "C-Pentatonik",
+        "c-Moll"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Acht Töne von c' bis c'' ohne Vorzeichen mit Halbtonschritten e–f und h–c: die C-Dur-Tonleiter."
+    },
+    {
+      "id": "core.music.e69",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "scales",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Molltonart kommt ganz ohne Vorzeichen aus?",
+      "options": [
+        "c-Moll",
+        "a-Moll",
+        "e-Moll",
+        "d-Moll"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "a-Moll ist die Paralleltonart von C-Dur und hat wie diese keine Vorzeichen. e-Moll hat ein Kreuz, d-Moll ein b, c-Moll drei b."
+    },
+    {
+      "id": "core.music.e70",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "circle_of_fifths",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Vorzeichen hat G-Dur?",
+      "options": [
+        "ein b, nämlich b",
+        "zwei Kreuze: fis und cis",
+        "ein Kreuz: fis",
+        "keines"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "G-Dur liegt im Quintenzirkel eine Quinte über C-Dur und braucht als 7. Stufe fis statt f."
+    },
+    {
+      "id": "core.music.e71",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "circle_of_fifths",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Durtonart hat genau ein b als Vorzeichen?",
+      "options": [
+        "B-Dur",
+        "G-Dur",
+        "D-Dur",
+        "F-Dur"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "F-Dur braucht b statt h als 4. Stufe, damit der Halbton zwischen 3. und 4. Stufe (a–b) liegt."
+    },
+    {
+      "id": "core.music.e72",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "circle_of_fifths",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Tonart ist die Paralleltonart von C-Dur?",
+      "options": [
+        "a-Moll",
+        "c-Moll",
+        "e-Moll",
+        "d-Moll"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die parallele Molltonart liegt eine kleine Terz tiefer und hat dieselben Vorzeichen – bei C-Dur also a-Moll."
+    },
+    {
+      "id": "core.music.e73",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "circle_of_fifths",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Kreuze hat E-Dur?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Im Uhrzeigersinn kommt pro Quinte ein Kreuz dazu: G (1), D (2), A (3), E (4) – fis, cis, gis, dis."
+    },
+    {
+      "id": "core.music.e74",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "cadence",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Reihenfolge stehen die Funktionen in der kleinen Kadenz?",
+      "options": [
+        "Tonika – Dominante – Subdominante – Tonika",
+        "Subdominante – Tonika – Dominante – Tonika",
+        "Tonika – Subdominante – Dominante – Tonika",
+        "Dominante – Subdominante – Tonika – Dominante"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die kleine Kadenz T–S–D–T beginnt und endet in der Tonika; die Dominante führt mit ihrem Leitton zurück zum Grundton."
+    },
+    {
+      "id": "core.music.e75",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "cadence",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welcher Stufe der Tonleiter steht die Dominante?",
+      "options": [
+        "IV",
+        "II",
+        "VII",
+        "V"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Dominante ist der Dreiklang auf der 5. Stufe, eine Quinte über der Tonika – in C-Dur ist das G-Dur."
+    },
+    {
+      "id": "core.music.e76",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "circle_of_fifths",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche beiden Molltonarten sind im Quintenzirkel die direkten Nachbarn von a-Moll?",
+      "options": [
+        "d-Moll und e-Moll",
+        "c-Moll und e-Moll",
+        "d-Moll und g-Moll",
+        "h-Moll und fis-Moll"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nachbartonarten liegen eine Quinte tiefer bzw. höher: d-Moll (ein b) und e-Moll (ein Kreuz)."
+    },
+    {
+      "id": "core.music.e77",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "history_epochs",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Musikepoche dauerte ungefähr von 1600 bis 1750?",
+      "options": [
+        "Barock",
+        "Renaissance",
+        "Klassik",
+        "Romantik"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Barock beginnt um 1600 mit Oper und Generalbass und endet symbolisch mit Bachs Tod 1750."
+    },
+    {
+      "id": "core.music.e78",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "history_epochs",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Haydn, Mozart und Beethoven gelten als Hauptvertreter welcher Epoche?",
+      "options": [
+        "Barock",
+        "Wiener Klassik",
+        "Romantik",
+        "Renaissance"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Alle drei wirkten in Wien; die Wiener Klassik reicht etwa von 1770 bis 1820."
+    },
+    {
+      "id": "core.music.e79",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "history_epochs",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie wurde der Gregorianische Choral ursprünglich gesungen?",
+      "options": [
+        "Vierstimmig mit Orgel",
+        "Zweistimmig im Kanon",
+        "Einstimmig und ohne Begleitung",
+        "Mehrstimmig mit Instrumenten"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Gregorianische Choral ist der einstimmige, lateinische liturgische Gesang der katholischen Kirche – reine Vokalmusik ohne Begleitung."
+    },
+    {
+      "id": "core.music.e80",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "history_epochs",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Epoche liegt zwischen Mittelalter und Barock?",
+      "options": [
+        "Klassik",
+        "Romantik",
+        "Moderne",
+        "Renaissance"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Renaissance (etwa 1430–1600) ist die Blütezeit der A-cappella-Vokalpolyphonie, etwa bei Palestrina und Lasso."
+    },
+    {
+      "id": "core.music.e81",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "history_epochs",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Epoche folgte in der Musikgeschichte auf die Klassik?",
+      "options": [
+        "Romantik",
+        "Barock",
+        "Renaissance",
+        "Mittelalter"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nach der Wiener Klassik folgt die Romantik mit Komponisten wie Schubert, Mendelssohn und Brahms."
+    },
+    {
+      "id": "core.music.e82",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt wirkte Johann Sebastian Bach ab 1723 als Thomaskantor?",
+      "options": [
+        "Dresden",
+        "Leipzig",
+        "Hamburg",
+        "Berlin"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bach war von 1723 bis zu seinem Tod 1750 Thomaskantor in Leipzig und leitete dort den Thomanerchor."
+    },
+    {
+      "id": "core.music.e83",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wann lebte Johann Sebastian Bach?",
+      "options": [
+        "1756–1791",
+        "1770–1827",
+        "1685–1750",
+        "1525–1594"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bach wurde 1685 in Eisenach geboren und starb 1750 in Leipzig. 1756–1791 sind Mozarts, 1770–1827 Beethovens Lebensdaten."
+    },
+    {
+      "id": "core.music.e84",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Komponist wurde 1770 in Bonn geboren?",
+      "options": [
+        "Wolfgang Amadeus Mozart",
+        "Joseph Haydn",
+        "Franz Schubert",
+        "Ludwig van Beethoven"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Beethoven kam 1770 in Bonn zur Welt und zog 1792 nach Wien, wo er bis zu seinem Tod 1827 lebte."
+    },
+    {
+      "id": "core.music.e85",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt wurde Wolfgang Amadeus Mozart 1756 geboren?",
+      "options": [
+        "Salzburg",
+        "Wien",
+        "Linz",
+        "Innsbruck"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Mozart wurde 1756 in Salzburg geboren, wo sein Vater Leopold in der fürsterzbischöflichen Hofkapelle diente."
+    },
+    {
+      "id": "core.music.e86",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Jahrhundert lebte die Komponistin Hildegard von Bingen?",
+      "options": [
+        "Im 9. Jahrhundert",
+        "Im 12. Jahrhundert",
+        "Im 15. Jahrhundert",
+        "Im 17. Jahrhundert"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Hildegard von Bingen (1098–1179) war Äbtissin und schrieb einstimmige geistliche Gesänge – sie ist eine der ersten namentlich bekannten Komponistinnen."
+    },
+    {
+      "id": "core.music.e87",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt verbrachte Georg Friedrich Händel den größten Teil seines Schaffens?",
+      "options": [
+        "Paris",
+        "Wien",
+        "London",
+        "Rom"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Händel stammte aus Halle an der Saale, lebte aber ab 1712 dauerhaft in London und wurde dort Brite."
+    },
+    {
+      "id": "core.music.e88",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Gattung ist Franz Schubert vor allem berühmt?",
+      "options": [
+        "Die Oper",
+        "Das Oratorium",
+        "Die Sinfonische Dichtung",
+        "Das Kunstlied"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Schubert schrieb über 600 Lieder, darunter die Zyklen „Die schöne Müllerin“ und „Winterreise“."
+    },
+    {
+      "id": "core.music.e89",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Komponist schrieb das Oratorium „Messiah“ mit dem berühmten „Halleluja“?",
+      "options": [
+        "Georg Friedrich Händel",
+        "Johann Sebastian Bach",
+        "Joseph Haydn",
+        "Felix Mendelssohn Bartholdy"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Händel komponierte den „Messiah“ 1741 in nur gut drei Wochen; das „Hallelujah“ beschließt den zweiten Teil."
+    },
+    {
+      "id": "core.music.e90",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer komponierte die „Carmina Burana“?",
+      "options": [
+        "Igor Strawinsky",
+        "Carl Orff",
+        "Paul Hindemith",
+        "Richard Strauss"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Carl Orffs szenische Kantate „Carmina Burana“ wurde 1937 in Frankfurt uraufgeführt; sie beginnt und endet mit „O Fortuna“."
+    },
+    {
+      "id": "core.music.e91",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Komponist schrieb die Matthäus-Passion, die Felix Mendelssohn 1829 in Berlin wieder aufführte?",
+      "options": [
+        "Georg Friedrich Händel",
+        "Joseph Haydn",
+        "Johann Sebastian Bach",
+        "Wolfgang Amadeus Mozart"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bachs Matthäus-Passion war nach seinem Tod fast vergessen; Mendelssohns Aufführung 1829 löste die Bach-Renaissance aus."
+    },
+    {
+      "id": "core.music.e92",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Werk Mozarts blieb bei seinem Tod 1791 unvollendet?",
+      "options": [
+        "Die Zauberflöte",
+        "Die Krönungsmesse",
+        "Eine kleine Nachtmusik",
+        "Das Requiem"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Mozart starb während der Arbeit am Requiem d-Moll KV 626; die Zauberflöte war kurz zuvor uraufgeführt worden."
+    },
+    {
+      "id": "core.music.e93",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Oratorium von Joseph Haydn beginnt mit der „Vorstellung des Chaos“?",
+      "options": [
+        "Die Schöpfung",
+        "Die Jahreszeiten",
+        "Elias",
+        "Paulus"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Die Schöpfung“ (1798) erzählt die Erschaffung der Welt; berühmt ist der Chor „Die Himmel erzählen die Ehre Gottes“. „Die Jahreszeiten“ ist Haydns zweites großes Oratorium."
+    },
+    {
+      "id": "core.music.e94",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist ein Requiem?",
+      "options": [
+        "Ein Weihnachtslied",
+        "Eine Messe für die Verstorbenen",
+        "Eine Vertonung der Passionsgeschichte",
+        "Ein Hochzeitsgesang"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Requiem ist die Totenmesse; der Name kommt vom Eingangsvers „Requiem aeternam dona eis, Domine“."
+    },
+    {
+      "id": "core.music.e95",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer komponierte „Ein deutsches Requiem“?",
+      "options": [
+        "Felix Mendelssohn Bartholdy",
+        "Robert Schumann",
+        "Johannes Brahms",
+        "Anton Bruckner"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Johannes Brahms vollendete „Ein deutsches Requiem“ 1868/69; es wurde sein Durchbruch als Komponist."
+    },
+    {
+      "id": "core.music.e96",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Werk beginnt mit dem Eingangschor „Jauchzet, frohlocket“?",
+      "options": [
+        "Händels „Messiah“",
+        "Haydns „Schöpfung“",
+        "Mozarts Krönungsmesse",
+        "Bachs Weihnachtsoratorium"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Jauchzet, frohlocket, auf, preiset die Tage“ eröffnet die erste Kantate von Bachs Weihnachtsoratorium (1734)."
+    },
+    {
+      "id": "core.music.e97",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer komponierte die Melodie von „Stille Nacht, heilige Nacht“?",
+      "options": [
+        "Franz Xaver Gruber",
+        "Joseph Mohr",
+        "Michael Haydn",
+        "Friedrich Silcher"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Franz Xaver Gruber vertonte 1818 in Oberndorf bei Salzburg den Text des Hilfspfarrers Joseph Mohr."
+    },
+    {
+      "id": "core.music.e98",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Komponist ließ im Schlusssatz seiner 9. Sinfonie einen Chor Schillers „Ode an die Freude“ singen?",
+      "options": [
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "Johannes Brahms",
+        "Joseph Haydn"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Beethovens 9. Sinfonie (1824) war die erste bedeutende Sinfonie mit Chor und Solisten; die Melodie ist heute die Europahymne."
+    },
+    {
+      "id": "core.music.e99",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welcher Tradition stammt der Gospel?",
+      "options": [
+        "Aus englischen Kathedralchören",
+        "Aus der Gregorianik",
+        "Aus afroamerikanischen Kirchen der USA",
+        "Aus bayerischen Männerchören"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Gospel entstand Anfang des 20. Jahrhunderts in afroamerikanischen Kirchengemeinden der USA, mit Wurzeln im Spiritual."
+    },
+    {
+      "id": "core.music.e100",
+      "difficulty": "easy",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher berühmte Knabenchor ist am Dom in Regensburg beheimatet?",
+      "options": [
+        "Der Thomanerchor",
+        "Der Dresdner Kreuzchor",
+        "Die Wiener Sängerknaben",
+        "Die Regensburger Domspatzen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Regensburger Domspatzen gestalten die Gottesdienste im Regensburger Dom; Thomanerchor (Leipzig) und Kreuzchor (Dresden) sind ebenso berühmte Knabenchöre."
+    },
+    {
+      "id": "core.music.m01",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "notation_bass",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "bass",
+        "notes": "C4"
+      },
+      "options": [
+        "c'",
+        "e",
+        "h",
+        "a"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die erste Hilfslinie über dem Bassschlüssel ist das c' – derselbe Ton wie die erste Hilfslinie unter dem Violinschlüssel."
+    },
+    {
+      "id": "core.music.m02",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "notation_bass",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "bass",
+        "notes": "E2"
+      },
+      "options": [
+        "G",
+        "C",
+        "E",
+        "e"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die erste Hilfslinie unter dem Bassschlüssel ist das große E (eine Stufe unter dem F im Raum unter dem System). Großbuchstaben bezeichnen die große Oktave."
+    },
+    {
+      "id": "core.music.m03",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "notation_treble",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "A5"
+      },
+      "options": [
+        "g''",
+        "c'''",
+        "f''",
+        "a''"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die erste Hilfslinie über dem Violinschlüssel ist das a''. Direkt über der obersten Linie (f'') liegt das g''."
+    },
+    {
+      "id": "core.music.m04",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "notation_treble",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "A3"
+      },
+      "options": [
+        "h",
+        "a",
+        "g",
+        "c'"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Unter dem Violinschlüssel: erste Hilfslinie c', darunter h, zweite Hilfslinie a."
+    },
+    {
+      "id": "core.music.m05",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "notation_treble",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "Bb4"
+      },
+      "options": [
+        "b'",
+        "h'",
+        "a'",
+        "as'"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Auf der dritten Linie steht das h'. Das ♭ erniedrigt es um einen Halbton, und im Deutschen heißt dieser Ton einfach b'."
+    },
+    {
+      "id": "core.music.m06",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "notation_bass",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "bass",
+        "notes": "Eb3"
+      },
+      "options": [
+        "e",
+        "as",
+        "es",
+        "b"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Im dritten Zwischenraum des Bassschlüssels liegt das kleine e. Mit ♭ wird daraus es."
+    },
+    {
+      "id": "core.music.m07",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "notation_treble",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Ton erklingt? Achte auf die Vorzeichnung.",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "key": 1,
+        "notes": "F#5"
+      },
+      "options": [
+        "f''",
+        "fes''",
+        "g''",
+        "fis''"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Note steht auf der obersten Linie (f''). Die Vorzeichnung hat ein Kreuz auf genau dieser Linie – es gilt für alle F im Stück, also erklingt fis''."
+    },
+    {
+      "id": "core.music.m08",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "notation_keys",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Dur-Tonart hat diese Vorzeichnung?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "key": 1,
+        "notes": "rw"
+      },
+      "options": [
+        "F-Dur",
+        "G-Dur",
+        "D-Dur",
+        "C-Dur"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ein Kreuz (fis) steht für G-Dur bzw. e-Moll. Faustregel: Der Grundton der Dur-Tonart liegt einen Halbton über dem letzten Kreuz."
+    },
+    {
+      "id": "core.music.m09",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "notation_keys",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Dur-Tonart hat diese Vorzeichnung?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "key": -3,
+        "notes": "rw"
+      },
+      "options": [
+        "Es-Dur",
+        "As-Dur",
+        "B-Dur",
+        "A-Dur"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Drei ♭ (b, es, as) stehen für Es-Dur. Faustregel: Das vorletzte ♭ nennt die Dur-Tonart."
+    },
+    {
+      "id": "core.music.m10",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "notation_values",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Viertel dauert diese Note?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C5/h."
+      },
+      "options": [
+        "2 Viertel",
+        "4 Viertel",
+        "3 Viertel",
+        "1½ Viertel"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Punkt verlängert eine Note um die Hälfte ihres Werts: Halbe (2 Viertel) + 1 Viertel = 3 Viertel."
+    },
+    {
+      "id": "core.music.m11",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "notation_time",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Taktart passt zu diesen Takten?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "G4/q A4/q B4/q | C5/h. |"
+      },
+      "options": [
+        "4/4",
+        "2/4",
+        "5/4",
+        "3/4"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Jeder Takt enthält drei Viertel: dreimal eine Viertelnote bzw. eine punktierte Halbe. Das ist der 3/4-Takt, wie beim Walzer."
+    },
+    {
+      "id": "core.music.m12",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "notation_values",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Pause steht in diesem Takt?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "time": "4/4",
+        "notes": "rw"
+      },
+      "options": [
+        "Halbe Pause",
+        "Ganze Pause",
+        "Viertelpause",
+        "Achtelpause"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die ganze Pause hängt als Balken unter der vierten Linie, die halbe Pause liegt auf der dritten Linie. Merkhilfe: Die Ganze ist so schwer, dass sie hängt."
+    },
+    {
+      "id": "core.music.m13",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "terms_tempo",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeutet die Tempobezeichnung „Andante“?",
+      "options": [
+        "gehend, ruhig fließend",
+        "sehr schnell",
+        "sehr breit und schwer",
+        "allmählich schneller"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„andare“ heißt „gehen“: Andante ist ein ruhiges Schritttempo – langsamer als Allegro, schneller als Adagio."
+    },
+    {
+      "id": "core.music.m14",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "terms_tempo",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeutet „accelerando“ (accel.)?",
+      "options": [
+        "allmählich langsamer werden",
+        "allmählich lauter werden",
+        "allmählich schneller werden",
+        "im alten Tempo"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„accelerando“ heißt „beschleunigend“ – das Gegenstück zu ritardando."
+    },
+    {
+      "id": "core.music.m15",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "terms_tempo",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Reihe ist vom langsamsten zum schnellsten Tempo geordnet?",
+      "options": [
+        "Andante – Largo – Presto – Allegro",
+        "Largo – Allegro – Andante – Presto",
+        "Presto – Allegro – Andante – Largo",
+        "Largo – Andante – Allegro – Presto"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Largo (breit) ist sehr langsam, Andante gehend, Allegro schnell und Presto sehr schnell."
+    },
+    {
+      "id": "core.music.m16",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "terms_tempo",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein Stück ist mit „Viertel = 132“ (Schläge pro Minute) überschrieben. Welche Tempobezeichnung passt am besten?",
+      "options": [
+        "Largo",
+        "Allegro",
+        "Adagio",
+        "Andante"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "132 Viertel pro Minute liegen im typischen Allegro-Bereich (etwa 120–160). Largo liegt um 40–60, Adagio und Andante dazwischen."
+    },
+    {
+      "id": "core.music.m17",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "terms_tempo",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein Stück ist mit „Viertel = 44“ (Schläge pro Minute) überschrieben. Welche Tempobezeichnung passt am besten?",
+      "options": [
+        "Largo",
+        "Andante",
+        "Moderato",
+        "Allegro"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "44 Schläge pro Minute sind sehr langsam – typisch für ein Largo (etwa 40–60). Andante liegt etwa bei 75–110, Moderato um 110–120."
+    },
+    {
+      "id": "core.music.m18",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "terms_tempo",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeutet „a tempo“?",
+      "options": [
+        "Das Tempo frei gestalten",
+        "Doppelt so schnell",
+        "Zurück zum vorherigen Tempo",
+        "Im Takt mitklatschen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„a tempo“ hebt ein vorheriges ritardando, accelerando oder rubato auf: Man kehrt zum ursprünglichen Tempo zurück."
+    },
+    {
+      "id": "core.music.m19",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "terms_dynamics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was verlangt „sforzato“ (sf bzw. sfz) über einer Note?",
+      "options": [
+        "Den Ton allmählich leiser werden lassen",
+        "Den Ton sehr leise singen",
+        "Den Ton verzieren",
+        "Den Ton plötzlich stark betonen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„sforzato“ heißt „erzwungen“: Der einzelne Ton erhält einen plötzlichen, kräftigen Akzent, danach geht es in der vorherigen Lautstärke weiter."
+    },
+    {
+      "id": "core.music.m20",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "terms_dynamics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeutet „fp“ (fortepiano)?",
+      "options": [
+        "Allmählich von laut zu leise",
+        "Laut ansetzen, sofort leise weiter",
+        "Abwechselnd laut und leise",
+        "Mittellaut"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bei fortepiano wird der Ton laut angesetzt und fällt sofort auf piano zurück – anders als ein allmähliches diminuendo."
+    },
+    {
+      "id": "core.music.m21",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "terms_expression",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeutet „Dal Segno“ (D.S.)?",
+      "options": [
+        "Vom Segno-Zeichen an wiederholen",
+        "Von Anfang an wiederholen",
+        "Bis zum Zeichen leise singen",
+        "Ohne Pause weiter"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„dal segno“ heißt „vom Zeichen“: Man springt zurück zum Segno-Zeichen (ein geschwungenes S mit Schrägstrich und zwei Punkten) und wiederholt ab dort."
+    },
+    {
+      "id": "core.music.m22",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "terms_expression",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeutet „Da capo al Fine“ (D.C. al Fine)?",
+      "options": [
+        "Von vorn wiederholen bis zur Fermate in der Mitte",
+        "Vom Zeichen bis zum Schluss wiederholen",
+        "Von vorn wiederholen bis zum Wort „Fine“",
+        "Das Ende ein zweites Mal singen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Man springt an den Anfang zurück und singt bis zur Stelle, an der „Fine“ (Ende) steht – dort endet das Stück."
+    },
+    {
+      "id": "core.music.m23",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "terms_expression",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein Abschnitt mit Wiederholungszeichen endet mit einer 1. und 2. Klammer (prima/seconda volta). Wie wird gesungen?",
+      "options": [
+        "Beide Klammern bei jedem Durchgang nacheinander singen",
+        "Die 1. Klammer laut, die 2. Klammer leise singen",
+        "1. Klammer: erste Stimme, 2. Klammer: zweite Stimme",
+        "1. Durchgang mit der 1. Klammer, beim Wiederholen die 1. überspringen und die 2. Klammer singen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„prima volta“ heißt „das erste Mal“, „seconda volta“ „das zweite Mal“: Die Klammern sind verschiedene Schlüsse für den ersten und den zweiten Durchgang."
+    },
+    {
+      "id": "core.music.m24",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "terms_expression",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bedeutet „tenuto“ (waagrechter Strich über der Note)?",
+      "options": [
+        "Den Ton kurz abstoßen",
+        "Den Ton voll aushalten, leicht gewichtet",
+        "Den Ton auslassen",
+        "Den Ton verzieren"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„tenuto“ heißt „gehalten“: Die Note wird über ihre ganze Länge ausgehalten und bekommt dabei leichtes Gewicht."
+    },
+    {
+      "id": "core.music.m25",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 45,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "C4",
+      "semitones": 1,
+      "direction": "up",
+      "explanation": "Kleine Sekunde aufwärts (1 Halbton). Eselsbrücke: das Hai-Motiv aus „Der weiße Hai“."
+    },
+    {
+      "id": "core.music.m26",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 45,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "A4",
+      "semitones": 1,
+      "direction": "down",
+      "explanation": "Kleine Sekunde abwärts (1 Halbton). Eselsbrücke: „Für Elise“ (e–dis)."
+    },
+    {
+      "id": "core.music.m27",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 45,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "D5",
+      "semitones": 2,
+      "direction": "down",
+      "explanation": "Große Sekunde abwärts (2 Halbtöne). Eselsbrücke: „Yesterday“ (Beatles), auch „Mary Had a Little Lamb“."
+    },
+    {
+      "id": "core.music.m28",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 45,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "G4",
+      "semitones": 3,
+      "direction": "down",
+      "explanation": "Kleine Terz abwärts (3 Halbtöne). Eselsbrücke: „Kuckuck, Kuckuck, ruft's aus dem Wald“."
+    },
+    {
+      "id": "core.music.m29",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 45,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "E5",
+      "semitones": 4,
+      "direction": "down",
+      "explanation": "Große Terz abwärts (4 Halbtöne). Eselsbrücke: der Anfang von Beethovens 5. Sinfonie (ta-ta-ta-taa)."
+    },
+    {
+      "id": "core.music.m30",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 45,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "C5",
+      "semitones": 5,
+      "direction": "down",
+      "explanation": "Reine Quarte abwärts (5 Halbtöne). Eselsbrücke: „Eine kleine Nachtmusik“ (Mozart)."
+    },
+    {
+      "id": "core.music.m31",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 45,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "F4",
+      "semitones": 6,
+      "direction": "up",
+      "explanation": "Tritonus aufwärts (6 Halbtöne). Eselsbrücke: „Maria“ aus der „West Side Story“ („Ma-ri-…“)."
+    },
+    {
+      "id": "core.music.m32",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 45,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "G3",
+      "semitones": 9,
+      "direction": "up",
+      "explanation": "Große Sexte aufwärts (9 Halbtöne). Eselsbrücke: „Ein Prosit der Gemütlichkeit“ (auch „My Bonnie Is Over the Ocean“)."
+    },
+    {
+      "id": "core.music.m33",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 45,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "Ab3",
+      "semitones": 10,
+      "direction": "up",
+      "explanation": "Kleine Septime aufwärts (10 Halbtöne). Eselsbrücke: „Somewhere“ aus der „West Side Story“ („There's a place …“)."
+    },
+    {
+      "id": "core.music.m34",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 45,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "D4",
+      "semitones": 11,
+      "direction": "up",
+      "explanation": "Große Septime aufwärts (11 Halbtöne). Merke: eine Oktave, der ein Halbton fehlt – wie vom Grundton hinauf zum Leitton der Tonleiter (c–h); der obere Ton „will“ noch einen Halbton weiter."
+    },
+    {
+      "id": "core.music.m35",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 45,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "F5",
+      "semitones": 9,
+      "direction": "down",
+      "explanation": "Große Sexte abwärts (9 Halbtöne). Eselsbrücke: „Nobody Knows the Trouble I've Seen“."
+    },
+    {
+      "id": "core.music.m36",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 45,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "Bb4",
+      "semitones": 3,
+      "direction": "down",
+      "explanation": "Kleine Terz abwärts (3 Halbtöne). Eselsbrücke: „Hey Jude“ (Beatles)."
+    },
+    {
+      "id": "core.music.m37",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 45,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "A3",
+      "semitones": 8,
+      "direction": "up",
+      "explanation": "Kleine Sexte aufwärts (8 Halbtöne). Eselsbrücke: „The Entertainer“ (Sprung nach dem Auftakt d–dis–e hinauf zum c)."
+    },
+    {
+      "id": "core.music.m38",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 45,
+      "prompt": "Welches Intervall hörst du?",
+      "root": "F#4",
+      "semitones": 4,
+      "direction": "down",
+      "explanation": "Große Terz abwärts (4 Halbtöne). Eselsbrücke: „Swing Low, Sweet Chariot“."
+    },
+    {
+      "id": "core.music.m39",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 45,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "B3",
+      "chord": "dim/0",
+      "options": [
+        "major/0",
+        "minor/0",
+        "dim/0",
+        "aug/0"
+      ],
+      "explanation": "Verminderter Dreiklang auf h in Grundstellung: h – d – f (zwei kleine Terzen übereinander)."
+    },
+    {
+      "id": "core.music.m40",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 45,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "Ab3",
+      "chord": "aug/0",
+      "options": [
+        "major/0",
+        "minor/0",
+        "dim/0",
+        "aug/0"
+      ],
+      "explanation": "Übermäßiger Dreiklang auf as in Grundstellung: as – c – e (zwei große Terzen übereinander)."
+    },
+    {
+      "id": "core.music.m41",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 45,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "Eb4",
+      "chord": "major/0",
+      "options": [
+        "major/0",
+        "minor/0",
+        "dim/0",
+        "aug/0"
+      ],
+      "explanation": "Dur-Dreiklang Es-Dur in Grundstellung: es – g – b (große Terz unten, kleine Terz oben)."
+    },
+    {
+      "id": "core.music.m42",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 45,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "F#4",
+      "chord": "minor/0",
+      "options": [
+        "major/0",
+        "minor/0",
+        "dim/0",
+        "aug/0"
+      ],
+      "explanation": "Moll-Dreiklang fis-Moll in Grundstellung: fis – a – cis (kleine Terz unten, große Terz oben)."
+    },
+    {
+      "id": "core.music.m43",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 45,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "F4",
+      "chord": "major/1",
+      "options": [
+        "major/0",
+        "major/1",
+        "major/2"
+      ],
+      "explanation": "Dur-Dreiklang F-Dur als Sextakkord (1. Umkehrung): a – c – f. Die Terz a liegt im Bass, der Grundton f liegt oben."
+    },
+    {
+      "id": "core.music.m44",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 45,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "C4",
+      "chord": "minor/2",
+      "options": [
+        "minor/0",
+        "minor/1",
+        "minor/2"
+      ],
+      "explanation": "Moll-Dreiklang c-Moll als Quartsextakkord (2. Umkehrung): g – c – es. Die Quinte g liegt im Bass, der Grundton c liegt in der Mitte."
+    },
+    {
+      "id": "core.music.m45",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_hear",
+      "timeLimitSec": 45,
+      "prompt": "Welchen Rhythmus hast du gehört?",
+      "rhythm": "q. e q q",
+      "time": "4/4",
+      "tempo": 80,
+      "options": [
+        "q q. e q",
+        "q. e q q",
+        "q e e q q",
+        "q q q. e"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Punktierte Viertel (1½ Schläge) auf 1, die Achtel auf „2 und“, dann Viertel auf 3 und 4."
+    },
+    {
+      "id": "core.music.m46",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_hear",
+      "timeLimitSec": 45,
+      "prompt": "Welchen Rhythmus hast du gehört?",
+      "rhythm": "q rq q",
+      "time": "3/4",
+      "tempo": 92,
+      "options": [
+        "q q q",
+        "rq q q",
+        "q rq q",
+        "q q rq"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Schlag auf 1, auf 2 eine Viertelpause, dann wieder ein Schlag auf 3."
+    },
+    {
+      "id": "core.music.m47",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_hear",
+      "timeLimitSec": 45,
+      "prompt": "Welchen Rhythmus hast du gehört?",
+      "rhythm": "e e e e q q",
+      "time": "4/4",
+      "tempo": 100,
+      "options": [
+        "q q e e e e",
+        "e e q e e q",
+        "q e e e e q",
+        "e e e e q q"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Vier Achtel auf 1 und 2 („1 und 2 und“), dann Viertel auf 3 und 4."
+    },
+    {
+      "id": "core.music.m48",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_read",
+      "timeLimitSec": 45,
+      "prompt": "Welcher der vier Rhythmen ist notiert?",
+      "rhythm": "h. e e",
+      "time": "4/4",
+      "tempo": 84,
+      "options": [
+        "h. e e",
+        "h. q",
+        "h e e q",
+        "q. e h"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Punktierte Halbe (3 Schläge) auf 1–3, dann zwei Achtel auf „4 und“."
+    },
+    {
+      "id": "core.music.m49",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_read",
+      "timeLimitSec": 45,
+      "prompt": "Welcher der vier Rhythmen ist notiert?",
+      "rhythm": "e q e",
+      "time": "2/4",
+      "tempo": 78,
+      "options": [
+        "e e q",
+        "e q e",
+        "q e e",
+        "e e e e"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Synkope: Achtel auf 1, Viertel auf „1 und“ (über den Schlag 2 hinweg), Achtel auf „2 und“."
+    },
+    {
+      "id": "core.music.m50",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_read",
+      "timeLimitSec": 45,
+      "prompt": "Welcher der vier Rhythmen ist notiert?",
+      "rhythm": "q. e q",
+      "time": "3/4",
+      "tempo": 86,
+      "options": [
+        "q q. e",
+        "q e e q",
+        "q. e q",
+        "h e e"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Punktierte Viertel auf 1, Achtel auf „2 und“, Viertel auf 3."
+    },
+    {
+      "id": "core.music.m51",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_dictation",
+      "timeLimitSec": 75,
+      "prompt": "Notiere den Rhythmus, den du hörst.",
+      "rhythm": "q. e h",
+      "time": "4/4",
+      "tempo": 76,
+      "explanation": "Punktierte Viertel auf 1, Achtel auf „2 und“, halbe Note auf 3–4."
+    },
+    {
+      "id": "core.music.m52",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_dictation",
+      "timeLimitSec": 75,
+      "prompt": "Notiere den Rhythmus, den du hörst.",
+      "rhythm": "e e q q | q. e q",
+      "time": "3/4",
+      "tempo": 90,
+      "explanation": "Takt 1: zwei Achtel, zwei Viertel. Takt 2: punktierte Viertel, Achtel auf „2 und“, Viertel auf 3."
+    },
+    {
+      "id": "core.music.m53",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "scales",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zwischen welchen Stufen einer Dur-Tonleiter liegen die Halbtonschritte?",
+      "options": [
+        "2–3 und 5–6",
+        "3–4 und 6–7",
+        "3–4 und 7–8",
+        "4–5 und 7–8"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In jeder Durtonleiter liegen die Halbtöne zwischen 3. und 4. sowie 7. und 8. Stufe – in C-Dur e–f und h–c."
+    },
+    {
+      "id": "core.music.m54",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Intervall ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "D4 B4"
+      },
+      "options": [
+        "große Sexte",
+        "kleine Sexte",
+        "reine Quinte",
+        "kleine Septime"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "d' bis h' umfasst sechs Stufen und 9 Halbtöne: große Sexte. Eselsbrücke aufwärts: „My Bonnie Is Over the Ocean“."
+    },
+    {
+      "id": "core.music.m55",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Intervall ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C4 Bb4"
+      },
+      "options": [
+        "große Septime",
+        "kleine Septime",
+        "große Sexte",
+        "Oktave"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "c' bis b' sind sieben Stufen, aber nur 10 Halbtöne: kleine Septime. Eselsbrücke aufwärts: „Somewhere“ aus „West Side Story“ („There's a place …“)."
+    },
+    {
+      "id": "core.music.m56",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Intervall ist das Komplementärintervall der großen Terz?",
+      "options": [
+        "große Sexte",
+        "reine Quinte",
+        "kleine Sexte",
+        "kleine Terz"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Komplementärintervalle ergänzen sich zur Oktave: 4 + 8 = 12 Halbtöne, und aus groß wird klein (3 + 6 = 9). Eselsbrücke große Terz aufwärts: „Oh When the Saints“."
+    },
+    {
+      "id": "core.music.m57",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Stellung steht dieser C-Dur-Dreiklang?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "E4+G4+C5"
+      },
+      "options": [
+        "Grundstellung",
+        "Quartsextakkord (2. Umkehrung)",
+        "Septakkord",
+        "Sextakkord (1. Umkehrung)"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Terz e liegt im Bass, darüber g und c: Zwischen Bass und Grundton liegt eine Sexte – daher „Sextakkord“."
+    },
+    {
+      "id": "core.music.m58",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Stellung steht dieser C-Dur-Dreiklang?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "G4+C5+E5"
+      },
+      "options": [
+        "Quartsextakkord (2. Umkehrung)",
+        "Sextakkord (1. Umkehrung)",
+        "Grundstellung",
+        "Septakkord"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Quinte g liegt im Bass; über ihr stehen die Quarte c und die Sexte e – daher „Quartsextakkord“."
+    },
+    {
+      "id": "core.music.m59",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Dreiklang ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "B4+D5+F5"
+      },
+      "options": [
+        "Molldreiklang",
+        "verminderter Dreiklang",
+        "Durdreiklang",
+        "übermäßiger Dreiklang"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "h–d–f besteht aus zwei kleinen Terzen; die Rahmenquinte h–f ist vermindert (6 Halbtöne)."
+    },
+    {
+      "id": "core.music.m60",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Dreiklang ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C4+E4+G#4"
+      },
+      "options": [
+        "Durdreiklang",
+        "verminderter Dreiklang",
+        "übermäßiger Dreiklang",
+        "Molldreiklang"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "c–e–gis besteht aus zwei großen Terzen; die Quinte c–gis ist übermäßig (8 Halbtöne)."
+    },
+    {
+      "id": "core.music.m61",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welcher Stufe einer Durtonleiter steht der leitereigene verminderte Dreiklang?",
+      "options": [
+        "II",
+        "III",
+        "VI",
+        "VII"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In C-Dur ist h–d–f der einzige verminderte Dreiklang. Die Stufen II, III und VI tragen Molldreiklänge."
+    },
+    {
+      "id": "core.music.m62",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchen Tönen besteht der Dominantseptakkord in C-Dur?",
+      "options": [
+        "g – h – d – f",
+        "g – h – d – fis",
+        "c – e – g – b",
+        "f – a – c – es"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Er baut auf der V. Stufe (g) auf: Durdreiklang g–h–d plus kleine Septime f. Das h ist der Leitton zu c."
+    },
+    {
+      "id": "core.music.m63",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "scales",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Tonleiter ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "A4/q B4/q C5/q D5/q E5/q F5/q G#5/q A5/q"
+      },
+      "options": [
+        "a-Moll natürlich",
+        "a-Moll melodisch",
+        "a-Moll harmonisch",
+        "A-Dur"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Nur die 7. Stufe ist erhöht (gis), die 6. Stufe f bleibt: harmonisches Moll mit dem typischen Schritt f–gis."
+    },
+    {
+      "id": "core.music.m64",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "scales",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Töne bilden die Dur-Pentatonik auf c?",
+      "options": [
+        "c – d – f – g – a",
+        "c – e – f – g – h",
+        "c – d – e – f – g",
+        "c – d – e – g – a"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Dur-Pentatonik lässt die 4. und 7. Stufe weg (f und h) – dadurch hat sie keine Halbtonschritte."
+    },
+    {
+      "id": "core.music.m65",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "scales",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus wie vielen verschiedenen Tönen besteht eine Ganztonleiter?",
+      "options": [
+        "6",
+        "7",
+        "5",
+        "8"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sechs Ganztonschritte zu je 2 Halbtönen füllen genau die Oktave (6 × 2 = 12), z. B. c–d–e–fis–gis–ais–c."
+    },
+    {
+      "id": "core.music.m66",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "circle_of_fifths",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Tonart ist die Paralleltonart von Es-Dur?",
+      "options": [
+        "es-Moll",
+        "c-Moll",
+        "g-Moll",
+        "f-Moll"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Mollparallele liegt eine kleine Terz unter dem Durgrundton: es → c. Beide haben drei b (b, es, as)."
+    },
+    {
+      "id": "core.music.m67",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "circle_of_fifths",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele b-Vorzeichen hat As-Dur?",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Gegen den Uhrzeigersinn kommt pro Quinte ein b dazu: F (1), B (2), Es (3), As (4) – b, es, as, des."
+    },
+    {
+      "id": "core.music.m68",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "circle_of_fifths",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Durtonart hat diese Vorzeichen?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "key": -2,
+        "notes": "rw"
+      },
+      "options": [
+        "F-Dur",
+        "Es-Dur",
+        "D-Dur",
+        "B-Dur"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Zwei b (b und es) stehen für B-Dur bzw. seine Parallele g-Moll. Faustregel: Das vorletzte b nennt die Durtonart."
+    },
+    {
+      "id": "core.music.m69",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "cadence",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Akkordfolge ist die kleine Kadenz in F-Dur?",
+      "options": [
+        "F – C – B – F",
+        "F – B – C – F",
+        "F – G – C – F",
+        "F – B – Es – F"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Stufen I–IV–V–I: Tonika F-Dur, Subdominante B-Dur (b–d–f), Dominante C-Dur (c–e–g), zurück nach F-Dur."
+    },
+    {
+      "id": "core.music.m70",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "cadence",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Bewegungsart zeigen Ober- und Unterstimme hier?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "E4+C5/h D4+D5/h"
+      },
+      "options": [
+        "Gleichbewegung",
+        "Seitenbewegung",
+        "Gegenbewegung",
+        "Parallelbewegung"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Unterstimme fällt (e' → d'), die Oberstimme steigt (c'' → d''): Die Stimmen bewegen sich in entgegengesetzte Richtungen."
+    },
+    {
+      "id": "core.music.m71",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "cadence",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Bewegungsart zeigen Ober- und Unterstimme hier?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C4+G4/h C4+A4/h"
+      },
+      "options": [
+        "Gegenbewegung",
+        "Gleichbewegung",
+        "Parallelbewegung",
+        "Seitenbewegung"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Unterstimme bleibt auf c' liegen, nur die Oberstimme bewegt sich (g' → a'): Seitenbewegung."
+    },
+    {
+      "id": "core.music.m72",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "cadence",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Lage steht dieser C-Dur-Akkord? (Maßgeblich ist der oberste Ton.)",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C4+G4+C5+E5"
+      },
+      "options": [
+        "Terzlage",
+        "Oktavlage",
+        "Quintlage",
+        "Sextlage"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Lage richtet sich nach dem Ton in der Oberstimme: Hier liegt die Terz e oben, also Terzlage."
+    },
+    {
+      "id": "core.music.m73",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "scales",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Tonleiter besteht ausschließlich aus Halbtonschritten?",
+      "options": [
+        "die Ganztonleiter",
+        "die chromatische Tonleiter",
+        "die Pentatonik",
+        "harmonisches Moll"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die chromatische Tonleiter enthält alle 12 Töne der Oktave im Halbtonabstand. Die Ganztonleiter hat nur Ganztöne, die Pentatonik gar keine Halbtöne."
+    },
+    {
+      "id": "core.music.m74",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "cadence",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wann steht ein vierstimmiger Akkord in enger Lage?",
+      "options": [
+        "Wenn der Grundton im Bass liegt",
+        "Wenn Sopran und Bass höchstens eine Oktave auseinanderliegen",
+        "Wenn zwischen benachbarten Oberstimmen kein weiterer Akkordton Platz hat",
+        "Wenn die Terz verdoppelt ist"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Enge Lage: Sopran, Alt und Tenor liegen so dicht wie möglich (innerhalb einer Oktave). Passt zwischen zwei Oberstimmen noch ein Akkordton, ist es weite Lage."
+    },
+    {
+      "id": "core.music.m75",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "cadence",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Stimmführungsfehler liegt hier vor?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C4+G4/h D4+A4/h"
+      },
+      "options": [
+        "Oktavparallele",
+        "verdeckte Quinte",
+        "Quintparallele",
+        "Terzparallele"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "c'–g' geht nach d'–a': Beide Stimmen bilden nacheinander eine reine Quinte in Gleichbewegung – eine verbotene Quintparallele."
+    },
+    {
+      "id": "core.music.m76",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "cadence",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Ton ist in G-Dur der Leitton, und wohin wird er in der Kadenz geführt?",
+      "options": [
+        "f, abwärts nach e",
+        "fis, abwärts nach e",
+        "d, aufwärts nach g",
+        "fis, aufwärts nach g"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die 7. Stufe von G-Dur ist fis; sie liegt einen Halbton unter dem Grundton und strebt aufwärts nach g."
+    },
+    {
+      "id": "core.music.m77",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "history_epochs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die für den Barock typische Bassstimme, über der die Akkorde nach Ziffern improvisiert werden?",
+      "options": [
+        "Generalbass (Basso continuo)",
+        "Cantus firmus",
+        "Bordun",
+        "Ostinato"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Generalbass prägte die Musik von etwa 1600 bis 1750 so sehr, dass man den Barock auch „Generalbasszeitalter“ nennt."
+    },
+    {
+      "id": "core.music.m78",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "history_epochs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Zeitraum entspricht ungefähr der Epoche der Romantik?",
+      "options": [
+        "Etwa 1600–1750",
+        "Etwa 1820–1900",
+        "Etwa 1750–1820",
+        "Etwa 1430–1600"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Romantik schließt an die Wiener Klassik an und reicht bis zur Wende zum 20. Jahrhundert."
+    },
+    {
+      "id": "core.music.m79",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "history_epochs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Gattung entstand um 1600 in Florenz?",
+      "options": [
+        "Die Sinfonie",
+        "Das Streichquartett",
+        "Die Oper",
+        "Die Klaviersonate"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Im Kreis der Florentiner Camerata entstanden um 1600 die ersten Opern; Sinfonie und Streichquartett sind Gattungen der Klassik."
+    },
+    {
+      "id": "core.music.m80",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "history_epochs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Joseph Haydn gilt als „Vater“ welcher beiden Gattungen?",
+      "options": [
+        "Oper und Operette",
+        "Kantate und Passion",
+        "Lied und Ballade",
+        "Sinfonie und Streichquartett"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Haydn schrieb über 100 Sinfonien und knapp 70 Streichquartette und formte beide Gattungen zu ihrer klassischen Gestalt."
+    },
+    {
+      "id": "core.music.m81",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Komponist gilt als Inbegriff des römischen A-cappella-Stils und schrieb die „Missa Papae Marcelli“?",
+      "options": [
+        "Giovanni Pierluigi da Palestrina",
+        "Orlando di Lasso",
+        "Claudio Monteverdi",
+        "Josquin des Prez"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Palestrina (um 1525–1594) wirkte in Rom; sein ausgewogener, textverständlicher Satz galt lange als Vorbild der Kirchenmusik."
+    },
+    {
+      "id": "core.music.m82",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "An welchem Hof wirkte Orlando di Lasso von 1556 bis zu seinem Tod 1594?",
+      "options": [
+        "In Wien",
+        "In München",
+        "In Dresden",
+        "In Prag"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Lasso kam 1556 an den Wittelsbacher Hof nach München und leitete dort ab etwa 1563 die Hofkapelle."
+    },
+    {
+      "id": "core.music.m83",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Komponist schrieb mit „L'Orfeo“ (1607) eine der ersten bedeutenden Opern?",
+      "options": [
+        "Giovanni Pierluigi da Palestrina",
+        "Antonio Vivaldi",
+        "Claudio Monteverdi",
+        "Carlo Gesualdo"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Monteverdi steht am Übergang von der Renaissance zum Barock; „L'Orfeo“ wurde 1607 in Mantua aufgeführt."
+    },
+    {
+      "id": "core.music.m84",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt war Heinrich Schütz über fünf Jahrzehnte Hofkapellmeister?",
+      "options": [
+        "München",
+        "Leipzig",
+        "Wien",
+        "Dresden"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Schütz (1585–1672), der bedeutendste deutsche Komponist vor Bach, leitete die kursächsische Hofkapelle in Dresden."
+    },
+    {
+      "id": "core.music.m85",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Als Virtuose auf welchem Instrument war Anton Bruckner berühmt?",
+      "options": [
+        "Orgel",
+        "Violine",
+        "Klavier",
+        "Horn"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bruckner war Organist in St. Florian und am Linzer Dom und feierte als Orgelimprovisator Erfolge in Paris und London."
+    },
+    {
+      "id": "core.music.m86",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt wurde Carl Orff geboren, in der er auch überwiegend wirkte?",
+      "options": [
+        "Nürnberg",
+        "München",
+        "Augsburg",
+        "Regensburg"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Orff (1895–1982) war gebürtiger Münchner; neben der „Carmina Burana“ prägte er mit dem „Orff-Schulwerk“ die Musikpädagogik."
+    },
+    {
+      "id": "core.music.m87",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Komponist aus Estland ist für seinen „Tintinnabuli“-Stil bekannt?",
+      "options": [
+        "Eric Whitacre",
+        "John Rutter",
+        "Arvo Pärt",
+        "Ola Gjeilo"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Arvo Pärt (geb. 1935) entwickelte den glockenartigen Tintinnabuli-Stil; Whitacre ist Amerikaner, Rutter Engländer, Gjeilo Norweger."
+    },
+    {
+      "id": "core.music.m88",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher US-amerikanische Komponist wurde mit seinen im Internet zusammengeschnittenen „Virtual Choirs“ bekannt?",
+      "options": [
+        "John Rutter",
+        "Arvo Pärt",
+        "Karl Jenkins",
+        "Eric Whitacre"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Eric Whitacre (geb. 1970) ließ ab 2010 tausende Sänger einzeln per Video aufnehmen und zu einem Chor zusammenfügen, z. B. bei „Lux aurumque“."
+    },
+    {
+      "id": "core.music.m89",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ist ein Madrigal?",
+      "options": [
+        "Ein weltliches mehrstimmiges Vokalstück, vor allem der Renaissance",
+        "Eine lateinische Messe für Männerchor",
+        "Ein Orgelvorspiel zum Choral",
+        "Ein einstimmiges Kinderlied"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Madrigal blühte im 16. Jahrhundert in Italien und England und vertont meist Liebesgedichte; Meister waren z. B. Monteverdi und Gesualdo."
+    },
+    {
+      "id": "core.music.m90",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer vollendete Mozarts unvollendetes Requiem?",
+      "options": [
+        "Antonio Salieri",
+        "Franz Xaver Süßmayr",
+        "Michael Haydn",
+        "Johann Nepomuk Hummel"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mozarts Witwe Constanze ließ das Requiem vervollständigen; die übliche Fassung stammt von seinem Schüler Franz Xaver Süßmayr. Zuvor hatte bereits Joseph Eybler einige Sätze bearbeitet."
+    },
+    {
+      "id": "core.music.m91",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Oratorium stammt das Doppelquartett „Denn er hat seinen Engeln befohlen über dir“?",
+      "options": [
+        "Paulus",
+        "Die Schöpfung",
+        "Elias",
+        "Messiah"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das achtstimmige Stück steht in Mendelssohns „Elias“ (1846); der Text stammt aus Psalm 91."
+    },
+    {
+      "id": "core.music.m92",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ist das Besondere am Text von Brahms' „Ein deutsches Requiem“?",
+      "options": [
+        "Es ist ganz ohne Chor komponiert",
+        "Der Text stammt aus Goethes „Faust“",
+        "Es ist eine Totenmesse auf Italienisch",
+        "Brahms vertonte deutsche Bibelstellen statt des lateinischen Messtextes"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Brahms stellte die Texte selbst aus der Lutherbibel zusammen; sie trösten die Hinterbliebenen („Selig sind, die da Leid tragen“)."
+    },
+    {
+      "id": "core.music.m93",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Komponist schrieb die Motette „Locus iste“?",
+      "options": [
+        "Anton Bruckner",
+        "Wolfgang Amadeus Mozart",
+        "Giovanni Pierluigi da Palestrina",
+        "Max Reger"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bruckners vierstimmige A-cappella-Motette „Locus iste“ (1869) gehört zum Standardrepertoire vieler Kirchenchöre."
+    },
+    {
+      "id": "core.music.m94",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer vertonte Heinrich Heines „Ich weiß nicht, was soll es bedeuten“ zum bekannten Volkslied „Die Loreley“?",
+      "options": [
+        "Franz Schubert",
+        "Friedrich Silcher",
+        "Johannes Brahms",
+        "Felix Mendelssohn Bartholdy"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Friedrich Silcher (1789–1860) war Universitätsmusikdirektor in Tübingen; seine Volksliedsätze sind bis heute Grundstock vieler Männer- und Gemischter Chöre."
+    },
+    {
+      "id": "core.music.m95",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Land stammt John Rutter, der Komponist von „Look at the world“?",
+      "options": [
+        "USA",
+        "Irland",
+        "England",
+        "Kanada"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "John Rutter (geb. 1945) ist Engländer und gründete die Cambridge Singers; seine Chorwerke sind weltweit beliebt."
+    },
+    {
+      "id": "core.music.m96",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Josef Gabriel Rheinberger, Komponist des „Abendlieds“ („Bleib bei uns“), stammte aus …",
+      "options": [
+        "der Schweiz",
+        "Tirol",
+        "Oberbayern",
+        "Liechtenstein"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Rheinberger wurde 1839 in Vaduz geboren und wirkte als Professor und Hofkapellmeister in München."
+    },
+    {
+      "id": "core.music.m97",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Woher stammen die Texte von Orffs „Carmina Burana“?",
+      "options": [
+        "Aus einer mittelalterlichen Handschrift aus dem Kloster Benediktbeuern",
+        "Aus dem Gotteslob",
+        "Aus Gedichten Goethes",
+        "Aus dem Alten Testament"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Burana“ bedeutet „aus Beuern“: Die Liedersammlung des 13. Jahrhunderts wurde 1803 im oberbayerischen Kloster Benediktbeuern gefunden."
+    },
+    {
+      "id": "core.music.m98",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt wurde Händels „Messiah“ 1742 uraufgeführt?",
+      "options": [
+        "London",
+        "Dublin",
+        "Halle",
+        "Hamburg"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Uraufführung fand am 13. April 1742 in Dublin als Wohltätigkeitskonzert statt; London folgte 1743."
+    },
+    {
+      "id": "core.music.m99",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bezeichnete man im 19. Jahrhundert als „Liederkranz“ oder „Liedertafel“?",
+      "options": [
+        "Einen Zyklus von Kunstliedern",
+        "Ein Schulliederbuch",
+        "Einen Gesangverein, oft einen Männerchor",
+        "Eine Form der Volkstanzmusik"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ab der Gründung der Berliner Liedertafel 1809 entstanden überall Männergesangvereine; ein Liederzyklus heißt dagegen „Liederkreis“."
+    },
+    {
+      "id": "core.music.m100",
+      "difficulty": "medium",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Von wem stammt der Text des Abendlieds „Der Mond ist aufgegangen“?",
+      "options": [
+        "Johann Wolfgang von Goethe",
+        "Joseph von Eichendorff",
+        "Paul Gerhardt",
+        "Matthias Claudius"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Matthias Claudius veröffentlichte das Gedicht Ende der 1770er-Jahre; die bekannte Melodie schrieb Johann Abraham Peter Schulz (1790)."
+    },
+    {
+      "id": "core.music.h01",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "notation_treble",
+      "type": "single_choice",
+      "timeLimitSec": 35,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C6"
+      },
+      "options": [
+        "c'''",
+        "a''",
+        "e'''",
+        "h''"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Über dem Violinschlüssel: erste Hilfslinie a'', darüber h'', zweite Hilfslinie c'''."
+    },
+    {
+      "id": "core.music.h02",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "notation_bass",
+      "type": "single_choice",
+      "timeLimitSec": 35,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "bass",
+        "notes": "C2"
+      },
+      "options": [
+        "E",
+        "D",
+        "C",
+        "c"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Unter dem Bassschlüssel: erste Hilfslinie großes E, darunter D, zweite Hilfslinie großes C – zwei Oktaven unter c'."
+    },
+    {
+      "id": "core.music.h03",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "notation_treble",
+      "type": "single_choice",
+      "timeLimitSec": 35,
+      "prompt": "Welcher Ton ist das?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "F##4"
+      },
+      "options": [
+        "fis'",
+        "gis'",
+        "fes'",
+        "fisis'"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Doppelkreuz (ein kleines x) erhöht um zwei Halbtöne; der Name bekommt „-isis“: fisis'. Es klingt wie g', heißt aber anders."
+    },
+    {
+      "id": "core.music.h04",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "notation_keys",
+      "type": "single_choice",
+      "timeLimitSec": 35,
+      "prompt": "Welche Dur-Tonart hat diese Vorzeichnung?",
+      "figure": {
+        "kind": "staff",
+        "clef": "bass",
+        "key": 4,
+        "notes": "rw"
+      },
+      "options": [
+        "A-Dur",
+        "E-Dur",
+        "H-Dur",
+        "D-Dur"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Vier Kreuze (fis, cis, gis, dis) stehen für E-Dur bzw. cis-Moll. Einen Halbton über dem letzten Kreuz (dis) liegt der Grundton e."
+    },
+    {
+      "id": "core.music.h05",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "notation_keys",
+      "type": "single_choice",
+      "timeLimitSec": 35,
+      "prompt": "Welche Moll-Tonart hat diese Vorzeichnung?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "key": -5,
+        "notes": "rw"
+      },
+      "options": [
+        "b-Moll",
+        "f-Moll",
+        "es-Moll",
+        "g-Moll"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Fünf ♭ (b, es, as, des, ges) stehen für Des-Dur. Die parallele Molltonart liegt eine kleine Terz tiefer: b-Moll."
+    },
+    {
+      "id": "core.music.h06",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "notation_values",
+      "type": "single_choice",
+      "timeLimitSec": 35,
+      "prompt": "Welche einzelne Pause vervollständigt diesen 4/4-Takt?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "time": "4/4",
+        "notes": "C5/h G4/q."
+      },
+      "options": [
+        "Viertelpause",
+        "Sechzehntelpause",
+        "Achtelpause",
+        "Halbe Pause"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Halbe (2 Viertel) + punktierte Viertel (1½ Viertel) = 3½ Viertel. Es fehlt ein halbes Viertel, also eine Achtelpause."
+    },
+    {
+      "id": "core.music.h07",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "terms_dynamics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was bedeutet „morendo“?",
+      "options": [
+        "drängend schneller werdend",
+        "plötzlich laut",
+        "mit vollem Klang",
+        "ersterbend – leiser und meist langsamer werdend"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„morendo“ heißt „sterbend“: Der Klang verlischt allmählich, meist verbunden mit einem Nachlassen des Tempos."
+    },
+    {
+      "id": "core.music.h08",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "terms_tempo",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was bedeutet „stringendo“?",
+      "options": [
+        "zurückhaltend, langsamer werdend",
+        "drängend, schneller werdend",
+        "gebunden",
+        "mit gedämpfter Stimme"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„stringere“ heißt „zusammenschnüren“: Das Tempo zieht drängend an, oft mit wachsender Spannung."
+    },
+    {
+      "id": "core.music.h09",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "terms_tempo",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was bedeutet „meno mosso“?",
+      "options": [
+        "weniger bewegt, also langsamer",
+        "bewegter, also schneller",
+        "ohne Bewegung, ganz still",
+        "im gleichen Tempo"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„meno“ heißt „weniger“, „mosso“ „bewegt“. Das Gegenteil ist „più mosso“ (bewegter, schneller)."
+    },
+    {
+      "id": "core.music.h10",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "terms_expression",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was bedeutet „sotto voce“?",
+      "options": [
+        "mit voller Stimme",
+        "nur von den Unterstimmen gesungen",
+        "mit gedämpfter Stimme, halblaut",
+        "eine Oktave tiefer"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„sotto voce“ heißt „unter der Stimme“: zurückgenommen, gedämpft, wie beiseite gesprochen."
+    },
+    {
+      "id": "core.music.h11",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "terms_expression",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was bedeutet „D.S. al Coda“?",
+      "options": [
+        "Von Anfang an bis zum Wort „Fine“",
+        "Zurück zum Segno und bis zum Ende durchsingen",
+        "Die Coda zweimal singen",
+        "Zurück zum Segno, dann beim Coda-Zeichen in die Coda springen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Man springt zum Segno-Zeichen zurück, singt bis zum Hinweis „al Coda“ bzw. zum Coda-Zeichen (Kreis mit Kreuz) und springt dann in den Schlussteil, die Coda."
+    },
+    {
+      "id": "core.music.h12",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "terms_expression",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was bedeutet „attacca“ am Ende eines Satzes?",
+      "options": [
+        "Den letzten Ton scharf betonen",
+        "Ohne Pause sofort weiter zum nächsten Satz",
+        "Den Schluss wiederholen",
+        "Den nächsten Satz leise beginnen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„attacca“ heißt „schließe an“: Der nächste Satz folgt unmittelbar, ohne die übliche Pause."
+    },
+    {
+      "id": "core.music.h13",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 50,
+      "prompt": "Welches Intervall erklingt hier zusammen?",
+      "root": "C4",
+      "semitones": 6,
+      "direction": "harmonic",
+      "explanation": "Tritonus (6 Halbtöne), beide Töne gleichzeitig. Eselsbrücke (nacheinander aufwärts gesungen): „Maria“ aus der „West Side Story“ („Ma-ri-…“)."
+    },
+    {
+      "id": "core.music.h14",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 50,
+      "prompt": "Welches Intervall erklingt hier zusammen?",
+      "root": "G3",
+      "semitones": 10,
+      "direction": "harmonic",
+      "explanation": "Kleine Septime (10 Halbtöne), beide Töne gleichzeitig. Eselsbrücke (nacheinander aufwärts gesungen): „Somewhere“ aus der „West Side Story“ („There's a place …“)."
+    },
+    {
+      "id": "core.music.h15",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 50,
+      "prompt": "Welches Intervall erklingt hier zusammen?",
+      "root": "E4",
+      "semitones": 8,
+      "direction": "harmonic",
+      "explanation": "Kleine Sexte (8 Halbtöne), beide Töne gleichzeitig. Eselsbrücke (nacheinander aufwärts gesungen): „The Entertainer“ (Sprung nach dem Auftakt d–dis–e hinauf zum c)."
+    },
+    {
+      "id": "core.music.h16",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 50,
+      "prompt": "Welches Intervall erklingt hier zusammen?",
+      "root": "D4",
+      "semitones": 11,
+      "direction": "harmonic",
+      "explanation": "Große Septime (11 Halbtöne), beide Töne gleichzeitig – sehr scharf, fast wie eine Oktave, der ein Halbton fehlt. Merke: Grundton und Leitton der Tonleiter (c–h)."
+    },
+    {
+      "id": "core.music.h17",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 50,
+      "prompt": "Welches Intervall erklingt hier zusammen?",
+      "root": "Bb3",
+      "semitones": 9,
+      "direction": "harmonic",
+      "explanation": "Große Sexte (9 Halbtöne), beide Töne gleichzeitig. Eselsbrücke (nacheinander aufwärts gesungen): „Ein Prosit der Gemütlichkeit“ (auch „My Bonnie Is Over the Ocean“)."
+    },
+    {
+      "id": "core.music.h18",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 50,
+      "prompt": "Welches Intervall erklingt hier zusammen?",
+      "root": "B3",
+      "semitones": 1,
+      "direction": "harmonic",
+      "explanation": "Kleine Sekunde (1 Halbton), beide Töne gleichzeitig. Eselsbrücke (nacheinander aufwärts gesungen): das Hai-Motiv aus „Der weiße Hai“."
+    },
+    {
+      "id": "core.music.h19",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "ear_interval",
+      "timeLimitSec": 50,
+      "prompt": "Welches Intervall erklingt hier zusammen?",
+      "root": "F#4",
+      "semitones": 5,
+      "direction": "harmonic",
+      "explanation": "Reine Quarte (5 Halbtöne), beide Töne gleichzeitig. Eselsbrücke (nacheinander aufwärts gesungen): „O Tannenbaum“ (auch „Amazing Grace“)."
+    },
+    {
+      "id": "core.music.h20",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 50,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "E4",
+      "chord": "minor/1",
+      "options": [
+        "major/1",
+        "minor/1",
+        "major/2",
+        "minor/2"
+      ],
+      "explanation": "Moll-Dreiklang e-Moll als Sextakkord (1. Umkehrung): g – h – e. Die Terz g liegt im Bass, der Grundton e liegt oben."
+    },
+    {
+      "id": "core.music.h21",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 50,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "Bb3",
+      "chord": "major/2",
+      "options": [
+        "major/1",
+        "minor/1",
+        "major/2",
+        "minor/2"
+      ],
+      "explanation": "Dur-Dreiklang B-Dur als Quartsextakkord (2. Umkehrung): f – b – d. Die Quinte f liegt im Bass, der Grundton b liegt in der Mitte."
+    },
+    {
+      "id": "core.music.h22",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "ear_chord",
+      "timeLimitSec": 50,
+      "prompt": "Welcher Dreiklang erklingt?",
+      "root": "D4",
+      "chord": "dim/1",
+      "options": [
+        "dim/1",
+        "minor/1",
+        "major/1",
+        "dim/0"
+      ],
+      "explanation": "Verminderter Dreiklang auf d als Sextakkord (1. Umkehrung): f – as – d. Die Terz f liegt im Bass, der Grundton d liegt oben."
+    },
+    {
+      "id": "core.music.h23",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_hear",
+      "timeLimitSec": 50,
+      "prompt": "Welchen Rhythmus hast du gehört?",
+      "rhythm": "e. s e. s q q",
+      "time": "4/4",
+      "tempo": 72,
+      "options": [
+        "e e e. s q q",
+        "e. s e e q q",
+        "s e. s e. q q",
+        "e. s e. s q q"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Zweimal das Paar punktierte Achtel + Sechzehntel (lang–kurz) auf 1 und 2, dann Viertel auf 3 und 4."
+    },
+    {
+      "id": "core.music.h24",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_read",
+      "timeLimitSec": 50,
+      "prompt": "Welcher der vier Rhythmen ist notiert?",
+      "rhythm": "e q e q q",
+      "time": "4/4",
+      "tempo": 80,
+      "options": [
+        "e q e q q",
+        "e e q q q",
+        "q e q e q",
+        "e q q e q"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Synkope: Achtel auf 1, Viertel auf „1 und“, Achtel auf „2 und“, dann Viertel auf 3 und 4."
+    },
+    {
+      "id": "core.music.h25",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_dictation",
+      "timeLimitSec": 90,
+      "prompt": "Notiere den Rhythmus, den du hörst.",
+      "rhythm": "q. e e e q | e q e h",
+      "time": "4/4",
+      "tempo": 84,
+      "explanation": "Takt 1: punktierte Viertel, drei Achtel, Viertel auf 4. Takt 2: Synkope Achtel–Viertel–Achtel, dann halbe Note auf 3–4."
+    },
+    {
+      "id": "core.music.h26",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "rhythm",
+      "type": "rhythm_dictation",
+      "timeLimitSec": 90,
+      "prompt": "Notiere den Rhythmus, den du hörst.",
+      "rhythm": "q. s s q | e. s q q",
+      "time": "3/4",
+      "tempo": 70,
+      "explanation": "Takt 1: punktierte Viertel, zwei Sechzehntel auf „2 und“, Viertel auf 3. Takt 2: punktierte Achtel + Sechzehntel, dann zwei Viertel."
+    },
+    {
+      "id": "core.music.h27",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "scales",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Stufen werden im melodischen Moll aufwärts gegenüber natürlichem Moll erhöht?",
+      "options": [
+        "nur die 7. Stufe",
+        "die 6. und 7. Stufe",
+        "die 3. und 6. Stufe",
+        "nur die 6. Stufe"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Aufwärts erhöht melodisches Moll die 6. und 7. Stufe (a-Moll: fis, gis) – so entfällt der übermäßige Sekundschritt."
+    },
+    {
+      "id": "core.music.h28",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "single_choice",
+      "timeLimitSec": 35,
+      "prompt": "Welches Intervall ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "E4 Bb4"
+      },
+      "options": [
+        "verminderte Quinte",
+        "übermäßige Quarte",
+        "reine Quinte",
+        "kleine Sexte"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "e bis b umfasst fünf Stufen (e–f–g–a–b), aber nur 6 Halbtöne: verminderte Quinte. Klanglich ein Tritonus – Eselsbrücke: „Maria“ aus „West Side Story“."
+    },
+    {
+      "id": "core.music.h29",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "intervals",
+      "type": "single_choice",
+      "timeLimitSec": 35,
+      "prompt": "Welches Intervall ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C4 D#4"
+      },
+      "options": [
+        "kleine Terz",
+        "übermäßige Sekunde",
+        "große Sekunde",
+        "verminderte Terz"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "c–dis umfasst zwei Stufen, aber 3 Halbtöne: übermäßige Sekunde. Sie klingt enharmonisch wie die kleine Terz c–es (Eselsbrücke aufwärts: „Greensleeves“)."
+    },
+    {
+      "id": "core.music.h30",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Aus welchen Tönen besteht der Dominantseptakkord in Es-Dur?",
+      "options": [
+        "b – d – f – a",
+        "as – c – es – g",
+        "b – d – f – as",
+        "b – des – f – as"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die V. Stufe von Es-Dur ist b: Durdreiklang b–d–f plus kleine Septime as. Das d ist der Leitton zu es."
+    },
+    {
+      "id": "core.music.h31",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "chords",
+      "type": "single_choice",
+      "timeLimitSec": 35,
+      "prompt": "Welcher Akkord in welcher Stellung ist hier notiert?",
+      "figure": {
+        "kind": "staff",
+        "clef": "treble",
+        "notes": "C4+F4+A4"
+      },
+      "options": [
+        "a-Moll, Sextakkord",
+        "F-Dur, Sextakkord",
+        "C-Dur, Grundstellung",
+        "F-Dur, Quartsextakkord"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "c–f–a ist der F-Dur-Dreiklang f–a–c mit der Quinte c im Bass – also die 2. Umkehrung (Quartsextakkord)."
+    },
+    {
+      "id": "core.music.h32",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "scales",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie lautet melodisches a-Moll abwärts nach klassischer Lehre?",
+      "options": [
+        "a – g – f – e – d – c – h – a",
+        "a – gis – fis – e – d – c – h – a",
+        "a – gis – f – e – d – c – h – a",
+        "a – g – fis – e – d – c – h – a"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Abwärts werden die Erhöhungen zurückgenommen: Melodisches Moll klingt abwärts wie natürliches Moll."
+    },
+    {
+      "id": "core.music.h33",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "scales",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Zwischen welchen Stufen liegt im harmonischen Moll die übermäßige Sekunde?",
+      "options": [
+        "2. und 3. Stufe",
+        "6. und 7. Stufe",
+        "5. und 6. Stufe",
+        "7. und 8. Stufe"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In harmonischem a-Moll liegt sie zwischen f und gis (3 Halbtöne) – der typisch „orientalische“ Schritt."
+    },
+    {
+      "id": "core.music.h34",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "scales",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Ton unterscheidet dorisch von natürlichem Moll auf demselben Grundton?",
+      "options": [
+        "die kleine Sekunde",
+        "die große Terz",
+        "die große Sexte",
+        "die übermäßige Quarte"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Dorisch auf d (d–e–f–g–a–h–c–d) hat h statt b: eine große Sexte. Die kleine Sekunde kennzeichnet phrygisch, die übermäßige Quarte lydisch."
+    },
+    {
+      "id": "core.music.h35",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "scales",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Kirchentonart entspricht einer Durtonleiter mit kleiner Septime?",
+      "options": [
+        "Lydisch",
+        "Dorisch",
+        "Phrygisch",
+        "Mixolydisch"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Mixolydisch auf g (g–a–h–c–d–e–f–g) ist G-Dur mit f statt fis. Lydisch hätte dagegen eine übermäßige Quarte."
+    },
+    {
+      "id": "core.music.h36",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "circle_of_fifths",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Molltonart hat sechs Kreuze?",
+      "options": [
+        "dis-Moll",
+        "gis-Moll",
+        "cis-Moll",
+        "es-Moll"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sechs Kreuze hat Fis-Dur; dessen Paralleltonart liegt eine kleine Terz tiefer: dis-Moll. gis-Moll hat fünf, cis-Moll vier Kreuze."
+    },
+    {
+      "id": "core.music.h37",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "circle_of_fifths",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Durtonart klingt auf dem Klavier genau wie Fis-Dur (enharmonische Verwechslung)?",
+      "options": [
+        "Fes-Dur",
+        "Ges-Dur",
+        "Des-Dur",
+        "Gis-Dur"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Fis und Ges sind dieselbe Taste. Im Quintenzirkel treffen sich unten Fis-Dur (6 Kreuze) und Ges-Dur (6 b)."
+    },
+    {
+      "id": "core.music.h38",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "cadence",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie löst sich die Septime f des Dominantseptakkords g–h–d–f in den C-Dur-Akkord auf?",
+      "options": [
+        "Aufwärts nach g",
+        "Aufwärts nach fis",
+        "Sie bleibt als f liegen",
+        "Abwärts nach e"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Septime wird stufenweise abwärts geführt (f → e), der Leitton h steigt nach c."
+    },
+    {
+      "id": "core.music.h39",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "history_epochs",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie nennt man die französische Musik des 14. Jahrhunderts um Philippe de Vitry und Guillaume de Machaut?",
+      "options": [
+        "Ars nova",
+        "Ars antiqua",
+        "Seconda pratica",
+        "Notre-Dame-Schule"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Begriff geht auf eine Schrift Philippe de Vitrys zurück; die Ars nova brachte eine verfeinerte Rhythmusnotation. Ars antiqua bezeichnet die Zeit davor."
+    },
+    {
+      "id": "core.music.h40",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "history_epochs",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Leonin und Perotin sind die bekanntesten Vertreter welcher Schule?",
+      "options": [
+        "Franko-flämische Schule",
+        "Notre-Dame-Schule",
+        "Venezianische Schule",
+        "Mannheimer Schule"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Um 1200 entstanden an der Pariser Kathedrale Notre-Dame mehrstimmige Organa – Perotin schrieb sogar vierstimmige."
+    },
+    {
+      "id": "core.music.h41",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "history_epochs",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Komponistengruppe um Johann Stamitz prägte die Vorklassik mit ihrem Orchesterstil?",
+      "options": [
+        "Berliner Schule",
+        "Venezianische Schule",
+        "Mannheimer Schule",
+        "Notre-Dame-Schule"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das kurpfälzische Hoforchester in Mannheim war berühmt für Effekte wie das große Crescendo („Mannheimer Walze“)."
+    },
+    {
+      "id": "core.music.h42",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "history_epochs",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Mit welcher Kompositionstechnik ist die Zweite Wiener Schule um Arnold Schönberg verbunden?",
+      "options": [
+        "Minimal Music",
+        "Tintinnabuli",
+        "Generalbass",
+        "Zwölftontechnik"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Schönberg entwickelte in den 1920er-Jahren die Komposition mit zwölf aufeinander bezogenen Tönen; seine Schüler Berg und Webern übernahmen sie."
+    },
+    {
+      "id": "core.music.h43",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Bei welchem venezianischen Meister studierte der junge Heinrich Schütz ab 1609?",
+      "options": [
+        "Giovanni Gabrieli",
+        "Antonio Vivaldi",
+        "Giovanni Pierluigi da Palestrina",
+        "Orlando di Lasso"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Schütz lernte in Venedig bei Giovanni Gabrieli die mehrchörige Kompositionsweise und veröffentlichte dort 1611 seine italienischen Madrigale."
+    },
+    {
+      "id": "core.music.h44",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "history_composers",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Aus welcher bayerischen Region stammte Max Reger?",
+      "options": [
+        "Allgäu",
+        "Oberpfalz",
+        "Niederbayern",
+        "Unterfranken"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Reger wurde 1873 in Brand in der Oberpfalz geboren und wuchs in Weiden auf; er schrieb viel Orgel- und Chormusik."
+    },
+    {
+      "id": "core.music.h45",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Komponist schrieb das „Mörike-Chorliederbuch“?",
+      "options": [
+        "Max Reger",
+        "Ernst Pepping",
+        "Hugo Distler",
+        "Paul Hindemith"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Hugo Distler (1908–1942) veröffentlichte das Mörike-Chorliederbuch 1939; er gilt als Erneuerer der Chormusik im 20. Jahrhundert."
+    },
+    {
+      "id": "core.music.h46",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer schrieb die freien Dichtungen (Libretto) zu Bachs Matthäus-Passion?",
+      "options": [
+        "Salomo Franck",
+        "Barthold Heinrich Brockes",
+        "Erdmann Neumeister",
+        "Picander"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Picander ist das Pseudonym des Leipziger Dichters Christian Friedrich Henrici; der Bibeltext stammt aus Matthäus 26–27."
+    },
+    {
+      "id": "core.music.h47",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welchen Anlass schrieb Anton Bruckner 1869 die Motette „Locus iste“?",
+      "options": [
+        "Die Weihe der Votivkapelle des Neuen Doms in Linz",
+        "Die Einweihung des Wiener Stephansdoms",
+        "Sein Begräbnis in St. Florian",
+        "Die Krönung Kaiser Franz Josephs"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Locus iste a Deo factus est“ („Dieser Ort ist von Gott geschaffen“) ist ein Text zur Kirchweihe – passend zur Weihe der Votivkapelle in Linz."
+    },
+    {
+      "id": "core.music.h48",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Auf welcher Dichtung beruht neben der Bibel das Libretto zu Haydns „Schöpfung“?",
+      "options": [
+        "Dantes „Göttliche Komödie“",
+        "Miltons „Das verlorene Paradies“",
+        "Klopstocks „Messias“",
+        "Goethes „Faust“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das englische Libretto nach Genesis, Psalmen und John Miltons „Paradise Lost“ übertrug Gottfried van Swieten ins Deutsche."
+    },
+    {
+      "id": "core.music.h49",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Für welche Besetzung schrieb Bach seine Motette „Singet dem Herrn ein neues Lied“?",
+      "options": [
+        "Vierstimmigen Chor mit Orchester",
+        "Fünfstimmigen Chor",
+        "Zwei vierstimmige Chöre",
+        "Dreistimmigen Frauenchor"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "BWV 225 ist doppelchörig; die beiden Chöre wechseln sich ab und verschmelzen in der Schlussfuge „Alles, was Odem hat“."
+    },
+    {
+      "id": "core.music.h50",
+      "difficulty": "hard",
+      "category": "music",
+      "subcategory": "literature_choir",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Stadt wurde 1862 der Deutsche Sängerbund gegründet?",
+      "options": [
+        "Nürnberg",
+        "Frankfurt am Main",
+        "Stuttgart",
+        "Coburg"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Deutsche Sängerbund entstand 1862 in Coburg als Dachverband der Gesangvereine; 2005 ging er im Deutschen Chorverband auf."
+    }
+  ]
+}
