@@ -23,6 +23,8 @@
     "map.json",
     "flags.json",
     "traffic.json",
-    "music.json"
+    "music.json",
+    "bodymind.json",
+    "pokemon.json"
   ]
 }
