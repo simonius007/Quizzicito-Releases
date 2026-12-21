@@ -2332,7 +2332,7 @@
       "subcategory": "deduction",
       "type": "single_choice",
       "timeLimitSec": 120,
-      "prompt": "Vier Karten haben auf einer Seite einen Buchstaben, auf der anderen eine Zahl. Du siehst: E, K, 4, 7.\nRegel: „Steht auf einer Seite ein Vokal, steht auf der anderen eine gerade Zahl.“\nWelche Karten musst du umdrehen, um die Regel sicher zu prüfen – und keine mehr?",
+      "prompt": "Vier Karten haben auf einer Seite einen Buchstaben, auf der anderen eine Zahl. Du siehst: E, K, 4, 7.\nRegel: „Ist auf der einen Seite ein Vokal, steht auf der anderen Seite eine gerade Zahl.“\nWelche Karten musst du umdrehen, um die Regel sicher zu prüfen – und keine mehr?",
       "options": [
         "Nur E",
         "E und 4",
@@ -2342,7 +2342,7 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Nur ein Vokal mit ungerader Zahl verletzt die Regel: Also E (hinten ungerade?) und 7 (vorne Vokal?). Hinter der 4 darf alles stehen. Das ist die berühmte Wason-Aufgabe."
+      "explanation": "Nur ein Vokal mit ungerader Zahl verletzt die Regel: Also E (auf der anderen Seite ungerade?) und 7 (auf der anderen Seite ein Vokal?). Auf der Rückseite der 4 darf alles stehen. Das ist die berühmte Wason-Aufgabe."
     },
     {
       "id": "core.logic.h43",

@@ -8804,7 +8804,7 @@
       "subcategory": "mind_biases",
       "type": "single_choice",
       "timeLimitSec": 35,
-      "prompt": "Karten haben auf einer Seite einen Buchstaben, auf der anderen eine Zahl. Sichtbar sind: A, K, 4, 7. Regel: „Ist vorne ein Vokal, steht hinten eine gerade Zahl.“ Welche Karten muss man umdrehen, um die Regel zu prüfen?",
+      "prompt": "Karten haben auf einer Seite einen Buchstaben, auf der anderen eine Zahl. Sichtbar sind: A, K, 4, 7. Regel: „Ist auf der einen Seite ein Vokal, steht auf der anderen Seite eine gerade Zahl.“ Welche Karten muss man umdrehen, um die Regel zu prüfen?",
       "options": [
         "A und 4",
         "A und 7",
@@ -8814,7 +8814,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Nur die 7 kann die Regel widerlegen, die 4 nicht – egal was hinten steht. In der Wason-Aufgabe (1966) lösen das weniger als 10 % der Menschen, weil man intuitiv nach Bestätigung sucht."
+      "explanation": "Nur die 7 kann die Regel widerlegen, die 4 nicht – egal, was auf ihrer anderen Seite steht. In der Wason-Aufgabe (1966) lösen das weniger als 10 % der Menschen, weil man intuitiv nach Bestätigung sucht."
     },
     {
       "id": "core.bodymind.h069",
