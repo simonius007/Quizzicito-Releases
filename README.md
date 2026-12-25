@@ -5,9 +5,9 @@ und noch eine … Inzwischen ist daraus eine richtige Quiz-App geworden: mit üb
 möglichen Themen, kostenlos und **ohne Werbung**.
 
 <p align="center">
-  <img src="bilder/start.jpg" width="240" alt="Startbildschirm mit Level, Schwierigkeit und Rundenzahl">
-  <img src="bilder/frage.jpg" width="240" alt="Eine Flaggen-Frage mit vier Antworten">
-  <img src="bilder/kreuzwort.jpg" width="240" alt="Ein Kreuzworträtsel mit vier Buchstaben">
+  <img src="bilder/start.jpg" width="32%" alt="Startbildschirm mit Level, Schwierigkeit und Rundenzahl">
+  <img src="bilder/frage.jpg" width="32%" alt="Eine Flaggen-Frage mit vier Antworten">
+  <img src="bilder/kreuzwort.jpg" width="32%" alt="Ein Kreuzworträtsel mit vier Buchstaben">
 </p>
 
 ## Was steckt drin?
