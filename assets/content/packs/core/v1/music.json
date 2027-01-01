@@ -1097,7 +1097,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "c' und e' liegen drei Stufen auseinander, mit 4 Halbtönen: große Terz. Eselsbrücke aufwärts: „Alle Vögel sind schon da“ oder „Oh When the Saints“."
+      "explanation": "c' bis e' umfasst drei Stufen und 4 Halbtöne: große Terz. Eselsbrücke aufwärts: „Alle Vögel sind schon da“ oder „Oh When the Saints“."
     },
     {
       "id": "core.music.e55",
@@ -1169,7 +1169,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Beide Töne heißen c, liegen aber acht Stufen (12 Halbtöne) auseinander: eine Oktave. Eselsbrücke aufwärts: „Somewhere over the Rainbow“ („Some-where“)."
+      "explanation": "Beide Töne heißen c; von c' bis c'' sind es acht Stufen und 12 Halbtöne: eine Oktave. Eselsbrücke aufwärts: „Somewhere over the Rainbow“ („Some-where“)."
     },
     {
       "id": "core.music.e58",
@@ -1996,12 +1996,12 @@
       "subcategory": "literature_choir",
       "type": "single_choice",
       "timeLimitSec": 20,
-      "prompt": "Welcher berühmte Knabenchor ist am Dom in Regensburg beheimatet?",
+      "prompt": "Welcher berühmte Knabenchor ist in Bayern beheimatet?",
       "options": [
         "Der Thomanerchor",
         "Der Dresdner Kreuzchor",
         "Die Wiener Sängerknaben",
-        "Die Regensburger Domspatzen"
+        "Die Domspatzen"
       ],
       "answer": {
         "correctIndex": 3
@@ -2442,7 +2442,7 @@
       "timeLimitSec": 25,
       "prompt": "Was bedeutet „fp“ (fortepiano)?",
       "options": [
-        "Allmählich von laut zu leise",
+        "Ganz allmählich von laut nach leise",
         "Laut ansetzen, sofort leise weiter",
         "Abwechselnd laut und leise",
         "Mittellaut"
@@ -2462,7 +2462,7 @@
       "prompt": "Was bedeutet „Dal Segno“ (D.S.)?",
       "options": [
         "Vom Segno-Zeichen an wiederholen",
-        "Von Anfang an wiederholen",
+        "Noch einmal ganz von Anfang an wiederholen",
         "Bis zum Zeichen leise singen",
         "Ohne Pause weiter"
       ],
@@ -2499,7 +2499,7 @@
       "timeLimitSec": 25,
       "prompt": "Ein Abschnitt mit Wiederholungszeichen endet mit einer 1. und 2. Klammer (prima/seconda volta). Wie wird gesungen?",
       "options": [
-        "Beide Klammern bei jedem Durchgang nacheinander singen",
+        "Beide Klammern werden bei jedem der beiden Durchgänge direkt nacheinander vollständig durchgesungen",
         "Die 1. Klammer laut, die 2. Klammer leise singen",
         "1. Klammer: erste Stimme, 2. Klammer: zweite Stimme",
         "1. Durchgang mit der 1. Klammer, beim Wiederholen die 1. überspringen und die 2. Klammer singen"
@@ -2521,7 +2521,7 @@
         "Den Ton kurz abstoßen",
         "Den Ton voll aushalten, leicht gewichtet",
         "Den Ton auslassen",
-        "Den Ton verzieren"
+        "Den Ton mit einer kleinen Verzierung versehen"
       ],
       "answer": {
         "correctIndex": 1
@@ -3419,7 +3419,7 @@
       "timeLimitSec": 25,
       "prompt": "Welche Tonleiter besteht ausschließlich aus Halbtonschritten?",
       "options": [
-        "die Ganztonleiter",
+        "die sechsstufige Ganztonleiter",
         "die chromatische Tonleiter",
         "die Pentatonik",
         "harmonisches Moll"
@@ -3439,7 +3439,7 @@
       "prompt": "Wann steht ein vierstimmiger Akkord in enger Lage?",
       "options": [
         "Wenn der Grundton im Bass liegt",
-        "Wenn Sopran und Bass höchstens eine Oktave auseinanderliegen",
+        "Wenn Sopran und Bass zusammen höchstens eine einzige Oktave auseinanderliegen",
         "Wenn zwischen benachbarten Oberstimmen kein weiterer Akkordton Platz hat",
         "Wenn die Terz verdoppelt ist"
       ],
@@ -3558,7 +3558,7 @@
       "prompt": "Joseph Haydn gilt als „Vater“ welcher beiden Gattungen?",
       "options": [
         "Oper und Operette",
-        "Kantate und Passion",
+        "Oratorium und Passionsvertonung",
         "Lied und Ballade",
         "Sinfonie und Streichquartett"
       ],
@@ -3711,7 +3711,7 @@
       "options": [
         "John Rutter",
         "Arvo Pärt",
-        "Karl Jenkins",
+        "Morten Lauridsen",
         "Eric Whitacre"
       ],
       "answer": {
@@ -3787,7 +3787,7 @@
       "options": [
         "Es ist ganz ohne Chor komponiert",
         "Der Text stammt aus Goethes „Faust“",
-        "Es ist eine Totenmesse auf Italienisch",
+        "Es ist eine vollständige katholische Totenmesse in italienischer Übersetzung",
         "Brahms vertonte deutsche Bibelstellen statt des lateinischen Messtextes"
       ],
       "answer": {
@@ -3831,7 +3831,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Friedrich Silcher (1789–1860) war Universitätsmusikdirektor in Tübingen; seine Volksliedsätze sind bis heute Grundstock vieler Männer- und Gemischter Chöre."
+      "explanation": "Friedrich Silcher (1789–1860) war Universitätsmusikdirektor in Tübingen; seine Volksliedsätze sind bis heute Grundstock vieler Männer- und gemischter Chöre."
     },
     {
       "id": "core.music.m95",
@@ -3881,7 +3881,7 @@
       "prompt": "Woher stammen die Texte von Orffs „Carmina Burana“?",
       "options": [
         "Aus einer mittelalterlichen Handschrift aus dem Kloster Benediktbeuern",
-        "Aus dem Gotteslob",
+        "Aus dem katholischen Gebet- und Gesangbuch „Gotteslob“ der deutschen Bistümer",
         "Aus Gedichten Goethes",
         "Aus dem Alten Testament"
       ],
@@ -4180,7 +4180,7 @@
       "prompt": "Was bedeutet „D.S. al Coda“?",
       "options": [
         "Von Anfang an bis zum Wort „Fine“",
-        "Zurück zum Segno und bis zum Ende durchsingen",
+        "Zurück zum Segno und ohne Sprung bis ganz zum Ende durchsingen",
         "Die Coda zweimal singen",
         "Zurück zum Segno, dann beim Coda-Zeichen in die Coda springen"
       ],
@@ -4600,7 +4600,7 @@
       "prompt": "Welche Kirchentonart entspricht einer Durtonleiter mit kleiner Septime?",
       "options": [
         "Lydisch",
-        "Dorisch",
+        "Hypophrygisch",
         "Phrygisch",
         "Mixolydisch"
       ],
@@ -4828,7 +4828,7 @@
       "prompt": "Für welchen Anlass schrieb Anton Bruckner 1869 die Motette „Locus iste“?",
       "options": [
         "Die Weihe der Votivkapelle des Neuen Doms in Linz",
-        "Die Einweihung des Wiener Stephansdoms",
+        "Die feierliche Wiedereinweihung des Wiener Stephansdoms",
         "Sein Begräbnis in St. Florian",
         "Die Krönung Kaiser Franz Josephs"
       ],
@@ -4848,7 +4848,7 @@
       "options": [
         "Dantes „Göttliche Komödie“",
         "Miltons „Das verlorene Paradies“",
-        "Klopstocks „Messias“",
+        "Klopstocks Versepos „Der Messias“",
         "Goethes „Faust“"
       ],
       "answer": {

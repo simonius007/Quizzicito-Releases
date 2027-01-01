@@ -91,9 +91,9 @@
         "solution": "HANS",
         "prefilled": [
           null,
+          "A",
           null,
-          null,
-          "S"
+          null
         ]
       },
       "explanation": "Hans ist die bekannteste deutsche Kurzform von Johannes."
@@ -316,7 +316,7 @@
       "subcategory": "nature",
       "type": "crossword",
       "timeLimitSec": 45,
-      "prompt": "Blume mit Dornen, Symbol der Liebe (4 Buchstaben)",
+      "prompt": "Stachelige Blume, Symbol der Liebe (4 Buchstaben)",
       "answer": {
         "solution": "ROSE",
         "prefilled": [
@@ -404,7 +404,7 @@
           "D"
         ]
       },
-      "explanation": "Der Mond ist der einzige natürliche Trabant der Erde."
+      "explanation": "Ein Trabant ist ein Himmelskörper, der einen größeren umkreist – ein Begleiter, auch Satellit genannt. Der Mond ist der einzige natürliche Trabant der Erde."
     },
     {
       "id": "core.crossword.e22",
@@ -1065,11 +1065,11 @@
       "answer": {
         "solution": "RIESE",
         "prefilled": [
+          "R",
           null,
           null,
           null,
-          null,
-          "E"
+          null
         ]
       },
       "explanation": "Der Riese ist das Gegenstück zum Zwerg."
@@ -1898,14 +1898,14 @@
       "answer": {
         "solution": "ZERBERUS",
         "prefilled": [
+          "Z",
           null,
           null,
           null,
           null,
           null,
           null,
-          null,
-          "S"
+          null
         ]
       },
       "explanation": "Zerberus (Kerberos) bewacht den Eingang zur Unterwelt."
@@ -4112,7 +4112,7 @@
           null
         ]
       },
-      "explanation": "Der Große Feldberg ist mit 879 m der höchste Gipfel des Taunus."
+      "explanation": "Der Große Feldberg ist mit rund 880 m der höchste Gipfel des Taunus."
     },
     {
       "id": "core.crossword.m50",
@@ -4217,7 +4217,7 @@
           null
         ]
       },
-      "explanation": "Maurice Ravels „Boléro“ steigert ein einziges Thema in einem langen Crescendo."
+      "explanation": "Maurice Ravels „Boléro“ wiederholt zwei Melodien über einem gleichbleibenden Trommelrhythmus in einem langen Crescendo."
     },
     {
       "id": "core.crossword.m55",

@@ -2433,7 +2433,7 @@
         "Pandagro",
         "Kosturso",
         "Siberio",
-        "Ringbär"
+        "Ursaring"
       ],
       "answer": {
         "correctIndex": 0
@@ -3620,7 +3620,7 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Dynamaximierte Pokémon werden für drei Runden riesig – im Spiel nur an besonderen Kraftpunkten möglich."
+      "explanation": "Dynamaximierte Pokémon werden für drei Runden riesig – im Spiel nur an Orten mit einer Energiequelle möglich."
     },
     {
       "id": "core.pokemon.e193",
@@ -3886,7 +3886,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Chaneira wird bei hoher Freundschaft zu Heiteira. Seit Gen 4 gibt es zudem die Vorstufe Knospi."
+      "explanation": "Chaneira wird bei hoher Freundschaft zu Heiteira. Seit Gen 4 gibt es zudem die Vorstufe Wonneira."
     },
     {
       "id": "core.pokemon.m007",
@@ -5488,7 +5488,7 @@
       "prompt": "Mit welchem Item muss Rizeros getauscht werden, damit es zu Rihornior wird?",
       "options": [
         "Stromisierer",
-        "Protektor",
+        "Schützer",
         "Magmaisierer",
         "Dubiosdisk"
       ],
@@ -5563,7 +5563,7 @@
       "timeLimitSec": 25,
       "prompt": "Mit welchem Item entwickelt sich Togetic zu Togekiss?",
       "options": [
-        "Glanzstein",
+        "Leuchtstein",
         "Mondstein",
         "Funkelstein",
         "Sonnenstein"
@@ -5729,7 +5729,7 @@
       "timeLimitSec": 25,
       "prompt": "Schalellos gibt es in einer rosa und einer blauen Form. Wovon hängt das ab?",
       "options": [
-        "Tageszeit beim Fang",
+        "Tageszeit im Moment der Entwicklung",
         "Geschlecht",
         "Fundort westlich oder östlich",
         "Jahreszeit"
@@ -6129,14 +6129,14 @@
       "prompt": "Aus welchem Pokémon entwickelt sich Ursaluna?",
       "options": [
         "Kosturso",
-        "Ringbär",
+        "Ursaring",
         "Siberio",
         "Pandagro"
       ],
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Ringbär wird in Pokémon-Legenden: Arceus mit einem Torfblock bei Vollmond zu Ursaluna (Boden/Normal)."
+      "explanation": "Ursaring wird in Pokémon-Legenden: Arceus mit einem Torfblock bei Vollmond zu Ursaluna (Boden/Normal)."
     },
     {
       "id": "core.pokemon.m127",
@@ -6523,7 +6523,7 @@
       "prompt": "Welche Kampftechnik aus Karmesin und Purpur kann den Typ eines Pokémon ändern?",
       "options": [
         "Dynamaximierung",
-        "Mega-Entwicklung",
+        "Mega-Entwicklung mit Megastein",
         "Z-Attacke",
         "Terakristallisierung"
       ],
@@ -6675,7 +6675,7 @@
       "prompt": "Bei welchem Statuszustand wächst der Schaden mit jeder Runde?",
       "options": [
         "Paralyse",
-        "Verbrennung",
+        "Verbrennung durch Irrlicht",
         "Schwere Vergiftung",
         "Verwirrung"
       ],
@@ -7426,7 +7426,7 @@
       "options": [
         "Pokémon Mystery Dungeon",
         "Pokémon Conquest",
-        "Pokémon Ranger",
+        "Pokémon XD: Der Dunkle Sturm",
         "Pokémon Colosseum"
       ],
       "answer": {
@@ -7444,7 +7444,7 @@
       "prompt": "Wo befindet sich in Kanto die Pokémon-Liga mit der Top Vier?",
       "options": [
         "Mondberg",
-        "Silberberg",
+        "Seeschauminseln",
         "Indigo-Plateau",
         "Felstunnel"
       ],
@@ -7788,7 +7788,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Elekid kam in Gen 2. Knospi (Chaneira), Pantimini (Pantimos) und Mampfaxo (Relaxo) folgten erst in Gen 4."
+      "explanation": "Elekid kam in Gen 2. Wonneira (Chaneira), Pantimini (Pantimos) und Mampfaxo (Relaxo) folgten erst in Gen 4."
     },
     {
       "id": "core.pokemon.h015",
@@ -7996,7 +7996,7 @@
         "Unlicht/Geist",
         "Geist/Drache",
         "Stahl/Geist",
-        "Wasser/Boden"
+        "Pflanze/Gestein"
       ],
       "answer": {
         "correctIndex": 0
@@ -8015,7 +8015,7 @@
         "Zapplarang",
         "Magnezone",
         "Voltenso",
-        "Voltula"
+        "Wasch-Rotom"
       ],
       "answer": {
         "correctIndex": 0
@@ -8034,7 +8034,7 @@
         "Stahl",
         "Gestein",
         "Boden",
-        "Keinen"
+        "Gar keinen"
       ],
       "answer": {
         "correctIndex": 1
@@ -8050,15 +8050,15 @@
       "timeLimitSec": 30,
       "prompt": "Was ist das Besondere an der Mega-Entwicklung von Rayquaza?",
       "options": [
-        "Nur bei schillernden Exemplaren",
-        "Kein Megastein, aber eine Attacke",
+        "Nur bei schillernden Exemplaren möglich",
+        "Sie klappt ohne Megastein",
         "Nur bei Regen möglich",
         "Nur mit Groudon im Team"
       ],
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Rayquaza muss die Attacke Zenitstoß kennen und darf dafür sogar ein anderes Item tragen."
+      "explanation": "Rayquaza muss die Attacke Zenitstürmer kennen und darf dafür sogar ein anderes Item tragen."
     },
     {
       "id": "core.pokemon.h030",
@@ -8129,7 +8129,7 @@
         "Von der Tageszeit",
         "Vom realen Standort der Konsole",
         "Vom Wesen des Pokémon",
-        "Vom Wetter beim Fang"
+        "Vom Wetter zum Zeitpunkt des Fangs"
       ],
       "answer": {
         "correctIndex": 1
@@ -8205,7 +8205,7 @@
         "Ein Videospiel-Fanmagazin",
         "Eine Spielhalle",
         "Ein Anime-Studio",
-        "Ein Spielzeugladen"
+        "Ein Hersteller von Spielkarten"
       ],
       "answer": {
         "correctIndex": 0

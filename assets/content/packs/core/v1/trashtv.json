@@ -1,0 +1,4758 @@
+{
+  "schemaVersion": 1,
+  "packId": "core",
+  "packVersion": 1,
+  "locale": "de",
+  "questions": [
+    {
+      "id": "core.trashtv.e001",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land wird das deutsche Dschungelcamp normalerweise gedreht?",
+      "options": [
+        "Australien",
+        "Thailand",
+        "Brasilien",
+        "Kenia"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wegen der Corona-Pandemie wich die Show 2022 nach Südafrika aus."
+    },
+    {
+      "id": "core.trashtv.e002",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was überreicht der „Bachelor“ den Frauen, die eine Runde weiterkommen?",
+      "options": [
+        "Einen Ring",
+        "Eine Rose",
+        "Einen Schlüssel",
+        "Ein Herz"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bei der „Bachelorette“ ist es umgekehrt: Dort hoffen die Männer auf eine Rose."
+    },
+    {
+      "id": "core.trashtv.e003",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Juror von „Deutschland sucht den Superstar“ wurde für seine harten Sprüche berühmt?",
+      "options": [
+        "Detlef Soost",
+        "Dieter Bohlen",
+        "Stefan Raab",
+        "Thomas Gottschalk"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Er saß seit der ersten Staffel 2002 in der Jury und war früher die eine Hälfte von Modern Talking."
+    },
+    {
+      "id": "core.trashtv.e004",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "„Ich habe heute leider kein … für dich.“ Was fehlt in diesem Satz aus „Germany’s Next Topmodel“?",
+      "options": [
+        "Kleid",
+        "Ticket",
+        "Foto",
+        "Zimmer"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Wer von Heidi Klum kein Foto bekommt, muss die Show verlassen."
+    },
+    {
+      "id": "core.trashtv.e005",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer moderiert seit 2005 „Bauer sucht Frau“?",
+      "options": [
+        "Sonja Zietlow",
+        "Vera Int-Veen",
+        "Katja Burkard",
+        "Inka Bause"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sie war vorher vor allem als Schlagersängerin bekannt."
+    },
+    {
+      "id": "core.trashtv.e006",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bekommt man auf den Kopf gesetzt, wenn man das Dschungelcamp gewinnt?",
+      "options": [
+        "Eine Krone",
+        "Einen Zylinder",
+        "Einen Tropenhelm",
+        "Ein Stirnband"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Titel dazu lautet „Dschungelkönig“ oder „Dschungelkönigin“."
+    },
+    {
+      "id": "core.trashtv.e007",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Sender zeigt das Dschungelcamp?",
+      "options": [
+        "Sat.1",
+        "ZDF",
+        "ProSieben",
+        "RTL"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "RTL strahlt die Show seit der ersten Staffel im Jahr 2004 aus."
+    },
+    {
+      "id": "core.trashtv.e008",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was können die Stars in den Dschungelprüfungen erspielen?",
+      "options": [
+        "Kokosnüsse",
+        "Herzen",
+        "Sterne",
+        "Goldmünzen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Je mehr Sterne gewonnen werden, desto üppiger fällt das Essen im Camp aus."
+    },
+    {
+      "id": "core.trashtv.e009",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was landet bei den berüchtigten Essensprüfungen im Dschungel auf dem Teller?",
+      "options": [
+        "Sushi und Sashimi",
+        "Käse und Trauben",
+        "Insekten und Innereien",
+        "Schnitzel und Pommes"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Solche Ekel-Menüs gehören seit den ersten Staffeln zu den bekanntesten Momenten der Show."
+    },
+    {
+      "id": "core.trashtv.e010",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer entscheidet, welcher Promi das Dschungelcamp gewinnt?",
+      "options": [
+        "Das Fernsehpublikum",
+        "Eine Fachjury",
+        "Der Senderchef",
+        "Das Moderationsteam"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Abgestimmt wird per Telefon."
+    },
+    {
+      "id": "core.trashtv.e011",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Satz kann man eine Dschungelprüfung sofort abbrechen?",
+      "options": [
+        "„Aus, aus, die Show ist aus!“",
+        "„Der Nächste, bitte!“",
+        "„Stopp, ich will sofort zurück zu meiner Mama!“",
+        "„Ich bin ein Star – Holt mich hier raus!“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Satz ist zugleich der offizielle Titel der Sendung."
+    },
+    {
+      "id": "core.trashtv.e012",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was darf im Dschungelcamp auch nachts nicht ausgehen?",
+      "options": [
+        "Das Lagerfeuer",
+        "Das Flutlicht",
+        "Die Musik",
+        "Der Fernseher"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Camper halten dafür abwechselnd Nachtwache."
+    },
+    {
+      "id": "core.trashtv.e013",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bildet im Dschungelcamp die karge Grundverpflegung?",
+      "options": [
+        "Reis und Bohnen",
+        "Nudeln mit Ketchup",
+        "Müsli und Joghurt",
+        "Brot und Butter"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Alles, was darüber hinausgeht, muss meist in Prüfungen erspielt werden."
+    },
+    {
+      "id": "core.trashtv.e014",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Jahreszeit läuft das Dschungelcamp in Deutschland traditionell?",
+      "options": [
+        "Im Sommer",
+        "Im Winter",
+        "Im Frühling",
+        "Im Herbst"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Meist startet die Staffel im Januar. In Australien ist dann Hochsommer."
+    },
+    {
+      "id": "core.trashtv.e015",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie bereiten die Stars im Dschungelcamp ihre Mahlzeiten zu?",
+      "options": [
+        "Sie werden fertig geliefert",
+        "Auf einem Induktionsherd",
+        "Über dem offenen Feuer",
+        "In der Mikrowelle"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Wer kocht, hat oft das letzte Wort über die Portionen und damit reichlich Stoff für Streit."
+    },
+    {
+      "id": "core.trashtv.e016",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie werden die Bewohner im Big-Brother-Haus überwacht?",
+      "options": [
+        "Nur durch einen Nachtwächter",
+        "Durch tägliche Hausbesuche",
+        "Rund um die Uhr mit Kameras",
+        "Gar nicht, sie führen Tagebuch"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Auch Mikrofone sind dabei: Die Bewohner tragen sie fast ständig am Körper."
+    },
+    {
+      "id": "core.trashtv.e017",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nannten viele die Unterkunft der ersten deutschen Big-Brother-Staffel?",
+      "options": [
+        "Baumhaus",
+        "Gartenlaube",
+        "Container",
+        "Iglu"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die erste Staffel lief im Jahr 2000 und machte das Wohnen auf engem Raum zum Gesprächsthema."
+    },
+    {
+      "id": "core.trashtv.e018",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was droht einem Bewohner, der bei Big Brother „nominiert“ ist?",
+      "options": [
+        "Er kann aus der Show fliegen",
+        "Er wird zum Moderator",
+        "Er bekommt das Preisgeld",
+        "Er darf Urlaub machen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Über das endgültige Aus entscheidet oft das Publikum."
+    },
+    {
+      "id": "core.trashtv.e019",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was fehlt den Big-Brother-Bewohnern normalerweise im Haus?",
+      "options": [
+        "Handy und Internet",
+        "Tische und Stühle",
+        "Wasser und Strom",
+        "Betten und Decken"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Auch Uhren wurden den Bewohnern in mehreren Staffeln abgenommen."
+    },
+    {
+      "id": "core.trashtv.e020",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer tritt im „Sommerhaus der Stars“ gegeneinander an?",
+      "options": [
+        "Schlagerbands",
+        "Fußballmannschaften",
+        "Geschwister aus Adelshäusern",
+        "Prominente Paare"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Siegerpaar darf sich „Das Promipaar des Jahres“ nennen."
+    },
+    {
+      "id": "core.trashtv.e021",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wo verbringen die Promis in der Show „Die Alm“ ihre Zeit?",
+      "options": [
+        "In einer einfachen Berghütte",
+        "In einem Leuchtturm",
+        "Auf einem Kreuzfahrtschiff",
+        "In einem Wasserschloss"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Show erschien erstmals 2004 bei ProSieben."
+    },
+    {
+      "id": "core.trashtv.e022",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In „Die Alm“ leben die Promis wie vor etwa 100 Jahren. Was gehört dazu?",
+      "options": [
+        "Reisen nur mit der Dampflok",
+        "Kein Strom und kein warmes Wasser",
+        "Ritterrüstung und Burgfräulein",
+        "Bezahlen ausschließlich mit Goldmünzen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Idee orientierte sich auch an der Doku „Schwarzwaldhaus 1902“."
+    },
+    {
+      "id": "core.trashtv.e023",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet das englische Wort „Bachelor“ im Titel der Kuppelshow?",
+      "options": [
+        "Frauenschwarm",
+        "Traumprinz",
+        "Gärtner",
+        "Junggeselle"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Dasselbe Wort bezeichnet auch den ersten Hochschulabschluss."
+    },
+    {
+      "id": "core.trashtv.e024",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wo leben die Singles in der Show „Love Island“ gemeinsam?",
+      "options": [
+        "In einem Zirkuszelt",
+        "In einer Jugendherberge",
+        "In einer Villa mit Pool",
+        "In einem Plattenbau"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die deutsche Ausgabe startete 2017 bei RTLZWEI."
+    },
+    {
+      "id": "core.trashtv.e025",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was müssen Singles bei „Love Island“ vor allem tun, um in der Show zu bleiben?",
+      "options": [
+        "Beim Schach gewinnen",
+        "Sich mit jemandem zum Paar zusammentun",
+        "Jeden Tag ein Gedicht schreiben",
+        "Möglichst viele Fische fangen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Paare heißen dort „Couples“ und können sich später neu zusammensetzen."
+    },
+    {
+      "id": "core.trashtv.e026",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was trennte bei „Herzblatt“ die fragende Person von den drei Kandidaten?",
+      "options": [
+        "Ein Wassergraben",
+        "Eine Trennwand",
+        "Ein Gitterzaun",
+        "Ein Vorhang aus Perlen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gewählt wurde allein nach den Antworten, ohne sich vorher gesehen zu haben."
+    },
+    {
+      "id": "core.trashtv.e027",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Womit ging es für frisch gekürte „Herzblatt“-Paare auf große Fahrt, was Kult wurde?",
+      "options": [
+        "Mit dem Hubschrauber",
+        "Mit dem Tandem",
+        "Mit dem Traktor",
+        "Mit dem U-Boot"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Vom „Herzblatt-Hubschrauber“ sprechen viele noch heute."
+    },
+    {
+      "id": "core.trashtv.e028",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie sind die Teilnehmer der Kuppelshow „Adam sucht Eva“ bekleidet?",
+      "options": [
+        "Im Abendkleid und Frack",
+        "Gar nicht",
+        "In Taucheranzügen",
+        "In Trachten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Namen im Titel stammen vom ersten Menschenpaar der Bibel."
+    },
+    {
+      "id": "core.trashtv.e029",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bei welcher Show heiratet man eine Person, die man vorher nie getroffen hat?",
+      "options": [
+        "„Hochzeit auf den ersten Blick“",
+        "„Shopping Queen“",
+        "„Bares für Rares“",
+        "„Traumschiff“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Paare werden vorher von Fachleuten zusammengestellt."
+    },
+    {
+      "id": "core.trashtv.e030",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet der Begriff „Ex“ im Titel der Show „Ex on the Beach“?",
+      "options": [
+        "Experten",
+        "Extremsportler",
+        "Verflossene",
+        "Exoten"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In der Show tauchen die Verflossenen überraschend am Strand auf."
+    },
+    {
+      "id": "core.trashtv.e031",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wohin wandern viele Dschungelcamp-Teilnehmer, um vertraulich in die Kamera zu sprechen?",
+      "options": [
+        "In die Sauna",
+        "In ein Baumhaus im Wald",
+        "Ins Dschungeltelefon",
+        "Ins Kino"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Dort kommentieren die Stars gern auch ihre Mitbewohner."
+    },
+    {
+      "id": "core.trashtv.e032",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Worauf schlafen die Stars im Dschungelcamp?",
+      "options": [
+        "In richtigen Hotelbetten in einem Zelt",
+        "Auf Pritschen und Hängematten",
+        "Auf Wasserbetten",
+        "In Schlafkabinen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Geschlafen wird weitgehend im Freien, nur unter einem Dach aus Planen."
+    },
+    {
+      "id": "core.trashtv.e033",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "„Big Brother is watching you“ – was bedeutet das auf Deutsch?",
+      "options": [
+        "Der große Bruder hilft dir",
+        "Der große Bruder beobachtet dich",
+        "Der große Bruder wartet auf dich",
+        "Der große Bruder gewinnt immer"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Satz stammt aus George Orwells Roman „1984“ und gab der Show ihren Namen."
+    },
+    {
+      "id": "core.trashtv.e034",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Womit haben es die Stars bei Dschungelprüfungen oft zu tun?",
+      "options": [
+        "Pinguinen und Robben",
+        "Wölfen und Elchen",
+        "Kamelen und Eseln",
+        "Kakerlaken und Schlangen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Auch Spinnen, Ratten und Aale hatten schon ihre Auftritte."
+    },
+    {
+      "id": "core.trashtv.e035",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die RTL-Show, in der eine Frau unter vielen Männern ihren Favoriten sucht?",
+      "options": [
+        "„Die Landärztin“",
+        "„Die Chefin“",
+        "„Die Bachelorette“",
+        "„Die Küchenschlacht“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die erste deutsche Ausgabe lief schon 2004."
+    },
+    {
+      "id": "core.trashtv.e036",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche unbeliebte Pflicht gehört zum Alltag im Dschungelcamp?",
+      "options": [
+        "Das Klo leeren",
+        "Die Steuererklärung machen",
+        "Schnee schippen",
+        "Den Rasen mähen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Weil es keine Wasserspülung gibt, müssen die Camper selbst ran."
+    },
+    {
+      "id": "core.trashtv.e037",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Womit beschäftigt Big Brother die Bewohner regelmäßig, etwa um das Essensbudget aufzubessern?",
+      "options": [
+        "Mit Gartenarbeit im Stadtpark",
+        "Mit Nachhilfeunterricht",
+        "Mit Telefonumfragen",
+        "Mit Aufgaben und Spielen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Wer versagt, muss oft mit weniger Lebensmitteln auskommen."
+    },
+    {
+      "id": "core.trashtv.e038",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche ARD-Kuppelshow war ab 1987 ein großer Erfolg im Vorabendprogramm?",
+      "options": [
+        "„Der Preis ist heiß“",
+        "„Herzblatt“",
+        "„Glücksrad“",
+        "„Dalli Dalli“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Produziert wurde die Sendung vom Bayerischen Rundfunk."
+    },
+    {
+      "id": "core.trashtv.e039",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer ist seit 2006 das Gesicht von „Germany’s Next Topmodel“?",
+      "options": [
+        "Sylvie Meis",
+        "Verona Pooth",
+        "Heidi Klum",
+        "Claudia Schiffer"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Heidi Klum wurde in Bergisch Gladbach geboren und selbst durch einen Modelwettbewerb bekannt."
+    },
+    {
+      "id": "core.trashtv.e040",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wofür steht die Abkürzung „DSDS“?",
+      "options": [
+        "Die Show der Superstimmen",
+        "Deutschland sucht den Superstar",
+        "Deutschland sieht die Stars",
+        "Das sind deutsche Sänger"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Castingshow ging 2002 an den Start und beruht auf dem britischen Format „Pop Idol“."
+    },
+    {
+      "id": "core.trashtv.e041",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welchem Sender lief „Germany’s Next Topmodel“ von Anfang an?",
+      "options": [
+        "ProSieben",
+        "arte",
+        "ZDF",
+        "Das Erste"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die erste Staffel lief 2006 und machte die Show sofort zum Gesprächsthema."
+    },
+    {
+      "id": "core.trashtv.e042",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Show treten Sänger, Zauberer, Akrobaten und Tiere gegeneinander an?",
+      "options": [
+        "Das Supertalent",
+        "Deutschland sucht den Superstar",
+        "Shopping Queen",
+        "Germany’s Next Topmodel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Das Supertalent“ startete 2007 und gehört zur weltweiten „Got Talent“-Reihe."
+    },
+    {
+      "id": "core.trashtv.e043",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was entsteht am Ende einer klassischen Staffel von „Popstars“?",
+      "options": [
+        "Eine Modemarke",
+        "Ein Kinofilm",
+        "Eine neue Band",
+        "Ein Kochbuch"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Anders als bei Solo-Castings wurde hier eine ganze Gruppe zusammengestellt, samt gemeinsamer Proben."
+    },
+    {
+      "id": "core.trashtv.e044",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wonach suchen die Landwirte, die RTL seit Jahren auf ihren Höfen mit der Kamera begleitet?",
+      "options": [
+        "Nach einem Schatz",
+        "Nach Erdöl",
+        "Nach seltenen Vögeln",
+        "Nach der großen Liebe"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Show „Bauer sucht Frau“ läuft seit 2005, verkuppelt werden inzwischen nicht nur Männer."
+    },
+    {
+      "id": "core.trashtv.e045",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was passiert in der Sendung „Frauentausch“?",
+      "options": [
+        "Zwei Frauen wechseln die Familie",
+        "Zwei Frauen tauschen die Berufe",
+        "Zwei Frauen tauschen die Kleider",
+        "Zwei Frauen tauschen die Autos"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die deutsche Version lief bei RTL II, das Vorbild ist das britische Format „Wife Swap“."
+    },
+    {
+      "id": "core.trashtv.e046",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die Familie aus Köln, deren Luxusleben RTL II in einer Doku-Soap zeigt?",
+      "options": [
+        "Die Ludolfs",
+        "Die Geissens",
+        "Die Ochsenknechts",
+        "Die Wollnys"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Sendung trägt den Untertitel „Eine schrecklich glamouröse Familie“."
+    },
+    {
+      "id": "core.trashtv.e047",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Worum geht es bei „Goodbye Deutschland“?",
+      "options": [
+        "Um Familien, die renovieren",
+        "Um Paare, die heiraten",
+        "Um Menschen, die Schlager singen",
+        "Um Menschen, die auswandern"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die VOX-Sendung begleitet seit 2006 Menschen beim Neuanfang im Ausland."
+    },
+    {
+      "id": "core.trashtv.e048",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was müssen die Kandidatinnen und Kandidaten bei „Shopping Queen“ tun?",
+      "options": [
+        "Ein Outfit zu einem Motto einkaufen",
+        "Selbst ein Kleid nähen",
+        "Ein Wohnzimmer neu einrichten",
+        "Möglichst billig Lebensmittel kaufen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Dafür gibt es ein festes Budget und ein Zeitlimit, während die Konkurrenz zuschaut und lästert."
+    },
+    {
+      "id": "core.trashtv.e049",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Modedesigner kommentiert und bewertet bei „Shopping Queen“?",
+      "options": [
+        "Karl Lagerfeld",
+        "Wolfgang Joop",
+        "Michael Michalsky",
+        "Guido Maria Kretschmer"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Kretschmer saß später auch in der Jury von „Das Supertalent“."
+    },
+    {
+      "id": "core.trashtv.e050",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was tun die Teilnehmenden bei „Das perfekte Dinner“?",
+      "options": [
+        "Reihum füreinander kochen",
+        "Torten für Hochzeiten backen",
+        "Um die Wette essen",
+        "Restaurants heimlich testen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nach jedem Abend vergeben die Gäste Punkte von 0 bis 10."
+    },
+    {
+      "id": "core.trashtv.e051",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welchem Sender läuft „Das perfekte Dinner“ seit 2006?",
+      "options": [
+        "Sport1",
+        "3sat",
+        "KiKA",
+        "VOX"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Sender zeigt auch „Shopping Queen“ und „Goodbye Deutschland“."
+    },
+    {
+      "id": "core.trashtv.e052",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wobei half Peter Zwegat in seiner bekannten RTL-Sendung?",
+      "options": [
+        "Beim Renovieren",
+        "Beim Abnehmen",
+        "Beim Auswandern in ferne Länder",
+        "Beim Weg aus den Schulden"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sein Markenzeichen in „Raus aus den Schulden“ war das Flipchart mit Einnahmen und Ausgaben."
+    },
+    {
+      "id": "core.trashtv.e053",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wem half die RTL-„Super Nanny“?",
+      "options": [
+        "Paaren bei der Hochzeit",
+        "Haltern mit ihrem Hund",
+        "Eltern bei der Erziehung",
+        "Wirten mit ihrem Lokal"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Super Nanny war die Diplom-Pädagogin Katharina Saalfrank."
+    },
+    {
+      "id": "core.trashtv.e054",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt spielt die Serie „… – Tag & Nacht“, die RTL II seit 2011 zeigt?",
+      "options": [
+        "Berlin",
+        "Dresden",
+        "Bremen",
+        "Stuttgart"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Ableger „Köln 50667“ überträgt das Konzept an den Rhein."
+    },
+    {
+      "id": "core.trashtv.e055",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Fernsehrichterin wurde ab 1999 mit ihrer Gerichtsshow in Sat.1 berühmt?",
+      "options": [
+        "Bärbel Schäfer",
+        "Barbara Salesch",
+        "Barbara Schöneberger",
+        "Birgit Schrowange"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Salesch war vor ihrer Fernsehkarriere tatsächlich Richterin."
+    },
+    {
+      "id": "core.trashtv.e056",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigen TV-Gerichtsshows am Nachmittag in der Regel?",
+      "options": [
+        "Live übertragene Polizeieinsätze",
+        "Kochduelle unter Juristen",
+        "Gespielte Gerichtsverhandlungen",
+        "Echte Bundestagsdebatten"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Fälle waren erfunden, der Richter auf dem Bildschirm aber ein echter Jurist."
+    },
+    {
+      "id": "core.trashtv.e057",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was wird beim „Glücksrad“ nach und nach aufgedeckt?",
+      "options": [
+        "Preisschilder",
+        "Spielkarten",
+        "Teile eines Fotos",
+        "Buchstaben eines Begriffs"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die deutsche Version lief ab 1988 und gehörte jahrelang fest zum Sat.1-Programm."
+    },
+    {
+      "id": "core.trashtv.e058",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem Land stammt die Spielshow „Takeshi’s Castle“?",
+      "options": [
+        "Italien",
+        "Japan",
+        "Schweden",
+        "USA"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Hinter der Show stand der Komiker und Regisseur Takeshi Kitano."
+    },
+    {
+      "id": "core.trashtv.e059",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Worin rasen Prominente bei Stefan Raabs berühmter „WM“ durch den Eiskanal?",
+      "options": [
+        "In Badewannen",
+        "In Schlauchbooten",
+        "In Woks",
+        "In Einkaufswagen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die asiatischen Pfannen werden dafür eigens präpariert."
+    },
+    {
+      "id": "core.trashtv.e060",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie hieß die ProSieben-Show, in der man Stefan Raab für viel Geld besiegen musste?",
+      "options": [
+        "Jagd den Raab",
+        "Raab gegen alle Welt",
+        "Schlag den Raab",
+        "Wer stoppt Raab?"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Gewann Raab, wanderte das Geld in den Jackpot der nächsten Ausgabe."
+    },
+    {
+      "id": "core.trashtv.e061",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie hieß die Comedyshow, mit der Stefan Raab viele Jahre auf ProSieben zu sehen war?",
+      "options": [
+        "Die Harald Schmidt Show",
+        "Switch",
+        "Genial daneben",
+        "TV total"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Berüchtigt waren die Einspielknöpfe auf seinem Pult, die er bei jeder Gelegenheit drückte."
+    },
+    {
+      "id": "core.trashtv.e062",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was taten die Gäste in Nachmittags-Talkshows wie „Britt“ vor allem?",
+      "options": [
+        "Politische Gesetze verhandeln",
+        "Neue Kinofilme besprechen",
+        "Knifflige Quizfragen um Geld beantworten",
+        "Über private Themen und Konflikte reden"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In den 1990er-Jahren liefen teils viele solcher Daily Talks an einem einzigen Tag."
+    },
+    {
+      "id": "core.trashtv.e063",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wessen Partnersuche zeigte RTL in „Schwiegertochter gesucht“?",
+      "options": [
+        "Die von Landwirtinnen",
+        "Die von alleinstehenden Söhnen",
+        "Die von verwitweten Großmüttern",
+        "Die von Soldaten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bekannt wurde die Sendung mit Vera Int-Veen als Kupplerin."
+    },
+    {
+      "id": "core.trashtv.e064",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wofür ist die Familie Wollny aus der RTL-II-Doku vor allem bekannt?",
+      "options": [
+        "Sie betreibt einen Zirkus",
+        "Sie ist außergewöhnlich groß",
+        "Sie lebt auf einem Hausboot",
+        "Sie züchtet Alpakas"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Sendung heißt passenderweise „Die Wollnys – Eine schrecklich große Familie“."
+    },
+    {
+      "id": "core.trashtv.e065",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Sender strahlt „Deutschland sucht den Superstar“ aus?",
+      "options": [
+        "ProSieben",
+        "Kabel eins",
+        "ZDF",
+        "RTL"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Außer dem Fernsehsender gehört inzwischen auch der Streamingdienst RTL+ zur Ausspielung."
+    },
+    {
+      "id": "core.trashtv.e066",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was mussten die Kandidaten bei „Takeshi’s Castle“ vor allem bewältigen?",
+      "options": [
+        "Verrückte Hindernisparcours",
+        "Lange Schachpartien",
+        "Blinde Weinverkostungen",
+        "Schwierige Matheaufgaben"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Am Ende wollten die Übriggebliebenen die Burg erobern, was nur äußerst selten gelang."
+    },
+    {
+      "id": "core.trashtv.e067",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man bei „Germany’s Next Topmodel“ die große Typveränderung mit neuer Frisur?",
+      "options": [
+        "Umstyling",
+        "Recall",
+        "Casting-Couch",
+        "Boxenstopp"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Kaum eine Folge sorgt regelmäßig für so viele Tränen."
+    },
+    {
+      "id": "core.trashtv.e068",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt bei „DSDS“ die nächste Runde, wenn das erste Vorsingen geklappt hat?",
+      "options": [
+        "Rematch",
+        "Playoff",
+        "Recall",
+        "Replay"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Aus dem Englischen übersetzt bedeutet „Recall“ so viel wie Rückruf."
+    },
+    {
+      "id": "core.trashtv.e069",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher berühmte Knopf schickt bei „Das Supertalent“ einen Auftritt direkt weiter?",
+      "options": [
+        "Der blaue Hebel",
+        "Der rote Schalter",
+        "Der goldene Buzzer",
+        "Die silberne Klingel"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Wird er gedrückt, regnet es passend dazu goldenes Konfetti."
+    },
+    {
+      "id": "core.trashtv.e070",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist eine typische Szene bei „Goodbye Deutschland“?",
+      "options": [
+        "Jemand trainiert für Olympia",
+        "Jemand eröffnet im Ausland ein Café",
+        "Jemand restauriert ein Gemälde",
+        "Jemand verteidigt eine Doktorarbeit"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mallorca gehört zu den besonders beliebten Zielen der Auswanderer."
+    },
+    {
+      "id": "core.trashtv.e071",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Kulisse gehört zu den „Ludolfs“, den vier Brüdern aus der gleichnamigen Doku?",
+      "options": [
+        "Ein Weingut",
+        "Ein Schrottplatz",
+        "Ein Leuchtturm",
+        "Ein Campingplatz"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Ludolfs handelten im Westerwald mit gebrauchten Autoteilen."
+    },
+    {
+      "id": "core.trashtv.e072",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wofür ist Dieter Bohlen außerhalb von Castingshows vor allem bekannt?",
+      "options": [
+        "Als Fußballtrainer",
+        "Als Sternekoch",
+        "Als Nachrichtensprecher",
+        "Als Musiker und Musikproduzent"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bohlen wurde in den 1980ern mit Thomas Anders als Duo „Modern Talking“ berühmt."
+    },
+    {
+      "id": "core.trashtv.e073",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Feld beim „Glücksrad“ sorgt dafür, dass das erspielte Geld futsch ist?",
+      "options": [
+        "Joker",
+        "Bonus",
+        "Aussetzen",
+        "Bankrott"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Zum Ärger der Mitspielenden liegt es oft gleich neben den fetten Gewinnfeldern."
+    },
+    {
+      "id": "core.trashtv.e074",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher „Let’s Dance“-Juror ist für seine strengen Wertungen gefürchtet?",
+      "options": [
+        "Joachim Llambi",
+        "Jorge González",
+        "Motsi Mabuse",
+        "Daniel Hartwich"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Er sitzt seit der ersten Staffel 2006 in der Jury und war früher Turniertänzer und Börsenmakler."
+    },
+    {
+      "id": "core.trashtv.e075",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Blondine wurde durch „Goodbye Deutschland“ und ihr Café auf Mallorca berühmt?",
+      "options": [
+        "Verona Pooth",
+        "Daniela Katzenberger",
+        "Carmen Geiss",
+        "Jenny Elvers-Elbertzhagen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Fans nennen sie „die Katze“. Aufgewachsen ist sie in Ludwigshafen."
+    },
+    {
+      "id": "core.trashtv.e076",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Namen ruft Carmen Geiss in ihrer Doku-Soap ständig lang gezogen?",
+      "options": [
+        "Dieter",
+        "Jürgen",
+        "Robert",
+        "Günther"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Aus dem gekreischten „Rooobert“ wurde ein Markenzeichen der Kölner Millionärsfamilie."
+    },
+    {
+      "id": "core.trashtv.e077",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welcher Band kennt man Tom Kaulitz, den Ehemann von Heidi Klum?",
+      "options": [
+        "Die Prinzen",
+        "Rammstein",
+        "Silbermond",
+        "Tokio Hotel"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Er spielt dort Gitarre, sein Zwillingsbruder Bill ist der Sänger."
+    },
+    {
+      "id": "core.trashtv.e078",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was tun die Prominenten in „The Masked Singer“?",
+      "options": [
+        "Sie singen in Kostümen",
+        "Sie tanzen auf dem Eis",
+        "Sie kochen mit Augenbinde",
+        "Sie springen vom Turm"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wer unter der Maske steckt, müssen Rateteam und Publikum herausfinden."
+    },
+    {
+      "id": "core.trashtv.e079",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was machen die Coaches bei „The Voice“, wenn ihnen eine Stimme gefällt?",
+      "options": [
+        "Sie werfen Konfetti",
+        "Sie drehen ihren Stuhl um",
+        "Sie singen das Lied mit",
+        "Sie überreichen eine Rose"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In den „Blind Auditions“ sitzen sie zunächst mit dem Rücken zur Bühne."
+    },
+    {
+      "id": "core.trashtv.e080",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer machte den Werbespruch „Da werden Sie geholfen!“ berühmt?",
+      "options": [
+        "Heidi Klum",
+        "Daniela Katzenberger",
+        "Barbara Schöneberger",
+        "Verona Pooth"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Damals hieß sie noch Verona Feldbusch und warb für eine Telefonauskunft."
+    },
+    {
+      "id": "core.trashtv.e081",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schlagersänger trägt den Spitznamen „König von Mallorca“?",
+      "options": [
+        "Jürgen Drews",
+        "Roland Kaiser",
+        "Howard Carpendale",
+        "Heino"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sein größter Hit „Ein Bett im Kornfeld“ stammt aus dem Jahr 1976."
+    },
+    {
+      "id": "core.trashtv.e082",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Betrieben half Christian Rach in seiner RTL-Sendung?",
+      "options": [
+        "Friseursalons",
+        "Restaurants",
+        "Bauernhöfen",
+        "Autowerkstätten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Rach, der Restauranttester“ war selbst Sternekoch in Hamburg."
+    },
+    {
+      "id": "core.trashtv.e083",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Tiere trainiert Martin Rütter im Fernsehen, samt ihren Haltern?",
+      "options": [
+        "Pferde",
+        "Katzen",
+        "Papageien",
+        "Hunde"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Mit dem Thema füllt er auch als Bühnenkomiker große Hallen."
+    },
+    {
+      "id": "core.trashtv.e084",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die US-Familie um Kim, die durch eine Reality-Serie weltberühmt wurde?",
+      "options": [
+        "Osbourne",
+        "Kardashian",
+        "Hilton",
+        "Schwarzenegger"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„Keeping Up with the Kardashians“ startete 2007 und lief 20 Staffeln lang."
+    },
+    {
+      "id": "core.trashtv.e085",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher US-Präsident war vorher Star der Reality-Show „The Apprentice“?",
+      "options": [
+        "George W. Bush",
+        "Bill Clinton",
+        "Donald Trump",
+        "Joe Biden"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sein Spruch zum Rauswurf lautete: „You’re fired!“"
+    },
+    {
+      "id": "core.trashtv.e086",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Womit wurde die Familie von Reality-Star Paris Hilton reich?",
+      "options": [
+        "Mit Autos",
+        "Mit Mode",
+        "Mit Supermärkten",
+        "Mit Hotels"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ihr Urgroßvater Conrad Hilton kaufte 1919 in Texas sein erstes Haus."
+    },
+    {
+      "id": "core.trashtv.e087",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welcher Insel liegt der „Ballermann“, wo viele Reality-Stars auftreten?",
+      "options": [
+        "Ibiza",
+        "Mallorca",
+        "Kreta",
+        "Sylt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Name geht auf die Strandbude „Balneario 6“ an der Playa de Palma zurück."
+    },
+    {
+      "id": "core.trashtv.e088",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Modedesigner machte das Wort „pompöös“ zu seinem Markenzeichen?",
+      "options": [
+        "Karl Lagerfeld",
+        "Wolfgang Joop",
+        "Harald Glööckler",
+        "Guido Maria Kretschmer"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Krone ist sein Logo, verkauft hat er seine Mode vor allem im Teleshopping."
+    },
+    {
+      "id": "core.trashtv.e089",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Worum geht es in der Show „The Biggest Loser“?",
+      "options": [
+        "Ums Schuldenmachen",
+        "Ums Verlieren beim Kartenspiel",
+        "Um missglückte Dates",
+        "Ums Abnehmen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "„Loser“ ist ein Wortspiel: „to lose weight“ heißt Gewicht verlieren."
+    },
+    {
+      "id": "core.trashtv.e090",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Schuhe sind das Markenzeichen von „Let’s Dance“-Juror Jorge González?",
+      "options": [
+        "High Heels",
+        "Gummistiefel",
+        "Turnschuhe",
+        "Holzclogs"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der gebürtige Kubaner brachte früher bei GNTM den Models das Laufen bei."
+    },
+    {
+      "id": "core.trashtv.e091",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schlagersänger wurde mit dem Lied „Egal“ zum Internet-Phänomen?",
+      "options": [
+        "Costa Cordalis",
+        "Mickie Krause",
+        "Michael Wendler",
+        "Jürgen Milski"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Auch „Sie liebt den DJ“ gehört zu seinen bekannten Liedern."
+    },
+    {
+      "id": "core.trashtv.e092",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was wird in der VOX-Sendung „Zwischen Tüll und Tränen“ gesucht?",
+      "options": [
+        "Eine Hochzeitstorte",
+        "Ein Traumhaus",
+        "Ein Ballettstar",
+        "Ein Brautkleid"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Meist reden Mutter, Schwester und Freundinnen bei der Auswahl kräftig mit."
+    },
+    {
+      "id": "core.trashtv.e093",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was zeigte die RTL-Sendung „Upps! Die Pannenshow“?",
+      "options": [
+        "Lustige Missgeschicke auf Video",
+        "Autos auf dem Abschleppwagen",
+        "Peinliche Politikerreden",
+        "Misslungene Kochrezepte"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Clips stammten meist aus privaten Videoaufnahmen."
+    },
+    {
+      "id": "core.trashtv.e094",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was müssen die Kandidaten bei „Ninja Warrior Germany“ bewältigen?",
+      "options": [
+        "Einen Schwertkampf",
+        "Einen Hindernisparcours",
+        "Eine mehrgängige Kochprüfung",
+        "Einen Marathon"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Wer danebengreift, landet im Wasser und ist raus."
+    },
+    {
+      "id": "core.trashtv.e095",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit wem bildete Dieter Bohlen das Pop-Duo „Modern Talking“?",
+      "options": [
+        "Peter Maffay",
+        "Matthias Reim",
+        "Thomas Anders",
+        "Nino de Angelo"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ihr erster Hit „You’re My Heart, You’re My Soul“ wurde 1985 ein Welterfolg."
+    },
+    {
+      "id": "core.trashtv.e096",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit wem treten die Prominenten bei „Let’s Dance“ auf?",
+      "options": [
+        "Mit Profitänzern",
+        "Mit ihren Ehepartnern",
+        "Mit Zuschauern",
+        "Mit der Jury"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Vorbild kommt aus Großbritannien und heißt „Strictly Come Dancing“."
+    },
+    {
+      "id": "core.trashtv.e097",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Zu welchem Anlass verkleidet sich Heidi Klum jedes Jahr besonders aufwendig?",
+      "options": [
+        "Ostern",
+        "Silvester",
+        "Karneval",
+        "Halloween"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "2022 erschien sie als riesiger Regenwurm und konnte darin kaum laufen."
+    },
+    {
+      "id": "core.trashtv.e098",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Haarfarbe ist das Markenzeichen von TV-Richterin Barbara Salesch?",
+      "options": [
+        "Schwarz",
+        "Rot",
+        "Blond",
+        "Grün"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Vor ihrer Fernsehkarriere arbeitete sie als Richterin in Hamburg."
+    },
+    {
+      "id": "core.trashtv.e099",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Körperteil vom Känguru ist als Ekel-Mahlzeit im Dschungelcamp berüchtigt?",
+      "options": [
+        "Die Ohren",
+        "Der Beutel",
+        "Die Hoden",
+        "Die Pfoten"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Wer den Teller leert, holt damit Sterne und so das Essen für das ganze Camp."
+    },
+    {
+      "id": "core.trashtv.e100",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wen sucht Julia Leischik in ihren Fernsehsendungen?",
+      "options": [
+        "Vermisste Angehörige",
+        "Gesuchte Verbrecher",
+        "Entlaufene Haustiere",
+        "Verschollene Kunstwerke"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Oft haben sich Familien seit Jahrzehnten nicht gesehen, die Suche führt rund um die Welt."
+    },
+    {
+      "id": "core.trashtv.m001",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann 2004 die allererste Staffel des deutschen Dschungelcamps?",
+      "options": [
+        "Costa Cordalis",
+        "Daniel Küblböck",
+        "Ross Antony",
+        "Désirée Nick"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Schlagersänger („Anita“) wurde damit der erste Dschungelkönig."
+    },
+    {
+      "id": "core.trashtv.m002",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer moderierte das Dschungelcamp ab 2013 an der Seite von Sonja Zietlow?",
+      "options": [
+        "Dirk Bach",
+        "Jan Köppen",
+        "Daniel Hartwich",
+        "Marco Schreyl"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Er folgte auf Dirk Bach. 2023 übernahm Jan Köppen den Platz neben Zietlow."
+    },
+    {
+      "id": "core.trashtv.m003",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie testen Paare bei „Temptation Island“ ihre Treue?",
+      "options": [
+        "Sie heiraten sofort",
+        "Sie leben getrennt mit Singles",
+        "Sie tauschen ihre Häuser",
+        "Sie renovieren gemeinsam ein altes Hotel"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Am Lagerfeuer sehen sie Videoausschnitte davon, was der andere so treibt. Das Format stammt aus den USA."
+    },
+    {
+      "id": "core.trashtv.m004",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Show suchen Singles unter allen Kandidaten ihr vorab ermitteltes „Perfect Match“?",
+      "options": [
+        "Love Island",
+        "Bachelor in Paradise",
+        "Take Me Out",
+        "Are You the One?"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ob zwei wirklich zusammenpassen, verrät dort die „Matchbox“."
+    },
+    {
+      "id": "core.trashtv.m005",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann 2003 die erste Staffel von „Deutschland sucht den Superstar“?",
+      "options": [
+        "Alexander Klaws",
+        "Mark Medlock",
+        "Tobias Regner",
+        "Thomas Godoj"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Er wurde später Musicaldarsteller und spielte unter anderem Tarzan."
+    },
+    {
+      "id": "core.trashtv.m006",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer moderiert das Dschungelcamp seit der ersten Staffel?",
+      "options": [
+        "Nazan Eckes",
+        "Barbara Schöneberger",
+        "Sylvie Meis",
+        "Sonja Zietlow"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "An der Seite von Sonja Zietlow standen im Lauf der Jahre drei verschiedene Co-Moderatoren."
+    },
+    {
+      "id": "core.trashtv.m007",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer kümmert sich im Dschungelcamp als „Dr. Bob“ um die Prüfungsteilnehmer?",
+      "options": [
+        "Ein Zoodirektor aus Köln",
+        "Ein Tierfilmer aus Wien",
+        "Ein australischer Sanitäter",
+        "Ein britischer Survival-Trainer"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bob McCarron arbeitete auch als Maskenbildner für Filme."
+    },
+    {
+      "id": "core.trashtv.m008",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wofür steht die Abkürzung „IBES“ unter Fans?",
+      "options": [
+        "Die Anfangsbuchstaben des Showtitels",
+        "Insel-Bewohner Essen Spinnen",
+        "Ihre besten Ekel-Szenen",
+        "Internationale Busch-Expedition der Stars"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gemeint ist „Ich bin ein Star“."
+    },
+    {
+      "id": "core.trashtv.m009",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt im Dschungelcamp die Aufgabe, bei der Camper eine Truhe ins Lager bringen können?",
+      "options": [
+        "Sternfahrt",
+        "Nachtwanderung",
+        "Schnitzeljagd",
+        "Schatzsuche"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Um die Truhe zu öffnen, muss im Camp meist noch eine Quizfrage gelöst werden."
+    },
+    {
+      "id": "core.trashtv.m010",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Film mit Sylvester Stallone spielte Brigitte Nielsen, Dschungelkönigin von 2012, mit?",
+      "options": [
+        "„Rocky II“",
+        "„Rambo II“",
+        "„Over the Top“",
+        "„Rocky IV“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Nielsen gewann 2015 auch den Ableger „Ich bin ein Star – Lasst mich wieder rein!“."
+    },
+    {
+      "id": "core.trashtv.m011",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zu welcher Girlgroup gehört Lucy Diakovska, Dschungelkönigin von 2024?",
+      "options": [
+        "Queensberry",
+        "No Angels",
+        "Monrose",
+        "Tic Tac Toe"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Zweite wurde damals Leyla Lahouar, die später „Promi Big Brother“ gewann."
+    },
+    {
+      "id": "core.trashtv.m012",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche frühere Big-Brother-Bewohnerin kennt man aus der VOX-Sendung „mieten, kaufen, wohnen“?",
+      "options": [
+        "Sabrina Lange",
+        "Hanka Rackwitz",
+        "Andrea Singh",
+        "Alida Kurras"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "2017 wurde Hanka Rackwitz Zweite im Dschungelcamp."
+    },
+    {
+      "id": "core.trashtv.m013",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Durch welche Show wurde Menderes Bağcı, Dschungelkönig von 2016, bekannt?",
+      "options": [
+        "„The Voice of Germany“",
+        "„Deutschland sucht den Superstar“",
+        "„Das Supertalent“",
+        "„Popstars“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Menderes hatte sich über viele Jahre immer wieder beworben."
+    },
+    {
+      "id": "core.trashtv.m014",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Dragqueen vom Hamburger Kiez wurde 2013 Zweite im Dschungelcamp?",
+      "options": [
+        "Lilo Wanders",
+        "Conchita Wurst",
+        "Olivia Jones",
+        "Nina Queer"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Später kommentierte Olivia Jones das Camp auch als Co-Moderation eines täglichen Talks."
+    },
+    {
+      "id": "core.trashtv.m015",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Ex-Fußballprofi machte im Dschungelcamp den Ruf „Kasalla!“ populär?",
+      "options": [
+        "Mario Basler",
+        "Thorsten Legat",
+        "Ansgar Brinkmann",
+        "Jimmy Hartwig"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Legat spielte unter anderem für Bochum, Werder Bremen und den VfB Stuttgart."
+    },
+    {
+      "id": "core.trashtv.m016",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Kuppelshow war Evelyn Burdecki, Dschungelkönigin von 2019, 2017 zu sehen?",
+      "options": [
+        "„Der Bachelor“",
+        "„Love Island“",
+        "„Herzblatt“",
+        "„Are You the One?“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Im selben Jahr zog Evelyn Burdecki auch bei „Promi Big Brother“ ein."
+    },
+    {
+      "id": "core.trashtv.m017",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Roman stammt die Figur, nach der „Big Brother“ benannt ist?",
+      "options": [
+        "„Herr der Fliegen“",
+        "„Fahrenheit 451“",
+        "„Schöne neue Welt“",
+        "„1984“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "George Orwell veröffentlichte den Roman 1949."
+    },
+    {
+      "id": "core.trashtv.m018",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit wem sang Zlatko aus der ersten Big-Brother-Staffel den Hit „Großer Bruder“?",
+      "options": [
+        "Jürgen",
+        "Alex",
+        "John",
+        "Andrea"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Jürgen Milski machte später als Partysänger und TV-Moderator weiter."
+    },
+    {
+      "id": "core.trashtv.m019",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt bei Big Brother der Raum, in dem Bewohner allein mit dem „großen Bruder“ reden?",
+      "options": [
+        "Funkbude",
+        "Sprechzimmer",
+        "Beichtstuhl",
+        "Denkerzelle"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In der britischen Version heißt er „Diary Room“, also Tagebuchzimmer."
+    },
+    {
+      "id": "core.trashtv.m020",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Sender zeigt „Promi Big Brother“ seit 2013?",
+      "options": [
+        "VOX",
+        "ProSieben",
+        "Sat.1",
+        "RTL"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die erste Siegerin war 2013 die Schauspielerin Jenny Elvers."
+    },
+    {
+      "id": "core.trashtv.m021",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Sportreporter gewann 2020 mit über 80 Jahren „Promi Big Brother“?",
+      "options": [
+        "Ulli Potofski",
+        "Manni Breuckmann",
+        "Werner Hansch",
+        "Jörg Dahlmann"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Hansch war jahrzehntelang eine bekannte Stimme der Bundesliga."
+    },
+    {
+      "id": "core.trashtv.m022",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Fußballer, bekannt vom Sommermärchen 2006, gewann 2015 „Promi Big Brother“?",
+      "options": [
+        "Tim Borowski",
+        "Gerald Asamoah",
+        "David Odonkor",
+        "Mike Hanke"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sein Sprint und die Flanke zum 1:0 gegen Polen machten ihn bei der WM berühmt."
+    },
+    {
+      "id": "core.trashtv.m023",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welcher Show kannte man Iris und Uwe Abel, bevor sie 2018 das „Sommerhaus der Stars“ gewannen?",
+      "options": [
+        "„Hochzeit auf den ersten Blick“",
+        "„Goodbye Deutschland“",
+        "„Frauentausch“",
+        "„Bauer sucht Frau“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Auch 2022 ging der Sommerhaus-Sieg an ein Paar, das man von Inka Bauses Hofwochen kennt."
+    },
+    {
+      "id": "core.trashtv.m024",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer moderierte „Kampf der Realitystars“ in den ersten fünf Staffeln?",
+      "options": [
+        "Verona Pooth",
+        "Lola Weippert",
+        "Cathy Hummels",
+        "Sophia Thomalla"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "2025 übernahm Arabella Kiesbauer."
+    },
+    {
+      "id": "core.trashtv.m025",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welchem Sommerhit wurde Loona, Siegerin bei „Kampf der Realitystars“ 2021, bekannt?",
+      "options": [
+        "„Macarena“",
+        "„Bailando“",
+        "„Mambo No. 5“",
+        "„The Ketchup Song“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Loona stammt aus den Niederlanden und prägte Ende der 1990er viele Sommerhits."
+    },
+    {
+      "id": "core.trashtv.m026",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Womit handelten die Brüder aus „Die Ludolfs“, von denen Manni 2011 „Die Alm“ gewann?",
+      "options": [
+        "Mit gebrauchten Autoteilen",
+        "Mit alten Münzen",
+        "Mit antiken Möbeln",
+        "Mit Zierfischen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ihr Betrieb im Westerwald machte die Brüder zu Doku-Stars."
+    },
+    {
+      "id": "core.trashtv.m027",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer bildete 2004 mit Sonya Kraus das Moderationsduo von „Die Alm“?",
+      "options": [
+        "Elton",
+        "Stefan Raab",
+        "Aiman Abdallah",
+        "Oliver Pocher"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Elton wurde als „Showpraktikant“ bei „TV total“ bekannt."
+    },
+    {
+      "id": "core.trashtv.m028",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Sender zeigt „Promis unter Palmen“?",
+      "options": [
+        "Kabel Eins",
+        "VOX",
+        "RTLZWEI",
+        "Sat.1"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die erste Staffel 2020 gewann Bastian Yotta."
+    },
+    {
+      "id": "core.trashtv.m029",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer war 2004 die erste deutsche Bachelorette?",
+      "options": [
+        "Nadine Klein",
+        "Monica Ivancan",
+        "Jessica Paszka",
+        "Gerda Lewis"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Danach dauerte es zehn Jahre, bis 2014 mit Anna Hofbauer die zweite Bachelorette folgte."
+    },
+    {
+      "id": "core.trashtv.m030",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Hamburger war 2012 der Bachelor und blieb der Show als Kultfigur verbunden?",
+      "options": [
+        "Oliver Sanne",
+        "Christian Tews",
+        "Paul Janke",
+        "Jan Kralitschka"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Mit seiner Staffel kehrte das Format nach rund neun Jahren Pause zurück."
+    },
+    {
+      "id": "core.trashtv.m031",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Basketballprofi verteilte 2019 als Bachelor die Rosen?",
+      "options": [
+        "Sebastian Preuss",
+        "Andrej Mangold",
+        "Daniel Völz",
+        "Niko Griesert"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mangold spielte unter anderem in der Basketball-Bundesliga."
+    },
+    {
+      "id": "core.trashtv.m032",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie alt war Franz Stärk ungefähr, als er 2024 erster deutscher „Golden Bachelor“ wurde?",
+      "options": [
+        "Anfang 70",
+        "Anfang 40",
+        "Anfang 90",
+        "Anfang 50"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Format richtet sich an ältere Singles, die eine zweite große Liebe suchen."
+    },
+    {
+      "id": "core.trashtv.m033",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Moderatorin führte durch die ersten Jahre von „Love Island“ bei RTLZWEI?",
+      "options": [
+        "Palina Rojinski",
+        "Jana Ina Zarrella",
+        "Frauke Ludowig",
+        "Annemarie Carpendale"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Beim ersten Finale 2017 stand ihr Ehemann Giovanni mit auf der Bühne."
+    },
+    {
+      "id": "core.trashtv.m034",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land hatte die Show „Love Island“ ihren Ursprung?",
+      "options": [
+        "Frankreich",
+        "Australien",
+        "Italien",
+        "Großbritannien"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die britische Version startete 2015 bei ITV2 und wurde vielfach lizenziert."
+    },
+    {
+      "id": "core.trashtv.m035",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer war 2021 die erste „Princess Charming“ in Deutschlands lesbischer Datingshow?",
+      "options": [
+        "Vanessa Mai",
+        "Irina Schlauch",
+        "Miriam Höller",
+        "Kerstin Ott"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Irina Schlauch ist Anwältin aus Köln."
+    },
+    {
+      "id": "core.trashtv.m036",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was verteilt „Prince Charming“ in der schwulen Datingshow statt Rosen?",
+      "options": [
+        "Fliegen",
+        "Manschettenknöpfe",
+        "Armbanduhren",
+        "Krawatten"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der erste deutsche Prince Charming war 2019 Nicolas Puschmann."
+    },
+    {
+      "id": "core.trashtv.m037",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Show bildete der erste deutsche Prince Charming 2021 das erste Männerpaar?",
+      "options": [
+        "„Let’s Dance“",
+        "„Dancing on Ice“",
+        "„Das Supertalent“",
+        "„The Masked Singer“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Mit Profitänzer Vadim Garbuzov erreichte Nicolas Puschmann den dritten Platz."
+    },
+    {
+      "id": "core.trashtv.m038",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer übernahm ab der zweiten Staffel die Moderation von „Are You the One?“?",
+      "options": [
+        "Sophia Thomalla",
+        "Janin Ullmann",
+        "Ruth Moschner",
+        "Lena Gercke"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In der ersten Staffel führte Jan Köppen durch die Show."
+    },
+    {
+      "id": "core.trashtv.m039",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wessen Stimme fasste bei „Herzblatt“ die Antworten der Kandidaten zusammen?",
+      "options": [
+        "Susi",
+        "Uschi",
+        "Moni",
+        "Babsi"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Hinter der Stimme steckte die Sprecherin Susanne Müller."
+    },
+    {
+      "id": "core.trashtv.m040",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer war 1987 der erste Moderator von „Herzblatt“?",
+      "options": [
+        "Rudi Carrell",
+        "Jörg Pilawa",
+        "Rainhard Fendrich",
+        "Kai Pflaume"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Niederländer war damals längst ein Showstar, etwa durch „Am laufenden Band“."
+    },
+    {
+      "id": "core.trashtv.m041",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer moderierte „Nur die Liebe zählt“ mit Liebesgeständnissen und Überraschungen?",
+      "options": [
+        "Harry Wijnvoord",
+        "Jörg Draeger",
+        "Johannes B. Kerner",
+        "Kai Pflaume"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Später wurde Pflaume mit „Wer weiß denn sowas?“ zum Dauergast im ARD-Vorabend."
+    },
+    {
+      "id": "core.trashtv.m042",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißen die nächtlichen Treffen bei „Temptation Island“, bei denen Paare Videos voneinander sehen?",
+      "options": [
+        "Fackelgericht",
+        "Kaminabend",
+        "Lagerfeuer",
+        "Mondscheinrunde"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In Deutschland läuft die Show seit 2019. Dort sehen die Partner Szenen, die sie oft lieber nicht gesehen hätten."
+    },
+    {
+      "id": "core.trashtv.m043",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Abstimmungsrunde bei „Are You the One?“, in der der Cast Paare bildet und Lichter aufleuchten?",
+      "options": [
+        "Candle Night",
+        "Dream Date",
+        "Matching Night",
+        "Recoupling"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Jedes Licht steht für ein „Perfect Match“, ohne zu verraten, welches Paar es ist."
+    },
+    {
+      "id": "core.trashtv.m044",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Durch welche Quizsendung wurde Aaron Troschke bekannt, bevor er 2014 „Promi Big Brother“ gewann?",
+      "options": [
+        "„Quizduell“",
+        "„Wer wird Millionär?“",
+        "„Gefragt – Gejagt“",
+        "„Der Quiz-Champion“"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Danach arbeitete Troschke selbst als Moderator und YouTuber."
+    },
+    {
+      "id": "core.trashtv.m045",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welcher Insel wurde die erste deutsche Staffel von „Love Island“ gedreht?",
+      "options": [
+        "Sylt",
+        "Ibiza",
+        "Mallorca",
+        "Gran Canaria"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Show startete 2017. Im Frühjahr 2021 wich sie wegen des Wetters auf Teneriffa aus."
+    },
+    {
+      "id": "core.trashtv.m046",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Box-Weltmeister wurde 2020 Zweiter im Dschungelcamp?",
+      "options": [
+        "Sven Ottke",
+        "Felix Sturm",
+        "Arthur Abraham",
+        "Axel Schulz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ottke beendete seine Profikarriere 2004 ungeschlagen."
+    },
+    {
+      "id": "core.trashtv.m047",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wen begleitete die Sat.1-Serie „K11“?",
+      "options": [
+        "Piloten auf Langstrecke",
+        "Kommissare bei ihren Fällen",
+        "Köche in ihrer Küche",
+        "Ärzte in der Notaufnahme"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Fälle in „K11 – Kommissare im Einsatz“ sind erfunden und nach Drehbuch gespielt."
+    },
+    {
+      "id": "core.trashtv.m048",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Girlgroup ging im Jahr 2000 aus der ersten deutschen „Popstars“-Staffel hervor?",
+      "options": [
+        "Preluders",
+        "Queensberry",
+        "No Angels",
+        "Monrose"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ihre Debütsingle „Daylight in Your Eyes“ wurde sofort ein Nummer-eins-Hit."
+    },
+    {
+      "id": "core.trashtv.m049",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zu welcher „Popstars“-Band gehörten Giovanni Zarrella und Ross Antony?",
+      "options": [
+        "Nu Pagadi",
+        "Some & Any",
+        "Bro’Sis",
+        "Overground"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bro’Sis entstand 2001 in der zweiten Staffel und startete mit dem Hit „I Believe“."
+    },
+    {
+      "id": "core.trashtv.m050",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Womit begeisterte Michael Hirte 2008 beim „Supertalent“ so sehr, dass er gewann?",
+      "options": [
+        "Mit der Panflöte",
+        "Mit dem Akkordeon",
+        "Mit der singenden Säge",
+        "Mit der Mundharmonika"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Kurz danach erschien sein erstes Album, das sich blendend verkaufte."
+    },
+    {
+      "id": "core.trashtv.m051",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit wem gewann der Hundetrainer Yvo Antoni 2009 „Das Supertalent“?",
+      "options": [
+        "Mit seiner Hündin PrimaDonna",
+        "Mit seinem Papagei Coco",
+        "Mit seiner Katze Luna",
+        "Mit seinem Pony Moritz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Duo setzte sich mit einer Tanz- und Dressurnummer durch."
+    },
+    {
+      "id": "core.trashtv.m052",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Land kommt Beatrice Egli, die 2013 „DSDS“ gewann?",
+      "options": [
+        "Aus Südtirol in Italien",
+        "Aus Luxemburg",
+        "Aus Österreich",
+        "Aus der Schweiz"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Mit Schlagern wie „Mein Herz“ blieb sie auch nach der Show erfolgreich."
+    },
+    {
+      "id": "core.trashtv.m053",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann 2006 die erste Staffel von „Germany’s Next Topmodel“?",
+      "options": [
+        "Sara Nuru",
+        "Lena Gercke",
+        "Barbara Meier",
+        "Stefanie Giesinger"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gercke moderierte später selbst Castingshows, etwa „The Voice of Germany“."
+    },
+    {
+      "id": "core.trashtv.m054",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Besonderheit hatte die „GNTM“-Staffel 2024?",
+      "options": [
+        "Erstmals durften auch Männer antreten",
+        "Erstmals gab es keine Jury",
+        "Erstmals fand alles in Japan statt",
+        "Erstmals lief sie nur im Radio"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Am Ende wurden deshalb eine Siegerin und ein Sieger gekürt."
+    },
+    {
+      "id": "core.trashtv.m055",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Ritual ist bei „Frauentausch“ nach der Hälfte der Zeit fällig?",
+      "options": [
+        "Die Familien wechseln die Wohnungen",
+        "Die Tauschmutter stellt eigene Regeln auf",
+        "Beide Väter tauschen auch die Jobs",
+        "Die Kinder wählen eine neue Mutter"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Zuerst muss sie nach den Gewohnheiten der Gastfamilie leben, danach dreht sich der Spieß um."
+    },
+    {
+      "id": "core.trashtv.m056",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Auswanderer aus „Goodbye Deutschland“ wurde als Sänger auf Mallorca zum Kult?",
+      "options": [
+        "Jens Büchner",
+        "Konny Reimann",
+        "Peter Zwegat",
+        "Frank Rosin"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Er war als „Malle-Jens“ bekannt und starb 2018 mit 49 Jahren."
+    },
+    {
+      "id": "core.trashtv.m057",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchen US-Bundesstaat zog Konny Reimann 2004 mit seiner Familie?",
+      "options": [
+        "Florida",
+        "Texas",
+        "Arizona",
+        "Alaska"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Später zog es die Reimanns nach Hawaii, wieder mit Kamerateam."
+    },
+    {
+      "id": "core.trashtv.m058",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welcher Methode der „Super Nanny“ sollten Kinder zur Ruhe kommen?",
+      "options": [
+        "Der Schweigesessel im Flur",
+        "Die ruhige Ecke im Keller",
+        "Die stille Treppe",
+        "Der leise Teppich"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Katharina Saalfrank distanzierte sich später selbst deutlich von dieser Methode."
+    },
+    {
+      "id": "core.trashtv.m059",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchem Sender lief die Doku über die vier Ludolf-Brüder aus dem Westerwald?",
+      "options": [
+        "Kabel eins",
+        "DMAX",
+        "Sport1",
+        "Super RTL"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die bodenständigen Brüder aus Dernbach wurden damit unerwartet zu Kultfiguren."
+    },
+    {
+      "id": "core.trashtv.m060",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißen die beiden Töchter von Carmen und Robert Geiss?",
+      "options": [
+        "Chantal und Jacqueline",
+        "Davina und Shania",
+        "Calantha und Sarafina",
+        "Estefania und Sylvana"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die beiden bekamen mit „We Love Monaco“ sogar ein eigenes Format."
+    },
+    {
+      "id": "core.trashtv.m061",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Familienchefin aus einer RTL-II-Doku gewann 2018 „Promi Big Brother“?",
+      "options": [
+        "Silvia Wollny",
+        "Daniela Katzenberger",
+        "Carmen Geiss",
+        "Iris Klein"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Zuschauer wählten sie im Finale mit deutlicher Mehrheit zur Siegerin."
+    },
+    {
+      "id": "core.trashtv.m062",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ist bei „Shopping Queen“ in der Regel das Budget für das Outfit?",
+      "options": [
+        "500 Euro",
+        "2.000 Euro",
+        "50 Euro",
+        "5.000 Euro"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zum Einkaufen bleiben außerdem nur vier Stunden, Friseur inklusive."
+    },
+    {
+      "id": "core.trashtv.m063",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher TV-Richter wurde später Vizepräsident des Bayerischen Landtags?",
+      "options": [
+        "Ulrich Wetzel",
+        "Guido Neumann",
+        "Stephan Lucas",
+        "Alexander Hold"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Hold trat 2017 für die Freien Wähler sogar als Kandidat für das Amt des Bundespräsidenten an."
+    },
+    {
+      "id": "core.trashtv.m064",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchem Sender feierte Barbara Salesch 2022 ihr Comeback als TV-Richterin?",
+      "options": [
+        "RTL",
+        "Kabel eins",
+        "ProSieben",
+        "VOX"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die neue Show trug den Titel „Barbara Salesch – Das Strafgericht“."
+    },
+    {
+      "id": "core.trashtv.m065",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchem Sender lief „Britt – Der Talk um eins“?",
+      "options": [
+        "Sat.1",
+        "RTL",
+        "ProSieben",
+        "RTL II"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Moderatorin Britt Hagedorn führte von 2001 bis 2013 durch mehr als 2.000 Folgen."
+    },
+    {
+      "id": "core.trashtv.m066",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wessen Daily Talk auf RTL gilt seit 1992 als erster seiner Art in Deutschland?",
+      "options": [
+        "Jürgen Fliege",
+        "Oliver Geissen",
+        "Johannes B. Kerner",
+        "Hans Meiser"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Erfolg löste einen wahren Talkshow-Boom mit vielen Nachahmern aus."
+    },
+    {
+      "id": "core.trashtv.m067",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Moderatorin hatte von 1994 bis 2004 auf ProSieben eine Talkshow unter ihrem Vornamen?",
+      "options": [
+        "Vera Int-Veen",
+        "Bärbel Schäfer",
+        "Arabella Kiesbauer",
+        "Ilona Christen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Österreicherin moderierte später in ihrer Heimat „Bauer sucht Frau“."
+    },
+    {
+      "id": "core.trashtv.m068",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt das Sat.1-Ermittlerduo aus Cornelia und Bernie, nach dem eine Serie benannt ist?",
+      "options": [
+        "Ritter und Stoll",
+        "Niedrig und Kuhnt",
+        "Lenßen und Partner",
+        "Toto und Harry"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Fälle der Kommissare waren erfunden und liefen nachmittags."
+    },
+    {
+      "id": "core.trashtv.m069",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Anwalt gab der Sat.1-Serie „… & Partner“ seinen Namen?",
+      "options": [
+        "Bernd Römer",
+        "Christopher Posch",
+        "Ingo Lenßen",
+        "Alexander Hold"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In der Serie rückte das Team um den Anwalt selbst zu Ermittlungen aus."
+    },
+    {
+      "id": "core.trashtv.m070",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer moderierte das „Glücksrad“ auf Sat.1 über viele Jahre im Wechsel mit Frederic Meisner?",
+      "options": [
+        "Werner Schulze-Erdel",
+        "Jörg Draeger",
+        "Peter Bond",
+        "Harry Wijnvoord"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die beiden teilten sich die Sendung im Wochenrhythmus."
+    },
+    {
+      "id": "core.trashtv.m071",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer moderierte „Tutti Frutti“, die als gewagt geltende RTL-Spielshow der 1990er?",
+      "options": [
+        "Hugo Egon Balder",
+        "Jürgen von der Lippe",
+        "Hella von Sinnen",
+        "Thomas Koschwitz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Balder führte später durch die Comedy-Ratesendung „Genial daneben“."
+    },
+    {
+      "id": "core.trashtv.m072",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bei welcher Spielshow der 1990er moderierte Harry Wijnvoord?",
+      "options": [
+        "Der Preis ist heiß",
+        "Ruck Zuck",
+        "Familien-Duell",
+        "Geh aufs Ganze!"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Niederländer ließ die Kandidaten schätzen, was Waschmaschinen und Reisen kosten."
+    },
+    {
+      "id": "core.trashtv.m073",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Show mit Werner Schulze-Erdel zählte, was 100 befragte Leute geantwortet hatten?",
+      "options": [
+        "Jeder gegen jeden",
+        "Ruck Zuck",
+        "Glücksrad",
+        "Familien-Duell"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Format stammt aus den USA und heißt dort „Family Feud“."
+    },
+    {
+      "id": "core.trashtv.m074",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Rodel-Olympiasieger räumte bei der „Wok-WM“ mehrfach ab?",
+      "options": [
+        "Markus Wasmeier",
+        "Sven Hannawald",
+        "Jens Weißflog",
+        "Georg Hackl"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der „Hackl Schorsch“ gewann bei Olympia dreimal in Folge Gold im Einsitzer."
+    },
+    {
+      "id": "core.trashtv.m075",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Niederländerin führte in den 1990ern bei RTL durch die „Traumhochzeit“?",
+      "options": [
+        "Margarethe Schreinemakers",
+        "Marijke Amado",
+        "Sylvie Meis",
+        "Linda de Mol"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ihr Bruder John de Mol ist der Mann hinter „Big Brother“."
+    },
+    {
+      "id": "core.trashtv.m076",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Choreograf wurde bei „Popstars“ als strenger Tanztrainer bekannt?",
+      "options": [
+        "Bruce Darnell",
+        "Joachim Llambi",
+        "Detlef D! Soost",
+        "Jorge González"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Soost gehörte über mehrere Staffeln auch zur Jury."
+    },
+    {
+      "id": "core.trashtv.m077",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Britin sang 2009 „I Dreamed a Dream“ und wurde bei „Britain’s Got Talent“ zur Sensation?",
+      "options": [
+        "Leona Lewis",
+        "Jessie J",
+        "Susan Boyle",
+        "Amy Macdonald"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Den Sieg verpasste sie, ihr Debütalbum wurde trotzdem ein Welterfolg."
+    },
+    {
+      "id": "core.trashtv.m078",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann 2011 „DSDS“ und landete mit „Call My Name“ einen Nummer-eins-Hit?",
+      "options": [
+        "Luca Hänni",
+        "Pietro Lombardi",
+        "Daniel Schuhmacher",
+        "Mehrzad Marashi"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Lombardi kehrte später als Juror in die Show zurück."
+    },
+    {
+      "id": "core.trashtv.m079",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der Trostpreis in der Spielshow „Geh aufs Ganze!“?",
+      "options": [
+        "Niete Nils",
+        "Zonk",
+        "Flopsi",
+        "Pechvogel"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Wer das falsche Tor wählte, bekam statt eines Gewinns das Stofftier in den Arm gedrückt."
+    },
+    {
+      "id": "core.trashtv.m080",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Netflix-Show flirten Singles durch eine Wand in kleinen Kabinen und verloben sich dort?",
+      "options": [
+        "The Circle",
+        "Perfect Match",
+        "Love Is Blind",
+        "Too Hot to Handle"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Erst nach dem Antrag dürfen sich die Paare zum ersten Mal sehen."
+    },
+    {
+      "id": "core.trashtv.m081",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Show leben Kandidaten einzeln in Wohnungen und chatten nur über ein eigenes Netzwerk, notfalls mit falschem Profil?",
+      "options": [
+        "The Mole",
+        "The Traitors",
+        "The Circle",
+        "Big Brother"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Idee stammt aus Großbritannien; wer sich als jemand anderes ausgibt, heißt „Catfish“."
+    },
+    {
+      "id": "core.trashtv.m082",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Netflix-Show hangeln sich Teams über Möbel, um nicht in eine brodelnde rote Brühe zu fallen?",
+      "options": [
+        "Floor Is Lava",
+        "Ninja Warrior",
+        "Wipeout",
+        "Hole in the Wall"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Show macht aus dem bekannten Kinderspiel ein riesiges Studio-Abenteuer."
+    },
+    {
+      "id": "core.trashtv.m083",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Netflix-Show muss eine Jury echte Alltagsgegenstände von täuschend echtem Gebäck unterscheiden?",
+      "options": [
+        "The Great British Bake Off",
+        "Is It Cake?",
+        "Sugar Rush",
+        "Nailed It!"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Idee geht auf ein Internet-Phänomen zurück, bei dem plötzlich alles angeschnitten wurde."
+    },
+    {
+      "id": "core.trashtv.m084",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was zeigt die japanische Kultsendung „Old Enough!“?",
+      "options": [
+        "Senioren lernen Skateboard fahren",
+        "Haustiere erben ein Restaurant",
+        "Babys wählen ihr Lieblingsspielzeug",
+        "Kleinkinder gehen erstmals allein einkaufen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Sendung läuft in Japan seit Jahrzehnten, natürlich mit Kamerateam und Aufpassern in der Nähe."
+    },
+    {
+      "id": "core.trashtv.m085",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was sendete das norwegische Fernsehen 2013 stundenlang und erreichte damit ein großes Publikum?",
+      "options": [
+        "Das Trocknen einer frisch gestrichenen Tür",
+        "Ein brennendes Kaminfeuer samt Holz-Talk",
+        "Eine Waschmaschine im Schleudergang",
+        "Einen schlafenden Bürgermeister"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der „Nationale Brennholzabend“ gehört zum norwegischen „Slow TV“."
+    },
+    {
+      "id": "core.trashtv.m086",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was macht man in der britischen Show „Gogglebox“?",
+      "options": [
+        "Man sieht Leuten beim Kofferpacken zu",
+        "Man sieht Leuten beim Schlafen zu",
+        "Man sieht Leuten beim Fernsehen zu",
+        "Man sieht Leuten beim Autowaschen zu"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Familien und Freunde auf ihren Sofas wurden selbst zu kleinen Berühmtheiten."
+    },
+    {
+      "id": "core.trashtv.m087",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Land stammt „Expedition Robinson“, das Vorbild für die US-Show „Survivor“?",
+      "options": [
+        "Australien",
+        "Schweden",
+        "Kanada",
+        "Portugal"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die erste Ausgabe lief 1997, die amerikanische Version folgte erst 2000."
+    },
+    {
+      "id": "core.trashtv.m088",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land lief 1999 die allererste „Big Brother“-Staffel?",
+      "options": [
+        "Großbritannien",
+        "USA",
+        "Niederlande",
+        "Schweden"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Erdacht wurde das Format im Umfeld des Produzenten John de Mol."
+    },
+    {
+      "id": "core.trashtv.m089",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ist das Konzept der Netflix-Datingshow „Sexy Beasts“?",
+      "options": [
+        "Dates mit aufwendigen Tier- und Fabelmasken",
+        "Dates auf einer einsamen Alm mit Kühen",
+        "Dates in einem Raubtiergehege",
+        "Dates, bei denen nur Haustiere reden"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Als Biber, Delfin oder Teufel geschminkt, sollen die Singles sich nur über den Charakter kennenlernen."
+    },
+    {
+      "id": "core.trashtv.m090",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Land stammt der Hindernisparcours „Sasuke“, Vorbild für „Ninja Warrior“?",
+      "options": [
+        "USA",
+        "Japan",
+        "China",
+        "Thailand"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die oberste Stufe des Turms haben nur sehr wenige Menschen je erreicht."
+    },
+    {
+      "id": "core.trashtv.m091",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land startete die Show, aus der „The Masked Singer“ entstand?",
+      "options": [
+        "Südkorea",
+        "Niederlande",
+        "USA",
+        "Japan"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Original „King of Mask Singer“ läuft dort seit 2015."
+    },
+    {
+      "id": "core.trashtv.m092",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher TV-Star stieg zweimal gegen die Boxweltmeisterin Regina Halmich in den Ring?",
+      "options": [
+        "Oliver Pocher",
+        "Thomas Gottschalk",
+        "Stefan Raab",
+        "Günther Jauch"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Er verlor beide Kämpfe, beim ersten brach sie ihm 2001 die Nase."
+    },
+    {
+      "id": "core.trashtv.m093",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was machte Tine Wittler in „Einsatz in 4 Wänden“?",
+      "options": [
+        "Sie kochte für Großfamilien",
+        "Sie erzog fremde Hunde",
+        "Sie richtete Wohnungen neu ein",
+        "Sie vermittelte Bauern"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Bewohner durften das Ergebnis traditionell erst ganz am Schluss sehen."
+    },
+    {
+      "id": "core.trashtv.m094",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Feier, bei der sich die Paare von „Bauer sucht Frau“ erstmals treffen?",
+      "options": [
+        "Scheunenfest",
+        "Erntedankfest",
+        "Hofball",
+        "Almabtrieb"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Danach lädt der Bauer oder die Bäuerin jemanden zur Hofwoche ein."
+    },
+    {
+      "id": "core.trashtv.m095",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Rocksänger ließ sich ab 2002 für MTV zu Hause mit seiner Familie filmen?",
+      "options": [
+        "Ozzy Osbourne",
+        "Mick Jagger",
+        "Alice Cooper",
+        "Jon Bon Jovi"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„The Osbournes“ gilt als Urahn vieler Promi-Doku-Soaps."
+    },
+    {
+      "id": "core.trashtv.m096",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Von welchem Juror stammt der Satz „Die Handtasche muss lebendig sein“?",
+      "options": [
+        "Detlef D! Soost",
+        "Bruce Darnell",
+        "Joachim Llambi",
+        "Dieter Bohlen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Laufstegtrainer aus den ersten GNTM-Staffeln saß später lange beim „Supertalent“."
+    },
+    {
+      "id": "core.trashtv.m097",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Von welchem berühmten Dichter hatte Zlatko bei „Big Brother“ 2000 noch nie gehört?",
+      "options": [
+        "Goethe",
+        "Schiller",
+        "Shakespeare",
+        "Brecht"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Eine Brauerei brachte dazu sogar ein „Shakesbier“ heraus."
+    },
+    {
+      "id": "core.trashtv.m098",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit wem zog Paris Hilton in „The Simple Life“ aufs Land?",
+      "options": [
+        "Kim Kardashian",
+        "Britney Spears",
+        "Lindsay Lohan",
+        "Nicole Richie"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die beiden Reichen sollten auf einer Farm in Arkansas mit anpacken. Nicole ist die Adoptivtochter von Lionel Richie."
+    },
+    {
+      "id": "core.trashtv.m099",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Zweitplatzierte von „DSDS“ 2011 heiratete später den Sieger Pietro Lombardi?",
+      "options": [
+        "Sarah Engels",
+        "Annemarie Eilfeld",
+        "Vanessa Neigert",
+        "Lisa Bund"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Ehe hielt nur wenige Jahre, die beiden haben einen gemeinsamen Sohn."
+    },
+    {
+      "id": "core.trashtv.m100",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Koch hilft seit Jahren bei Kabel Eins kriselnden Lokalen?",
+      "options": [
+        "Tim Mälzer",
+        "Frank Rosin",
+        "Steffen Henssler",
+        "Nelson Müller"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Restaurant des Sternekochs steht in Dorsten im Ruhrgebiet."
+    },
+    {
+      "id": "core.trashtv.h001",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann 2000 die erste deutsche Staffel von „Big Brother“?",
+      "options": [
+        "Jürgen Milski",
+        "Zlatko Trpkovski",
+        "John Milz",
+        "Alex Jolig"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Er schlug im Finale knapp den Publikumsliebling Jürgen Milski und gewann 250.000 D-Mark."
+    },
+    {
+      "id": "core.trashtv.h002",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer war 2003 der erste „Bachelor“ im deutschen Fernsehen?",
+      "options": [
+        "Paul Janke",
+        "Marcel Maderitsch",
+        "Jan Kralitschka",
+        "Christian Tews"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Danach pausierte die Show fast neun Jahre, bis 2012 Paul Janke die Rosen verteilte."
+    },
+    {
+      "id": "core.trashtv.h003",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer wurde 2004 Siegerin der ersten Staffel von „Die Alm“?",
+      "options": [
+        "Kader Loth",
+        "Djamila Rowe",
+        "Gina-Lisa Lohfink",
+        "Tatjana Gsell"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sie spendete ihr Preisgeld von 10.000 Euro der AIDS-Stiftung."
+    },
+    {
+      "id": "core.trashtv.h004",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche frühere „Glücksrad“-Buchstabenfee gewann 2015 das Dschungelcamp?",
+      "options": [
+        "Sonya Kraus",
+        "Brigitte Nielsen",
+        "Jenny Frankhauser",
+        "Maren Gilzer"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Als Schauspielerin gehörte sie viele Jahre zur Besetzung von „In aller Freundschaft“."
+    },
+    {
+      "id": "core.trashtv.h005",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Mit welchem Partner gewann Xenia Prinzessin von Sachsen 2016 das erste „Sommerhaus der Stars“?",
+      "options": [
+        "Thorsten Legat",
+        "Bert Wollersheim",
+        "Rajab Hassan",
+        "Hubert Kah"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Sportakrobat setzte sich mit ihr im Finale gegen Thorsten Legat und dessen Frau durch."
+    },
+    {
+      "id": "core.trashtv.h006",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer wurde 2004 in der zweiten Staffel Dschungelkönigin?",
+      "options": [
+        "Lisa Fitz",
+        "Susan Stahnke",
+        "Désirée Nick",
+        "Isabel Varell"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Entertainerin hatte ursprünglich Ballett gelernt."
+    },
+    {
+      "id": "core.trashtv.h007",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann 2011 das Dschungelcamp?",
+      "options": [
+        "Rainer Langhans",
+        "Mathieu Carrière",
+        "Jay Khan",
+        "Peer Kusmagk"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Zweite wurde die Schauspielerin Katy Karrenbauer aus „Hinter Gittern“."
+    },
+    {
+      "id": "core.trashtv.h008",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wessen Halbschwester ist Jenny Frankhauser, Dschungelkönigin von 2018?",
+      "options": [
+        "Micaela Schäfer",
+        "Sophia Vegas",
+        "Daniela Katzenberger",
+        "Georgina Fleur"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Daniela Katzenberger wurde durch eigene Doku-Soaps zum TV-Star."
+    },
+    {
+      "id": "core.trashtv.h009",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie hieß die All-Star-Staffel zum 20-jährigen Jubiläum des Dschungelcamps?",
+      "options": [
+        "„Das Camp der Champions“",
+        "„Rückkehr der Dschungel-Könige“",
+        "„Showdown der Dschungel-Legenden“",
+        "„Dschungel Allstars Reloaded“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sie lief 2024, und Georgina Fleur holte den Sieg."
+    },
+    {
+      "id": "core.trashtv.h010",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem australischen Bundesstaat liegt das Gelände des deutschen Dschungelcamps?",
+      "options": [
+        "Northern Territory",
+        "New South Wales",
+        "Queensland",
+        "Victoria"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Camp befindet sich in der Nähe der Kleinstadt Murwillumbah."
+    },
+    {
+      "id": "core.trashtv.h011",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Sängerin, Schwester von Mary Roos, zog 2018 ins Dschungelcamp?",
+      "options": [
+        "Ina Deter",
+        "Tina York",
+        "Tina Turner",
+        "Nicki"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Beide Schwestern sind seit Jahrzehnten im Schlager zu Hause."
+    },
+    {
+      "id": "core.trashtv.h012",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie hieß die 2021 in Deutschland produzierte Ersatzshow für das Dschungelcamp?",
+      "options": [
+        "„Camp Germany“",
+        "„Der Dschungel ruft nach Köln“",
+        "„Dschungel daheim“",
+        "„Die große Dschungelshow“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Filip Pavlović gewann sie und wurde 2022 auch Dschungelkönig."
+    },
+    {
+      "id": "core.trashtv.h013",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Ort bei Köln stand der erste deutsche „Big Brother“-Container im Jahr 2000?",
+      "options": [
+        "Brühl",
+        "Pulheim",
+        "Frechen",
+        "Hürth"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Sieger der ersten Staffel erhielt damals 250.000 D-Mark."
+    },
+    {
+      "id": "core.trashtv.h014",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer moderierte 2000 die erste deutsche Staffel von „Big Brother“ zum Start?",
+      "options": [
+        "Marco Schreyl",
+        "Percy Hoven",
+        "Oliver Geissen",
+        "Elton"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Später übernahm Oliver Geissen die Live-Shows."
+    },
+    {
+      "id": "core.trashtv.h015",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Serie spielte Lars Steinhöfel, der 2021 mit seinem Partner das „Sommerhaus der Stars“ gewann?",
+      "options": [
+        "„Unter uns“",
+        "„Verbotene Liebe“",
+        "„Alles was zählt“",
+        "„Sturm der Liebe“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Er trat mit Dominik Schmitt an."
+    },
+    {
+      "id": "core.trashtv.h016",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Durch welche VOX-Sendung wurden Caro und Andreas Robens bekannt, die 2020 das „Sommerhaus“ gewannen?",
+      "options": [
+        "„Goodbye Deutschland“",
+        "„Ab ins Beet!“",
+        "„Die Schnäppchenhäuser“",
+        "„Mein neues Leben XXL“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die beiden Fitness-Fans leben auf Mallorca."
+    },
+    {
+      "id": "core.trashtv.h017",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann 2020 die erste Staffel von „Kampf der Realitystars“?",
+      "options": [
+        "Sam Dylan",
+        "Kevin Pannewitz",
+        "Johannes Haller",
+        "Oliver Sanne"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Pannewitz war früher Fußballprofi."
+    },
+    {
+      "id": "core.trashtv.h018",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann 2024 „Kampf der Realitystars“?",
+      "options": [
+        "Maurice Dziwak",
+        "Calvin Kleinen",
+        "Paco Herb",
+        "Serkan Yavuz"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Zuvor war er in mehreren Dating-Formaten aufgefallen."
+    },
+    {
+      "id": "core.trashtv.h019",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Region lag 2004 die Hütte der ersten Staffel von „Die Alm“?",
+      "options": [
+        "Salzburger Land",
+        "Allgäu",
+        "Südtirol",
+        "Berner Oberland"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Moderiert wurde die Staffel von Elton und Sonya Kraus."
+    },
+    {
+      "id": "core.trashtv.h020",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Jahr kam „Die Alm“ nach der Premiere 2004 erstmals zurück?",
+      "options": [
+        "2018",
+        "2015",
+        "2011",
+        "2006"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Eine dritte Staffel folgte 2021."
+    },
+    {
+      "id": "core.trashtv.h021",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Duo moderierte 2013 die erste Staffel von „Promi Big Brother“?",
+      "options": [
+        "Sonja Zietlow und Dirk Bach",
+        "Jochen Schropp und Marlene Lufen",
+        "Oliver Geissen und Ruth Moschner",
+        "Oliver Pocher und Cindy aus Marzahn"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ab der zweiten Staffel übernahm Jochen Schropp."
+    },
+    {
+      "id": "core.trashtv.h022",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Unter welchem Motto standen die Bereiche bei „Promi Big Brother“ 2017?",
+      "options": [
+        "„Arm gegen Reich“",
+        "„Top oder Flop“",
+        "„Alles oder Nichts“",
+        "„Himmel und Hölle“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Gewohnt wurde entsprechend in zwei sehr unterschiedlich ausgestatteten Bereichen."
+    },
+    {
+      "id": "core.trashtv.h023",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Jahr wurde „Promis unter Palmen“ nach längerer Pause mit Cosimo Citiolo als Sieger neu aufgelegt?",
+      "options": [
+        "2024",
+        "2025",
+        "2022",
+        "2023"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Cosimo, der „Checker vom Neckar“, war vielen schon aus DSDS bekannt."
+    },
+    {
+      "id": "core.trashtv.h024",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Instrument spielte David Friedrich, der 2017 die letzte Rose von Jessica Paszka bekam, in einer Band?",
+      "options": [
+        "Schlagzeug",
+        "Bass",
+        "Mundharmonika",
+        "Keyboard"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Er war Drummer der Metalcore-Band Eskimo Callboy."
+    },
+    {
+      "id": "core.trashtv.h025",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Moderatorin übernahm 2021 „Love Island“ von Jana Ina Zarrella?",
+      "options": [
+        "Sylvie Meis",
+        "Cathy Hummels",
+        "Sophia Thomalla",
+        "Janin Ullmann"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sylvie Meis hatte zuvor unter anderem an der Seite von Daniel Hartwich „Let’s Dance“ moderiert."
+    },
+    {
+      "id": "core.trashtv.h026",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer war die erste bisexuelle deutsche Bachelorette, um die 2024 Männer und Frauen warben?",
+      "options": [
+        "Jennifer Saro",
+        "Sharon Battiste",
+        "Maxime Herbord",
+        "Stella Stegmann"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Staffel lief zuerst beim Streamingdienst RTL+."
+    },
+    {
+      "id": "core.trashtv.h027",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer moderierte „Herzblatt“ unmittelbar nach Rudi Carrell ab 1993?",
+      "options": [
+        "Rainhard Fendrich",
+        "Alexander Mazza",
+        "Christian Clerici",
+        "Jörg Pilawa"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Wiener Liedermacher ist auch durch „I Am from Austria“ bekannt."
+    },
+    {
+      "id": "core.trashtv.h028",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche „Popstars“-Band von 2004 startete mit dem Song „Sweetest Poison“?",
+      "options": [
+        "Room2012",
+        "Overground",
+        "Some & Any",
+        "Nu Pagadi"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Single schaffte es an die Chartspitze, doch die Band trennte sich schon im Jahr darauf."
+    },
+    {
+      "id": "core.trashtv.h029",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann 2007 die erste Staffel von „Das Supertalent“?",
+      "options": [
+        "Leo Rojas",
+        "Ricardo Marinello",
+        "Michael Hirte",
+        "Jean-Michel Aweh"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der damals 18-Jährige überzeugte mit Operngesang."
+    },
+    {
+      "id": "core.trashtv.h030",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was machte Freddy Sahin-Scholl zum „Supertalent“ 2010?",
+      "options": [
+        "Er sang ein Duett mit sich selbst",
+        "Er jonglierte mit brennenden Stühlen",
+        "Er pfiff ganze Opern rückwärts",
+        "Er malte blind zu klassischer Musik"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Er wechselte dabei zwischen einer sehr hohen und einer tiefen Stimme."
+    },
+    {
+      "id": "core.trashtv.h031",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann 2004 die zweite Staffel von „DSDS“?",
+      "options": [
+        "Juliette Schoppmann",
+        "Vanessa Struhler",
+        "Anna-Maria Zimmermann",
+        "Elli Erl"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sie war die erste Frau, die die Show gewann."
+    },
+    {
+      "id": "core.trashtv.h032",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche „GNTM“-Siegerin hatte vor der Show ein Mathematikstudium begonnen?",
+      "options": [
+        "Barbara Meier",
+        "Jana Beller",
+        "Alisar Ailabouni",
+        "Jennifer Hof"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sie gewann 2007 die zweite Staffel und arbeitete danach auch als Schauspielerin."
+    },
+    {
+      "id": "core.trashtv.h033",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer kommentiert bei „Das perfekte Dinner“ seit Jahren süffisant aus dem Off?",
+      "options": [
+        "Daniel Werner",
+        "Manfred Lehmann",
+        "Christian Brückner",
+        "Oliver Kalkofe"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Er kommentiert erst nachträglich am Schnittmaterial und sitzt nie mit am Tisch."
+    },
+    {
+      "id": "core.trashtv.h034",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie hieß die Modemarke, mit der Robert Geiss zu Geld kam?",
+      "options": [
+        "Picaldi",
+        "Camp David",
+        "Ed Hardy",
+        "Uncle Sam"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Gegründet hatte er sie in den 1980ern gemeinsam mit seinem Bruder Michael."
+    },
+    {
+      "id": "core.trashtv.h035",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Richterin leitete bei RTL anfangs „Das Jugendgericht“?",
+      "options": [
+        "Ruth Herz",
+        "Barbara Salesch",
+        "Angelika Kallwass",
+        "Gisela Friedrichsen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Herz war im echten Leben Jugendrichterin in Köln."
+    },
+    {
+      "id": "core.trashtv.h036",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Pfarrer führte jahrelang durch eine eigene Talkshow im Ersten?",
+      "options": [
+        "Peter Hahne",
+        "Jürgen Fliege",
+        "Jürgen Domian",
+        "Rainer Maria Schießler"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Sendung hieß schlicht wie er, nämlich „Fliege“."
+    },
+    {
+      "id": "core.trashtv.h037",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer moderierte bei RTL die „100.000 Mark Show“?",
+      "options": [
+        "Linda de Mol",
+        "Kai Pflaume",
+        "Ulla Kock am Brink",
+        "Sonja Zietlow"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zum Finale mussten die Kandidaten einen Tresor knacken."
+    },
+    {
+      "id": "core.trashtv.h038",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher deutsche Sportsender zeigte „Takeshi’s Castle“ ab 1999?",
+      "options": [
+        "Sky Sport",
+        "Eurosport",
+        "DSF",
+        "SPORT1+"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die deutsche Fassung nutzte das japanische Material und legte neue, flapsige Kommentare darüber."
+    },
+    {
+      "id": "core.trashtv.h039",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Moderatorin führte durch den RTL-Nachmittagstalk, der schlicht ihren Namen trug und 1993 startete?",
+      "options": [
+        "Margarethe Schreinemakers",
+        "Ilona Christen",
+        "Birte Karalus",
+        "Sabrina Staubitz"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Christen hatte zuvor den „ZDF-Fernsehgarten“ moderiert."
+    },
+    {
+      "id": "core.trashtv.h040",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was gaukelte die britische Show „Space Cadets“ (2005) ihren Kandidaten vor?",
+      "options": [
+        "Sie drehten einen Film in Hollywood",
+        "Sie flögen als Raumfahrer ins All",
+        "Sie seien auf dem Grund des Ozeans",
+        "Sie lebten im Jahr 1905"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das angebliche russische Trainingslager stand in Wahrheit in Suffolk in England."
+    },
+    {
+      "id": "core.trashtv.h041",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was war der Haken an der US-Datingshow „I Wanna Marry Harry“ (2014)?",
+      "options": [
+        "Der Prinz war längst verheiratet",
+        "Der Prinz war ein Hologramm",
+        "Der Prinz war ein Doppelgänger",
+        "Der Prinz war ein Butler im Ruhestand"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Kandidatinnen sollten glauben, sie träfen Prinz Harry. In Wahrheit war es Matt Hicks, der ihm nur ähnlich sah."
+    },
+    {
+      "id": "core.trashtv.h042",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Gegen wen verlor Wettesser Takeru Kobayashi in „Man vs. Beast“ ein Hotdog-Duell?",
+      "options": [
+        "Gegen ein Schwein",
+        "Gegen einen Bären",
+        "Gegen einen Elefanten",
+        "Gegen einen Gorilla"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gegessen wurde ohne Brötchen, und der tierische Gegner lag am Ende klar vorn."
+    },
+    {
+      "id": "core.trashtv.h043",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was war der Trick der US-Show „The Joe Schmo Show“ (2003)?",
+      "options": [
+        "Die Show wurde erst 20 Jahre später gesendet",
+        "Die Jury bestand heimlich aus Kindern",
+        "Alle außer einem Kandidaten waren Schauspieler",
+        "Alle Kandidaten hießen gleich"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der einzige Ahnungslose, Matt Gould, bekam am Ende trotzdem das Preisgeld von 100.000 Dollar."
+    },
+    {
+      "id": "core.trashtv.h044",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Was war das Konzept der US-Show „Kid Nation“ (2007)?",
+      "options": [
+        "Kinder bauen ohne Eltern eine eigene Stadt auf",
+        "Kinder leiten eine Woche lang einen Zoo",
+        "Kinder führen eine Fluglinie",
+        "Kinder wählen ihre Eltern neu aus"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gedreht wurde mit 40 Kindern in einer Westernstadt in New Mexico, es blieb bei einer Staffel."
+    },
+    {
+      "id": "core.trashtv.h045",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Comic-Legende suchte in „Who Wants to Be a Superhero?“ nach neuen Helden?",
+      "options": [
+        "Todd McFarlane",
+        "Stan Lee",
+        "Frank Miller",
+        "Neil Gaiman"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Kandidaten erfanden ihre Heldenfigur selbst, samt Kostüm."
+    },
+    {
+      "id": "core.trashtv.h046",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Aus welchem Land stammt „Married at First Sight“, die Vorlage von „Hochzeit auf den ersten Blick“?",
+      "options": [
+        "Dänemark",
+        "Australien",
+        "USA",
+        "Niederlande"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Original „Gift ved første blik“ startete 2013."
+    },
+    {
+      "id": "core.trashtv.h047",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher US-Show von 2003 warben Frauen um einen angeblichen Erben, der eigentlich auf dem Bau arbeitete?",
+      "options": [
+        "Average Joe",
+        "Cupid",
+        "For Love or Money",
+        "Joe Millionaire"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Aufgeklärt wurde die Siegerin erst ganz am Ende."
+    },
+    {
+      "id": "core.trashtv.h048",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Nur eine dieser Ideen lief wirklich im Fernsehen. Welche?",
+      "options": [
+        "Köche kochen nur mit verbundenen Füßen",
+        "Friseure schneiden Haare im freien Fall",
+        "Notare tanzen um die Wette auf Eis",
+        "Lautlose Mutproben in einer Bibliothek"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Idee zu „Silent Library“ stammt aus dem japanischen Comedy-Fernsehen und lief in den USA bei MTV."
+    },
+    {
+      "id": "core.trashtv.h049",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Netflix-Wettbewerbsshow treten Glasbläser gegeneinander an?",
+      "options": [
+        "Forged in Fire",
+        "The Big Flower Fight",
+        "Glow Up",
+        "Blown Away"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In der Werkstatt glühen die Öfen mit weit über 1.000 Grad."
+    },
+    {
+      "id": "core.trashtv.h050",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Girlgroup ging 2008 aus der „Popstars“-Staffel „Just 4 Girls“ hervor?",
+      "options": [
+        "Preluders",
+        "LaViVe",
+        "Queensberry",
+        "Melouria"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Noch im selben Jahr erschien ihr erstes Album „Volume I“."
+    }
+  ]
+}

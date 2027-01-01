@@ -1374,7 +1374,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Wellington gilt als südlichste Hauptstadt eines souveränen Staates; die größte Stadt des Landes ist Auckland."
+      "explanation": "Wellington gilt als südlichste Hauptstadt eines souveränen Staates; die größte Stadt des Landes ist Auckland.",
+      "retired": true
     },
     {
       "id": "core.geography.h07",
@@ -1450,7 +1451,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Das Challengertief im Marianengraben reicht rund 11.000 m hinab – tiefer, als der Mount Everest hoch ist."
+      "explanation": "Das Challengertief im Marianengraben reicht rund 11.000 m hinab – tiefer, als der Mount Everest hoch ist.",
+      "retired": true
     },
     {
       "id": "core.geography.h11",
@@ -1673,7 +1675,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Der deutsche Name von Ljubljana lautet Laibach. Zagreb ist die Hauptstadt Kroatiens, Bratislava die der Slowakei."
+      "explanation": "Der deutsche Name von Ljubljana lautet Laibach. Zagreb ist die Hauptstadt Kroatiens, Bratislava die der Slowakei.",
+      "retired": true
     },
     {
       "id": "core.geography.h23",
@@ -1833,7 +1836,7 @@
       "options": [
         "Tuttlingen",
         "Sigmaringen",
-        "Ulm",
+        "Villingen-Schwenningen",
         "Donaueschingen"
       ],
       "answer": {
@@ -3981,7 +3984,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Der Denali in Alaska ist rund 6.190 m hoch. Lange Zeit hieß er offiziell Mount McKinley."
+      "explanation": "Der Berg in Alaska ist rund 6.190 m hoch. Die US-Regierung nennt ihn seit 2025 wieder Mount McKinley, in Alaska heißt er weiter Denali."
     },
     {
       "id": "core.geography.m63",
@@ -4693,7 +4696,7 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Der Elbrus in Russland ist 5.642 m hoch, ein erloschener Vulkan mit zwei Gipfeln. Zählt man den Kaukasus zu Europa, ist er Europas höchster Berg."
+      "explanation": "Der Elbrus in Russland ist 5.642 m hoch, ein ruhender Vulkan mit zwei Gipfeln. Zählt man den Kaukasus zu Europa, ist er Europas höchster Berg."
     },
     {
       "id": "core.geography.m105",
@@ -4713,6 +4716,6713 @@
         "correctIndex": 3
       },
       "explanation": "Tallinn ist die Hauptstadt Estlands und liegt am Finnischen Meerbusen, nur gut 80 km von Helsinki entfernt."
+    },
+    {
+      "id": "core.geography.e101",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Bundesland steht das Märchenschloss Neuschwanstein?",
+      "options": [
+        "Thüringen",
+        "Sachsen",
+        "Hessen",
+        "Bayern"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Schloss bei Füssen ließ König Ludwig II. ab 1869 errichten."
+    },
+    {
+      "id": "core.geography.e102",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Stadt ist die Landeshauptstadt von Niedersachsen?",
+      "options": [
+        "Oldenburg",
+        "Braunschweig",
+        "Hannover",
+        "Osnabrück"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Hannover ist bekannt für seine großen Messen."
+    },
+    {
+      "id": "core.geography.e103",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Bundesland liegt Dresden mit seiner Frauenkirche?",
+      "options": [
+        "Thüringen",
+        "Brandenburg",
+        "Sachsen",
+        "Sachsen-Anhalt"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die im Krieg zerstörte Frauenkirche wurde wieder aufgebaut und 2005 neu geweiht."
+    },
+    {
+      "id": "core.geography.e104",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Bundesland umschließt Berlin vollständig?",
+      "options": [
+        "Thüringen",
+        "Brandenburg",
+        "Sachsen",
+        "Niedersachsen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Brandenburgs Landeshauptstadt Potsdam grenzt direkt an Berlin."
+    },
+    {
+      "id": "core.geography.e105",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche dieser Städte liegt im Ruhrgebiet?",
+      "options": [
+        "Essen",
+        "Aachen",
+        "Bielefeld",
+        "Münster"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Essen war 2010 stellvertretend für das Ruhrgebiet Kulturhauptstadt Europas."
+    },
+    {
+      "id": "core.geography.e106",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt liegt Deutschlands größter Flughafen?",
+      "options": [
+        "München",
+        "Hamburg",
+        "Frankfurt am Main",
+        "Berlin"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Frankfurter Flughafen ist das wichtigste Drehkreuz der Lufthansa."
+    },
+    {
+      "id": "core.geography.e107",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Stadt war von 1961 bis 1989 durch eine Mauer geteilt?",
+      "options": [
+        "Berlin",
+        "Hamburg",
+        "Dresden",
+        "Leipzig"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Berliner Mauer fiel am 9. November 1989."
+    },
+    {
+      "id": "core.geography.e108",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt findet das weltberühmte Oktoberfest statt?",
+      "options": [
+        "München",
+        "Stuttgart",
+        "Nürnberg",
+        "Köln"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Fest auf der Theresienwiese beginnt schon im September."
+    },
+    {
+      "id": "core.geography.e109",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Stadt ist besonders für ihren Karneval mit dem Ruf „Alaaf“ bekannt?",
+      "options": [
+        "Hamburg",
+        "Leipzig",
+        "Hannover",
+        "Köln"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Höhepunkt des Kölner Karnevals ist der Rosenmontagszug."
+    },
+    {
+      "id": "core.geography.e110",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt steht der berühmte Dom mit zwei hohen Türmen direkt neben dem Hauptbahnhof?",
+      "options": [
+        "Köln",
+        "Bremen",
+        "Trier",
+        "Erfurt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Am Kölner Dom wurde mit langen Unterbrechungen mehr als 600 Jahre lang gebaut."
+    },
+    {
+      "id": "core.geography.e111",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt das 2017 eröffnete Konzerthaus im Hamburger Hafen?",
+      "options": [
+        "Alte Oper",
+        "Elbphilharmonie",
+        "Semperoper",
+        "Gewandhaus"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Es sitzt auf einem alten Kaispeicher."
+    },
+    {
+      "id": "core.geography.e112",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Stadt ist für ihre Lebkuchen und den Christkindlesmarkt berühmt?",
+      "options": [
+        "Essen",
+        "Kassel",
+        "Kiel",
+        "Nürnberg"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In Nürnberg eröffnet das Christkind den Markt jedes Jahr mit einem Prolog."
+    },
+    {
+      "id": "core.geography.e113",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche US-Stadt trägt den Spitznamen „Big Apple“?",
+      "options": [
+        "New York",
+        "Chicago",
+        "Los Angeles",
+        "Miami"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bekannt wurde der Name in den 1920er-Jahren durch einen Sportreporter, der über Pferderennen schrieb."
+    },
+    {
+      "id": "core.geography.e114",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt das große antike Amphitheater in Rom?",
+      "options": [
+        "Circus Maximus",
+        "Kolosseum",
+        "Forum",
+        "Pantheon"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Es bot rund 50.000 Menschen Platz."
+    },
+    {
+      "id": "core.geography.e115",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt steht die berühmte Uhr mit der Glocke „Big Ben“?",
+      "options": [
+        "London",
+        "Paris",
+        "Amsterdam",
+        "Dublin"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Big Ben ist eigentlich der Spitzname der großen Glocke im Elizabeth Tower."
+    },
+    {
+      "id": "core.geography.e116",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt steht der berühmte Schiefe Turm?",
+      "options": [
+        "Verona",
+        "Pisa",
+        "Florenz",
+        "Mailand"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Turm ist der Glockenturm des Doms und neigte sich schon während des Baus."
+    },
+    {
+      "id": "core.geography.e117",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land steht die berühmte Große Mauer, die vor Angriffen aus dem Norden schützen sollte?",
+      "options": [
+        "Iran",
+        "Indien",
+        "Japan",
+        "China"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Chinesische Mauer besteht aus vielen Abschnitten, die über Jahrhunderte entstanden."
+    },
+    {
+      "id": "core.geography.e118",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem Land kennt man Sumo-Ringen und das Fest der Kirschblüte?",
+      "options": [
+        "Japan",
+        "Thailand",
+        "China",
+        "Vietnam"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Betrachten der Kirschblüten heißt in Japan „Hanami“."
+    },
+    {
+      "id": "core.geography.e119",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem Land stammen die Fußballstars Lionel Messi und Diego Maradona?",
+      "options": [
+        "Spanien",
+        "Argentinien",
+        "Uruguay",
+        "Brasilien"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Maradona führte Argentinien 1986 zum Weltmeistertitel, Messi 2022."
+    },
+    {
+      "id": "core.geography.e120",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land leben Koalas in freier Wildbahn?",
+      "options": [
+        "Brasilien",
+        "Südafrika",
+        "Australien",
+        "Neuseeland"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Koalas sind Beuteltiere und fressen fast nur Eukalyptusblätter."
+    },
+    {
+      "id": "core.geography.e121",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land werden die meisten Bollywood-Filme gedreht?",
+      "options": [
+        "Ägypten",
+        "Thailand",
+        "Pakistan",
+        "Indien"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Name Bollywood verbindet Bombay, das heutige Mumbai, mit Hollywood."
+    },
+    {
+      "id": "core.geography.e122",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem Land stammt die Pizza?",
+      "options": [
+        "Spanien",
+        "Italien",
+        "Griechenland",
+        "Frankreich"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Als Heimat der Pizza gilt Neapel. Die Kunst der dortigen Pizzabäcker ist seit 2017 immaterielles Kulturerbe der UNESCO."
+    },
+    {
+      "id": "core.geography.e123",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt kann man den Buckingham-Palast besichtigen?",
+      "options": [
+        "Edinburgh",
+        "Dublin",
+        "London",
+        "Paris"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Palast ist die Londoner Residenz des britischen Königs."
+    },
+    {
+      "id": "core.geography.e124",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem Land stammen Tacos, Tequila und der breite Sombrero?",
+      "options": [
+        "Kuba",
+        "Peru",
+        "Mexiko",
+        "Spanien"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Tequila wird aus dem Saft der blauen Agave gewonnen."
+    },
+    {
+      "id": "core.geography.e125",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land wurde Nelson Mandela 1994 der erste schwarze Präsident?",
+      "options": [
+        "Südafrika",
+        "Nigeria",
+        "Ghana",
+        "Kenia"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Mandela hatte zuvor 27 Jahre im Gefängnis verbracht."
+    },
+    {
+      "id": "core.geography.e126",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem Land kommt der K-Pop mit Bands wie BTS?",
+      "options": [
+        "China",
+        "Japan",
+        "Südkorea",
+        "Thailand"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "K-Pop-Gruppen werden oft jahrelang in Talentschmieden ausgebildet."
+    },
+    {
+      "id": "core.geography.e127",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem heutigen Land herrschten einst die Pharaonen, zum Beispiel Tutanchamun?",
+      "options": [
+        "Irak",
+        "Griechenland",
+        "Iran",
+        "Ägypten"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Tutanchamuns fast unberührtes Grab wurde 1922 im Tal der Könige entdeckt."
+    },
+    {
+      "id": "core.geography.e128",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land leben Große Pandas in freier Wildbahn?",
+      "options": [
+        "Japan",
+        "China",
+        "Indien",
+        "Russland"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Große Pandas ernähren sich fast ausschließlich von Bambus."
+    },
+    {
+      "id": "core.geography.e129",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem Land stammt das Möbelhaus IKEA?",
+      "options": [
+        "Norwegen",
+        "Dänemark",
+        "Schweden",
+        "Finnland"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Gründer Ingvar Kamprad startete das Unternehmen 1943."
+    },
+    {
+      "id": "core.geography.e130",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches bekannte Spielzeug kommt ursprünglich aus Dänemark?",
+      "options": [
+        "Playmobil",
+        "Tamagotchi",
+        "Barbie",
+        "LEGO"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Name LEGO kommt vom dänischen „leg godt“, also „spiel gut“."
+    },
+    {
+      "id": "core.geography.e131",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land ist der Flamenco zu Hause?",
+      "options": [
+        "Argentinien",
+        "Italien",
+        "Spanien",
+        "Mexiko"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Besonders die Region Andalusien gilt als Wiege des Flamenco."
+    },
+    {
+      "id": "core.geography.e132",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Schokolade aus der Schweiz hat die Form von dreieckigen Zacken?",
+      "options": [
+        "Kinder Riegel",
+        "Ritter Sport",
+        "Toblerone",
+        "Mars"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Toblerone wurde 1908 in Bern entwickelt."
+    },
+    {
+      "id": "core.geography.e133",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Gebäck gilt als typisch französisch?",
+      "options": [
+        "Bagel",
+        "Scone",
+        "Brezel",
+        "Baguette"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Kultur rund um das Baguette zählt seit 2022 zum Kulturerbe der UNESCO."
+    },
+    {
+      "id": "core.geography.e134",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welcher englischen Stadt kamen die Beatles?",
+      "options": [
+        "Manchester",
+        "Birmingham",
+        "Liverpool",
+        "London"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Dort traten sie früh im Cavern Club auf."
+    },
+    {
+      "id": "core.geography.e135",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem Land stammt der Fußballstar Cristiano Ronaldo?",
+      "options": [
+        "Portugal",
+        "Brasilien",
+        "Spanien",
+        "Italien"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ronaldo wurde auf der Insel Madeira geboren."
+    },
+    {
+      "id": "core.geography.e136",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem Land stammt der Schauspieler Arnold Schwarzenegger?",
+      "options": [
+        "Deutschland",
+        "Schweiz",
+        "USA",
+        "Österreich"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Er wurde in der Steiermark geboren und war später Gouverneur von Kalifornien."
+    },
+    {
+      "id": "core.geography.e137",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißen die ineinander gesteckten Holzpuppen aus Russland?",
+      "options": [
+        "Matroschkas",
+        "Marionetten",
+        "Nussknacker",
+        "Kokeshi"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die ersten Matroschkas entstanden in den 1890er-Jahren."
+    },
+    {
+      "id": "core.geography.e138",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land ist besonders für Gulasch und Paprika bekannt?",
+      "options": [
+        "Irland",
+        "Norwegen",
+        "Ungarn",
+        "Portugal"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Wort „Gulasch“ stammt vom ungarischen Wort für Rinderhirte."
+    },
+    {
+      "id": "core.geography.e139",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land liegen die Urlaubsorte Split und Dubrovnik?",
+      "options": [
+        "Kroatien",
+        "Bulgarien",
+        "Italien",
+        "Griechenland"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Altstadt von Dubrovnik ist von einer mächtigen Stadtmauer umgeben."
+    },
+    {
+      "id": "core.geography.e140",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land liegt die Urlaubsregion rund um Antalya?",
+      "options": [
+        "Ägypten",
+        "Türkei",
+        "Tunesien",
+        "Griechenland"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Küste um Antalya wird auch Türkische Riviera genannt."
+    },
+    {
+      "id": "core.geography.e141",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wo hat der Papst seinen Amtssitz?",
+      "options": [
+        "Monaco",
+        "Vatikanstadt",
+        "San Marino",
+        "Malta"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Vatikan wird von der Schweizergarde bewacht."
+    },
+    {
+      "id": "core.geography.e142",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem Land kennt man Sushi als Nationalgericht?",
+      "options": [
+        "Japan",
+        "Thailand",
+        "Indien",
+        "Vietnam"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Wort bezeichnet eigentlich den gesäuerten Reis. Roher Fisch ohne Reis heißt dagegen Sashimi."
+    },
+    {
+      "id": "core.geography.e143",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land ist 2020 aus der Europäischen Union ausgetreten?",
+      "options": [
+        "Großbritannien",
+        "Island",
+        "Norwegen",
+        "Schweiz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Austritt wird „Brexit“ genannt."
+    },
+    {
+      "id": "core.geography.e144",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem Land stammte Papst Johannes Paul II.?",
+      "options": [
+        "Italien",
+        "Polen",
+        "Deutschland",
+        "Argentinien"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Er war von 1978 bis 2005 im Amt."
+    },
+    {
+      "id": "core.geography.e145",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem heutigen Land fanden die Olympischen Spiele der Antike statt?",
+      "options": [
+        "Italien",
+        "Griechenland",
+        "Türkei",
+        "Ägypten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Austragungsort war das Heiligtum von Olympia auf der Peloponnes."
+    },
+    {
+      "id": "core.geography.e146",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "cities",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt wurde die Sachertorte erfunden?",
+      "options": [
+        "Salzburg",
+        "Budapest",
+        "Zürich",
+        "Wien"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Schokoladentorte mit Marillenmarmelade geht auf Franz Sacher zurück."
+    },
+    {
+      "id": "core.geography.e147",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "cities",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Millionenstadt am Bosporus liegt auf zwei Kontinenten?",
+      "options": [
+        "Athen",
+        "Kairo",
+        "Ankara",
+        "Istanbul"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Istanbul hieß früher Byzanz und Konstantinopel."
+    },
+    {
+      "id": "core.geography.e148",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "cities",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Stadt in den USA ist berühmt für ihre Casinos mitten in der Wüste?",
+      "options": [
+        "Boston",
+        "Las Vegas",
+        "Miami",
+        "Chicago"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Las Vegas liegt im Bundesstaat Nevada."
+    },
+    {
+      "id": "core.geography.e149",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "cities",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher amerikanischen Stadt liegt das Filmviertel Hollywood?",
+      "options": [
+        "Los Angeles",
+        "Dallas",
+        "San Francisco",
+        "New York"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der große Hollywood-Schriftzug warb ursprünglich für ein Neubaugebiet."
+    },
+    {
+      "id": "core.geography.e150",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welcher Währung bezahlt man in den USA?",
+      "options": [
+        "Dollar",
+        "Peso",
+        "Euro",
+        "Pfund"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ein Dollar ist in 100 Cent unterteilt."
+    },
+    {
+      "id": "core.geography.e151",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die Währung in Großbritannien?",
+      "options": [
+        "Pfund",
+        "Euro",
+        "Krone",
+        "Franken"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Pfund Sterling gehört zu den ältesten noch genutzten Währungen."
+    },
+    {
+      "id": "core.geography.e152",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welcher Währung bezahlt man in der Schweiz?",
+      "options": [
+        "Krone",
+        "Franken",
+        "Gulden",
+        "Euro"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ein Schweizer Franken hat 100 Rappen."
+    },
+    {
+      "id": "core.geography.e153",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land bezahlt man mit dem Yen?",
+      "options": [
+        "Vietnam",
+        "Japan",
+        "Südkorea",
+        "China"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Yen wurde 1871 eingeführt."
+    },
+    {
+      "id": "core.geography.e154",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Währung löste 2002 in Deutschland als Bargeld die D-Mark ab?",
+      "options": [
+        "Franken",
+        "Euro",
+        "Krone",
+        "Taler"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die neuen Münzen und Scheine kamen am 1. Januar 2002 in Umlauf."
+    },
+    {
+      "id": "core.geography.e155",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Sprache spricht man in Brasilien hauptsächlich?",
+      "options": [
+        "Portugiesisch",
+        "Spanisch",
+        "Brasilianisch",
+        "Englisch"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Brasilien wurde einst von Portugal kolonisiert."
+    },
+    {
+      "id": "core.geography.e156",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Sprache wird in Mexiko vor allem gesprochen?",
+      "options": [
+        "Portugiesisch",
+        "Französisch",
+        "Englisch",
+        "Spanisch"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Mexiko ist das Land mit den meisten spanischen Muttersprachlern."
+    },
+    {
+      "id": "core.geography.e157",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Sprache ist in Österreich Amtssprache?",
+      "options": [
+        "Deutsch",
+        "Italienisch",
+        "Ungarisch",
+        "Österreichisch"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In einigen Gegenden sind zusätzlich Slowenisch, Kroatisch oder Ungarisch anerkannt."
+    },
+    {
+      "id": "core.geography.e158",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Sprache bedeutet „Grazie“ „Danke“?",
+      "options": [
+        "Französisch",
+        "Spanisch",
+        "Italienisch",
+        "Portugiesisch"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "„Bitte“ als Antwort heißt auf Italienisch „Prego“."
+    },
+    {
+      "id": "core.geography.e159",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welcher Sprache stammt der Gruß „Bonjour“?",
+      "options": [
+        "Französisch",
+        "Italienisch",
+        "Spanisch",
+        "Niederländisch"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Bonjour“ bedeutet wörtlich „guter Tag“."
+    },
+    {
+      "id": "core.geography.e160",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches abgeschottete Land wird von Kim Jong-un regiert?",
+      "options": [
+        "Vietnam",
+        "Nordkorea",
+        "China",
+        "Südkorea"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Grenze zu Südkorea gehört zu den am stärksten gesicherten der Welt."
+    },
+    {
+      "id": "core.geography.e161",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land regierte jahrzehntelang Fidel Castro?",
+      "options": [
+        "Chile",
+        "Mexiko",
+        "Venezuela",
+        "Kuba"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Castro kam 1959 durch eine Revolution an die Macht."
+    },
+    {
+      "id": "core.geography.e162",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem Land stammte Mahatma Gandhi?",
+      "options": [
+        "Pakistan",
+        "Indien",
+        "Ägypten",
+        "Nepal"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gandhi kämpfte gewaltlos für die Unabhängigkeit von Großbritannien."
+    },
+    {
+      "id": "core.geography.e163",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt steht das Weiße Haus?",
+      "options": [
+        "New York",
+        "Washington, D.C.",
+        "Los Angeles",
+        "Philadelphia"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Weiße Haus ist Wohn- und Amtssitz des US-Präsidenten. Im „West Wing“ liegt das Oval Office."
+    },
+    {
+      "id": "core.geography.e164",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem US-Bundesstaat liegt Miami?",
+      "options": [
+        "Nevada",
+        "Florida",
+        "Kalifornien",
+        "Texas"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Miami ist ein wichtiges Tor nach Lateinamerika."
+    },
+    {
+      "id": "core.geography.e165",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem US-Bundesstaat liegt das Silicon Valley?",
+      "options": [
+        "Texas",
+        "Florida",
+        "Kalifornien",
+        "New York"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Dort haben Firmen wie Apple und Google ihren Sitz."
+    },
+    {
+      "id": "core.geography.e166",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt liegt die Reeperbahn?",
+      "options": [
+        "Berlin",
+        "Bremen",
+        "Köln",
+        "Hamburg"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Reeperbahn liegt im Stadtteil St. Pauli. Früher stellten dort Seiler („Reeper“) lange Schiffstaue her."
+    },
+    {
+      "id": "core.geography.e167",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Gericht ist ein Klassiker der italienischen Küche?",
+      "options": [
+        "Risotto",
+        "Gulasch",
+        "Sushi",
+        "Gyros"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Für Risotto wird ein spezieller Rundkornreis wie Arborio verwendet."
+    },
+    {
+      "id": "core.geography.e168",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welcher Insel liegt die Partymeile „Ballermann“?",
+      "options": [
+        "Kreta",
+        "Sylt",
+        "Gran Canaria",
+        "Mallorca"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Name kommt vom „Balneario 6“, einem Strandlokal an der Platja de Palma auf Mallorca."
+    },
+    {
+      "id": "core.geography.e169",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt hat Volkswagen seinen Hauptsitz?",
+      "options": [
+        "Stuttgart",
+        "München",
+        "Köln",
+        "Wolfsburg"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Wolfsburg in Niedersachsen wurde 1938 eigens für das Volkswagenwerk gegründet."
+    },
+    {
+      "id": "core.geography.e170",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt steht das Reichstagsgebäude, in dem der Bundestag tagt?",
+      "options": [
+        "Bonn",
+        "Frankfurt am Main",
+        "Berlin",
+        "München"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die begehbare Glaskuppel des Reichstags in Berlin entwarf der britische Architekt Norman Foster."
+    },
+    {
+      "id": "core.geography.e171",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche dieser Automarken stammt aus Japan?",
+      "options": [
+        "Hyundai",
+        "Volvo",
+        "Toyota",
+        "Renault"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Toyota gehört zu den größten Autobauern der Welt."
+    },
+    {
+      "id": "core.geography.e172",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt haben Mercedes-Benz und Porsche ihren Hauptsitz?",
+      "options": [
+        "Stuttgart",
+        "München",
+        "Wolfsburg",
+        "Ingolstadt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Porsche trägt das Pferd aus dem Stuttgarter Stadtwappen in seinem Logo."
+    },
+    {
+      "id": "core.geography.e173",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die traditionelle bayerische Frauentracht?",
+      "options": [
+        "Kimono",
+        "Poncho",
+        "Dirndl",
+        "Sari"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Männer tragen dazu passend oft Lederhosen."
+    },
+    {
+      "id": "core.geography.e174",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Instrument verbindet man besonders mit Männern im Kilt in Schottland?",
+      "options": [
+        "Alphorn",
+        "Akkordeon",
+        "Dudelsack",
+        "Banjo"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die bekannteste Form ist die Great Highland Bagpipe."
+    },
+    {
+      "id": "core.geography.e175",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt steht das Opernhaus mit dem Dach, das an Segel erinnert?",
+      "options": [
+        "Sydney",
+        "Auckland",
+        "Dubai",
+        "Melbourne"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Entwurf stammt vom dänischen Architekten Jørn Utzon."
+    },
+    {
+      "id": "core.geography.e176",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Land grenzt an Portugal?",
+      "options": [
+        "Andorra",
+        "Spanien",
+        "Marokko",
+        "Frankreich"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Portugal hat nur diesen einen Landnachbarn."
+    },
+    {
+      "id": "core.geography.e177",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Länder grenzt direkt an Deutschland?",
+      "options": [
+        "Slowenien",
+        "Slowakei",
+        "Ungarn",
+        "Tschechien"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Deutschland und Tschechien teilen unter anderem das Erzgebirge und den Böhmerwald."
+    },
+    {
+      "id": "core.geography.e178",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher US-Stadt steht die rote Golden Gate Bridge?",
+      "options": [
+        "San Diego",
+        "Seattle",
+        "San Francisco",
+        "Los Angeles"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ihre Farbe heißt „International Orange“."
+    },
+    {
+      "id": "core.geography.e179",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Von welchem Land ist Havanna die Hauptstadt?",
+      "options": [
+        "Venezuela",
+        "Jamaika",
+        "Mexiko",
+        "Kuba"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Havanna liegt an der Nordküste Kubas, der größten Karibikinsel."
+    },
+    {
+      "id": "core.geography.e180",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Von welchem Land ist Kabul die Hauptstadt?",
+      "options": [
+        "Marokko",
+        "Afghanistan",
+        "Usbekistan",
+        "Nepal"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Kabul liegt in Afghanistan auf rund 1.800 m Höhe."
+    },
+    {
+      "id": "core.geography.e181",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Von welchem Land ist Reykjavík die Hauptstadt?",
+      "options": [
+        "Estland",
+        "Irland",
+        "Island",
+        "Finnland"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Reykjavík ist die Hauptstadt Islands und wird zum großen Teil mit Erdwärme beheizt."
+    },
+    {
+      "id": "core.geography.e182",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "rivers",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Fluss fließt durch Wien?",
+      "options": [
+        "Elbe",
+        "Rhein",
+        "Seine",
+        "Donau"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Donau fließt durch Wien und mündet weit im Osten ins Schwarze Meer."
+    },
+    {
+      "id": "core.geography.e183",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "rivers",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die Stelle, an der ein Fluss entspringt?",
+      "options": [
+        "Quelle",
+        "Mündung",
+        "Ufer",
+        "Delta"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "An der Quelle tritt Grundwasser an die Oberfläche; ihr Gegenstück ist die Mündung."
+    },
+    {
+      "id": "core.geography.e184",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "rivers",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man den Rand eines Flusses oder Sees, an dem Wasser und Land aufeinandertreffen?",
+      "options": [
+        "Gipfel",
+        "Ufer",
+        "Quelle",
+        "Klippe"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bei Flüssen zählt man „linkes“ und „rechtes“ Ufer immer in Fließrichtung."
+    },
+    {
+      "id": "core.geography.e185",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "lakes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land liegt der Gardasee?",
+      "options": [
+        "Italien",
+        "Österreich",
+        "Schweiz",
+        "Frankreich"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Gardasee ist der größte See Italiens."
+    },
+    {
+      "id": "core.geography.e186",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "lakes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Landesteil Großbritanniens liegt Loch Ness, der See mit dem sagenhaften Ungeheuer?",
+      "options": [
+        "England",
+        "Nordirland",
+        "Wales",
+        "Schottland"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Loch Ness liegt in den schottischen Highlands; „Loch“ heißt dort See."
+    },
+    {
+      "id": "core.geography.e187",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "lakes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man einen See, der durch eine Talsperre künstlich aufgestaut wird?",
+      "options": [
+        "Baggersee",
+        "Stausee",
+        "Kratersee",
+        "Bergsee"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Stauseen dienen oft der Trinkwasserversorgung und der Stromerzeugung."
+    },
+    {
+      "id": "core.geography.e188",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "lakes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was für Wasser enthält der Bodensee?",
+      "options": [
+        "Brackwasser",
+        "Salzwasser",
+        "Süßwasser",
+        "Thermalwasser"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Bodensee führt Süßwasser und ist ein wichtiger Trinkwasserspeicher."
+    },
+    {
+      "id": "core.geography.e189",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "seas",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Meer liegt zwischen Schweden im Norden und Polen im Süden?",
+      "options": [
+        "Mittelmeer",
+        "Schwarzes Meer",
+        "Nordsee",
+        "Ostsee"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Ostsee ist ein salzarmes Binnenmeer, das nur über schmale Zugänge mit der Nordsee verbunden ist."
+    },
+    {
+      "id": "core.geography.e190",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "seas",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Meer liegt zwischen Großbritannien und Dänemark?",
+      "options": [
+        "Ostsee",
+        "Nordsee",
+        "Irische See",
+        "Adria"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Nordsee ist ein Randmeer des Atlantiks mit starken Gezeiten."
+    },
+    {
+      "id": "core.geography.e191",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "seas",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man an der Küste den Zeitraum, in dem sich das Meerwasser zurückzieht?",
+      "options": [
+        "Flut",
+        "Strömung",
+        "Ebbe",
+        "Brandung"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bei Ebbe fällt der Wasserstand, bei Flut steigt er wieder."
+    },
+    {
+      "id": "core.geography.e192",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "seas",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man das regelmäßige Steigen und Fallen des Meeresspiegels?",
+      "options": [
+        "Jahreszeiten",
+        "Gezeiten",
+        "Monsun",
+        "Brandung"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Gezeiten entstehen vor allem durch die Anziehungskraft des Mondes."
+    },
+    {
+      "id": "core.geography.e193",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "oceans",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie schmeckt das Wasser der Ozeane?",
+      "options": [
+        "Neutral",
+        "Sauer",
+        "Salzig",
+        "Süß"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Meerwasser enthält im Schnitt rund 3,5 % Salz."
+    },
+    {
+      "id": "core.geography.e194",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "mountains",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Gebirge steht das Matterhorn?",
+      "options": [
+        "Karpaten",
+        "Alpen",
+        "Pyrenäen",
+        "Anden"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Matterhorn steht in den Alpen an der Grenze zwischen der Schweiz und Italien."
+    },
+    {
+      "id": "core.geography.e195",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "mountains",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welchem Kontinent liegen die Rocky Mountains?",
+      "options": [
+        "Asien",
+        "Nordamerika",
+        "Südamerika",
+        "Europa"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Rocky Mountains ziehen sich von Kanada bis in den Süden der USA."
+    },
+    {
+      "id": "core.geography.e196",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "mountains",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man den höchsten Punkt eines Berges?",
+      "options": [
+        "Gipfel",
+        "Pass",
+        "Hang",
+        "Tal"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Auf vielen Alpengipfeln steht ein Gipfelkreuz."
+    },
+    {
+      "id": "core.geography.e197",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "volcanoes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt das glutflüssige Gestein, das bei einem Vulkanausbruch an die Oberfläche fließt?",
+      "options": [
+        "Lava",
+        "Lehm",
+        "Asphalt",
+        "Magnet"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Solange es noch unter der Erde ist, heißt das geschmolzene Gestein Magma."
+    },
+    {
+      "id": "core.geography.e198",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "volcanoes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Land liegt der Vulkanberg Fuji?",
+      "options": [
+        "Indonesien",
+        "Thailand",
+        "Japan",
+        "China"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Fuji ist mit 3.776 m der höchste Berg Japans."
+    },
+    {
+      "id": "core.geography.e199",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "volcanoes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die trichterförmige Öffnung an der Spitze eines Vulkans?",
+      "options": [
+        "Gletscher",
+        "Krater",
+        "Grotte",
+        "Schlucht"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Aus dem Krater können Lava, Asche und Gase austreten."
+    },
+    {
+      "id": "core.geography.e200",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "plate_tectonics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt eine riesige Flutwelle, die durch ein Seebeben ausgelöst wird?",
+      "options": [
+        "Monsun",
+        "Taifun",
+        "Tsunami",
+        "Tornado"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Wort „Tsunami“ stammt aus dem Japanischen und bedeutet Hafenwelle."
+    },
+    {
+      "id": "core.geography.e201",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "plate_tectonics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Gerät werden Erdbeben aufgezeichnet?",
+      "options": [
+        "Teleskop",
+        "Kompass",
+        "Barometer",
+        "Seismograf"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ein Seismograf registriert die Schwingungen des Bodens."
+    },
+    {
+      "id": "core.geography.e202",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "plate_tectonics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche nach einem Forscher benannte Skala wird in den Nachrichten oft für die Stärke von Erdbeben genannt?",
+      "options": [
+        "Beaufortskala",
+        "Mohsskala",
+        "Celsiusskala",
+        "Richterskala"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Richterskala ist logarithmisch; heute nutzen Fachleute meist die Momenten-Magnitude."
+    },
+    {
+      "id": "core.geography.e203",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landforms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man ein Stück Land, das ringsum von Wasser umgeben ist?",
+      "options": [
+        "Insel",
+        "Delta",
+        "Kap",
+        "Halbinsel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Eine Halbinsel ist dagegen noch auf einer Seite mit dem Festland verbunden."
+    },
+    {
+      "id": "core.geography.e204",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landforms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man eine große Eismasse, die sich langsam talabwärts bewegt?",
+      "options": [
+        "Lawine",
+        "Gletscher",
+        "Eisberg",
+        "Geysir"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gletscher entstehen aus Schnee, der über viele Jahre zu Eis zusammengepresst wird."
+    },
+    {
+      "id": "core.geography.e205",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landforms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man einen vom Wind aufgehäuften Sandhügel?",
+      "options": [
+        "Düne",
+        "Deich",
+        "Moräne",
+        "Klippe"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Dünen gibt es in Wüsten ebenso wie an Meeresküsten."
+    },
+    {
+      "id": "core.geography.e206",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landforms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man eine fruchtbare Stelle mit Wasser mitten in der Wüste?",
+      "options": [
+        "Savanne",
+        "Steppe",
+        "Oase",
+        "Lagune"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In Oasen ermöglicht Grundwasser den Anbau von Pflanzen, etwa Dattelpalmen."
+    },
+    {
+      "id": "core.geography.e207",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landforms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man Schneemassen, die plötzlich einen Berghang hinabstürzen?",
+      "options": [
+        "Gletscher",
+        "Geröll",
+        "Mure",
+        "Lawine"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Lawinen können Geschwindigkeiten von über 100 km/h erreichen."
+    },
+    {
+      "id": "core.geography.e208",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landforms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wo befindet sich der größte Teil eines schwimmenden Eisbergs?",
+      "options": [
+        "Je zur Hälfte oben und unten",
+        "Unter Wasser",
+        "Auf dem Meeresboden",
+        "Über Wasser"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nur etwa ein Zehntel ragt heraus, weil Eis kaum leichter als Wasser ist."
+    },
+    {
+      "id": "core.geography.e209",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man kleine Eiskugeln, die bei Gewittern vom Himmel fallen?",
+      "options": [
+        "Reif",
+        "Nebel",
+        "Tau",
+        "Hagel"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Hagelkörner wachsen in Gewitterwolken, in denen starke Aufwinde sie lange oben halten."
+    },
+    {
+      "id": "core.geography.e210",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist Nebel im Grunde?",
+      "options": [
+        "Staub aus der Wüste",
+        "Rauch aus Schornsteinen",
+        "Eine Wolke in Bodennähe",
+        "Verdampfendes Salz"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Nebel besteht wie eine Wolke aus winzigen Wassertröpfchen."
+    },
+    {
+      "id": "core.geography.e211",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was braucht es, damit ein Regenbogen entsteht?",
+      "options": [
+        "Blitz und Donner",
+        "Wind und Staub",
+        "Sonnenlicht und Regentropfen",
+        "Mondlicht und Schnee"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Tropfen brechen das weiße Sonnenlicht in seine Farben auf; die Sonne steht dabei in deinem Rücken."
+    },
+    {
+      "id": "core.geography.e212",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "seas",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt das Küstengebiet der Nordsee, das bei Ebbe trockenfällt?",
+      "options": [
+        "Haff",
+        "Wattenmeer",
+        "Bodden",
+        "Marschland"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Wattenmeer reicht von den Niederlanden bis Dänemark und ist UNESCO-Weltnaturerbe."
+    },
+    {
+      "id": "core.geography.e213",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt das farbige Leuchten am Nachthimmel, das vor allem in den Polargebieten auftritt?",
+      "options": [
+        "Morgenrot",
+        "Wetterleuchten",
+        "Polarlicht",
+        "Sternschnuppe"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Polarlichter entstehen, wenn Teilchen von der Sonne auf die oberen Luftschichten treffen."
+    },
+    {
+      "id": "core.geography.e214",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man einen schnell rotierenden Luftschlauch, der von einer Wolke bis zum Boden reicht?",
+      "options": [
+        "Tornado",
+        "Föhn",
+        "Monsun",
+        "Tsunami"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Tornados sind räumlich klein, können aber extrem hohe Windgeschwindigkeiten erreichen."
+    },
+    {
+      "id": "core.geography.e215",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist für ein Wüstenklima besonders typisch?",
+      "options": [
+        "Sehr wenig Niederschlag",
+        "Täglicher Regen",
+        "Häufiger Nebel im Wald",
+        "Dauerhaft hohe Luftfeuchtigkeit"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wüsten sind vor allem durch Trockenheit geprägt, nicht zwingend durch Hitze."
+    },
+    {
+      "id": "core.geography.e216",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "nature",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Region lebt der Eisbär in freier Wildbahn?",
+      "options": [
+        "Antarktis",
+        "Sahara",
+        "Arktis",
+        "Amazonasbecken"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Eisbären leben rund um den Nordpol und begegnen wild lebenden Pinguinen daher nie."
+    },
+    {
+      "id": "core.geography.e217",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "nature",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welchem Kontinent leben Kängurus in freier Wildbahn?",
+      "options": [
+        "Australien",
+        "Südamerika",
+        "Asien",
+        "Afrika"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Kängurus sind Beuteltiere; die Jungen wachsen im Beutel der Mutter heran."
+    },
+    {
+      "id": "core.geography.e218",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "continents",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welchem Kontinent liegt Kenia?",
+      "options": [
+        "Asien",
+        "Südamerika",
+        "Australien",
+        "Afrika"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Kenia liegt in Ostafrika am Äquator und ist für Safaris in der Masai Mara bekannt."
+    },
+    {
+      "id": "core.geography.e219",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "nature",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welchem Kontinent leben Giraffen in freier Wildbahn?",
+      "options": [
+        "Asien",
+        "Afrika",
+        "Australien",
+        "Südamerika"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Giraffen sind die höchsten Landtiere der Erde."
+    },
+    {
+      "id": "core.geography.e220",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "nature",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Tiere lebt in freier Wildbahn vor allem in der Antarktis?",
+      "options": [
+        "Rentier",
+        "Eisbär",
+        "Walross",
+        "Kaiserpinguin"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Kaiserpinguine brüten mitten im antarktischen Winter."
+    },
+    {
+      "id": "core.geography.e221",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "nature",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Pflanzen sind typisch für die Wüstenlandschaften im Südwesten der USA?",
+      "options": [
+        "Seerosen",
+        "Kakteen",
+        "Edelweiß",
+        "Mangroven"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Kakteen speichern Wasser in ihrem Stamm."
+    },
+    {
+      "id": "core.geography.e222",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "nature",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man den dichten, immerfeuchten Wald in der Nähe des Äquators?",
+      "options": [
+        "Auwald",
+        "Bergwald",
+        "Regenwald",
+        "Nadelwald"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Tropische Regenwälder beherbergen einen großen Teil aller bekannten Arten."
+    },
+    {
+      "id": "core.geography.e223",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "continents",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welchem Kontinent liegt Thailand?",
+      "options": [
+        "Südamerika",
+        "Asien",
+        "Australien",
+        "Afrika"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Thailand liegt in Südostasien."
+    },
+    {
+      "id": "core.geography.e225",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "continents",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welchem Kontinent liegt Deutschland?",
+      "options": [
+        "Europa",
+        "Nordamerika",
+        "Afrika",
+        "Asien"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Deutschland liegt in Mitteleuropa und hat neun Nachbarstaaten."
+    },
+    {
+      "id": "core.geography.e226",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "orientation",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Himmelsrichtung geht die Sonne unter?",
+      "options": [
+        "Norden",
+        "Osten",
+        "Westen",
+        "Süden"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Sonne geht grob im Osten auf und im Westen unter."
+    },
+    {
+      "id": "core.geography.e227",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "orientation",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welche Himmelsrichtung zeigt die markierte Spitze einer Kompassnadel?",
+      "options": [
+        "Osten",
+        "Westen",
+        "Norden",
+        "Süden"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Nadel richtet sich nach dem Magnetfeld der Erde aus."
+    },
+    {
+      "id": "core.geography.e228",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "orientation",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Himmelsrichtung liegt bei üblichen Landkarten oben?",
+      "options": [
+        "Norden",
+        "Osten",
+        "Süden",
+        "Westen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die „Nordung“ ist eine Übereinkunft; im Mittelalter waren viele Karten nach Osten ausgerichtet."
+    },
+    {
+      "id": "core.geography.e229",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "orientation",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Du schaust genau nach Norden. Welche Himmelsrichtung liegt rechts von dir?",
+      "options": [
+        "Osten",
+        "Süden",
+        "Westen",
+        "Nordwesten"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Im Uhrzeigersinn folgen Norden, Osten, Süden, Westen."
+    },
+    {
+      "id": "core.geography.e230",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "orientation",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Himmelsrichtung steht die Sonne in Deutschland mittags?",
+      "options": [
+        "Westen",
+        "Norden",
+        "Osten",
+        "Süden"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Weil Deutschland nördlich der Tropen liegt, steht die Mittagssonne stets im Süden."
+    },
+    {
+      "id": "core.geography.e231",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "orientation",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Stern zeigt auf der Nordhalbkugel ungefähr die Nordrichtung an?",
+      "options": [
+        "Sirius",
+        "Polarstern",
+        "Sonne",
+        "Abendstern"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Polarstern steht fast genau über dem Nordpol und bewegt sich daher kaum."
+    },
+    {
+      "id": "core.geography.e232",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "orientation",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welcher Farbe werden Gewässer auf Landkarten üblicherweise dargestellt?",
+      "options": [
+        "Grün",
+        "Braun",
+        "Gelb",
+        "Blau"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Braun steht meist für Gebirge, Grün für Tiefland."
+    },
+    {
+      "id": "core.geography.e233",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "orientation",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man eine kugelförmige Nachbildung der Erde?",
+      "options": [
+        "Sextant",
+        "Kompass",
+        "Globus",
+        "Atlas"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ein Globus gibt Flächen und Formen weniger verzerrt wieder als eine flache Karte."
+    },
+    {
+      "id": "core.geography.e234",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "orientation",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man ein Buch, das aus vielen Landkarten besteht?",
+      "options": [
+        "Lexikon",
+        "Almanach",
+        "Duden",
+        "Atlas"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Name geht auf eine Kartensammlung von Gerhard Mercator zurück."
+    },
+    {
+      "id": "core.geography.e235",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Zu welchem Land gehört die Insel Mallorca?",
+      "options": [
+        "Griechenland",
+        "Italien",
+        "Portugal",
+        "Spanien"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Mallorca ist die größte Insel der Balearen."
+    },
+    {
+      "id": "core.geography.e236",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Zu welchem Staat gehört die Inselgruppe Hawaii?",
+      "options": [
+        "Mexiko",
+        "Japan",
+        "USA",
+        "Australien"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Hawaii ist seit 1959 der 50. Bundesstaat der USA."
+    },
+    {
+      "id": "core.geography.e237",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Zu welchem Land gehört die Ferieninsel Bali?",
+      "options": [
+        "Thailand",
+        "Indonesien",
+        "Indien",
+        "Philippinen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bali liegt direkt östlich von Java."
+    },
+    {
+      "id": "core.geography.e238",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Vor der Küste welches Kontinents liegt die große Insel Madagaskar?",
+      "options": [
+        "Asien",
+        "Afrika",
+        "Australien",
+        "Südamerika"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Madagaskar liegt im Indischen Ozean und hat eine einzigartige Tierwelt."
+    },
+    {
+      "id": "core.geography.e239",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "superlatives",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Länder ist flächenmäßig das größte?",
+      "options": [
+        "Frankreich",
+        "Österreich",
+        "Schweiz",
+        "Deutschland"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Frankreich ist auch ohne seine Überseegebiete deutlich größer als Deutschland."
+    },
+    {
+      "id": "core.geography.e240",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "superlatives",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche dieser Inseln ist die größte?",
+      "options": [
+        "Sylt",
+        "Rügen",
+        "Mallorca",
+        "Island"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Island ist mit rund 103.000 km² weit größer als die anderen drei."
+    },
+    {
+      "id": "core.geography.e241",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "superlatives",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Länder ist flächenmäßig das kleinste?",
+      "options": [
+        "Luxemburg",
+        "Belgien",
+        "Niederlande",
+        "Dänemark"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Luxemburg ist rund 2.600 km² groß."
+    },
+    {
+      "id": "core.geography.e242",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Meer liegt die Insel Sylt?",
+      "options": [
+        "Mittelmeer",
+        "Ostsee",
+        "Schwarzes Meer",
+        "Nordsee"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sylt ist die größte deutsche Nordseeinsel und über den Hindenburgdamm mit dem Festland verbunden."
+    },
+    {
+      "id": "core.geography.e243",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "resources",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher schwarze, brennbare Rohstoff wird in Bergwerken und Tagebauen abgebaut?",
+      "options": [
+        "Kalk",
+        "Kupfer",
+        "Kohle",
+        "Quarz"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Kohle ist über Jahrmillionen aus abgestorbenen Pflanzen entstanden."
+    },
+    {
+      "id": "core.geography.e244",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "resources",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welchen Rohstoff ist Saudi-Arabien als Exporteur besonders bekannt?",
+      "options": [
+        "Erdöl",
+        "Eisenerz",
+        "Kautschuk",
+        "Holz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Saudi-Arabien gehört zu den größten Erdölexporteuren der Welt."
+    },
+    {
+      "id": "core.geography.e245",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Länder liegt am Mittelmeer?",
+      "options": [
+        "Griechenland",
+        "Polen",
+        "Norwegen",
+        "Belgien"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zu Griechenland gehören Tausende Inseln, von denen nur gut 200 bewohnt sind."
+    },
+    {
+      "id": "core.geography.e246",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "landforms",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man ein tiefes, enges Tal mit steilen Felswänden?",
+      "options": [
+        "Ebene",
+        "Schlucht",
+        "Düne",
+        "Hochplateau"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Schluchten werden oft von Flüssen über lange Zeit in das Gestein geschnitten."
+    },
+    {
+      "id": "core.geography.e247",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dieser Länder ist eine Insel?",
+      "options": [
+        "Norwegen",
+        "Dänemark",
+        "Island",
+        "Portugal"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Island liegt im Nordatlantik knapp südlich des Polarkreises und ist reich an Vulkanen und Geysiren."
+    },
+    {
+      "id": "core.geography.e248",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "oceans",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "An welchen Ozean grenzt die Westküste der USA?",
+      "options": [
+        "Atlantischer Ozean",
+        "Indischer Ozean",
+        "Pazifischer Ozean",
+        "Arktischer Ozean"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Am Pazifik liegen Kalifornien, Oregon und Washington."
+    },
+    {
+      "id": "core.geography.e249",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "coordinates",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wodurch entsteht der Wechsel von Tag und Nacht?",
+      "options": [
+        "Die Sonne kreist um die Erde",
+        "Der Mond verdeckt die Sonne",
+        "Die Erde umrundet den Mond",
+        "Die Erde dreht sich um sich selbst"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Eine Umdrehung der Erde dauert ungefähr 24 Stunden."
+    },
+    {
+      "id": "core.geography.e250",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "nature",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Tier wird wegen seiner Nutzung als Lasttier auch „Wüstenschiff“ genannt?",
+      "options": [
+        "Büffel",
+        "Kamel",
+        "Elefant",
+        "Esel"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Kamele speichern in ihren Höckern Fett, nicht Wasser."
+    },
+    {
+      "id": "core.geography.m106",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt steht die Kirche Sagrada Família?",
+      "options": [
+        "Madrid",
+        "Sevilla",
+        "Lissabon",
+        "Barcelona"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Bau nach Plänen von Antoni Gaudí begann 1882."
+    },
+    {
+      "id": "core.geography.m107",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land liegt Transsilvanien, die Heimat der Romanfigur Dracula?",
+      "options": [
+        "Ungarn",
+        "Bulgarien",
+        "Rumänien",
+        "Serbien"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Name Transsilvanien bedeutet „jenseits der Wälder“."
+    },
+    {
+      "id": "core.geography.m108",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land am Hindukusch übernahmen 2021 die Taliban wieder die Macht?",
+      "options": [
+        "Pakistan",
+        "Tadschikistan",
+        "Iran",
+        "Afghanistan"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Taliban hatten das Land bereits von 1996 bis 2001 beherrscht."
+    },
+    {
+      "id": "core.geography.m109",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zu welchem Land gehört die Urlaubsinsel Phuket?",
+      "options": [
+        "Thailand",
+        "Indonesien",
+        "Vietnam",
+        "Malaysia"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Thailand hieß früher Siam."
+    },
+    {
+      "id": "core.geography.m110",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land herrschte Saddam Hussein bis zu seinem Sturz 2003?",
+      "options": [
+        "Iran",
+        "Irak",
+        "Libyen",
+        "Syrien"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Irak wird oft dem alten Zweistromland Mesopotamien zugeordnet."
+    },
+    {
+      "id": "core.geography.m111",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land liegt das Unglückskraftwerk Tschernobyl?",
+      "options": [
+        "Russland",
+        "Belarus",
+        "Ukraine",
+        "Polen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Beim Reaktorunfall 1986 gehörte das Gebiet noch zur Sowjetunion."
+    },
+    {
+      "id": "core.geography.m112",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches kleine Großherzogtum liegt zwischen Deutschland, Belgien und Frankreich?",
+      "options": [
+        "Andorra",
+        "Liechtenstein",
+        "Monaco",
+        "Luxemburg"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Luxemburg ist das einzige Großherzogtum der Welt, das heute noch besteht."
+    },
+    {
+      "id": "core.geography.m113",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land ist der St. Patrick’s Day Nationalfeiertag?",
+      "options": [
+        "Island",
+        "Schottland",
+        "Norwegen",
+        "Irland"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Feiertag am 17. März wird weltweit mit viel Grün gefeiert."
+    },
+    {
+      "id": "core.geography.m114",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Land stammen die Mumins?",
+      "options": [
+        "Norwegen",
+        "Finnland",
+        "Dänemark",
+        "Schweden"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Figuren erfand die Autorin Tove Jansson, die auf Schwedisch schrieb."
+    },
+    {
+      "id": "core.geography.m115",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land wurden die „Herr der Ringe“-Filme von Peter Jackson gedreht?",
+      "options": [
+        "Irland",
+        "Neuseeland",
+        "Australien",
+        "Kanada"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Kulissen des Auenlands bei Matamata kann man noch besichtigen."
+    },
+    {
+      "id": "core.geography.m116",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche kroatische Stadt diente in „Game of Thrones“ als Königsmund?",
+      "options": [
+        "Dubrovnik",
+        "Rijeka",
+        "Zadar",
+        "Split"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Seit der Serie kommen viele Fans zu den Drehorten in die Altstadt."
+    },
+    {
+      "id": "core.geography.m117",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land feiert man das Frühlingsfest Holi, bei dem man sich mit Farbpulver bewirft?",
+      "options": [
+        "Indien",
+        "China",
+        "Mexiko",
+        "Brasilien"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Holi wird nach dem Hindukalender meist im März gefeiert."
+    },
+    {
+      "id": "core.geography.m118",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land gedenkt man am „Día de los Muertos“ mit bunten Totenköpfen der Verstorbenen?",
+      "options": [
+        "Portugal",
+        "Mexiko",
+        "Spanien",
+        "Argentinien"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die UNESCO zählt das Fest zum immateriellen Kulturerbe der Menschheit."
+    },
+    {
+      "id": "core.geography.m119",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Land stammt das Gericht Paella?",
+      "options": [
+        "Mexiko",
+        "Spanien",
+        "Portugal",
+        "Italien"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Paella stammt aus der Region Valencia."
+    },
+    {
+      "id": "core.geography.m120",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Käse darf in der EU nur aus Griechenland kommen?",
+      "options": [
+        "Gouda",
+        "Emmentaler",
+        "Feta",
+        "Mozzarella"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Feta wird aus Schafsmilch hergestellt, der bis zu 30 Prozent Ziegenmilch beigemischt sein dürfen."
+    },
+    {
+      "id": "core.geography.m121",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt das scharfe, fermentierte Kohlgericht aus Korea?",
+      "options": [
+        "Miso",
+        "Wasabi",
+        "Kimchi",
+        "Tofu"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Kimchi wird oft mit Chili, Knoblauch und Ingwer gewürzt."
+    },
+    {
+      "id": "core.geography.m122",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Land stammt der Reggae-Musiker Bob Marley?",
+      "options": [
+        "Kuba",
+        "Trinidad und Tobago",
+        "Barbados",
+        "Jamaika"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Marley wurde mit seiner Band The Wailers weltbekannt."
+    },
+    {
+      "id": "core.geography.m123",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Land stammt die Band ABBA?",
+      "options": [
+        "Dänemark",
+        "Schweden",
+        "Norwegen",
+        "Niederlande"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "ABBA gewann 1974 den Eurovision Song Contest mit „Waterloo“."
+    },
+    {
+      "id": "core.geography.m124",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land entstand – neben dem Nachbarland Uruguay – der Tango?",
+      "options": [
+        "Brasilien",
+        "Kuba",
+        "Spanien",
+        "Argentinien"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Tango entwickelte sich in den Hafenvierteln am Río de la Plata."
+    },
+    {
+      "id": "core.geography.m125",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt wurde Wolfgang Amadeus Mozart geboren?",
+      "options": [
+        "Salzburg",
+        "Linz",
+        "Graz",
+        "Wien"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Mozarts Geburtshaus in der Getreidegasse ist heute ein Museum."
+    },
+    {
+      "id": "core.geography.m126",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land steht die Christusstatue auf dem Corcovado?",
+      "options": [
+        "Brasilien",
+        "Peru",
+        "Argentinien",
+        "Portugal"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Statue über Rio de Janeiro wurde 1931 eingeweiht."
+    },
+    {
+      "id": "core.geography.m127",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt steht die Akropolis mit dem Parthenon?",
+      "options": [
+        "Istanbul",
+        "Alexandria",
+        "Athen",
+        "Rom"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Parthenon war der Göttin Athene geweiht."
+    },
+    {
+      "id": "core.geography.m128",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land liegt die Tempelanlage Angkor Wat?",
+      "options": [
+        "Kambodscha",
+        "Laos",
+        "Thailand",
+        "Myanmar"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Angkor Wat ist sogar auf der Nationalflagge Kambodschas abgebildet."
+    },
+    {
+      "id": "core.geography.m129",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die berühmte mittelalterliche Brücke mit den Heiligenfiguren in Prag?",
+      "options": [
+        "Kapellbrücke",
+        "Rialtobrücke",
+        "Kettenbrücke",
+        "Karlsbrücke"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sie führt über die Moldau."
+    },
+    {
+      "id": "core.geography.m130",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt steht die Hagia Sophia?",
+      "options": [
+        "Jerusalem",
+        "Damaskus",
+        "Istanbul",
+        "Athen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Bauwerk war erst Kirche, später Moschee, dann Museum und ist heute wieder Moschee."
+    },
+    {
+      "id": "core.geography.m131",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Bundesland liegt Heidelberg mit seiner berühmten Schlossruine?",
+      "options": [
+        "Baden-Württemberg",
+        "Rheinland-Pfalz",
+        "Hessen",
+        "Bayern"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In Heidelberg steht die älteste Universität im heutigen Deutschland."
+    },
+    {
+      "id": "core.geography.m132",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt begannen 1989 rund um die Nikolaikirche die großen Montagsdemonstrationen?",
+      "options": [
+        "Erfurt",
+        "Dresden",
+        "Halle",
+        "Leipzig"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Friedensgebete in der Kirche gingen den Demonstrationen voraus."
+    },
+    {
+      "id": "core.geography.m133",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt werden die „Punkte“ für Verkehrssünder verwaltet?",
+      "options": [
+        "Kiel",
+        "Flensburg",
+        "Kassel",
+        "Bonn"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Dort sitzt das Kraftfahrt-Bundesamt."
+    },
+    {
+      "id": "core.geography.m134",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher See wird auch „Bayerisches Meer“ genannt?",
+      "options": [
+        "Chiemsee",
+        "Starnberger See",
+        "Ammersee",
+        "Tegernsee"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Auf der Insel Herrenchiemsee ließ Ludwig II. ein Schloss bauen."
+    },
+    {
+      "id": "core.geography.m135",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zu welcher Hafenstadt gehört das Ostseebad Warnemünde?",
+      "options": [
+        "Rostock",
+        "Lübeck",
+        "Stralsund",
+        "Wismar"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Von Warnemünde fahren Fähren nach Dänemark."
+    },
+    {
+      "id": "core.geography.m136",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt hat das ZDF seinen Hauptsitz?",
+      "options": [
+        "Hamburg",
+        "Mainz",
+        "Köln",
+        "München"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bekannte Aushängeschilder des Senders sind die Mainzelmännchen."
+    },
+    {
+      "id": "core.geography.m137",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchem Berg tanzen der Sage nach in der Walpurgisnacht die Hexen?",
+      "options": [
+        "Wasserkuppe",
+        "Feldberg",
+        "Brocken",
+        "Watzmann"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Brocken ist der höchste Gipfel im Harz."
+    },
+    {
+      "id": "core.geography.m138",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt ist die Puppenkiste zu Hause, die Jim Knopf und das Urmel berühmt machte?",
+      "options": [
+        "Nürnberg",
+        "Ulm",
+        "Regensburg",
+        "Augsburg"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Augsburger Puppenkiste wurde 1948 gegründet."
+    },
+    {
+      "id": "core.geography.m139",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Touristenstraße führt durch die Pfalz, von Bockenheim bis Schweigen an der französischen Grenze?",
+      "options": [
+        "Romantische Straße",
+        "Alpenstraße",
+        "Deutsche Weinstraße",
+        "Märchenstraße"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sie wurde 1935 eröffnet und endet am Deutschen Weintor."
+    },
+    {
+      "id": "core.geography.m140",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Bundesland wird gern das „grüne Herz Deutschlands“ genannt?",
+      "options": [
+        "Hessen",
+        "Sachsen",
+        "Thüringen",
+        "Brandenburg"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Thüringer Wald mit dem Rennsteig prägt das Land."
+    },
+    {
+      "id": "core.geography.m141",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Bundesland wurde die bronzezeitliche Himmelsscheibe von Nebra gefunden?",
+      "options": [
+        "Thüringen",
+        "Sachsen-Anhalt",
+        "Sachsen",
+        "Niedersachsen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Scheibe wird heute im Landesmuseum in Halle gezeigt."
+    },
+    {
+      "id": "core.geography.m142",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Stadt ist die Landeshauptstadt von Schleswig-Holstein?",
+      "options": [
+        "Kiel",
+        "Flensburg",
+        "Lübeck",
+        "Schwerin"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Kiel richtet jedes Jahr die „Kieler Woche“ aus."
+    },
+    {
+      "id": "core.geography.m143",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Stadt ist die Landeshauptstadt von Thüringen?",
+      "options": [
+        "Weimar",
+        "Jena",
+        "Erfurt",
+        "Gera"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Erfurter Krämerbrücke ist beidseitig mit Häusern bebaut."
+    },
+    {
+      "id": "core.geography.m144",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Stadt ist die Landeshauptstadt des Saarlandes?",
+      "options": [
+        "Saarlouis",
+        "Kaiserslautern",
+        "Trier",
+        "Saarbrücken"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Saarbrücken liegt direkt an der französischen Grenze."
+    },
+    {
+      "id": "core.geography.m145",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt lebten und wirkten Goethe und Schiller, die dort gemeinsam als Denkmal stehen?",
+      "options": [
+        "Jena",
+        "Weimar",
+        "Frankfurt am Main",
+        "Leipzig"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Denkmal steht vor dem Deutschen Nationaltheater."
+    },
+    {
+      "id": "core.geography.m146",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt wurde Ludwig van Beethoven geboren?",
+      "options": [
+        "Wien",
+        "Bonn",
+        "Köln",
+        "Aachen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Beethovens Geburtshaus ist heute ein Museum."
+    },
+    {
+      "id": "core.geography.m147",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "cities",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt befinden sich die Vereinten Nationen mit ihrem Hauptquartier?",
+      "options": [
+        "Wien",
+        "Washington, D.C.",
+        "Genf",
+        "New York"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Gelände am East River gilt als internationales Gebiet."
+    },
+    {
+      "id": "core.geography.m148",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "cities",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Stadt wird auch „die Goldene Stadt“ genannt und liegt an der Moldau?",
+      "options": [
+        "Budweis",
+        "Brünn",
+        "Prag",
+        "Pilsen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Beiname spielt unter anderem auf die vielen Türme an."
+    },
+    {
+      "id": "core.geography.m149",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "cities",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Stadt ist für ihr Schloss Schönbrunn berühmt?",
+      "options": [
+        "Wien",
+        "Graz",
+        "Salzburg",
+        "Innsbruck"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Schönbrunn war die Sommerresidenz der Habsburger."
+    },
+    {
+      "id": "core.geography.m150",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "cities",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt findet der berühmteste Karneval mit Sambaschulen statt?",
+      "options": [
+        "Havanna",
+        "Rio de Janeiro",
+        "Buenos Aires",
+        "Lima"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Sambaschulen ziehen durch das Sambódromo."
+    },
+    {
+      "id": "core.geography.m151",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "cities",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher italienischen Stadt spielt Shakespeares Liebesdrama „Romeo und Julia“?",
+      "options": [
+        "Verona",
+        "Florenz",
+        "Padua",
+        "Venedig"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Dort wird Besuchern ein „Balkon der Julia“ gezeigt."
+    },
+    {
+      "id": "core.geography.m152",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "cities",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Stadt ist die größte Stadt Kanadas?",
+      "options": [
+        "Ottawa",
+        "Montreal",
+        "Vancouver",
+        "Toronto"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Toronto liegt am Ontariosee und ist Hauptstadt der Provinz Ontario."
+    },
+    {
+      "id": "core.geography.m153",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt wird der Friedensnobelpreis überreicht?",
+      "options": [
+        "Oslo",
+        "Stockholm",
+        "Genf",
+        "Kopenhagen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Verleihung findet jedes Jahr am 10. Dezember statt, die übrigen Nobelpreise werden in Stockholm überreicht."
+    },
+    {
+      "id": "core.geography.m154",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher französischen Stadt tagt das Europäische Parlament zu seinen Plenarsitzungen meist?",
+      "options": [
+        "Lille",
+        "Lyon",
+        "Metz",
+        "Straßburg"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Weitere Sitze sind Brüssel und Luxemburg."
+    },
+    {
+      "id": "core.geography.m155",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Staat an der französischen Mittelmeerküste ist für sein Spielcasino in Monte-Carlo berühmt?",
+      "options": [
+        "Malta",
+        "San Marino",
+        "Monaco",
+        "Andorra"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Monaco ist nach der Vatikanstadt der zweitkleinste Staat der Welt."
+    },
+    {
+      "id": "core.geography.m156",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche dieser Sprachen ist in der Schweiz neben Deutsch, Französisch und Italienisch Landessprache?",
+      "options": [
+        "Ladinisch",
+        "Flämisch",
+        "Friesisch",
+        "Rätoromanisch"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Rätoromanisch wird vor allem im Kanton Graubünden gesprochen."
+    },
+    {
+      "id": "core.geography.m157",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Sprache spricht man in Quebec überwiegend?",
+      "options": [
+        "Portugiesisch",
+        "Französisch",
+        "Englisch",
+        "Spanisch"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Quebec ist die flächenmäßig größte Provinz Kanadas."
+    },
+    {
+      "id": "core.geography.m158",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Nachbarland der Niederlande ist Niederländisch ebenfalls Amtssprache?",
+      "options": [
+        "Belgien",
+        "Dänemark",
+        "Deutschland",
+        "Luxemburg"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In Belgien spricht vor allem der Norden (Flandern) Niederländisch, oft Flämisch genannt."
+    },
+    {
+      "id": "core.geography.m159",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Schrift wird Russisch geschrieben?",
+      "options": [
+        "Arabisch",
+        "Griechisch",
+        "Kyrillisch",
+        "Lateinisch"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die kyrillische Schrift ist auch in Bulgarien und Serbien gebräuchlich."
+    },
+    {
+      "id": "core.geography.m160",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Sprache wird in China am meisten gesprochen?",
+      "options": [
+        "Japanisch",
+        "Mandarin",
+        "Tibetisch",
+        "Kantonesisch"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mandarin ist auch die weltweit meistgesprochene Muttersprache."
+    },
+    {
+      "id": "core.geography.m161",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Sprache bedeutet „Obrigado“ „Danke“?",
+      "options": [
+        "Rumänisch",
+        "Italienisch",
+        "Portugiesisch",
+        "Spanisch"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Frauen sagen traditionell „obrigada“."
+    },
+    {
+      "id": "core.geography.m162",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Sprache ist in Iran die Amtssprache?",
+      "options": [
+        "Persisch",
+        "Urdu",
+        "Türkisch",
+        "Arabisch"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Persisch wird auch Farsi genannt."
+    },
+    {
+      "id": "core.geography.m163",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Sprache bedeutet „Tack“ „Danke“?",
+      "options": [
+        "Niederländisch",
+        "Polnisch",
+        "Schwedisch",
+        "Finnisch"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Auf Dänisch und Norwegisch sagt man „tak“ beziehungsweise „takk“."
+    },
+    {
+      "id": "core.geography.m164",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Währung in Schweden?",
+      "options": [
+        "Euro",
+        "Franken",
+        "Mark",
+        "Krone"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Schweden ist EU-Mitglied, hat den Euro aber nicht eingeführt."
+    },
+    {
+      "id": "core.geography.m165",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land bezahlt man mit dem Złoty?",
+      "options": [
+        "Polen",
+        "Tschechien",
+        "Bulgarien",
+        "Ungarn"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ein Złoty ist in 100 Groszy unterteilt."
+    },
+    {
+      "id": "core.geography.m166",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land ist der Forint das Zahlungsmittel?",
+      "options": [
+        "Rumänien",
+        "Ungarn",
+        "Slowakei",
+        "Kroatien"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Forint wurde 1946 nach einer Rekordinflation eingeführt."
+    },
+    {
+      "id": "core.geography.m167",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Währung Chinas?",
+      "options": [
+        "Yen",
+        "Baht",
+        "Won",
+        "Yuan"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Offiziell heißt das Geld Renminbi, also „Volksgeld“."
+    },
+    {
+      "id": "core.geography.m168",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welcher Währung bezahlt man in Indien?",
+      "options": [
+        "Taka",
+        "Rupie",
+        "Rial",
+        "Dirham"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Auf den Scheinen ist Mahatma Gandhi abgebildet."
+    },
+    {
+      "id": "core.geography.m169",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Währung hat die Türkei?",
+      "options": [
+        "Euro",
+        "Dirham",
+        "Dinar",
+        "Lira"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Auch Italien hatte vor dem Euro eine Lira."
+    },
+    {
+      "id": "core.geography.m170",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land grenzt außer Frankreich, der Schweiz und Österreich noch an Italien?",
+      "options": [
+        "Slowenien",
+        "Ungarn",
+        "Kroatien",
+        "Deutschland"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Slowenien grenzt im Nordosten an Italien. Dazu kommen San Marino und die Vatikanstadt, die ganz von Italien umschlossen sind."
+    },
+    {
+      "id": "core.geography.m171",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches dieser Länder grenzt nicht ans Meer?",
+      "options": [
+        "Peru",
+        "Uruguay",
+        "Bolivien",
+        "Chile"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bolivien verlor seine Küste im Salpeterkrieg gegen Chile."
+    },
+    {
+      "id": "core.geography.m172",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land liegt zwischen Frankreich, Deutschland, Österreich und Italien?",
+      "options": [
+        "Belgien",
+        "Slowenien",
+        "Schweiz",
+        "Liechtenstein"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Schweiz ist nicht Mitglied der EU."
+    },
+    {
+      "id": "core.geography.m173",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land hat mit den USA die längste Landgrenze?",
+      "options": [
+        "Kanada",
+        "Russland",
+        "Mexiko",
+        "Kuba"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Grenze zwischen den USA und Kanada gilt als längste zwischen zwei Staaten weltweit."
+    },
+    {
+      "id": "core.geography.m174",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem bayerischen Ort wird nur alle zehn Jahre ein berühmtes Passionsspiel aufgeführt?",
+      "options": [
+        "Oberammergau",
+        "Garmisch-Partenkirchen",
+        "Mittenwald",
+        "Berchtesgaden"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Gelübde dazu stammt aus der Pestzeit 1633."
+    },
+    {
+      "id": "core.geography.m175",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Land stammt der Maler Vincent van Gogh?",
+      "options": [
+        "Frankreich",
+        "Niederlande",
+        "Belgien",
+        "Dänemark"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Viele seiner berühmtesten Werke entstanden in Südfrankreich."
+    },
+    {
+      "id": "core.geography.m176",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land feiert man das Fest „Midsommar“ mit Stange und Blumenkränzen besonders?",
+      "options": [
+        "Schweden",
+        "Norwegen",
+        "Island",
+        "Niederlande"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gefeiert wird um die Sommersonnenwende."
+    },
+    {
+      "id": "core.geography.m177",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchem Land kommt die Musikrichtung Fado?",
+      "options": [
+        "Griechenland",
+        "Italien",
+        "Spanien",
+        "Portugal"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Fado-Lieder handeln oft von „Saudade“, einer wehmütigen Sehnsucht."
+    },
+    {
+      "id": "core.geography.m178",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der berühmte maurische Palast in Granada?",
+      "options": [
+        "Escorial",
+        "Alhambra",
+        "Mezquita",
+        "Alcázar"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Er war Sitz der letzten muslimischen Herrscher auf der Iberischen Halbinsel."
+    },
+    {
+      "id": "core.geography.m179",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Bundesland liegt das Elbsandsteingebirge mit der Bastei?",
+      "options": [
+        "Sachsen-Anhalt",
+        "Thüringen",
+        "Brandenburg",
+        "Sachsen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Region wird auch Sächsische Schweiz genannt."
+    },
+    {
+      "id": "core.geography.m180",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Von welchem Land ist Teheran die Hauptstadt?",
+      "options": [
+        "Pakistan",
+        "Syrien",
+        "Irak",
+        "Iran"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Teheran ist die Hauptstadt des Iran und liegt am Fuß des Elburs-Gebirges."
+    },
+    {
+      "id": "core.geography.m181",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Von welchem Land ist Bagdad die Hauptstadt?",
+      "options": [
+        "Irak",
+        "Jordanien",
+        "Ägypten",
+        "Iran"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bagdad ist die Hauptstadt des Irak und war im Mittelalter eine der größten Städte der Welt."
+    },
+    {
+      "id": "core.geography.m182",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "rivers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Fluss in Indien gilt den Hindus als besonders heilig?",
+      "options": [
+        "Ganges",
+        "Nil",
+        "Themse",
+        "Wolga"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Ganges entspringt im Himalaya und mündet in den Golf von Bengalen."
+    },
+    {
+      "id": "core.geography.m183",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Hauptstadt von Bulgarien?",
+      "options": [
+        "Plowdiw",
+        "Varna",
+        "Belgrad",
+        "Sofia"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sofia liegt am Fuß des Witoscha-Gebirges."
+    },
+    {
+      "id": "core.geography.m184",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Hauptstadt von Serbien?",
+      "options": [
+        "Sarajevo",
+        "Novi Sad",
+        "Skopje",
+        "Belgrad"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Belgrad liegt an der Mündung der Save in die Donau."
+    },
+    {
+      "id": "core.geography.m185",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Hauptstadt der Slowakei?",
+      "options": [
+        "Bratislava",
+        "Ljubljana",
+        "Košice",
+        "Brünn"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bratislava liegt an der Donau nur rund 60 km von Wien entfernt."
+    },
+    {
+      "id": "core.geography.m186",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Hauptstadt von Chile?",
+      "options": [
+        "Concepción",
+        "Santiago de Chile",
+        "La Paz",
+        "Valparaíso"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Santiago liegt in einem Becken zwischen Anden und Küstengebirge."
+    },
+    {
+      "id": "core.geography.m187",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Hauptstadt von Venezuela?",
+      "options": [
+        "Caracas",
+        "Valencia",
+        "Maracaibo",
+        "Bogotá"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Caracas liegt in einem Tal nahe der Karibikküste."
+    },
+    {
+      "id": "core.geography.m188",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Hauptstadt von Saudi-Arabien?",
+      "options": [
+        "Doha",
+        "Dschidda",
+        "Mekka",
+        "Riad"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Riad liegt im Landesinneren; Dschidda ist die wichtigste Hafenstadt."
+    },
+    {
+      "id": "core.geography.m189",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Hauptstadt von Nepal?",
+      "options": [
+        "Pokhara",
+        "Lhasa",
+        "Thimphu",
+        "Kathmandu"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Kathmandu liegt in einem Hochtal des Himalaya."
+    },
+    {
+      "id": "core.geography.m190",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Hauptstadt der Vereinigten Arabischen Emirate?",
+      "options": [
+        "Dubai",
+        "Abu Dhabi",
+        "Maskat",
+        "Schardscha"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Abu Dhabi ist Hauptstadt, Dubai dagegen die einwohnerreichste Stadt des Landes."
+    },
+    {
+      "id": "core.geography.m191",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Riga ist die Hauptstadt welches Landes?",
+      "options": [
+        "Estland",
+        "Belarus",
+        "Lettland",
+        "Litauen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Riga ist berühmt für seine vielen Jugendstilbauten."
+    },
+    {
+      "id": "core.geography.m192",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Vilnius ist die Hauptstadt welches Landes?",
+      "options": [
+        "Lettland",
+        "Slowenien",
+        "Moldau",
+        "Litauen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Litauen ist der südlichste der drei baltischen Staaten."
+    },
+    {
+      "id": "core.geography.m193",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Damaskus ist die Hauptstadt welches Landes?",
+      "options": [
+        "Syrien",
+        "Libanon",
+        "Irak",
+        "Jordanien"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Damaskus gehört zu den ältesten durchgehend bewohnten Städten der Welt."
+    },
+    {
+      "id": "core.geography.m194",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Beirut ist die Hauptstadt welches Landes?",
+      "options": [
+        "Libanon",
+        "Tunesien",
+        "Syrien",
+        "Zypern"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Beirut liegt an der östlichen Mittelmeerküste."
+    },
+    {
+      "id": "core.geography.m195",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Addis Abeba ist die Hauptstadt welches Landes?",
+      "options": [
+        "Somalia",
+        "Äthiopien",
+        "Sudan",
+        "Uganda"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In Addis Abeba hat auch die Afrikanische Union ihren Sitz."
+    },
+    {
+      "id": "core.geography.m196",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Tirana ist die Hauptstadt welches Landes?",
+      "options": [
+        "Montenegro",
+        "Albanien",
+        "Nordmazedonien",
+        "Kosovo"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Albanien liegt an der Adria und am Ionischen Meer."
+    },
+    {
+      "id": "core.geography.m197",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Sarajevo ist die Hauptstadt welches Landes?",
+      "options": [
+        "Montenegro",
+        "Serbien",
+        "Kroatien",
+        "Bosnien und Herzegowina"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "1984 fanden in Sarajevo Olympische Winterspiele statt."
+    },
+    {
+      "id": "core.geography.m198",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Pjöngjang ist die Hauptstadt welches Landes?",
+      "options": [
+        "Laos",
+        "Nordkorea",
+        "Südkorea",
+        "Mongolei"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Durch Pjöngjang fließt der Taedong."
+    },
+    {
+      "id": "core.geography.m199",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Stadt ist die Hauptstadt von Malaysia?",
+      "options": [
+        "Kuala Lumpur",
+        "Singapur",
+        "Bandar Seri Begawan",
+        "George Town"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Kuala Lumpur ist Hauptstadt, viele Ministerien sitzen aber im nahen Putrajaya."
+    },
+    {
+      "id": "core.geography.m200",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Hauptstadt von Zypern?",
+      "options": [
+        "Valletta",
+        "Larnaka",
+        "Nikosia",
+        "Limassol"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Nikosia ist bis heute durch eine Pufferzone geteilt."
+    },
+    {
+      "id": "core.geography.m201",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Hauptstadt von Algerien?",
+      "options": [
+        "Tunis",
+        "Algier",
+        "Oran",
+        "Tripolis"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Algier liegt am Mittelmeer."
+    },
+    {
+      "id": "core.geography.m202",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Hauptstadt von Jordanien?",
+      "options": [
+        "Damaskus",
+        "Aqaba",
+        "Maskat",
+        "Amman"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Amman wurde in der Antike Philadelphia genannt."
+    },
+    {
+      "id": "core.geography.m203",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "rivers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher große Fluss mündet bei New Orleans in den Golf von Mexiko?",
+      "options": [
+        "Colorado River",
+        "Rio Grande",
+        "Hudson River",
+        "Mississippi"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sein großes Mündungsdelta liegt südlich von New Orleans."
+    },
+    {
+      "id": "core.geography.m205",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "rivers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "An welchem Fluss liegt die französische Stadt Lyon neben der Saône?",
+      "options": [
+        "Garonne",
+        "Seine",
+        "Loire",
+        "Rhône"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In Lyon mündet die Saône in die Rhône."
+    },
+    {
+      "id": "core.geography.m206",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "rivers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchen See fließt die Wolga?",
+      "options": [
+        "Baikalsee",
+        "Aralsee",
+        "Kaspisches Meer",
+        "Ladogasee"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Kaspische Meer hat keinen Abfluss und ist deshalb ein See."
+    },
+    {
+      "id": "core.geography.m207",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "rivers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Fluss hat den Grand Canyon geformt?",
+      "options": [
+        "Missouri",
+        "Columbia River",
+        "Colorado River",
+        "Mississippi"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Colorado hat sich über Jahrmillionen rund 1.800 m tief eingeschnitten."
+    },
+    {
+      "id": "core.geography.m208",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "rivers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Fluss fließt durch Lissabon in den Atlantik?",
+      "options": [
+        "Tejo",
+        "Ebro",
+        "Douro",
+        "Guadalquivir"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Tejo (spanisch Tajo) ist der längste Fluss der Iberischen Halbinsel."
+    },
+    {
+      "id": "core.geography.m209",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "lakes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Land liegt der Plattensee (Balaton)?",
+      "options": [
+        "Slowakei",
+        "Österreich",
+        "Rumänien",
+        "Ungarn"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Plattensee ist der größte See Mitteleuropas."
+    },
+    {
+      "id": "core.geography.m210",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "lakes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher ist der größte der Großen Seen Nordamerikas?",
+      "options": [
+        "Eriesee",
+        "Michigansee",
+        "Huronsee",
+        "Oberer See"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Obere See ist auch einer der größten Süßwasserseen der Erde."
+    },
+    {
+      "id": "core.geography.m211",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "lakes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Die Niagarafälle liegen an einem Fluss, der welche zwei Großen Seen verbindet?",
+      "options": [
+        "Huronsee und Eriesee",
+        "Oberer See und Michigansee",
+        "Eriesee und Ontariosee",
+        "Michigansee und Huronsee"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Niagara River führt vom Eriesee in den tiefer gelegenen Ontariosee."
+    },
+    {
+      "id": "core.geography.m212",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "lakes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Binnensee in Zentralasien ist seit den 1960er-Jahren weitgehend ausgetrocknet?",
+      "options": [
+        "Balchaschsee",
+        "Yssykköl",
+        "Aralsee",
+        "Baikalsee"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Zuflüsse wurden vor allem für den Baumwollanbau abgeleitet."
+    },
+    {
+      "id": "core.geography.m213",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "seas",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Meer liegt zwischen Griechenland und der Türkei?",
+      "options": [
+        "Tyrrhenisches Meer",
+        "Adriatisches Meer",
+        "Ligurisches Meer",
+        "Ägäisches Meer"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Ägäis ist von zahlreichen Inseln durchsetzt."
+    },
+    {
+      "id": "core.geography.m214",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "straits",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Meerenge trennt die beiden Hauptinseln Neuseelands?",
+      "options": [
+        "Bassstraße",
+        "Cookstraße",
+        "Torresstraße",
+        "Magellanstraße"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Cookstraße ist an ihrer engsten Stelle gut 20 km breit."
+    },
+    {
+      "id": "core.geography.m215",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "straits",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Meerenge trennt Sizilien vom italienischen Festland?",
+      "options": [
+        "Straße von Sizilien",
+        "Straße von Otranto",
+        "Straße von Bonifacio",
+        "Straße von Messina"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "An der engsten Stelle ist sie nur rund 3 km breit."
+    },
+    {
+      "id": "core.geography.m216",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "straits",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Meerenge an der Südspitze Südamerikas trennt das Festland von Feuerland?",
+      "options": [
+        "Magellanstraße",
+        "Drakestraße",
+        "Davisstraße",
+        "Floridastraße"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ferdinand Magellan durchfuhr sie 1520."
+    },
+    {
+      "id": "core.geography.m217",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "mountains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher ist der zweithöchste Berg der Erde?",
+      "options": [
+        "K2",
+        "Makalu",
+        "Kangchendzönga",
+        "Lhotse"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der K2 im Karakorum ist 8.611 m hoch."
+    },
+    {
+      "id": "core.geography.m218",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "mountains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Gebirge zieht sich wie ein „Rückgrat“ durch Italien?",
+      "options": [
+        "Apennin",
+        "Karpaten",
+        "Dinarisches Gebirge",
+        "Pyrenäen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Apennin ist rund 1.200 km lang."
+    },
+    {
+      "id": "core.geography.m219",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "mountains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Gebirge liegt zwischen Schwarzem und Kaspischem Meer?",
+      "options": [
+        "Taurus",
+        "Ural",
+        "Kaukasus",
+        "Altai"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sein höchster Gipfel, der Elbrus, ist ein über 5.600 m hoher Vulkankegel."
+    },
+    {
+      "id": "core.geography.m220",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "mountains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Gebirge liegt die Hohe Tatra?",
+      "options": [
+        "Sudeten",
+        "Karpaten",
+        "Balkangebirge",
+        "Alpen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Hohe Tatra ist der höchste Teil der Karpaten."
+    },
+    {
+      "id": "core.geography.m221",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "mountains",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Gebirge durchzieht den Nordwesten Afrikas, vor allem Marokko?",
+      "options": [
+        "Ahaggar",
+        "Atlas",
+        "Ruwenzori",
+        "Drakensberge"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Toubkal ist mit über 4.000 m der höchste Gipfel des Atlas."
+    },
+    {
+      "id": "core.geography.m222",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche ist die größte Insel im Mittelmeer?",
+      "options": [
+        "Sardinien",
+        "Zypern",
+        "Sizilien",
+        "Kreta"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sizilien ist rund 25.000 km² groß."
+    },
+    {
+      "id": "core.geography.m223",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zu welchem Land gehört die Osterinsel mit ihren Steinfiguren?",
+      "options": [
+        "Chile",
+        "Neuseeland",
+        "Ecuador",
+        "Peru"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Osterinsel liegt rund 3.500 km vor der chilenischen Küste im Pazifik."
+    },
+    {
+      "id": "core.geography.m224",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Zu welchem Land gehört die Gewürzinsel Sansibar?",
+      "options": [
+        "Madagaskar",
+        "Tansania",
+        "Mosambik",
+        "Kenia"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Sansibar ist teilautonom und war für den Anbau von Gewürznelken bekannt."
+    },
+    {
+      "id": "core.geography.m225",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "deserts",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Wüste liegen die besonders hohen roten Dünen von Sossusvlei?",
+      "options": [
+        "Sahara",
+        "Atacama",
+        "Namib",
+        "Kalahari"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Namib ist eine Küstenwüste in Namibia und gilt als sehr alt."
+    },
+    {
+      "id": "core.geography.m226",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "deserts",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche große Wüste bedeckt einen Großteil des Südens der Arabischen Halbinsel?",
+      "options": [
+        "Negev",
+        "Karakum",
+        "Rub al-Chali",
+        "Thar"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Name Rub al-Chali bedeutet „leeres Viertel“."
+    },
+    {
+      "id": "core.geography.m227",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "deserts",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Wüste erstreckt sich über das Grenzgebiet von Indien und Pakistan?",
+      "options": [
+        "Taklamakan",
+        "Thar",
+        "Negev",
+        "Gobi"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Thar wird auch Große Indische Wüste genannt."
+    },
+    {
+      "id": "core.geography.m228",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Gerät misst den Luftdruck?",
+      "options": [
+        "Thermometer",
+        "Anemometer",
+        "Hygrometer",
+        "Barometer"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Fällt der Luftdruck rasch, kündigt das oft schlechtes Wetter an."
+    },
+    {
+      "id": "core.geography.m229",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welcher Skala wird die Windstärke angegeben?",
+      "options": [
+        "Richterskala",
+        "Mohsskala",
+        "Beaufortskala",
+        "Kelvinskala"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ab Windstärke 12 spricht man von einem Orkan."
+    },
+    {
+      "id": "core.geography.m230",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man tropische Wirbelstürme im westlichen Pazifik?",
+      "options": [
+        "Hurrikan",
+        "Taifun",
+        "Mistral",
+        "Blizzard"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Physikalisch ist ein Taifun das Gleiche wie ein Hurrikan."
+    },
+    {
+      "id": "core.geography.m231",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der kalte, starke Nordwind im Rhônetal in Südfrankreich?",
+      "options": [
+        "Mistral",
+        "Föhn",
+        "Bora",
+        "Schirokko"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Mistral sorgt oft für klaren, sonnigen Himmel."
+    },
+    {
+      "id": "core.geography.m232",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welche Richtung strömt Luft am Boden grundsätzlich?",
+      "options": [
+        "Stets von Ost nach West",
+        "Vom Tief zum Hoch",
+        "Vom Hoch zum Tief",
+        "Stets von Nord nach Süd"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Erddrehung lenkt die Strömung dabei seitlich ab."
+    },
+    {
+      "id": "core.geography.m233",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "volcanoes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welcher Insel liegt der Vulkan Eyjafjallajökull, dessen Asche 2010 den Flugverkehr lahmlegte?",
+      "options": [
+        "Grönland",
+        "Sizilien",
+        "Island",
+        "Spitzbergen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Vulkan liegt unter einem Gletscher im Süden Islands."
+    },
+    {
+      "id": "core.geography.m234",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "volcanoes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man eine heiße Quelle, die in Abständen Wasserfontänen ausstößt?",
+      "options": [
+        "Geysir",
+        "Karstquelle",
+        "Lagune",
+        "Fumarole"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Wort stammt vom isländischen „Geysir“, dem Namen einer bestimmten Springquelle."
+    },
+    {
+      "id": "core.geography.m235",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "plate_tectonics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man den Gürtel aus Vulkanen und Erdbebenzonen, der von Chile über Japan bis Neuseeland reicht?",
+      "options": [
+        "Pazifischer Feuerring",
+        "Mittelatlantischer Rücken",
+        "Ostafrikanischer Graben",
+        "Roter Gürtel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Dort tauchen an vielen Stellen ozeanische Platten unter andere Platten ab."
+    },
+    {
+      "id": "core.geography.m236",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "plate_tectonics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der Punkt an der Erdoberfläche direkt über einem Erdbebenherd?",
+      "options": [
+        "Epizentrum",
+        "Brennpunkt",
+        "Hypozentrum",
+        "Zenit"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Herd in der Tiefe selbst heißt Hypozentrum."
+    },
+    {
+      "id": "core.geography.m237",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "landforms",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißen die Tropfsteine, die vom Boden einer Höhle nach oben wachsen?",
+      "options": [
+        "Stalaktiten",
+        "Moränen",
+        "Geoden",
+        "Stalagmiten"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Stalaktiten hängen dagegen von der Decke."
+    },
+    {
+      "id": "core.geography.m238",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "landforms",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man den Schutt, den ein Gletscher mitführt und ablagert?",
+      "options": [
+        "Düne",
+        "Moräne",
+        "Mure",
+        "Sinter"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Alte Moränen zeigen, wie weit Gletscher in Eiszeiten reichten."
+    },
+    {
+      "id": "core.geography.m239",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "nature",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welcher Insel leben Lemuren in freier Wildbahn?",
+      "options": [
+        "Sri Lanka",
+        "Sumatra",
+        "Madagaskar",
+        "Kuba"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Lemuren sind Halbaffen, die natürlich nur auf Madagaskar vorkommen; auf die nahen Komoren brachte sie vermutlich der Mensch."
+    },
+    {
+      "id": "core.geography.m240",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "nature",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man die tropische Graslandschaft mit einzeln stehenden Bäumen, etwa in der Serengeti?",
+      "options": [
+        "Savanne",
+        "Taiga",
+        "Macchia",
+        "Tundra"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In der Savanne wechseln sich Regen- und Trockenzeiten ab."
+    },
+    {
+      "id": "core.geography.m241",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "nature",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißen die Wälder an tropischen Küsten, deren Stelzwurzeln im Salzwasser stehen?",
+      "options": [
+        "Galeriewälder",
+        "Mangroven",
+        "Nebelwälder",
+        "Lorbeerwälder"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mangroven schützen die Küsten vor Erosion und Sturmfluten."
+    },
+    {
+      "id": "core.geography.m243",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "coordinates",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die geografische Angabe, die die Entfernung eines Ortes vom Äquator als Winkel beschreibt?",
+      "options": [
+        "Höhe",
+        "Deklination",
+        "Breite",
+        "Länge"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Breite reicht von 0° am Äquator bis 90° an den Polen."
+    },
+    {
+      "id": "core.geography.m244",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "time_zones",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Stunden ist Tokio Deutschland im Winter voraus?",
+      "options": [
+        "11 Stunden",
+        "6 Stunden",
+        "9 Stunden",
+        "8 Stunden"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Japan hat UTC+9 ohne Sommerzeit, Deutschland im Winter UTC+1."
+    },
+    {
+      "id": "core.geography.m245",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "resources",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Land ist der größte Kupferproduzent der Welt?",
+      "options": [
+        "Deutschland",
+        "Chile",
+        "Japan",
+        "Ägypten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ein großer Teil stammt aus riesigen Tagebauen in der Atacama-Wüste."
+    },
+    {
+      "id": "core.geography.m246",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "resources",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher versteinerte Rohstoff aus Baumharz wird an der Ostseeküste gefunden?",
+      "options": [
+        "Koralle",
+        "Bernstein",
+        "Jade",
+        "Obsidian"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Manche Bernsteine enthalten eingeschlossene Insekten."
+    },
+    {
+      "id": "core.geography.m247",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "rivers",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Fluss mündet im Süden Vietnams in einem großen Delta ins Meer?",
+      "options": [
+        "Irrawaddy",
+        "Ganges",
+        "Gelber Fluss",
+        "Mekong"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Mekong durchfließt oder berührt sechs Staaten."
+    },
+    {
+      "id": "core.geography.m248",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die große Insel, die südlich des australischen Festlands liegt?",
+      "options": [
+        "Neukaledonien",
+        "Neuguinea",
+        "Tasmanien",
+        "Timor"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Bassstraße trennt Tasmanien vom Festland."
+    },
+    {
+      "id": "core.geography.m249",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche ist die zweitgrößte Insel der Erde (Australien als Kontinent nicht mitgezählt)?",
+      "options": [
+        "Neuguinea",
+        "Sumatra",
+        "Madagaskar",
+        "Borneo"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nur Grönland ist größer; Neuguinea ist zwischen Indonesien und Papua-Neuguinea geteilt."
+    },
+    {
+      "id": "core.geography.m250",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "landforms",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Halbinsel, auf der Spanien und Portugal liegen?",
+      "options": [
+        "Balkanhalbinsel",
+        "Skandinavische Halbinsel",
+        "Iberische Halbinsel",
+        "Apenninhalbinsel"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Name geht auf die antike Bezeichnung Iberia zurück."
+    },
+    {
+      "id": "core.geography.m252",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "time_zones",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele amtliche Zeitzonen hat die Volksrepublik China?",
+      "options": [
+        "Eine",
+        "Fünf",
+        "Drei",
+        "Vier"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Im ganzen Land gilt offiziell die Peking-Zeit (UTC+8)."
+    },
+    {
+      "id": "core.geography.m253",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Klima ist durch heiße, trockene Sommer und milde, regenreiche Winter geprägt?",
+      "options": [
+        "Polarklima",
+        "Mittelmeerklima",
+        "Monsunklima",
+        "Tropisches Regenwaldklima"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Typische Pflanzen dieses Klimas sind Olivenbaum und Korkeiche."
+    },
+    {
+      "id": "core.geography.m254",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "plate_tectonics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißen die großen beweglichen Stücke, in die die äußere Gesteinshülle der Erde zerteilt ist?",
+      "options": [
+        "Tektonische Platten",
+        "Sedimente",
+        "Moränen",
+        "Meridiane"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Platten bewegen sich meist nur wenige Zentimeter pro Jahr."
+    },
+    {
+      "id": "core.geography.h51",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Währung Thailands?",
+      "options": [
+        "Baht",
+        "Dong",
+        "Riel",
+        "Kyat"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ein Baht ist in 100 Satang unterteilt."
+    },
+    {
+      "id": "core.geography.h52",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Land bezahlt man mit dem Rand?",
+      "options": [
+        "Ghana",
+        "Äthiopien",
+        "Kenia",
+        "Südafrika"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Name leitet sich vom Höhenzug Witwatersrand mit seinen Goldfeldern ab."
+    },
+    {
+      "id": "core.geography.h53",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Land ist der Dong die Währung?",
+      "options": [
+        "Kambodscha",
+        "Thailand",
+        "Vietnam",
+        "Laos"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Wegen des niedrigen Kurses haben viele Scheine sehr große Nennwerte."
+    },
+    {
+      "id": "core.geography.h54",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "currencies",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Land bezahlt man mit dem Sol?",
+      "options": [
+        "Peru",
+        "Paraguay",
+        "Bolivien",
+        "Ecuador"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Sol“ ist Spanisch für Sonne, die schon die Inka verehrten."
+    },
+    {
+      "id": "core.geography.h55",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche dieser Sprachen ist neben Spanisch Amtssprache in Paraguay?",
+      "options": [
+        "Nahuatl",
+        "Aymara",
+        "Guaraní",
+        "Quechua"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Guaraní wird dort auch von vielen Menschen ohne indigene Wurzeln gesprochen."
+    },
+    {
+      "id": "core.geography.h56",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Land ist Amharisch die wichtigste Amtssprache?",
+      "options": [
+        "Äthiopien",
+        "Tansania",
+        "Somalia",
+        "Sudan"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Amharisch wird in einer eigenen Schrift geschrieben."
+    },
+    {
+      "id": "core.geography.h57",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Mit welcher dieser Sprachen ist Finnisch am nächsten verwandt?",
+      "options": [
+        "Russisch",
+        "Estnisch",
+        "Lettisch",
+        "Schwedisch"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Beide gehören zur finno-ugrischen Sprachfamilie, zu der auch Ungarisch zählt."
+    },
+    {
+      "id": "core.geography.h58",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "languages",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Sprache ist neben Englisch Amtssprache in Kenia?",
+      "options": [
+        "Zulu",
+        "Hausa",
+        "Amharisch",
+        "Swahili"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Aus dem Swahili stammen die bekannten Wörter „Safari“ und „Jambo“."
+    },
+    {
+      "id": "core.geography.h59",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches dieser Länder grenzt nicht an Ungarn?",
+      "options": [
+        "Rumänien",
+        "Tschechien",
+        "Kroatien",
+        "Slowenien"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ungarn hat sieben Nachbarländer, Tschechien gehört nicht dazu."
+    },
+    {
+      "id": "core.geography.h60",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Land Südamerikas, in dem Niederländisch Amtssprache ist, war früher eine niederländische Kolonie?",
+      "options": [
+        "Suriname",
+        "Guyana",
+        "Uruguay",
+        "Paraguay"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Suriname wurde 1975 unabhängig."
+    },
+    {
+      "id": "core.geography.h61",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "countries",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches dieser Länder grenzt nicht an Brasilien?",
+      "options": [
+        "Peru",
+        "Kolumbien",
+        "Chile",
+        "Uruguay"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In Südamerika haben nur Chile und Ecuador keine Grenze mit Brasilien."
+    },
+    {
+      "id": "core.geography.h62",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Land stehen die Tempel von Bagan?",
+      "options": [
+        "Myanmar",
+        "Sri Lanka",
+        "Kambodscha",
+        "Thailand"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In der Ebene von Bagan sind Tausende Pagoden und Tempel erhalten."
+    },
+    {
+      "id": "core.geography.h63",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die große buddhistische Tempelanlage auf der indonesischen Insel Java?",
+      "options": [
+        "Angkor Wat",
+        "Potala",
+        "Borobudur",
+        "Bagan"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Borobudur gilt als größter buddhistischer Tempel der Welt."
+    },
+    {
+      "id": "core.geography.h64",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "landmarks",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche dieser berühmten Ruinenstätten stammt von den Maya?",
+      "options": [
+        "Palmyra",
+        "Karthago",
+        "Tikal",
+        "Persepolis"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Tempelpyramiden von Tikal in Guatemala ragen aus dem Regenwald heraus."
+    },
+    {
+      "id": "core.geography.h65",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Land feiert man das Neujahrsfest Songkran mit großen Wasserschlachten?",
+      "options": [
+        "Japan",
+        "Indien",
+        "Philippinen",
+        "Thailand"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Songkran findet im April statt."
+    },
+    {
+      "id": "core.geography.h66",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "culture",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Aus welchem Land stammt der Komponist Jean Sibelius?",
+      "options": [
+        "Finnland",
+        "Schweden",
+        "Dänemark",
+        "Norwegen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Seine Tondichtung „Finlandia“ wurde zu einer Art Nationalhymne."
+    },
+    {
+      "id": "core.geography.h67",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Bauwerk in Bamberg steht die mittelalterliche Reiterfigur „Bamberger Reiter“?",
+      "options": [
+        "Dom",
+        "Rathaus",
+        "Schloss",
+        "Kloster"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wen die Figur aus dem 13. Jahrhundert darstellt, ist bis heute ungeklärt."
+    },
+    {
+      "id": "core.geography.h69",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Bei welcher Stadt steht die Wartburg, auf der Luther das Neue Testament übersetzte?",
+      "options": [
+        "Gotha",
+        "Eisenach",
+        "Wittenberg",
+        "Erfurt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Luther lebte dort 1521/22 als „Junker Jörg“."
+    },
+    {
+      "id": "core.geography.h70",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie viele Kantone hat die Schweiz?",
+      "options": [
+        "31",
+        "26",
+        "16",
+        "23"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Darunter sind auch die früher als Halbkantone bezeichneten, etwa Basel-Stadt und Basel-Landschaft."
+    },
+    {
+      "id": "core.geography.h71",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "europe",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem österreichischen Bundesland liegt die Stadt Klagenfurt?",
+      "options": [
+        "Steiermark",
+        "Salzburg",
+        "Kärnten",
+        "Tirol"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Klagenfurt liegt nahe dem Wörthersee."
+    },
+    {
+      "id": "core.geography.h72",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "cities",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher Stadt befindet sich der Sitz des Internationalen Gerichtshofs der Vereinten Nationen?",
+      "options": [
+        "Wien",
+        "Genf",
+        "New York",
+        "Den Haag"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Gericht tagt im Friedenspalast."
+    },
+    {
+      "id": "core.geography.h73",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "cities",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welcher australischen Stadt fanden 1956 die Olympischen Sommerspiele statt?",
+      "options": [
+        "Sydney",
+        "Brisbane",
+        "Perth",
+        "Melbourne"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Reiterwettbewerbe fanden damals wegen Quarantäneregeln in Stockholm statt."
+    },
+    {
+      "id": "core.geography.h74",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "seas",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt das Meer vor der Nordostküste Australiens, das bis nach Neukaledonien reicht?",
+      "options": [
+        "Tasmansee",
+        "Korallenmeer",
+        "Arafurasee",
+        "Timorsee"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Im Korallenmeer erstreckt sich vor Queensland das Great Barrier Reef."
+    },
+    {
+      "id": "core.geography.h75",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "straits",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Meerenge verbindet das Marmarameer mit der Ägäis?",
+      "options": [
+        "Straße von Otranto",
+        "Dardanellen",
+        "Bosporus",
+        "Straße von Kertsch"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In der Antike hieß die Meerenge Hellespont."
+    },
+    {
+      "id": "core.geography.h76",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Hauptstadt von Usbekistan?",
+      "options": [
+        "Samarkand",
+        "Taschkent",
+        "Bischkek",
+        "Buchara"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Taschkent ist die größte Stadt Zentralasiens."
+    },
+    {
+      "id": "core.geography.h77",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Hauptstadt von Paraguay?",
+      "options": [
+        "Sucre",
+        "Ciudad del Este",
+        "Montevideo",
+        "Asunción"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Asunción liegt am Río Paraguay gegenüber von Argentinien."
+    },
+    {
+      "id": "core.geography.h78",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Hauptstadt von Kambodscha?",
+      "options": [
+        "Phnom Penh",
+        "Siem Reap",
+        "Battambang",
+        "Vientiane"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Phnom Penh liegt dort, wo der Tonle Sap in den Mekong mündet."
+    },
+    {
+      "id": "core.geography.h79",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Hauptstadt von Madagaskar?",
+      "options": [
+        "Maputo",
+        "Port Louis",
+        "Antananarivo",
+        "Toamasina"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Antananarivo liegt im zentralen Hochland."
+    },
+    {
+      "id": "core.geography.h80",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Windhoek ist die Hauptstadt welches Landes?",
+      "options": [
+        "Simbabwe",
+        "Namibia",
+        "Sambia",
+        "Botswana"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Windhoek liegt auf rund 1.650 m Höhe."
+    },
+    {
+      "id": "core.geography.h81",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Hauptstadt von Kirgisistan?",
+      "options": [
+        "Aschgabat",
+        "Almaty",
+        "Bischkek",
+        "Duschanbe"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bischkek liegt am Nordrand des Tian Shan."
+    },
+    {
+      "id": "core.geography.h82",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Hauptstadt von Senegal?",
+      "options": [
+        "Bamako",
+        "Accra",
+        "Conakry",
+        "Dakar"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Dakar liegt auf der Halbinsel Cap-Vert, nahe dem westlichsten Punkt des afrikanischen Festlands."
+    },
+    {
+      "id": "core.geography.h83",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Hauptstadt von Papua-Neuguinea?",
+      "options": [
+        "Port Vila",
+        "Port Moresby",
+        "Honiara",
+        "Suva"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Port Moresby liegt an der Südküste Neuguineas."
+    },
+    {
+      "id": "core.geography.h84",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "straits",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche viel befahrene Meerenge trennt die Insel Sumatra vom asiatischen Festland?",
+      "options": [
+        "Straße von Makassar",
+        "Lombokstraße",
+        "Sundastraße",
+        "Straße von Malakka"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sie ist eine der meistbefahrenen Schifffahrtsrouten der Welt."
+    },
+    {
+      "id": "core.geography.h85",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "straits",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Meerenge zwischen dem Roten Meer und dem Golf von Aden?",
+      "options": [
+        "Bab al-Mandab",
+        "Straße von Hormus",
+        "Straße von Tiran",
+        "Straße von Mosambik"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der arabische Name bedeutet „Tor der Tränen“."
+    },
+    {
+      "id": "core.geography.h86",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "straits",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Meerenge trennt Australien von Neuguinea?",
+      "options": [
+        "Bassstraße",
+        "Torresstraße",
+        "Cookstraße",
+        "Sundastraße"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Sie verbindet das Korallenmeer mit der Arafurasee."
+    },
+    {
+      "id": "core.geography.h87",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "lakes",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher ist der längste Süßwassersee der Erde?",
+      "options": [
+        "Baikalsee",
+        "Malawisee",
+        "Tanganjikasee",
+        "Oberer See"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Tanganjikasee ist rund 670 km lang."
+    },
+    {
+      "id": "core.geography.h88",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "lakes",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Land liegt der große Gebirgssee Yssykköl?",
+      "options": [
+        "Kasachstan",
+        "Tadschikistan",
+        "Mongolei",
+        "Kirgisistan"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der leicht salzige See friert trotz seiner Höhenlage nicht zu."
+    },
+    {
+      "id": "core.geography.h89",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "mountains",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt der höchste Berg der Antarktis?",
+      "options": [
+        "Mount Vinson",
+        "Mount Cook",
+        "Mount Kirkpatrick",
+        "Mount Erebus"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Vinson-Massiv ragt knapp 4.900 m auf."
+    },
+    {
+      "id": "core.geography.h90",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "mountains",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt der höchste Berg auf dem australischen Festland?",
+      "options": [
+        "Mount Kosciuszko",
+        "Puncak Jaya",
+        "Mount Wilhelm",
+        "Mount Bartle Frere"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Er ist 2.228 m hoch und liegt in den Snowy Mountains."
+    },
+    {
+      "id": "core.geography.h91",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "volcanoes",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Auf welcher indonesischen Insel liegt der Tambora, dessen Ausbruch 1815 zum „Jahr ohne Sommer“ führte?",
+      "options": [
+        "Sumbawa",
+        "Java",
+        "Flores",
+        "Sumatra"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Asche und Schwefelpartikel kühlten 1816 weltweit das Klima."
+    },
+    {
+      "id": "core.geography.h92",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "deserts",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In welchem Land liegt der größte Teil der Wüste Karakum?",
+      "options": [
+        "Aserbaidschan",
+        "Mongolei",
+        "Kasachstan",
+        "Turkmenistan"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Name bedeutet „schwarzer Sand“."
+    },
+    {
+      "id": "core.geography.h93",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "deserts",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Wüste füllt das Tarimbecken im Westen Chinas?",
+      "options": [
+        "Ordos",
+        "Taklamakan",
+        "Thar",
+        "Gobi"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die alten Routen der Seidenstraße umgingen sie im Norden und Süden."
+    },
+    {
+      "id": "core.geography.h94",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Zu welchem Land gehört die Insel Sokotra mit ihren Drachenblutbäumen?",
+      "options": [
+        "Oman",
+        "Jemen",
+        "Somalia",
+        "Indien"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Viele Pflanzenarten Sokotras kommen nirgends sonst vor."
+    },
+    {
+      "id": "core.geography.h95",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "rivers",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Fluss überquert den Äquator zweimal?",
+      "options": [
+        "Niger",
+        "Amazonas",
+        "Kongo",
+        "Nil"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Deshalb ist in seinem Einzugsgebiet fast immer irgendwo Regenzeit, was für eine gleichmäßige Wasserführung sorgt."
+    },
+    {
+      "id": "core.geography.h96",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "time_zones",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Zeitverschiebung zur Weltzeit (UTC) gilt in Nepal?",
+      "options": [
+        "+5:45 Stunden",
+        "+6:30 Stunden",
+        "+5:00 Stunden",
+        "+5:30 Stunden"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nepal ist eines der wenigen Gebiete mit einer Abweichung um eine Viertelstunde."
+    },
+    {
+      "id": "core.geography.h97",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "plate_tectonics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Grenzfläche zwischen Erdkruste und Erdmantel?",
+      "options": [
+        "Gutenberg-Diskontinuität",
+        "Lehmann-Diskontinuität",
+        "Mohorovičić-Diskontinuität",
+        "Conrad-Diskontinuität"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sie wurde 1909 anhand von Erdbebenwellen entdeckt und oft kurz „Moho“ genannt."
+    },
+    {
+      "id": "core.geography.h98",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "resources",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Aus welchem Land stammt mehr als die Hälfte des weltweit geförderten Kobalts?",
+      "options": [
+        "Australien",
+        "Russland",
+        "Kuba",
+        "DR Kongo"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Kobalt wird vor allem für Akkus gebraucht."
+    },
+    {
+      "id": "core.geography.h99",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "climate",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die windarme Tiefdruckzone nahe dem Äquator, die Segelschiffe fürchteten?",
+      "options": [
+        "Kalmen",
+        "Passatzone",
+        "Rossbreiten",
+        "Westwindzone"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Diese Zone wird auch Doldrums oder innertropische Konvergenzzone genannt."
+    },
+    {
+      "id": "core.geography.h100",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "superlatives",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche ist die flächenmäßig größte Halbinsel der Erde?",
+      "options": [
+        "Vorderindien",
+        "Alaska",
+        "Arabische Halbinsel",
+        "Skandinavische Halbinsel"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sie ist rund drei Millionen km² groß."
+    },
+    {
+      "id": "core.geography.m256",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Hauptstadt von Neuseeland?",
+      "options": [
+        "Auckland",
+        "Christchurch",
+        "Hamilton",
+        "Wellington"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Wellington gilt als südlichste Hauptstadt eines souveränen Staates; die größte Stadt des Landes ist Auckland."
+    },
+    {
+      "id": "core.geography.m257",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "oceans",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Tiefseegraben liegt die tiefste bekannte Stelle der Weltmeere?",
+      "options": [
+        "Puerto-Rico-Graben",
+        "Japangraben",
+        "Tongagraben",
+        "Marianengraben"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Challengertief im Marianengraben reicht rund 11.000 m hinab – tiefer, als der Mount Everest hoch ist."
+    },
+    {
+      "id": "core.geography.m258",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Hauptstadt von Slowenien?",
+      "options": [
+        "Ljubljana",
+        "Maribor",
+        "Zagreb",
+        "Bratislava"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der deutsche Name von Ljubljana lautet Laibach. Zagreb ist die Hauptstadt Kroatiens, Bratislava die der Slowakei."
+    },
+    {
+      "id": "core.geography.m259",
+      "difficulty": "medium",
+      "category": "geography",
+      "subcategory": "germany",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Stadt ist Sitz des Bundesverfassungsgerichts?",
+      "options": [
+        "Leipzig",
+        "Karlsruhe",
+        "Kassel",
+        "Bonn"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Karlsruhe ist auch Sitz des Bundesgerichtshofs."
+    },
+    {
+      "id": "core.geography.e251",
+      "difficulty": "easy",
+      "category": "geography",
+      "subcategory": "nature",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Aus welchem Land stammt der flugunfähige Kiwi-Vogel?",
+      "options": [
+        "Australien",
+        "Argentinien",
+        "Neuseeland",
+        "Südafrika"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Kiwi ist ein Nationalsymbol Neuseelands."
+    },
+    {
+      "id": "core.geography.h101",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "capitals",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißt die Hauptstadt von Eritrea?",
+      "options": [
+        "Dschibuti",
+        "Asmara",
+        "Massaua",
+        "Hargeisa"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Asmara liegt auf rund 2.300 m Höhe und ist wegen seiner Bauten der italienischen Moderne UNESCO-Welterbe."
+    },
+    {
+      "id": "core.geography.h102",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Auf welcher Insel liegt die Stadt Malabo in Äquatorialguinea?",
+      "options": [
+        "São Tomé",
+        "Príncipe",
+        "Bioko",
+        "Annobón"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Vulkaninsel Bioko liegt vor der Küste Kameruns und hieß früher Fernando Póo."
+    },
+    {
+      "id": "core.geography.h103",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "islands",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Zu welchem Land gehört die unbewohnte Bouvetinsel im Südatlantik?",
+      "options": [
+        "Großbritannien",
+        "Südafrika",
+        "Argentinien",
+        "Norwegen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die fast ganz vergletscherte Insel gilt als eine der abgelegensten der Erde."
+    },
+    {
+      "id": "core.geography.h104",
+      "difficulty": "hard",
+      "category": "geography",
+      "subcategory": "rivers",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche beiden Flüsse vereinigen sich zum Schatt al-Arab?",
+      "options": [
+        "Jordan und Jarmuk",
+        "Euphrat und Tigris",
+        "Kura und Aras",
+        "Indus und Satledsch"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Fluss mündet nach knapp 200 km in den Persischen Golf und bildet unten die Grenze zwischen Irak und Iran."
     }
   ]
 }

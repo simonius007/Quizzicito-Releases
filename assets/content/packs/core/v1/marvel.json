@@ -144,7 +144,7 @@
       "subcategory": "characters",
       "type": "single_choice",
       "timeLimitSec": 20,
-      "prompt": "Aus welchen drei Worten besteht fast der gesamte Wortschatz des baumartigen Guardians Groot?",
+      "prompt": "Aus welchen drei Worten besteht fast der gesamte Wortschatz des baumartigen Helden in „Guardians of the Galaxy“?",
       "options": [
         "„Wir sind eins“",
         "„Ich bin Groot“",
@@ -448,7 +448,7 @@
       "subcategory": "locations",
       "type": "single_choice",
       "timeLimitSec": 20,
-      "prompt": "Welches markante New Yorker Hochhaus von Tony Stark dient in den ersten Filmen als Hauptquartier der Avengers?",
+      "prompt": "Welches markante New Yorker Hochhaus dient in den ersten Filmen als Hauptquartier der Avengers?",
       "options": [
         "Baxter Building",
         "Stark Tower",
@@ -718,7 +718,7 @@
       "options": [
         "Chadwick Boseman",
         "Michael B. Jordan",
-        "Daniel Kaluuya",
+        "John David Washington",
         "Winston Duke"
       ],
       "answer": {
@@ -733,7 +733,7 @@
       "subcategory": "lore",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Aus welchem extrem dichten Metall besteht das künstlich verstärkte Skelett von Wolverine (im Gegensatz zu Cap's Schild)?",
+      "prompt": "Aus welchem extrem dichten Metall besteht das künstlich verstärkte Skelett von Wolverine (im Gegensatz zu Caps Schild)?",
       "options": [
         "Vibranium",
         "Adamantium",
@@ -773,7 +773,7 @@
       "timeLimitSec": 25,
       "prompt": "Welcher Avenger opfert in „Avengers: Endgame“ sein Leben auf dem Planeten Vormir, damit Hawkeye den Seelenstein erhält?",
       "options": [
-        "Nebula",
+        "James „Rhodey“ Rhodes",
         "Natasha Romanoff",
         "Gamora",
         "Clint Barton"
@@ -961,7 +961,7 @@
       "subcategory": "characters",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Welcher Außerirdische mit empathischen Fühlern schließt sich in „Guardians of the Galaxy Vol. 2“ dem Team an?",
+      "prompt": "Welche Außerirdische mit empathischen Fühlern schließt sich in „Guardians of the Galaxy Vol. 2“ dem Team an?",
       "options": [
         "Mantis",
         "Phyla-Vell",
@@ -999,17 +999,17 @@
       "subcategory": "series",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Welcher einäugige Hund begleitet Kate Bishop und Clint Barton in der Serie „Hawkeye“?",
+      "prompt": "Wie heißt der einäugige Hund in der Serie „Hawkeye“?",
       "options": [
-        "Eine Eule namens Hoot",
-        "Ein Golden Retriever namens Pizza Dog (Lucky)",
-        "Eine Katze namens Chewie",
-        "Ein Falke namens Redwing"
+        "Cosmo",
+        "Lucky (Pizza Dog)",
+        "Lockjaw",
+        "Bats"
       ],
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Pizza Dog (im Comic „Lucky“) liebt Pizza und wird treuer Begleiter von Kate Bishop und Clint Barton."
+      "explanation": "Pizza Dog, wie ihn Kate Bishop nennt, liebt Pizza und wird treuer Begleiter von Kate und Clint Barton."
     },
     {
       "id": "core.marvel.m21",
@@ -1079,7 +1079,7 @@
       "options": [
         "Hammerhead",
         "Tombstone",
-        "Wilson Fisk (Kingpin)",
+        "Wilson Fisk",
         "Silvio Manfredi"
       ],
       "answer": {
@@ -1189,7 +1189,7 @@
       "subcategory": "mcu_plot",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Welche zeitlose, finstere Entität zwingt Doctor Strange mit den Worten „Ich bin gekommen, um zu verhandeln“ in eine Endlosschleife?",
+      "prompt": "Welche finstere Entität fängt Doctor Strange in einer Zeitschleife, um mit ihr zu verhandeln?",
       "options": [
         "Shuma-Gorath",
         "Dormammu",
@@ -1218,7 +1218,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Kamala Khan (Iman Vellani) schaltet durch einen uralten Armreif ihrer Großmutter kosmische Hartlicht-Kräfte frei."
+      "explanation": "Kamala Khan (Iman Vellani) schaltet durch einen uralten Armreif ihrer Urgroßmutter kosmische Hartlicht-Kräfte frei."
     },
     {
       "id": "core.marvel.m32",
@@ -1401,7 +1401,7 @@
       "prompt": "Welcher pferdeähnliche Alien-Krieger vom Volk der Korbiniten erwies sich in den Comics als würdig für Mjölnir und erhielt den Hammer Stormbreaker?",
       "options": [
         "Beta Ray Bill",
-        "Ronan",
+        "Ronan der Ankläger",
         "Korg",
         "Gladiator"
       ],
@@ -1427,7 +1427,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Franklin Richards ist einer der mächtigsten Mutanten aller Zeiten und schuf nach dem Onslaught-Event das Heroes Reborn-Universum."
+      "explanation": "Franklin Richards gilt als eine der mächtigsten Figuren im Marvel-Universum und schuf nach dem Onslaught-Event das Heroes Reborn-Universum."
     },
     {
       "id": "core.marvel.h10",
@@ -1495,7 +1495,7 @@
       "timeLimitSec": 30,
       "prompt": "Mit welchen drei verhängnisvollen Worten beraubt eine traumatisierte Wanda Maximoff in „House of M“ (2005) 90 % aller Mutanten ihrer Kräfte?",
       "options": [
-        "„Nie wieder Mutanten“ („No more mutants“)",
+        "„Nie wieder Mutanten“",
         "„Frieden für alle“",
         "„Alles wird vergessen“",
         "„Keine Kräfte mehr“"
@@ -1553,7 +1553,7 @@
       "prompt": "Welches Gründungsmitglied schlug im allerersten Avengers-Heft von 1963 den Namen „The Avengers“ für das Team vor?",
       "options": [
         "Tony Stark",
-        "The Wasp (Janet Van Dyne)",
+        "The Wasp",
         "Thor",
         "Hank Pym"
       ],
@@ -1571,7 +1571,7 @@
       "timeLimitSec": 30,
       "prompt": "Welcher Held besitzt die Macht von „einer Million explodierenden Sonnen“, leidet aber unter dem bösartigen Schatten-Alter-Ego „The Void“?",
       "options": [
-        "Sentry (Robert Reynolds)",
+        "Sentry",
         "Hyperion",
         "Gladiator",
         "Captain Atom"
@@ -1666,8 +1666,8 @@
       "timeLimitSec": 30,
       "prompt": "Welche kybernetische Entität beherrscht das Volk der Kree und vereint die Gehirne der klügsten Kree-Gelehrten?",
       "options": [
-        "Die Supreme Intelligence (Oberste Intelligenz)",
-        "Worldmind",
+        "Supreme Intelligence",
+        "Der Xandarian Worldmind",
         "Ultron Prime",
         "Cerebro"
       ],
@@ -1704,7 +1704,7 @@
       "timeLimitSec": 30,
       "prompt": "Welche Mutantin und Söldnerin besitzt die unterbewusste Fähigkeit, Wahrscheinlichkeiten zu ihren Gunsten zu manipulieren („Glück“)?",
       "options": [
-        "Domino (Neena Thurman)",
+        "Domino",
         "Black Cat",
         "Dazzler",
         "Psylocke"
@@ -1725,7 +1725,7 @@
       "options": [
         "Onkel Ben",
         "Der Textkasten des Erzählers",
-        "Peter Parker",
+        "J. Jonah Jameson in seiner Zeitung",
         "Tante May"
       ],
       "answer": {
@@ -1740,7 +1740,7 @@
       "subcategory": "comic_characters",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Wie lautet der Name von Peter Parkers Klon, der in den 1990er-Jahren als „Scarlet Spider“ im roten Pullover kämpfte?",
+      "prompt": "Wie lautet der Name von Peter Parkers Klon, der in den 1990er-Jahren als „Scarlet Spider“ im blauen Kapuzenpullover kämpfte?",
       "options": [
         "Ben Reilly",
         "Kaine Parker",
@@ -1769,7 +1769,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Ares kämpfte jahrzehntelang als Held an der Seite der Avengers mit Streitaxt und Maschinengewehr, bis Sentry ihn in „Siege“ entzweiriss."
+      "explanation": "Ares war lange ein Schurke, ehe er 2007 zu den Mighty Avengers kam. In „Siege“ reißt ihn Sentry entzwei."
     },
     {
       "id": "core.marvel.h28",
@@ -2111,7 +2111,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Brie Larson gewann 2016 den Oscar für „Raum“ und spielte 2019 die erste weibliche Titelheldin eines MCU-Films."
+      "explanation": "Brie Larson gewann 2016 den Oscar für „Raum“ und spielte 2019 die Hauptrolle im ersten MCU-Film, der allein eine Heldin im Titel trägt."
     },
     {
       "id": "core.marvel.e46",
@@ -2272,12 +2272,12 @@
       "subcategory": "items",
       "type": "single_choice",
       "timeLimitSec": 20,
-      "prompt": "Wie heißt der goldene Handschuh, in den Thanos die Infinity-Steine einsetzt?",
+      "prompt": "Worin setzt Thanos die Infinity-Steine ein, um ihre Macht zu bündeln?",
       "options": [
-        "Infinity-Handschuh",
-        "Kosmischer Panzerhandschuh",
-        "Titanenfaust",
-        "Ewigkeitsklaue"
+        "In einen Handschuh",
+        "In eine Krone",
+        "In ein Schwert",
+        "In einen Gürtel"
       ],
       "answer": {
         "correctIndex": 0
@@ -3377,9 +3377,9 @@
       "prompt": "Wodurch erhält Kamala Khan in den Comics (im Gegensatz zur Serie) ihre Kräfte?",
       "options": [
         "Durch einen magischen Armreif ihrer Urgroßmutter",
-        "Durch einen Unfall mit Pym-Partikeln",
+        "Durch einen Laborunfall mit instabilen Pym-Partikeln",
         "Durch Gammastrahlung",
-        "Durch die Terrigen-Nebel, die ihre Inhuman-Gene aktivieren"
+        "Durch die Terrigen-Nebel, die Inhuman-Gene wecken"
       ],
       "answer": {
         "correctIndex": 3
@@ -3759,7 +3759,7 @@
         "Sokovia-Abkommen",
         "Wakanda-Vertrag",
         "Lagos-Protokoll",
-        "New-York-Akte"
+        "Washington-Resolution"
       ],
       "answer": {
         "correctIndex": 0
@@ -4182,7 +4182,7 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Sylvie (Sophia Di Martino) wurde schon als Kind von der TVA gejagt und tötet in Staffel 1 Er, der bleibt."
+      "explanation": "Sylvie (Sophia Di Martino) wurde schon als Kind von der TVA gejagt und tötet in Staffel 1 den Mann hinter der TVA: Jener, der bleibt."
     },
     {
       "id": "core.marvel.m75",
@@ -4334,7 +4334,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Aus dem Joggen-Gag wird eine Freundschaft – in „Endgame“ erwidert Sam den Satz per Funk."
+      "explanation": "Aus dem Joggen-Gag wird eine Freundschaft – in „Endgame“ erwidert Sam den Satz per Funk.",
+      "retired": true
     },
     {
       "id": "core.marvel.m84",
@@ -4348,7 +4349,7 @@
         "„Erfinder, Unternehmer, Held, Legende“",
         "„Genie, Milliardär, Playboy, Philanthrop“",
         "„Genie, Ingenieur, Rebell, Retter“",
-        "„Milliardär, Visionär, Pilot, Philosoph“"
+        "„Milliardär, Visionär, Erfinder, Philosoph“"
       ],
       "answer": {
         "correctIndex": 1
@@ -4384,7 +4385,7 @@
       "prompt": "Wer hat Rocket Raccoon laut „Guardians of the Galaxy Vol. 3“ genetisch verändert?",
       "options": [
         "Der High Evolutionary",
-        "Der Collector",
+        "Der Collector Taneleer Tivan",
         "Der Grandmaster",
         "Ego"
       ],
@@ -4689,7 +4690,7 @@
       "options": [
         "Darcy Lewis",
         "Monica Rambeau",
-        "Maria Hill",
+        "Christine Everhart",
         "Jimmy Woo"
       ],
       "answer": {
@@ -4753,6 +4754,25 @@
         "correctIndex": 3
       },
       "explanation": "Yelena Belova wuchs wie Natasha im Red Room auf und sieht sie als ihre Schwester. In „Thunderbolts*“ ist sie die Hauptfigur."
+    },
+    {
+      "id": "core.marvel.m112",
+      "difficulty": "medium",
+      "category": "marvel",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Planeten schützt das Nova Corps im ersten „Guardians of the Galaxy“-Film?",
+      "options": [
+        "Xandar",
+        "Hala",
+        "Sakaar",
+        "Vormir"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ronan greift Xandar mit dem Machtstein an, die Guardians stellen sich ihm entgegen."
     }
   ]
 }

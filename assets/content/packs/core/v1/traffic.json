@@ -146,7 +146,7 @@
       "timeLimitSec": 25,
       "prompt": "Was gilt in Deutschland rechtlich für Winterreifen?",
       "options": [
-        "Sie sind von Oktober bis Ostern Pflicht",
+        "Sie sind jedes Jahr durchgehend von Anfang Oktober bis einschließlich Ostern Pflicht",
         "Sie sind bei Glatteis, Schneeglätte, Schneematsch, Eis- oder Reifglätte Pflicht",
         "Sie sind Pflicht, sobald es kälter als 7 °C ist",
         "Sie sind vom 1. November bis 31. März Pflicht"
@@ -186,7 +186,7 @@
       "options": [
         "Die Unfallstelle absichern (Warnblinker, Warnweste, Warndreieck)",
         "Sofort den Notruf 112 wählen",
-        "Verletzte sofort aus den Fahrzeugen ziehen",
+        "Verletzte noch vor allem anderen sofort aus den Fahrzeugen ziehen",
         "Sofort mit der Ersten Hilfe beginnen"
       ],
       "answer": {
@@ -299,7 +299,7 @@
       "prompt": "Wann darf man als Fahrer ein Handy in die Hand nehmen?",
       "options": [
         "Wenn das Auto an einer roten Ampel steht",
-        "Wenn die Start-Stopp-Automatik den Motor abgeschaltet hat",
+        "Wenn die Start-Stopp-Automatik den Motor von selbst abgestellt hat",
         "Im Stau bei Schrittgeschwindigkeit",
         "Wenn das Auto steht und der Motor vollständig ausgeschaltet ist"
       ],
@@ -451,7 +451,7 @@
       "prompt": "Bis zu welcher zulässigen Gesamtmasse darf man ein Fahrzeug mit Führerscheinklasse B fahren?",
       "options": [
         "2,8 t",
-        "4,25 t",
+        "5 t",
         "7,5 t",
         "3,5 t"
       ],
@@ -566,13 +566,13 @@
       "options": [
         "Wenn man länger als 1 Minute hält",
         "Wenn man länger als 3 Minuten hält oder das Fahrzeug verlässt",
-        "Wenn man länger als 5 Minuten hält",
+        "Wenn man länger als 5 Minuten an derselben Stelle am Straßenrand hält",
         "Sobald man den Motor abstellt"
       ],
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Laut § 12 StVO parkt, wer sein Fahrzeug verlässt oder länger als drei Minuten hält (Stand: 2025). Ein- und Aussteigen oder Laden zählt als Halten."
+      "explanation": "Laut § 12 StVO parkt, wer sein Fahrzeug verlässt oder länger als drei Minuten hält (Stand: 2025). Im eingeschränkten Haltverbot darf man zum Ein- und Aussteigen oder Be- und Entladen trotzdem länger stehen."
     },
     {
       "id": "core.traffic.e54",
@@ -808,7 +808,7 @@
       "options": [
         "Schon ein einziger B-Verstoß",
         "Ein schwerwiegender (A-) oder zwei weniger schwerwiegende (B-)Verstöße",
-        "Erst drei A-Verstöße",
+        "Erst insgesamt drei schwerwiegende A-Verstöße während der gesamten Probezeit",
         "Erst das Erreichen von 4 Punkten in Flensburg"
       ],
       "answer": {
@@ -1206,7 +1206,7 @@
       "options": [
         "Höchstens 2 Stunden",
         "Höchstens 24 Stunden",
-        "Zeitlich unbegrenzt, sofern das Auto zugelassen und betriebsbereit ist",
+        "Zeitlich unbegrenzt",
         "Nur mit Parkscheibe, höchstens 3 Stunden"
       ],
       "answer": {
@@ -1229,7 +1229,7 @@
       "options": [
         "Schneller als 130 km/h zu fahren",
         "Halten, außer bei einer Panne oder in einem Notfall",
-        "Lkw zu überholen",
+        "Lkw oder Busse auf dem mittleren Fahrstreifen zu überholen",
         "Mit einem Anhänger zu fahren"
       ],
       "answer": {
@@ -1511,7 +1511,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Bei einer ABS-Störung bremst das Auto weiter, die Räder können bei einer Vollbremsung aber blockieren. Die Werkstatt sollte das bald prüfen."
+      "explanation": "ABS heißt „Antiblockiersystem“. Fällt es aus, bremst das Auto weiter, die Räder können bei einer Vollbremsung aber blockieren. ESP ist das „Elektronische Stabilitätsprogramm“ gegen Schleudern."
     },
     {
       "id": "core.traffic.e50",
@@ -1735,7 +1735,7 @@
       "options": [
         "Parken bis zu einer Stunde",
         "Parken mit Parkscheibe",
-        "Halten bis zu drei Minuten (und zum Ein-/Aussteigen oder Be-/Entladen)",
+        "Halten bis zu drei Minuten",
         "Gar kein Halten, auch nicht kurz"
       ],
       "answer": {
@@ -1941,7 +1941,7 @@
       },
       "options": [
         "Die Winterreifen sind fällig",
-        "Reifendruckverlust an mindestens einem Reifen",
+        "Der Reifendruck ist zu niedrig",
         "Die Bremsen sind überhitzt",
         "Die Anhängerkupplung ist nicht eingerastet"
       ],
@@ -2029,7 +2029,7 @@
       "prompt": "Was zeigt diese Kontrollleuchte im Armaturenbrett an?",
       "figure": {
         "kind": "svg",
-        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><circle cx='100' cy='100' r='40' fill='none' stroke='#FFB000' stroke-width='8'/><path d='M54.04 61.43 A60 60 0 0 0 46.54 72.76' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/><path d='M42.62 82.46 A60 60 0 0 0 40.15 95.81' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/><path d='M40.33 106.27 A60 60 0 0 0 43.27 119.53' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/><path d='M47.52 129.09 A60 60 0 0 0 55.41 140.15' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/><path d='M145.96 61.43 A60 60 0 0 1 153.46 72.76' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/><path d='M157.38 82.46 A60 60 0 0 1 159.85 95.81' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/><path d='M159.67 106.27 A60 60 0 0 1 156.73 119.53' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/><path d='M152.48 129.09 A60 60 0 0 1 144.59 140.15' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='butt' stroke-linejoin='round'/></svg>"
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><circle cx='100' cy='100' r='45' fill='none' stroke='#FFB000' stroke-width='8'/><path d='M56.84 58.32 A60 60 0 0 0 42.94 81.46' fill='none' stroke='#FFB000' stroke-width='13'/><path d='M41.54 86.50 A60 60 0 0 0 41.54 113.50' fill='none' stroke='#FFB000' stroke-width='13'/><path d='M42.94 118.54 A60 60 0 0 0 56.84 141.68' fill='none' stroke='#FFB000' stroke-width='13'/><path d='M143.16 58.32 A60 60 0 0 1 157.06 81.46' fill='none' stroke='#FFB000' stroke-width='13'/><path d='M158.46 86.50 A60 60 0 0 1 158.46 113.50' fill='none' stroke='#FFB000' stroke-width='13'/><path d='M157.06 118.54 A60 60 0 0 1 143.16 141.68' fill='none' stroke='#FFB000' stroke-width='13'/></svg>"
       },
       "options": [
         "Die Bremsflüssigkeit ist zu heiß",
@@ -2040,7 +2040,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Der Kreis mit gestrichelten Bögen zeigt eine Bremsscheibe mit verschlissenen Belägen. Die Beläge sollten bald gewechselt werden."
+      "explanation": "Der Ring steht für die Bremse, die drei kurzen Balken auf jeder Seite für die Beläge. Die Beläge sollten bald gewechselt werden."
     },
     {
       "id": "core.traffic.e62",
@@ -2173,7 +2173,7 @@
         "Die Batterie ist vollständig geladen",
         "Das Elektroauto lädt gerade",
         "Die Zündkerzen sind verschlissen",
-        "Die Batterie wird nicht geladen (Ladekontrolle)"
+        "Die Batterie wird nicht geladen"
       ],
       "answer": {
         "correctIndex": 3
@@ -2448,13 +2448,13 @@
       "options": [
         "Das ESP ist ausgeschaltet",
         "Die Reifen sind abgefahren",
-        "Das ESP greift gerade ein, weil das Auto zu schleudern droht",
+        "Das ESP greift gerade ein",
         "Das Auto ist zu schwer beladen"
       ],
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Ein blinkendes ESP-Symbol zeigt einen Regeleingriff, etwa auf glatter Fahrbahn. Leuchtet es dauerhaft, ist das System gestört oder abgeschaltet."
+      "explanation": "ESP heißt „Elektronisches Stabilitätsprogramm“: Es bremst einzelne Räder ab, damit das Auto in der Spur bleibt. Leuchtet das Symbol dauerhaft, ist das System gestört oder abgeschaltet."
     },
     {
       "id": "core.traffic.m64",
@@ -2469,7 +2469,7 @@
         "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 206 206'><rect x='0' y='0' width='200' height='200' rx='30' fill='#3A3A3A'/><rect x='4' y='4' width='192' height='192' rx='27' fill='#151515'/><path d='M82 122 C68 110 62 98 62 86 A38 38 0 0 1 138 86 C138 98 132 110 118 122 V132 H82 Z' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M84 146 H116 M88 160 H112' fill='none' stroke='#FFB000' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M100 66 V98' fill='none' stroke='#FFB000' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/><circle cx='100' cy='114' r='5.5' fill='#FFB000'/><path d='M40 82 H52 M148 82 H160 M50 46 L60 54 M150 46 L140 54' fill='none' stroke='#FFB000' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>"
       },
       "options": [
-        "Das Licht im Innenraum ist noch an",
+        "Das Licht im Kofferraum oder Innenraum brennt noch",
         "Eine Lampe der Außenbeleuchtung ist ausgefallen",
         "Die Lichtautomatik ist aktiv",
         "Die Glühkerzen glühen vor"

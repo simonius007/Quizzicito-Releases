@@ -92,7 +92,7 @@
         "Swifties",
         "Little Monsters",
         "Beyhive",
-        "Arianators"
+        "The Skeleton Clique"
       ],
       "answer": {
         "correctIndex": 1
@@ -225,12 +225,12 @@
         "Super Bowl LI",
         "NBA Finals",
         "World Series",
-        "Wimbledon Finale"
+        "Wimbledon-Finale"
       ],
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Ihre Super Bowl Halbzeitshow 2017 in Houston begeisterte über 150 Millionen Fernsehzuschauer weltweit."
+      "explanation": "Ihre Super-Bowl-Halbzeitshow 2017 in Houston begeisterte über 150 Millionen Fernsehzuschauer weltweit."
     },
     {
       "id": "core.ladygaga.e13",
@@ -358,7 +358,7 @@
         "Nach ihrer Großmutter",
         "Nach ihrer früh verstorbenen Tante",
         "Nach ihrer besten Freundin",
-        "Nach ihrer Musiklehrerin"
+        "Nach ihrer ersten Musiklehrerin aus New York"
       ],
       "answer": {
         "correctIndex": 1
@@ -374,7 +374,7 @@
       "timeLimitSec": 20,
       "prompt": "Für welche Rolle in der Gruselserie „American Horror Story: Hotel“ gewann Lady Gaga 2016 einen Golden Globe?",
       "options": [
-        "Die Gräfin (The Countess)",
+        "Die Gräfin",
         "Hexe Cordelia",
         "Schwester Jude",
         "Geisterkönigin"
@@ -526,9 +526,9 @@
       "timeLimitSec": 20,
       "prompt": "Welche Handbewegung dient Fans und Lady Gaga bei Konzerten als Erkennungszeichen („Paws Up“)?",
       "options": [
-        "Eine gereckte Monsterkralle / Pfote",
+        "Eine gereckte Monsterkralle",
         "Ein Peace-Zeichen",
-        "Ein Herz mit zwei Händen",
+        "Ein mit beiden Händen geformtes Herz",
         "Ein Daumen nach oben"
       ],
       "answer": {
@@ -543,10 +543,10 @@
       "subcategory": "albums",
       "type": "single_choice",
       "timeLimitSec": 20,
-      "prompt": "Welches bahnbrechende Konzept-Minialbum erschien 2009 mit acht Songs, die jeweils ein persönliches Monster thematisieren?",
+      "prompt": "Welches Minialbum erschien 2009 mit acht Songs, die jeweils eine persönliche Angst thematisieren?",
       "options": [
         "The Fame Monster",
-        "Monster Ball",
+        "Born This Way",
         "Artpop",
         "Cheek to Cheek"
       ],
@@ -565,9 +565,9 @@
       "prompt": "Welche DC-Figur verkörperte Lady Gaga 2024 an der Seite von Joaquin Phoenix in „Joker: Folie à Deux“?",
       "options": [
         "Catwoman",
-        "Harley Quinn (Lee Quinzel)",
+        "Harley Quinn",
         "Poison Ivy",
-        "Batgirl"
+        "Talia al Ghul"
       ],
       "answer": {
         "correctIndex": 1
@@ -641,8 +641,8 @@
       "prompt": "Welche renommierte New Yorker Universitätsschule für Kunst besuchte Stefani Germanotta, bevor sie abbrach, um Vollzeit Musikerin zu werden?",
       "options": [
         "Juilliard School",
-        "Tisch School of the Arts (NYU)",
-        "Berklee College",
+        "Tisch School of the Arts",
+        "Manhattan School of Music",
         "Columbia University"
       ],
       "answer": {
@@ -716,9 +716,9 @@
       "timeLimitSec": 25,
       "prompt": "Zu welchem Musical-Klassiker sang Lady Gaga bei den Oscars 2015 ein sensationelles Medley zum 50. Jubiläum vor Julie Andrews?",
       "options": [
-        "The Sound of Music (Meine Lieder – meine Träume)",
+        "The Sound of Music",
         "Mary Poppins",
-        "My Fair Lady",
+        "Fiddler on the Roof",
         "West Side Story"
       ],
       "answer": {
@@ -752,11 +752,11 @@
       "subcategory": "tours",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Wie hieß Lady Gagas erste gigantische Welttournee (2009–2011), die über 200 Konzerte umfasste und als „Pop-Electro-Oper“ konzipiert war?",
+      "prompt": "Wie hieß Lady Gagas gigantische Welttournee (2009–2011), die über 200 Konzerte umfasste und als „Pop-Electro-Oper“ konzipiert war?",
       "options": [
         "The Fame Ball",
         "The Monster Ball Tour",
-        "Born This Way Ball",
+        "The Born This Way Ball",
         "ArtRave"
       ],
       "answer": {
@@ -812,7 +812,7 @@
       "prompt": "Welcher US-Produzent und DJ war Executive Producer ihres sechsten Studioalbums „Chromatica“ (2020)?",
       "options": [
         "Mark Ronson",
-        "BloodPop (Michael Tucker)",
+        "BloodPop",
         "Diplo",
         "Zedd"
       ],
@@ -933,7 +933,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "„Sweet Sounds of Heaven“ features auch Stevie Wonder an den Tasten und wurde von Kritikern als stimmliche Meisterleistung gefeiert."
+      "explanation": "Bei „Sweet Sounds of Heaven“ ist auch Stevie Wonder an den Tasten zu hören; Kritiker feierten den Song als Höhepunkt des Albums."
     },
     {
       "id": "core.ladygaga.m17",
@@ -985,7 +985,7 @@
         "Convent of the Sacred Heart",
         "St. Ann's School",
         "Chapin School",
-        "Spence School"
+        "Marymount School of New York"
       ],
       "answer": {
         "correctIndex": 0
@@ -1042,12 +1042,12 @@
         "I'll Never Love Again",
         "Is That Alright?",
         "Look What I Found",
-        "Before I Cry"
+        "Always Remember Us This Way"
       ],
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "„I'll Never Love Again“ wurde am selben Tag gedreht, an dem Lady Gagas enge Jugendfreundin Sonja Durham an Krebs verstarb."
+      "explanation": "„I'll Never Love Again“ wurde am selben Tag gedreht, an dem Lady Gagas enge Freundin Sonja Durham an Krebs verstarb."
     },
     {
       "id": "core.ladygaga.m23",
@@ -1113,9 +1113,9 @@
       "subcategory": "live",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Unter welchem Namen lief Lady Gagas intime Jazz- und Akustik-Residenz im Park MGM Theater in Las Vegas?",
+      "prompt": "Unter welchem Namen lief neben der Popshow „Enigma“ Lady Gagas zweite, ruhigere Showreihe in Las Vegas?",
       "options": [
-        "Enigma",
+        "Cheek to Cheek Live",
         "Jazz & Piano",
         "Sinatra & Me",
         "The Great American Songbook"
@@ -1265,9 +1265,9 @@
       "subcategory": "early_career",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Wie hieß die fünfköpfige Rockband, mit der die 19-jährige Stefani Germanotta 2005 in New Yorker Clubs auftrat und EPs aufnahm?",
+      "prompt": "Wie hieß die Rockband, mit der Lady Gaga 2005 als 19-Jährige in New Yorker Clubs auftrat und EPs aufnahm?",
       "options": [
-        "Stefani Germanotta Band (SGBand)",
+        "SGBand",
         "The Bitter Enders",
         "Lower East Side Dolls",
         "Downtown Queens"
@@ -1275,7 +1275,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Die SGBand spielte bluesigen Rock und veröffentlichte 2005 die Minialben „Words“ und „Red and Blue“."
+      "explanation": "Die SGBand (Stefani Germanotta Band) spielte bluesigen Rock und veröffentlichte 2005 die Minialben „Words“ und „Red and Blue“."
     },
     {
       "id": "core.ladygaga.h02",
@@ -1474,7 +1474,7 @@
       "subcategory": "live",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Mit welcher Metal-Band stand Lady Gaga bei den Grammys 2017 auf der Bühne, als James Hetfields Mikrofon ausfiel?",
+      "prompt": "Mit welcher Metal-Band stand Lady Gaga bei den Grammys 2017 auf der Bühne, als das Mikrofon des Sängers ausfiel?",
       "options": [
         "Metallica",
         "Iron Maiden",
@@ -1484,7 +1484,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Sie sangen „Moth into Flame“; als Hetfields Mikrofon streikte, teilte er sich kurzerhand Gagas Mikrofon im Stage-Diving-Fieber."
+      "explanation": "Sie sangen „Moth into Flame“; als James Hetfields Mikrofon streikte, teilte er sich kurzerhand das von Gaga."
     },
     {
       "id": "core.ladygaga.h13",
@@ -1512,17 +1512,17 @@
       "subcategory": "music",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Auf welchem Track des Albums „Born This Way“ singt Lady Gaga Strophen in phonetisch erfundenem Pseudodeutsch?",
+      "prompt": "In welcher Stadt entstand nach einer Clubnacht die Idee zu Lady Gagas Song „Scheiße“?",
       "options": [
-        "Scheiße",
-        "Government Hooker",
-        "Heavy Metal Lover",
-        "Electric Chapel"
+        "München",
+        "Berlin",
+        "Hamburg",
+        "Köln"
       ],
       "answer": {
-        "correctIndex": 0
+        "correctIndex": 1
       },
-      "explanation": "„Scheiße“ entstand nach einer durchtanzten Nacht in einem Berliner Club: „Ich schleiban austa be carborn zwi...“."
+      "explanation": "Lady Gaga ließ sich von einer Nacht in einem Berliner Club inspirieren. Die Strophen klingen nur wie Deutsch, die Wörter sind erfunden."
     },
     {
       "id": "core.ladygaga.h15",
@@ -1664,17 +1664,17 @@
       "subcategory": "early_career",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "In welchem Club in Greenwich Village wurde Stefani Germanotta 2006 bei einem Auftritt entdeckt?",
+      "prompt": "In welchem traditionsreichen Musikclub in Greenwich Village trat Stefani Germanotta vor ihrem Durchbruch mit ihrer Band auf?",
       "options": [
         "The Bitter End",
         "Studio 54",
-        "The Roxy",
+        "The Village Vanguard",
         "Limelight"
       ],
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Im „The Bitter End“ spielte sie oft vor nur wenigen Zuschauern. Dort wurde die Sängerin Wendy Starland auf sie aufmerksam."
+      "explanation": "Im „The Bitter End“ spielte sie oft vor nur wenigen Zuschauern. In dem 1961 eröffneten Club stand auch Bob Dylan auf der Bühne."
     },
     {
       "id": "core.ladygaga.h23",
@@ -1683,17 +1683,17 @@
       "subcategory": "songwriting",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Auf welchen Rock-Klassiker von Mötley Crüe antwortet Lady Gagas Song „Boys Boys Boys“?",
+      "prompt": "Als weibliche Antwort auf den Hit welcher Rockband schrieb Lady Gaga „Boys Boys Boys“?",
       "options": [
-        "Girls, Girls, Girls",
-        "Kickstart My Heart",
-        "Dr. Feelgood",
-        "Home Sweet Home"
+        "Mötley Crüe",
+        "Guns N’ Roses",
+        "Kiss",
+        "Poison"
       ],
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Gaga schrieb „Boys Boys Boys“ als weibliches Gegenstück zu Mötley Crües „Girls, Girls, Girls“ – er erschien auf „The Fame“."
+      "explanation": "Gemeint ist Mötley Crües „Girls, Girls, Girls“ von 1987. „Boys Boys Boys“ erschien auf „The Fame“."
     },
     {
       "id": "core.ladygaga.h24",
@@ -1807,7 +1807,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "„To Love Again“ war ihre erste eigene Komposition; ihre Mutter bewahrte die Notenblätter auf Kassette auf."
+      "explanation": "Lady Gaga nannte „To Love Again“ ihre erste eigene Komposition, eine Klavierballade."
     },
     {
       "id": "core.ladygaga.h30",
@@ -1858,7 +1858,7 @@
       "options": [
         "Adelaide in „Guys and Dolls“",
         "Sandy in „Grease“",
-        "Maria in „West Side Story“",
+        "Audrey in „Little Shop of Horrors“",
         "Roxie in „Chicago“"
       ],
       "answer": {
@@ -2010,7 +2010,7 @@
       "options": [
         "Beste Regie",
         "Bestes Drehbuch",
-        "Bestes Kostümdesign",
+        "Bestes Make-up und beste Frisuren",
         "Beste Hauptdarstellerin"
       ],
       "answer": {
@@ -2068,7 +2068,7 @@
         "Ein Feuerwerk",
         "Laserstrahlen",
         "Hunderte leuchtende Drohnen",
-        "Heißluftballons"
+        "Eine Reihe beleuchteter Heißluftballons"
       ],
       "answer": {
         "correctIndex": 2
@@ -2085,7 +2085,7 @@
       "prompt": "Was tat Lady Gaga beim Super Bowl 50 im Februar 2016?",
       "options": [
         "Sie gestaltete die Halbzeitshow",
-        "Sie warf den Münzwurf",
+        "Sie führte den Münzwurf durch",
         "Sie überreichte die Siegertrophäe",
         "Sie sang die US-Nationalhymne"
       ],
@@ -2161,7 +2161,7 @@
       "prompt": "Welche Single kündigte 2016 Lady Gagas Album „Joanne“ als erste an?",
       "options": [
         "Million Reasons",
-        "John Wayne",
+        "Dancin' in Circles",
         "Diamond Heart",
         "Perfect Illusion"
       ],
@@ -2182,7 +2182,7 @@
         "Stupid Love",
         "Rain on Me",
         "911",
-        "Sour Candy"
+        "Sine from Above"
       ],
       "answer": {
         "correctIndex": 0
@@ -2313,7 +2313,7 @@
       "prompt": "Was trägt Lady Gaga auf dem Cover ihres Albums „Joanne“ (2016)?",
       "options": [
         "Eine Krone aus Dornen",
-        "Eine verspiegelte Sonnenbrille",
+        "Eine große, verspiegelte Sonnenbrille",
         "Einen Cowboyhut aus Leder",
         "Einen rosa Hut mit breiter Krempe"
       ],
@@ -2389,7 +2389,7 @@
       "prompt": "Welcher Hunderasse gehören Lady Gagas Hunde Koji, Gustav und Asia an?",
       "options": [
         "Mops",
-        "Chihuahua",
+        "Cavalier King Charles Spaniel",
         "Dackel",
         "Französische Bulldogge"
       ],
@@ -2429,7 +2429,7 @@
         "Perücken",
         "Gesichtsmasken",
         "Handschuhe",
-        "Sonnenbrillen"
+        "Designer-Sonnenbrillen"
       ],
       "answer": {
         "correctIndex": 1
@@ -2466,7 +2466,7 @@
       "options": [
         "Einen Irokesenschnitt",
         "Eine Glatze",
-        "Lange Rastazöpfe",
+        "Hüftlange, neonpink gefärbte Rastazöpfe",
         "Eine Schleife aus ihren eigenen Haaren"
       ],
       "answer": {
@@ -2502,7 +2502,7 @@
       "timeLimitSec": 20,
       "prompt": "Welches weltweit übertragene Benefizkonzert stellte Lady Gaga im April 2020 mit Global Citizen auf die Beine?",
       "options": [
-        "Live Aid",
+        "The Concert for New York City",
         "One World: Together at Home",
         "Concert for Bangladesh",
         "Live 8"
@@ -2657,7 +2657,7 @@
         "Mit einer Kunstauktion",
         "Mit „We Pray for Japan“-Armbändern",
         "Mit einem Gratisalbum",
-        "Mit einem Spendenlauf"
+        "Mit einem Spendenlauf quer durch Tokio"
       ],
       "answer": {
         "correctIndex": 1
@@ -2692,7 +2692,7 @@
       "timeLimitSec": 20,
       "prompt": "Welcher Regisseur drehte „Joker: Folie à Deux“ (2024) mit Lady Gaga?",
       "options": [
-        "Zack Snyder",
+        "Christopher Nolan",
         "Matt Reeves",
         "James Gunn",
         "Todd Phillips"
@@ -2788,9 +2788,9 @@
       "prompt": "Welche Kekse gab es 2021 in einer pinkfarbenen „Chromatica“-Sonderedition?",
       "options": [
         "Oreo",
-        "Pringles",
-        "Haribo",
-        "Leibniz"
+        "Leibniz",
+        "Prinzenrolle",
+        "Chips Ahoy!"
       ],
       "answer": {
         "correctIndex": 0
@@ -2961,7 +2961,7 @@
         "Aus Luftballons",
         "Aus durchsichtigen Plastikkugeln",
         "Aus Glühbirnen",
-        "Aus Glasperlen"
+        "Aus aneinandergenähten Stücken Spiegelglas"
       ],
       "answer": {
         "correctIndex": 1
@@ -3073,7 +3073,7 @@
       "prompt": "Wo singt Ally in „A Star Is Born“ den Song „Shallow“ zum ersten Mal vor Publikum?",
       "options": [
         "In einer Drag-Bar",
-        "In der Show „Saturday Night Live“",
+        "In der Sendung „Saturday Night Live“",
         "Bei den Grammys",
         "Bei einem Konzert von Jackson Maine"
       ],
@@ -3150,8 +3150,8 @@
       "options": [
         "Album des Jahres",
         "Bester neuer Künstler",
-        "Beste Rap-Kollaboration",
-        "Beste Pop-Darbietung eines Duos/einer Gruppe"
+        "Beste Dance-/Elektro-Aufnahme",
+        "Beste Pop-Duo-Darbietung"
       ],
       "answer": {
         "correctIndex": 3
@@ -3756,7 +3756,7 @@
       "timeLimitSec": 25,
       "prompt": "Welches am ganzen Körper tätowierte Model trat im Musikvideo zu „Born This Way“ auf?",
       "options": [
-        "Rick Genest („Zombie Boy“)",
+        "Rick Genest",
         "Tom Leppard",
         "Lucky Diamond Rich",
         "Dennis Avner"
@@ -4195,7 +4195,7 @@
       "options": [
         "Million Reasons",
         "Always Remember Us This Way",
-        "Joanne (Where Do You Think You're Goin'?) – Klavierversion",
+        "Joanne – Klavierversion",
         "Perfect Illusion"
       ],
       "answer": {
@@ -4270,7 +4270,7 @@
       "prompt": "Unter welchem Künstlernamen arbeitete der Chicagoer Produzent Paul Blair an Gagas Alben von 2011 und 2013 mit?",
       "options": [
         "DJ Premier",
-        "DJ Khaled",
+        "Grandmaster Flash",
         "DJ Mustard",
         "DJ White Shadow"
       ],
@@ -4343,7 +4343,7 @@
       "subcategory": "live",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Welchen Klassiker sang Lady Gaga bei den Grammys 2025 im Duett als Tribut an die von Waldbränden getroffene Stadt Los Angeles?",
+      "prompt": "Welchen Klassiker sang Lady Gaga bei den Grammys 2025 im Duett mit Bruno Mars als Tribut an die von Waldbränden getroffene Stadt Los Angeles?",
       "options": [
         "Hotel California",
         "L.A. Woman",
@@ -4421,7 +4421,7 @@
       "timeLimitSec": 25,
       "prompt": "Welcher Hollywoodstar wurde zum Internet-Meme, weil er Gaga bei den Golden Globes 2016 verdutzt ansah, als sie sich auf dem Weg zur Bühne an ihm vorbeidrängte?",
       "options": [
-        "Brad Pitt",
+        "Joseph Gordon-Levitt",
         "Matt Damon",
         "Ryan Gosling",
         "Leonardo DiCaprio"

@@ -1166,7 +1166,7 @@
       "timeLimitSec": 90,
       "prompt": "Alle Glorps sind Flinks. Einige Flinks sind grün.\nSind dann einige Glorps grün?",
       "options": [
-        "Ja, sicher",
+        "Ja, das folgt zwingend",
         "Nein, sicher nicht",
         "Kann man nicht sagen",
         "Ja, und zwar alle"
@@ -1296,7 +1296,8 @@
         "value": 56,
         "tolerance": 0
       },
-      "explanation": "Die Abstände sind Quadratzahlen: +1, +4, +9, +16 – als Nächstes +25 → 31 + 25 = 56."
+      "explanation": "Die Abstände sind Quadratzahlen: +1, +4, +9, +16 – als Nächstes +25 → 31 + 25 = 56.",
+      "retired": true
     },
     {
       "id": "core.logic.h16",
@@ -1752,7 +1753,7 @@
         "value": 26,
         "tolerance": 0
       },
-      "explanation": "Jedes Spiel scheidet genau einen Spieler aus. Am Ende sind 26 ausgeschieden – also 26 Spiele, egal wie die Freilose verteilt sind."
+      "explanation": "In jedem Spiel scheidet genau ein Spieler aus. Am Ende sind 26 ausgeschieden – also 26 Spiele, egal wie die Freilose verteilt sind."
     },
     {
       "id": "core.logic.e43",
@@ -3510,7 +3511,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Eine Zahl ist genau dann durch 9 teilbar, wenn ihre Quersumme es ist: 4 + 8 + 1 + 5 = 18. Die anderen haben die Quersummen 19, 16 und 10."
+      "explanation": "Eine Zahl ist genau dann durch 9 teilbar, wenn ihre Quersumme es ist: 4 + 8 + 1 + 5 = 18. Die anderen haben die Quersummen 19, 16 und 10.",
+      "retired": true
     },
     {
       "id": "core.logic.m71",
@@ -3892,6 +3894,5676 @@
         "tolerance": 0
       },
       "explanation": "Nach dem Rabatt zahlt man 75 % des alten Preises. 60 € sind also 75 %, der alte Preis ist 60 € ÷ 0,75 = 80 €. Die naheliegenden 75 € sind falsch, weil sich der Rabatt auf den alten Preis bezieht."
+    },
+    {
+      "id": "core.logic.e101",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Welche Zahl setzt die Folge fort?\n5, 10, 15, 20, ?",
+      "answer": {
+        "value": 25,
+        "tolerance": 0
+      },
+      "explanation": "Es geht immer um 5 nach oben: 20 + 5 = 25."
+    },
+    {
+      "id": "core.logic.e102",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Welche Zahl setzt die Folge fort?\n50, 45, 40, 35, ?",
+      "answer": {
+        "value": 30,
+        "tolerance": 0
+      },
+      "explanation": "Es geht immer um 5 nach unten: 35 − 5 = 30."
+    },
+    {
+      "id": "core.logic.e103",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Welche Zahl setzt die Folge fort?\n80, 40, 20, 10, ?",
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "Jede Zahl ist die Hälfte der vorherigen: 10 : 2 = 5."
+    },
+    {
+      "id": "core.logic.e104",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Welche Zahl setzt die Folge fort?\n1, 10, 100, 1000, ?",
+      "answer": {
+        "value": 10000,
+        "tolerance": 0
+      },
+      "explanation": "Jede Zahl ist zehnmal so groß wie die vorherige."
+    },
+    {
+      "id": "core.logic.e105",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Welche Zahl setzt die Folge fort?\n1, 2, 2, 3, 3, 3, 4, 4, 4, ?",
+      "answer": {
+        "value": 4,
+        "tolerance": 0
+      },
+      "explanation": "Jede Zahl steht so oft da, wie sie groß ist – die 4 also viermal."
+    },
+    {
+      "id": "core.logic.e106",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Welche Zahl setzt die Folge fort?\n10, 11, 13, 14, 16, 17, ?",
+      "answer": {
+        "value": 19,
+        "tolerance": 0
+      },
+      "explanation": "Abwechselnd wird 1 und 2 addiert: 17 + 2 = 19."
+    },
+    {
+      "id": "core.logic.e107",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Welche Zahl setzt die Folge fort?\n1, 5, 2, 6, 3, 7, 4, ?",
+      "answer": {
+        "value": 8,
+        "tolerance": 0
+      },
+      "explanation": "Zwei Reihen wechseln sich ab: 1, 2, 3, 4 und 5, 6, 7, 8."
+    },
+    {
+      "id": "core.logic.e108",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Welcher Buchstabe setzt die Reihe fort?\nJ, F, M, A, M, ?",
+      "options": [
+        "J",
+        "S",
+        "A",
+        "N"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Es sind die Anfangsbuchstaben der Monate; nach Mai kommt Juni."
+    },
+    {
+      "id": "core.logic.e109",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Welcher Buchstabe setzt die Reihe fort?\nA, Z, B, Y, C, ?",
+      "options": [
+        "D",
+        "W",
+        "V",
+        "X"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Abwechselnd läuft das Alphabet von vorn (A, B, C) und von hinten (Z, Y, X)."
+    },
+    {
+      "id": "core.logic.e110",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Was setzt die Reihe fort?\n1A, 2B, 3C, ?",
+      "options": [
+        "4C",
+        "5D",
+        "4D",
+        "3D"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zahl und Buchstabe rücken jeweils um eins weiter."
+    },
+    {
+      "id": "core.logic.e111",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Welche Zahl setzt die Folge fort?\n99, 88, 77, 66, ?",
+      "answer": {
+        "value": 55,
+        "tolerance": 0
+      },
+      "explanation": "Es wird immer 11 abgezogen."
+    },
+    {
+      "id": "core.logic.e112",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Welche Zahl setzt die Folge fort?\n21, 18, 15, 12, ?",
+      "answer": {
+        "value": 9,
+        "tolerance": 0
+      },
+      "explanation": "Es wird immer 3 abgezogen."
+    },
+    {
+      "id": "core.logic.e113",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Welche dieser Zahlen ist durch 5 ohne Rest teilbar?",
+      "options": [
+        "254",
+        "435",
+        "552",
+        "703"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Durch 5 teilbar sind Zahlen, die auf 0 oder 5 enden."
+    },
+    {
+      "id": "core.logic.e114",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie viele Eier sind drei Dutzend?",
+      "answer": {
+        "value": 36,
+        "tolerance": 0
+      },
+      "explanation": "Ein Dutzend sind 12 Stück, 3 · 12 = 36."
+    },
+    {
+      "id": "core.logic.e115",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Zwei aufeinanderfolgende ganze Zahlen ergeben zusammen 25.\nWie groß ist die kleinere?",
+      "answer": {
+        "value": 12,
+        "tolerance": 0
+      },
+      "explanation": "12 + 13 = 25."
+    },
+    {
+      "id": "core.logic.e116",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie viele gerade Zahlen gibt es von 1 bis 20?",
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "Jede zweite Zahl ist gerade: 20 : 2 = 10."
+    },
+    {
+      "id": "core.logic.e117",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "30 Kekse werden auf 7 Kinder verteilt. Jedes bekommt gleich viele ganze Kekse, so viele wie möglich.\nWie viele Kekse bleiben übrig?",
+      "answer": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "Jedes Kind bekommt 4 Kekse (zusammen 28), 2 bleiben übrig."
+    },
+    {
+      "id": "core.logic.e118",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie groß ist die Quersumme (Summe aller Ziffern) der Zahl 4567?",
+      "answer": {
+        "value": 22,
+        "tolerance": 0
+      },
+      "explanation": "4 + 5 + 6 + 7 = 22."
+    },
+    {
+      "id": "core.logic.e119",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Welche ist die größte zweistellige Zahl, deren beide Ziffern zusammen 10 ergeben?",
+      "answer": {
+        "value": 91,
+        "tolerance": 0
+      },
+      "explanation": "Die erste Ziffer soll möglichst groß sein: 9 + 1 = 10, also 91."
+    },
+    {
+      "id": "core.logic.e120",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie heißt die kleinste dreistellige Zahl mit drei verschiedenen Ziffern?",
+      "answer": {
+        "value": 102,
+        "tolerance": 0
+      },
+      "explanation": "Vorne steht die 1, dann die 0, dann die 2."
+    },
+    {
+      "id": "core.logic.e121",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Welche dieser Zahlen ist durch 3 ohne Rest teilbar?",
+      "options": [
+        "112",
+        "111",
+        "113",
+        "115"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Quersumme von 111 ist 3, und 3 ist durch 3 teilbar."
+    },
+    {
+      "id": "core.logic.e122",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Ein Auto fährt gleichmäßig 100 km/h.\nWie viele Kilometer schafft es in 3 Stunden?",
+      "answer": {
+        "value": 300,
+        "tolerance": 0
+      },
+      "explanation": "3 Stunden · 100 km pro Stunde = 300 km."
+    },
+    {
+      "id": "core.logic.e123",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Eine Strecke ist 240 km lang. Du fährst gleichmäßig 80 km/h.\nWie viele Stunden brauchst du?",
+      "answer": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "240 : 80 = 3."
+    },
+    {
+      "id": "core.logic.e124",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Ein Wasserhahn liefert 5 Liter pro Minute.\nNach wie vielen Minuten ist ein 40-Liter-Fass voll?",
+      "answer": {
+        "value": 8,
+        "tolerance": 0
+      },
+      "explanation": "40 : 5 = 8 Minuten."
+    },
+    {
+      "id": "core.logic.e125",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "2 Maler brauchen für eine Fassade 6 Tage.\nWie viele Tage braucht 1 Maler allein bei gleichem Tempo?",
+      "answer": {
+        "value": 12,
+        "tolerance": 0
+      },
+      "explanation": "Halb so viele Maler brauchen doppelt so lange."
+    },
+    {
+      "id": "core.logic.e126",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Ein Drucker schafft 20 Seiten pro Minute.\nWie viele Minuten braucht er für 100 Seiten?",
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "100 : 20 = 5."
+    },
+    {
+      "id": "core.logic.e127",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Ein Herz schlägt 70-mal pro Minute.\nWie oft schlägt es in 3 Minuten?",
+      "answer": {
+        "value": 210,
+        "tolerance": 0
+      },
+      "explanation": "3 · 70 = 210."
+    },
+    {
+      "id": "core.logic.e128",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Eine Schnecke kriecht 10 cm pro Minute.\nWie viele Minuten braucht sie für 1 Meter?",
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "1 m sind 100 cm, und 100 : 10 = 10."
+    },
+    {
+      "id": "core.logic.e129",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Du liest 30 Seiten pro Stunde.\nWie viele Seiten schaffst du in 90 Minuten?",
+      "answer": {
+        "value": 45,
+        "tolerance": 0
+      },
+      "explanation": "90 Minuten sind 1,5 Stunden: 1,5 · 30 = 45."
+    },
+    {
+      "id": "core.logic.e130",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Ein Zug fährt gleichmäßig 120 km/h.\nWie weit kommt er in einer Minute?",
+      "options": [
+        "2 km",
+        "1,2 km",
+        "12 km",
+        "20 km"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "120 km in 60 Minuten sind 2 km pro Minute."
+    },
+    {
+      "id": "core.logic.e131",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "3 Bäcker formen in einer Stunde zusammen 90 Brötchen, alle gleich schnell.\nWie viele Brötchen formt ein Bäcker in einer Stunde?",
+      "answer": {
+        "value": 30,
+        "tolerance": 0
+      },
+      "explanation": "90 : 3 = 30."
+    },
+    {
+      "id": "core.logic.e132",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie viel sind 50 % von 80?",
+      "answer": {
+        "value": 40,
+        "tolerance": 0
+      },
+      "explanation": "50 % sind die Hälfte."
+    },
+    {
+      "id": "core.logic.e133",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie viel Euro sind 10 % von 250 €?",
+      "answer": {
+        "value": 25,
+        "tolerance": 0
+      },
+      "explanation": "10 % sind ein Zehntel."
+    },
+    {
+      "id": "core.logic.e134",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Ein T-Shirt kostet 20 €. Es gibt 10 % Rabatt.\nWie viele Euro zahlst du?",
+      "answer": {
+        "value": 18,
+        "tolerance": 0
+      },
+      "explanation": "10 % von 20 € sind 2 €, also 18 €."
+    },
+    {
+      "id": "core.logic.e135",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du isst von einer Pizza, die in 4 gleiche Stücke geschnitten ist, 3 Stücke.\nWie viel Prozent der Pizza sind das?",
+      "options": [
+        "34 %",
+        "60 %",
+        "80 %",
+        "75 %"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Jedes Stück sind 25 %, drei Stücke also 75 %."
+    },
+    {
+      "id": "core.logic.e136",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Eine Miete von 600 € wird um 5 % erhöht.\nWie viele Euro beträgt sie danach?",
+      "answer": {
+        "value": 630,
+        "tolerance": 0
+      },
+      "explanation": "5 % von 600 € sind 30 €."
+    },
+    {
+      "id": "core.logic.e137",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "In einer Schule mit 200 Kindern kommen 30 % mit dem Fahrrad.\nWie viele Kinder sind das?",
+      "answer": {
+        "value": 60,
+        "tolerance": 0
+      },
+      "explanation": "10 % sind 20 Kinder, 30 % also 60."
+    },
+    {
+      "id": "core.logic.e138",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du gibst auf eine Rechnung von 35 € genau 10 % Trinkgeld.\nWie viel Trinkgeld ist das?",
+      "options": [
+        "0,35 €",
+        "3,00 €",
+        "3,50 €",
+        "10,00 €"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "10 % sind ein Zehntel: 35 € : 10 = 3,50 €."
+    },
+    {
+      "id": "core.logic.e139",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Von 40 Plätzen in einem Bus sind 10 besetzt.\nWie viel Prozent sind das?",
+      "answer": {
+        "value": 25,
+        "tolerance": 0
+      },
+      "explanation": "10 von 40 ist ein Viertel, also 25 %."
+    },
+    {
+      "id": "core.logic.e140",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "mixture",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du mischst 200 ml Saft mit 200 ml Wasser.\nWie hoch ist der Saftanteil?",
+      "options": [
+        "20 %",
+        "40 %",
+        "50 %",
+        "100 %"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Saft und Wasser sind gleich viel, also je die Hälfte."
+    },
+    {
+      "id": "core.logic.e141",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "mixture",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Sirup wird im Verhältnis 1 zu 4 mit Wasser gemischt (1 Teil Sirup, 4 Teile Wasser).\nWie viele ml Wasser brauchst du für 100 ml Sirup?",
+      "answer": {
+        "value": 400,
+        "tolerance": 0
+      },
+      "explanation": "Auf jeden Teil Sirup kommen 4 Teile Wasser: 4 · 100 ml."
+    },
+    {
+      "id": "core.logic.e142",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "growth",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Eine Zelle teilt sich jede Stunde in zwei, alle neuen Zellen ebenso.\nWie viele Zellen sind es nach 5 Stunden, wenn man mit 1 Zelle beginnt?",
+      "answer": {
+        "value": 32,
+        "tolerance": 0
+      },
+      "explanation": "1 → 2 → 4 → 8 → 16 → 32."
+    },
+    {
+      "id": "core.logic.e143",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "growth",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Eine Pflanze ist 10 cm hoch und wächst jede Woche um 3 cm.\nWie viele cm ist sie nach 4 Wochen hoch?",
+      "answer": {
+        "value": 22,
+        "tolerance": 0
+      },
+      "explanation": "10 cm + 4 · 3 cm = 22 cm."
+    },
+    {
+      "id": "core.logic.e144",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "growth",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "In deinem Sparschwein sind 20 €. Jede Woche kommen 5 € dazu.\nWie viele Euro sind nach 6 Wochen drin?",
+      "answer": {
+        "value": 50,
+        "tolerance": 0
+      },
+      "explanation": "20 € + 6 · 5 € = 50 €."
+    },
+    {
+      "id": "core.logic.e145",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Ben wurde im Jahr 2000 geboren.\nWie alt wird er an seinem Geburtstag im Jahr 2025?",
+      "answer": {
+        "value": 25,
+        "tolerance": 0
+      },
+      "explanation": "2025 − 2000 = 25."
+    },
+    {
+      "id": "core.logic.e146",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Lisa ist 12 Jahre alt, ihr Bruder ist halb so alt.\nWie alt ist der Bruder, wenn Lisa 20 ist?",
+      "answer": {
+        "value": 14,
+        "tolerance": 0
+      },
+      "explanation": "Der Bruder ist heute 6 und bleibt immer 6 Jahre jünger: 20 − 6 = 14."
+    },
+    {
+      "id": "core.logic.e147",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Zwillinge sind zusammen 18 Jahre alt.\nWie alt ist jeder von ihnen?",
+      "answer": {
+        "value": 9,
+        "tolerance": 0
+      },
+      "explanation": "Zwillinge sind gleich alt: 18 : 2 = 9."
+    },
+    {
+      "id": "core.logic.e148",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Eine Mutter war bei der Geburt ihrer Tochter 30. Die Tochter ist jetzt 10.\nWie alt ist die Mutter jetzt?",
+      "answer": {
+        "value": 40,
+        "tolerance": 0
+      },
+      "explanation": "Seit der Geburt sind 10 Jahre vergangen."
+    },
+    {
+      "id": "core.logic.e149",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Vor 6 Jahren war Nina 10 Jahre alt.\nWie alt ist sie in 6 Jahren?",
+      "answer": {
+        "value": 22,
+        "tolerance": 0
+      },
+      "explanation": "Heute ist sie 16, in 6 Jahren 22."
+    },
+    {
+      "id": "core.logic.e150",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Ein Großvater ist 70, seine Enkelin 10 Jahre alt.\nWievielmal so alt wie die Enkelin ist er?",
+      "answer": {
+        "value": 7,
+        "tolerance": 0
+      },
+      "explanation": "70 : 10 = 7."
+    },
+    {
+      "id": "core.logic.e151",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Drei Geschwister sind 4, 6 und 8 Jahre alt.\nWie alt sind sie in 2 Jahren zusammen?",
+      "answer": {
+        "value": 24,
+        "tolerance": 0
+      },
+      "explanation": "In 2 Jahren sind sie 6, 8 und 10."
+    },
+    {
+      "id": "core.logic.e152",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie viele Minuten sind zweieinhalb Stunden?",
+      "answer": {
+        "value": 150,
+        "tolerance": 0
+      },
+      "explanation": "2 · 60 + 30 = 150."
+    },
+    {
+      "id": "core.logic.e153",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Ein Zug fährt um 8:50 Uhr ab und kommt um 10:10 Uhr an.\nWie viele Minuten dauert die Fahrt?",
+      "answer": {
+        "value": 80,
+        "tolerance": 0
+      },
+      "explanation": "Bis 9:50 Uhr sind es 60 Minuten, dann noch 20."
+    },
+    {
+      "id": "core.logic.e154",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Es ist 23:30 Uhr.\nWie spät ist es in 45 Minuten?",
+      "options": [
+        "23:75 Uhr",
+        "0:15 Uhr",
+        "1:15 Uhr",
+        "0:45 Uhr"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "30 Minuten bis Mitternacht, dann noch 15."
+    },
+    {
+      "id": "core.logic.e155",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie viele volle Runden dreht der Sekundenzeiger einer Uhr in einer Viertelstunde?",
+      "answer": {
+        "value": 15,
+        "tolerance": 0
+      },
+      "explanation": "Er braucht für eine Runde eine Minute; eine Viertelstunde hat 15 Minuten."
+    },
+    {
+      "id": "core.logic.e156",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Es ist Viertel nach drei.\nWie spät ist es eine halbe Stunde später?",
+      "options": [
+        "Viertel vor vier",
+        "Halb vier",
+        "Viertel vor drei",
+        "Viertel nach vier"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "3:15 Uhr + 30 Minuten = 3:45 Uhr."
+    },
+    {
+      "id": "core.logic.e157",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Ein Kuchen muss 40 Minuten backen und soll um 15:00 Uhr fertig sein.\nWann musst du ihn spätestens in den Ofen schieben?",
+      "options": [
+        "14:40 Uhr",
+        "14:10 Uhr",
+        "15:40 Uhr",
+        "14:20 Uhr"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "40 Minuten vor 15:00 Uhr ist 14:20 Uhr."
+    },
+    {
+      "id": "core.logic.e158",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie viele Sekunden hat eine Viertelstunde?",
+      "answer": {
+        "value": 900,
+        "tolerance": 0
+      },
+      "explanation": "15 Minuten · 60 Sekunden = 900."
+    },
+    {
+      "id": "core.logic.e159",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "calendar",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Morgen ist Sonntag.\nWelcher Wochentag war gestern?",
+      "options": [
+        "Donnerstag",
+        "Samstag",
+        "Montag",
+        "Freitag"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Heute ist Samstag, gestern war also Freitag."
+    },
+    {
+      "id": "core.logic.e160",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "calendar",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Heute ist Dienstag.\nWelcher Wochentag ist in genau drei Wochen?",
+      "options": [
+        "Montag",
+        "Mittwoch",
+        "Dienstag",
+        "Freitag"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Nach ganzen Wochen ist wieder derselbe Wochentag."
+    },
+    {
+      "id": "core.logic.e161",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "calendar",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie viele Monate eines Jahres haben 31 Tage?",
+      "answer": {
+        "value": 7,
+        "tolerance": 0
+      },
+      "explanation": "Januar, März, Mai, Juli, August, Oktober und Dezember."
+    },
+    {
+      "id": "core.logic.e162",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "calendar",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie viele Tage sind zwei Wochen und drei Tage?",
+      "answer": {
+        "value": 17,
+        "tolerance": 0
+      },
+      "explanation": "14 + 3 = 17."
+    },
+    {
+      "id": "core.logic.e163",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "calendar",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Silvester (31. Dezember) fällt auf einen Dienstag.\nWelcher Wochentag ist der 2. Januar danach?",
+      "options": [
+        "Mittwoch",
+        "Donnerstag",
+        "Freitag",
+        "Dienstag"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "1. Januar ist Mittwoch, 2. Januar Donnerstag."
+    },
+    {
+      "id": "core.logic.e164",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "calendar",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Der erste Montag eines Monats ist der 1.\nDer wievielte ist der dritte Montag?",
+      "answer": {
+        "value": 15,
+        "tolerance": 0
+      },
+      "explanation": "Montage liegen 7 Tage auseinander: 1, 8, 15."
+    },
+    {
+      "id": "core.logic.e165",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "calendar",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Du hast vom 5. bis einschließlich 19. August Urlaub.\nWie viele Kalendertage sind das?",
+      "answer": {
+        "value": 15,
+        "tolerance": 0
+      },
+      "explanation": "19 − 5 + 1 = 15, denn beide Tage zählen mit."
+    },
+    {
+      "id": "core.logic.e166",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "symbols",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "🍎 + 🍎 = 12\n🍎 + 🍌 = 10\nWelche Zahl ist 🍌?",
+      "answer": {
+        "value": 4,
+        "tolerance": 0
+      },
+      "explanation": "🍎 = 6, also 🍌 = 10 − 6 = 4."
+    },
+    {
+      "id": "core.logic.e167",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "symbols",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "🐶 · 3 = 15\n🐶 + 🐱 = 8\nWelche Zahl ist 🐱?",
+      "answer": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "🐶 = 5, also 🐱 = 8 − 5 = 3."
+    },
+    {
+      "id": "core.logic.e168",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "symbols",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "⭐ + ⭐ + ⭐ = 12\n⭐ · ⭐ = ?",
+      "answer": {
+        "value": 16,
+        "tolerance": 0
+      },
+      "explanation": "⭐ = 4, und 4 · 4 = 16."
+    },
+    {
+      "id": "core.logic.e169",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "symbols",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "🚗 − 3 = 7\n🚗 + 🚲 = 15\nWelche Zahl ist 🚲?",
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "🚗 = 10, also 🚲 = 5."
+    },
+    {
+      "id": "core.logic.e170",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "symbols",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "🍕 + 🍔 = 9\n🍕 − 🍔 = 1\nWelche Zahl ist 🍕?",
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "Zwei Zahlen mit Summe 9 und Unterschied 1: 5 und 4."
+    },
+    {
+      "id": "core.logic.e171",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "symbols",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "🌙 + 5 = 🌞\n🌞 + 🌞 = 16\nWelche Zahl ist 🌙?",
+      "answer": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "🌞 = 8, also 🌙 = 8 − 5 = 3."
+    },
+    {
+      "id": "core.logic.e172",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "cryptarithm",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "A + A + A = 1A\n(1A ist eine zweistellige Zahl mit der Zehnerziffer 1.)\nWelche Ziffer ist A?",
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "5 + 5 + 5 = 15."
+    },
+    {
+      "id": "core.logic.e173",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "money",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Du kaufst 3 Kinokarten zu je 9 € und bezahlst mit einem 50-€-Schein.\nWie viele Euro bekommst du zurück?",
+      "answer": {
+        "value": 23,
+        "tolerance": 0
+      },
+      "explanation": "3 · 9 € = 27 €, und 50 € − 27 € = 23 €."
+    },
+    {
+      "id": "core.logic.e174",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "money",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie viele Münzen brauchst du mindestens, um 88 Cent passend zu bezahlen (Euro-Münzen)?",
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "50 + 20 + 10 + 5 + 2 + 1 = 88, also 6 Münzen."
+    },
+    {
+      "id": "core.logic.e175",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "money",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du gibst 6 Pfandflaschen zu je 25 Cent zurück.\nWie viel Geld bekommst du?",
+      "options": [
+        "1,50 €",
+        "1,25 €",
+        "1,75 €",
+        "2,50 €"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "6 · 25 Cent = 150 Cent."
+    },
+    {
+      "id": "core.logic.e176",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Welches Buchstabenpaar setzt die Reihe fort?\nAZ, BY, CX, ?",
+      "options": [
+        "DV",
+        "DW",
+        "EW",
+        "WD"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der erste Buchstabe läuft vorwärts, der zweite rückwärts durchs Alphabet."
+    },
+    {
+      "id": "core.logic.e177",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "calendar",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Ein Monat mit 30 Tagen beginnt an einem Montag.\nWie viele Montage hat dieser Monat?",
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "Montage sind der 1., 8., 15., 22. und 29."
+    },
+    {
+      "id": "core.logic.e178",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Auf einer Bank sitzen Nora, Paul und Quirin nebeneinander. Nora sitzt ganz links, Paul sitzt nicht in der Mitte.\nWer sitzt in der Mitte?",
+      "options": [
+        "Das ist nicht eindeutig",
+        "Paul",
+        "Quirin",
+        "Nora"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Nora sitzt links und Paul nicht in der Mitte, also sitzt Paul rechts. Für die Mitte bleibt Quirin."
+    },
+    {
+      "id": "core.logic.e179",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Mia, Tom und Lea belegen beim Wettlauf die Plätze 1 bis 3. Mia wird weder Erste noch Dritte. Tom gewinnt nicht.\nWer gewinnt?",
+      "options": [
+        "Tom",
+        "Lea",
+        "Niemand von den dreien",
+        "Mia"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mia muss Zweite sein. Da Tom nicht gewinnt, ist Tom Dritter und Lea Erste."
+    },
+    {
+      "id": "core.logic.e180",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "In einer Reihe stehen 10 Kinder. Ben ist von links gezählt das 3. Kind.\nDas wievielte Kind ist Ben von rechts gezählt?",
+      "answer": {
+        "value": 8,
+        "tolerance": 0
+      },
+      "explanation": "Rechts von Ben stehen 7 Kinder, also ist Ben von rechts das 8. Kind."
+    },
+    {
+      "id": "core.logic.e181",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Anna, Bo, Cem und Dana sitzen gleichmäßig verteilt an einem runden Tisch. Anna sitzt Cem gegenüber.\nWer sitzt Bo gegenüber?",
+      "options": [
+        "Dana",
+        "Anna",
+        "Cem",
+        "Niemand"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "An einem Tisch mit vier Plätzen gibt es zwei Gegenüber-Paare: Anna und Cem sowie Bo und Dana."
+    },
+    {
+      "id": "core.logic.e182",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Drei Klötze sind übereinandergestapelt. Der rote liegt direkt auf dem blauen, der blaue direkt auf dem grünen.\nWelcher liegt ganz unten?",
+      "options": [
+        "Das ist nicht eindeutig",
+        "Der grüne",
+        "Der rote",
+        "Der blaue"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Von oben nach unten: rot, blau, grün."
+    },
+    {
+      "id": "core.logic.e183",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Uli, Vera und Wanda stehen hintereinander in einer Schlange. Vera steht weder ganz vorne noch ganz hinten, und Uli steht vor Vera.\nWer steht ganz hinten?",
+      "options": [
+        "Vera",
+        "Wanda",
+        "Uli",
+        "Das ist nicht eindeutig"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Vera steht in der Mitte und Uli vor ihr, also ganz vorne. Für hinten bleibt Wanda."
+    },
+    {
+      "id": "core.logic.e184",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Ida möchte genau eines trinken: Tee, Kakao oder Saft. Sie will weder Tee noch Saft.\nWas trinkt Ida?",
+      "options": [
+        "Kakao",
+        "Saft",
+        "Tee",
+        "Gar nichts"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Fallen Tee und Saft weg, bleibt nur Kakao."
+    },
+    {
+      "id": "core.logic.e185",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Alle Mitglieder des Chors sind mindestens 18 Jahre alt. Jonas ist 15.\nWas folgt daraus sicher?",
+      "options": [
+        "Jonas kann nicht singen.",
+        "Gar nichts.",
+        "Jonas ist nicht im Chor.",
+        "Jonas ist im Chor."
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Wer im Chor ist, ist mindestens 18. Jonas ist jünger, also kann er kein Mitglied sein."
+    },
+    {
+      "id": "core.logic.e186",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Lea, Max und Nele trinken Saft, Milch und Wasser – jeder etwas anderes. Lea trinkt weder Saft noch Milch. Max trinkt keine Milch.\nWas trinkt Nele?",
+      "options": [
+        "Wasser",
+        "Das ist nicht eindeutig",
+        "Milch",
+        "Saft"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Lea trinkt Wasser, Max dann Saft, für Nele bleibt Milch."
+    },
+    {
+      "id": "core.logic.e187",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Gesucht ist eine Zahl zwischen 20 und 30. Sie ist gerade und durch 7 teilbar.\nWie heißt die Zahl?",
+      "answer": {
+        "value": 28,
+        "tolerance": 0
+      },
+      "explanation": "Durch 7 teilbar sind zwischen 20 und 30 nur 21 und 28. Gerade ist davon nur die 28."
+    },
+    {
+      "id": "core.logic.e188",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Dein Schlüssel liegt in der Jacke, im Rucksack oder im Auto. In der Jacke ist er nicht. Im Rucksack ist er auch nicht.\nWo ist er?",
+      "options": [
+        "Im Rucksack",
+        "In der Jacke",
+        "Das ist nicht eindeutig",
+        "Im Auto"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Von drei Möglichkeiten sind zwei ausgeschlossen, also bleibt das Auto."
+    },
+    {
+      "id": "core.logic.e189",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Eine Lampe ist aus. Jeder Druck auf den Schalter schaltet sie um. Du drückst 7-mal.\nWie ist die Lampe danach?",
+      "options": [
+        "An",
+        "Aus",
+        "Das ist nicht eindeutig",
+        "Halb an"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nach jeder geraden Zahl von Drücken ist sie aus, nach jeder ungeraden an. 7 ist ungerade."
+    },
+    {
+      "id": "core.logic.e190",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "family",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Was ist die Mutter deines Vaters für dich?",
+      "options": [
+        "Deine Cousine",
+        "Deine Tante",
+        "Deine Uroma",
+        "Deine Oma"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Mutter eines Elternteils ist die Großmutter."
+    },
+    {
+      "id": "core.logic.e191",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "family",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Deine Schwester hat einen Sohn.\nWas ist er für dich?",
+      "options": [
+        "Dein Onkel",
+        "Dein Neffe",
+        "Dein Cousin",
+        "Dein Enkel"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Söhne der Geschwister sind Neffen, die Töchter Nichten."
+    },
+    {
+      "id": "core.logic.e192",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "family",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Was ist die Frau deines Bruders für dich?",
+      "options": [
+        "Deine Schwägerin",
+        "Deine Nichte",
+        "Deine Tante",
+        "Deine Stiefschwester"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ehepartner von Geschwistern heißen Schwager bzw. Schwägerin."
+    },
+    {
+      "id": "core.logic.e193",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "family",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Zwei Väter und zwei Söhne gehen angeln. Jeder fängt genau einen Fisch, zusammen sind es aber nur 3 Fische.\nWie viele Personen waren angeln?",
+      "answer": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "Es sind Großvater, Vater und Sohn: Der Vater ist zugleich Sohn, deshalb zwei Väter und zwei Söhne bei nur 3 Personen."
+    },
+    {
+      "id": "core.logic.e194",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "family",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Der Vater deiner Cousine ist der Bruder deiner Mutter.\nWas ist er für dich?",
+      "options": [
+        "Dein Neffe",
+        "Dein Opa",
+        "Dein Schwager",
+        "Dein Onkel"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Bruder eines Elternteils ist dein Onkel."
+    },
+    {
+      "id": "core.logic.e195",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Von A nach B führen 3 Wege. Du gehst hin und zurück, willst aber zurück einen anderen Weg nehmen.\nWie viele verschiedene Rundgänge gibt es?",
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "3 Möglichkeiten hin, dann noch 2 zurück: 3 · 2 = 6."
+    },
+    {
+      "id": "core.logic.e196",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie viele zweistellige Zahlen (10 bis 99) bestehen aus zwei gleichen Ziffern?",
+      "answer": {
+        "value": 9,
+        "tolerance": 0
+      },
+      "explanation": "11, 22, 33 bis 99 – das sind 9 Zahlen."
+    },
+    {
+      "id": "core.logic.e197",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Eine Fahne hat 2 Querstreifen. Zur Wahl stehen Rot, Weiß und Blau, beide Streifen müssen verschieden sein.\nWie viele verschiedene Fahnen sind möglich?",
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "Oben 3 Farben, unten noch 2: 3 · 2 = 6."
+    },
+    {
+      "id": "core.logic.e198",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Du hast 4 verschiedene Bücher und willst genau 3 davon in den Urlaub mitnehmen.\nWie viele verschiedene Auswahlen gibt es?",
+      "answer": {
+        "value": 4,
+        "tolerance": 0
+      },
+      "explanation": "Du entscheidest nur, welches der 4 Bücher zu Hause bleibt."
+    },
+    {
+      "id": "core.logic.e199",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "An einem K.-o.-Turnier nehmen 8 Spieler teil. In jeder Runde scheidet die Hälfte aus.\nWie viele Runden gibt es bis zum Sieger?",
+      "answer": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "Viertelfinale (8), Halbfinale (4) und Finale (2)."
+    },
+    {
+      "id": "core.logic.e200",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "3 Freundinnen schreiben sich zu Weihnachten: Jede schickt jeder anderen genau eine Karte.\nWie viele Karten werden verschickt?",
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "Jede der 3 verschickt 2 Karten."
+    },
+    {
+      "id": "core.logic.e201",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du würfelst einmal mit einem normalen Würfel.\nWie wahrscheinlich ist eine gerade Zahl?",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/6",
+        "2/3"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gerade sind 2, 4 und 6 – also 3 von 6 Seiten."
+    },
+    {
+      "id": "core.logic.e202",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du würfelst einmal mit einem normalen Würfel.\nWie wahrscheinlich ist eine Zahl, die größer als 4 ist?",
+      "options": [
+        "2/3",
+        "1/3",
+        "1/2",
+        "1/6"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nur 5 und 6 zählen: 2 von 6 Seiten, also 1/3."
+    },
+    {
+      "id": "core.logic.e203",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Ein Glücksrad hat 8 gleich große Felder, 2 davon sind Gewinnfelder.\nWie groß ist die Gewinnchance beim einmaligen Drehen?",
+      "options": [
+        "1/2",
+        "1/8",
+        "1/4",
+        "1/6"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "2 von 8 Feldern sind 1/4."
+    },
+    {
+      "id": "core.logic.e204",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "In einer Tüte sind 6 gelbe, 3 rote, 2 grüne und 1 weißes Bonbon. Du ziehst blind eins.\nWelche Farbe ziehst du am wahrscheinlichsten?",
+      "options": [
+        "Grün",
+        "Rot",
+        "Gelb",
+        "Weiß"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Von Gelb sind mit 6 Stück die meisten in der Tüte."
+    },
+    {
+      "id": "core.logic.e205",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "In einem Beutel liegen nur 5 weiße Kugeln. Du ziehst eine.\nWie wahrscheinlich ist es, dass sie schwarz ist?",
+      "options": [
+        "0 %",
+        "5 %",
+        "50 %",
+        "20 %"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ein unmögliches Ereignis hat die Wahrscheinlichkeit 0."
+    },
+    {
+      "id": "core.logic.e206",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du kennst die Antwort auf eine Quizfrage mit 4 Antworten nicht und rätst blind.\nWie groß ist die Chance, richtig zu liegen?",
+      "options": [
+        "4 %",
+        "50 %",
+        "40 %",
+        "25 %"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Eine von vier Antworten ist richtig, das sind 25 %."
+    },
+    {
+      "id": "core.logic.e207",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Auf 10 Zetteln stehen die Zahlen 1 bis 10. Du ziehst blind einen.\nWie wahrscheinlich ist eine Zahl, die durch 5 teilbar ist?",
+      "options": [
+        "1/2",
+        "1/5",
+        "3/10",
+        "1/10"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nur 5 und 10 sind durch 5 teilbar: 2 von 10, also 1/5."
+    },
+    {
+      "id": "core.logic.e208",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "strategy",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Beim Spiel „Drei gewinnt“ (3 × 3 Felder): Durch welches Feld laufen die meisten möglichen Dreierreihen?",
+      "options": [
+        "Ein Randfeld zwischen zwei Ecken",
+        "Das mittlere Feld",
+        "Ein Eckfeld",
+        "Alle Felder gleich viele"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Durch die Mitte gehen 4 Reihen, durch eine Ecke 3 und durch ein Randfeld nur 2."
+    },
+    {
+      "id": "core.logic.e209",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Eine Mutter stellt sich mit ihrem Baby auf dem Arm auf die Waage: 68 kg. Ohne Baby sind es 62 kg.\nWie viele Kilogramm wiegt das Baby?",
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "Die Differenz ist das Gewicht des Babys: 68 − 62 = 6."
+    },
+    {
+      "id": "core.logic.e210",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Eine Katze wiegt so viel wie 2 Kaninchen. Ein Kaninchen wiegt 3 kg.\nWie viele Kilogramm wiegt die Katze?",
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "2 Kaninchen zu je 3 kg sind 6 kg."
+    },
+    {
+      "id": "core.logic.e211",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Eine Fähre nimmt höchstens 4 Autos auf einmal mit. 10 Autos warten am Ufer.\nWie oft muss die Fähre mindestens mit Autos übersetzen?",
+      "answer": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "Zwei Fahrten schaffen nur 8 Autos, für die letzten 2 braucht es eine dritte."
+    },
+    {
+      "id": "core.logic.e212",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du hast einen leeren 5-Liter-Eimer, einen leeren 3-Liter-Eimer und einen Wasserhahn.\nWie bekommst du genau 2 Liter?",
+      "options": [
+        "5 l füllen und daraus den 3-l-Eimer voll gießen",
+        "5 l füllen und die Hälfte auskippen",
+        "Beide Eimer bis zum Rand füllen",
+        "3 l füllen und in den 5-l-Eimer gießen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Aus den 5 Litern passen 3 in den kleinen Eimer, im großen bleiben genau 2."
+    },
+    {
+      "id": "core.logic.e213",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Ein Bauer will Wolf, Ziege und Kohlkopf über einen Fluss bringen, im Boot ist nur für eines Platz. Unbeaufsichtigt frisst der Wolf die Ziege und die Ziege den Kohl.\nWas bringt er zuerst hinüber?",
+      "options": [
+        "Den Wolf",
+        "Den Kohlkopf",
+        "Das ist egal",
+        "Die Ziege"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Nur wenn die Ziege weg ist, bleiben zwei zurück (Wolf und Kohl), die sich nichts tun."
+    },
+    {
+      "id": "core.logic.e214",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Ein Krug enthält 2 Liter Limonade. In jedes Glas passen 250 Milliliter.\nWie viele Gläser kannst du ganz füllen?",
+      "answer": {
+        "value": 8,
+        "tolerance": 0
+      },
+      "explanation": "2.000 ml : 250 ml = 8."
+    },
+    {
+      "id": "core.logic.e215",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Auf einer Balkenwaage liegen links 2 gleiche Pakete und ein 100-g-Gewicht, rechts ein 500-g-Gewicht. Die Waage ist im Gleichgewicht.\nWie viele Gramm wiegt ein Paket?",
+      "answer": {
+        "value": 200,
+        "tolerance": 0
+      },
+      "explanation": "Die 2 Pakete wiegen 500 − 100 = 400 g, eines also 200 g."
+    },
+    {
+      "id": "core.logic.e216",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Ein Rechteck ist 5 cm lang und 3 cm breit.\nWie viele Quadratzentimeter groß ist seine Fläche?",
+      "answer": {
+        "value": 15,
+        "tolerance": 0
+      },
+      "explanation": "Fläche = Länge · Breite = 5 · 3."
+    },
+    {
+      "id": "core.logic.e217",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Alle drei Seiten eines Dreiecks sind 7 cm lang.\nWie viele Zentimeter beträgt sein Umfang?",
+      "answer": {
+        "value": 21,
+        "tolerance": 0
+      },
+      "explanation": "Der Umfang ist die Summe der Seiten: 3 · 7."
+    },
+    {
+      "id": "core.logic.e218",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Ein runder Tisch hat einen Durchmesser von 120 cm.\nWie viele Zentimeter sind es vom Mittelpunkt bis zum Rand?",
+      "answer": {
+        "value": 60,
+        "tolerance": 0
+      },
+      "explanation": "Der Radius ist halb so lang wie der Durchmesser."
+    },
+    {
+      "id": "core.logic.e219",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du schaust nach Osten und drehst dich genau um 180°.\nWohin schaust du jetzt?",
+      "options": [
+        "Nach Osten",
+        "Nach Norden",
+        "Nach Süden",
+        "Nach Westen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Eine halbe Drehung führt in die entgegengesetzte Richtung."
+    },
+    {
+      "id": "core.logic.e220",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du schaust genau nach Osten, dorthin, wo die Sonne aufgeht.\nWelche Himmelsrichtung liegt rechts von dir?",
+      "options": [
+        "Süden",
+        "Osten",
+        "Westen",
+        "Norden"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Im Uhrzeigersinn folgen Norden, Osten, Süden, Westen – rechts von Osten liegt also Süden."
+    },
+    {
+      "id": "core.logic.e221",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Du betrachtest einen Würfel, ohne Spiegel und ohne ihn zu bewegen.\nWie viele seiner Flächen kannst du höchstens gleichzeitig sehen?",
+      "answer": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "Von jedem Paar gegenüberliegender Flächen siehst du höchstens eine."
+    },
+    {
+      "id": "core.logic.e222",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du löst das Papieretikett von einer Konservendose, schneidest es gerade auf und legst es flach hin.\nWelche Form hat es?",
+      "options": [
+        "Rechteck",
+        "Dreieck",
+        "Trapez",
+        "Kreis"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Mantel eines Zylinders ergibt abgewickelt ein Rechteck."
+    },
+    {
+      "id": "core.logic.e223",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Du gehst 100 m nach Norden, dann 50 m nach Osten und dann 100 m nach Süden.\nWie viele Meter bist du vom Start entfernt (Luftlinie)?",
+      "answer": {
+        "value": 50,
+        "tolerance": 0
+      },
+      "explanation": "Norden und Süden heben sich auf, es bleiben 50 m nach Osten."
+    },
+    {
+      "id": "core.logic.e224",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du faltest ein quadratisches Blatt entlang einer Diagonale, also von Ecke zu Ecke.\nWelche Form entsteht?",
+      "options": [
+        "Ein Dreieck",
+        "Ein kleines Quadrat",
+        "Ein Rechteck",
+        "Ein Fünfeck"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Diagonale teilt das Quadrat in zwei deckungsgleiche Dreiecke."
+    },
+    {
+      "id": "core.logic.e225",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Welche Zahl wird zu 99, wenn du sie auf den Kopf stellst?",
+      "options": [
+        "88",
+        "66",
+        "96",
+        "69"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Eine gedrehte 6 wird zur 9, also wird aus 66 die 99."
+    },
+    {
+      "id": "core.logic.e226",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du stehst vor einem Spiegel und hebst deine rechte Hand.\nWelche Hand hebt dein Spiegelbild – aus seiner eigenen Sicht?",
+      "options": [
+        "Die rechte",
+        "Keine",
+        "Die linke",
+        "Beide"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Spiegel vertauscht vorne und hinten, deshalb wirkt das Spiegelbild wie ein Mensch, der die linke Hand hebt."
+    },
+    {
+      "id": "core.logic.e227",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "analogy",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Hand verhält sich zu Handschuh wie Fuß zu …?",
+      "options": [
+        "Schal",
+        "Schuh",
+        "Gürtel",
+        "Hut"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Handschuh bekleidet die Hand, der Schuh den Fuß."
+    },
+    {
+      "id": "core.logic.e228",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "analogy",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Vogel verhält sich zu Nest wie Biene zu …?",
+      "options": [
+        "Flügel",
+        "Blüte",
+        "Honig",
+        "Bienenstock"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Gesucht ist das Zuhause: Bienen leben im Bienenstock."
+    },
+    {
+      "id": "core.logic.e229",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "analogy",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Tag verhält sich zu Nacht wie heiß zu …?",
+      "options": [
+        "warm",
+        "Feuer",
+        "Sonne",
+        "kalt"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Tag und Nacht sind Gegensätze, ebenso heiß und kalt."
+    },
+    {
+      "id": "core.logic.e230",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "analogy",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Buch verhält sich zu lesen wie Lied zu …?",
+      "options": [
+        "malen",
+        "kochen",
+        "nähen",
+        "singen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ein Buch liest man, ein Lied singt man."
+    },
+    {
+      "id": "core.logic.e231",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "odd_one_out",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Was passt bei diesen Lebensmitteln nicht zu den anderen?",
+      "options": [
+        "Apfel",
+        "Karotte",
+        "Kirsche",
+        "Birne"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Karotte ist ein Wurzelgemüse, die anderen sind Baumfrüchte."
+    },
+    {
+      "id": "core.logic.e232",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "odd_one_out",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Welches Tier passt nicht zu den anderen?",
+      "options": [
+        "Katze",
+        "Hund",
+        "Forelle",
+        "Pferd"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Forelle ist ein Fisch, die anderen sind Säugetiere."
+    },
+    {
+      "id": "core.logic.e233",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "odd_one_out",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Welches Instrument passt nicht zu den anderen?",
+      "options": [
+        "Trompete",
+        "Geige",
+        "Cello",
+        "Gitarre"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Trompete ist ein Blasinstrument, die anderen haben Saiten."
+    },
+    {
+      "id": "core.logic.e234",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "odd_one_out",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Welche Stadt passt nicht zu den anderen?",
+      "options": [
+        "Hamburg",
+        "München",
+        "Paris",
+        "Köln"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Paris liegt in Frankreich, die anderen drei Städte in Deutschland."
+    },
+    {
+      "id": "core.logic.e235",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "trick",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Was wird beim Trocknen immer nasser?",
+      "options": [
+        "Ein Schwimmbad",
+        "Die Wäsche",
+        "Ein Handtuch",
+        "Die Sonne"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Während das Handtuch dich abtrocknet, saugt es selbst das Wasser auf."
+    },
+    {
+      "id": "core.logic.e236",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "trick",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Was hat einen Hals, aber keinen Kopf?",
+      "options": [
+        "Eine Giraffe",
+        "Eine Flasche",
+        "Eine Stecknadel",
+        "Ein Nagel"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Flasche hat einen Flaschenhals; Nagel und Stecknadel haben dagegen einen Kopf."
+    },
+    {
+      "id": "core.logic.e237",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "trick",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Marias Vater hat fünf Töchter. Vier heißen Nana, Nene, Nini und Nono.\nWie viele Buchstaben hat der Name der fünften Tochter?",
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "Die fünfte Tochter ist Maria selbst – nicht „Nunu“. Maria hat 5 Buchstaben."
+    },
+    {
+      "id": "core.logic.e238",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "trick",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du hast nur ein Streichholz und betrittst einen dunklen Raum mit Kerze, Öllampe und Kamin.\nWas zündest du zuerst an?",
+      "options": [
+        "Das Streichholz",
+        "Die Öllampe",
+        "Die Kerze",
+        "Den Kamin"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ohne brennendes Streichholz lässt sich nichts anderes anzünden."
+    },
+    {
+      "id": "core.logic.e239",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie viele Streichhölzer liegen in dieser Figur?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linecap='round'><line x1='31' y1='75' x2='69' y2='75'/><line x1='31' y1='125' x2='69' y2='125'/><line x1='81' y1='75' x2='119' y2='75'/><line x1='81' y1='125' x2='119' y2='125'/><line x1='131' y1='75' x2='169' y2='75'/><line x1='131' y1='125' x2='169' y2='125'/><line x1='25' y1='81' x2='25' y2='119'/><line x1='75' y1='81' x2='75' y2='119'/><line x1='125' y1='81' x2='125' y2='119'/><line x1='175' y1='81' x2='175' y2='119'/></g></svg>"
+      },
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "Drei Quadrate bräuchten einzeln 12 Hölzer; zwei werden geteilt, also sind es 10."
+    },
+    {
+      "id": "core.logic.e240",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "An wie vielen Stellen kreuzen sich die Linien in der Figur?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linecap='round'><line x1='20' y1='50' x2='180' y2='50'/><line x1='20' y1='100' x2='180' y2='100'/><line x1='20' y1='150' x2='180' y2='150'/><line x1='40' y1='20' x2='40' y2='180'/><line x1='80' y1='20' x2='80' y2='180'/><line x1='120' y1='20' x2='120' y2='180'/><line x1='160' y1='20' x2='160' y2='180'/></g></svg>"
+      },
+      "answer": {
+        "value": 12,
+        "tolerance": 0
+      },
+      "explanation": "Jede der 3 waagerechten Linien schneidet alle 4 senkrechten: 3 · 4 = 12."
+    },
+    {
+      "id": "core.logic.e241",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Wie viele kleine Quadrate fehlen der Treppe, damit daraus ein großes Quadrat mit 4 × 4 Feldern wird?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linecap='round'><rect x='20' y='140' width='40' height='40'/><rect x='60' y='140' width='40' height='40'/><rect x='60' y='100' width='40' height='40'/><rect x='100' y='140' width='40' height='40'/><rect x='100' y='100' width='40' height='40'/><rect x='100' y='60' width='40' height='40'/><rect x='140' y='140' width='40' height='40'/><rect x='140' y='100' width='40' height='40'/><rect x='140' y='60' width='40' height='40'/><rect x='140' y='20' width='40' height='40'/></g></svg>"
+      },
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "Die Treppe hat 1 + 2 + 3 + 4 = 10 Felder, das große Quadrat 16."
+    },
+    {
+      "id": "core.logic.e242",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Aus diesen Quadraten soll das Netz eines Würfels werden (zum Zusammenfalten).\nWie viele Quadrate fehlen noch?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linecap='round'><rect x='75' y='25' width='50' height='50'/><rect x='25' y='75' width='50' height='50'/><rect x='75' y='75' width='50' height='50'/><rect x='125' y='75' width='50' height='50'/><rect x='75' y='125' width='50' height='50'/></g></svg>"
+      },
+      "answer": {
+        "value": 1,
+        "tolerance": 0
+      },
+      "explanation": "Ein Würfel hat 6 Flächen, gezeichnet sind erst 5."
+    },
+    {
+      "id": "core.logic.e243",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Die Felder werden wie beim Lesen betrachtet (oben links, oben rechts, unten links, unten rechts).\nWohin zeigt der Pfeil im leeren vierten Feld?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linecap='round'><rect x='15' y='15' width='80' height='80'/><rect x='105' y='15' width='80' height='80'/><rect x='15' y='105' width='80' height='80'/><rect x='105' y='105' width='80' height='80'/><line x1='55' y1='77' x2='55' y2='33'/><line x1='55' y1='33' x2='43' y2='45'/><line x1='55' y1='33' x2='67' y2='45'/><line x1='123' y1='55' x2='167' y2='55'/><line x1='167' y1='55' x2='155' y2='67'/><line x1='167' y1='55' x2='155' y2='43'/><line x1='55' y1='123' x2='55' y2='167'/><line x1='55' y1='167' x2='67' y2='155'/><line x1='55' y1='167' x2='43' y2='155'/></g></svg>"
+      },
+      "options": [
+        "Nach oben",
+        "Nach links",
+        "Nach unten",
+        "Nach rechts"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Pfeil dreht sich jedes Mal um eine Vierteldrehung im Uhrzeigersinn: oben, rechts, unten, links."
+    },
+    {
+      "id": "core.logic.e244",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Betrachte die Felder wie beim Lesen (oben links, oben rechts, unten links, unten rechts).\nWie viele Punkte gehören in das leere vierte Feld?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linecap='round'><rect x='15' y='15' width='80' height='80'/><rect x='105' y='15' width='80' height='80'/><rect x='15' y='105' width='80' height='80'/><rect x='105' y='105' width='80' height='80'/><circle cx='33' cy='33' r='5'/><circle cx='123' cy='33' r='5'/><circle cx='145' cy='33' r='5'/><circle cx='167' cy='33' r='5'/><circle cx='33' cy='123' r='5'/><circle cx='55' cy='123' r='5'/><circle cx='77' cy='123' r='5'/><circle cx='33' cy='145' r='5'/><circle cx='55' cy='145' r='5'/></g></svg>"
+      },
+      "answer": {
+        "value": 7,
+        "tolerance": 0
+      },
+      "explanation": "Die Punktzahl wächst immer um 2: 1, 3, 5, 7."
+    },
+    {
+      "id": "core.logic.e245",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "family",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Ein Mann sagt: „Er ist der Sohn meiner Eltern, aber nicht mein Bruder.“\nVon wem spricht er?",
+      "options": [
+        "Von seinem Sohn",
+        "Von seinem Vater",
+        "Von seinem Cousin",
+        "Von sich selbst"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Söhne seiner Eltern sind seine Brüder – und er selbst."
+    },
+    {
+      "id": "core.logic.e246",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "trick",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Auf einem Ast sitzen 10 Spatzen. Ein Jäger schießt mit lautem Knall einen davon herunter.\nWie viele Spatzen sitzen danach noch auf dem Ast?",
+      "answer": {
+        "value": 0,
+        "tolerance": 0
+      },
+      "explanation": "Der Knall erschreckt alle anderen – sie fliegen sofort weg, also bleibt keiner sitzen."
+    },
+    {
+      "id": "core.logic.e247",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "liars",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Ein Mann lügt immer. Du fragst ihn: „Ist 2 + 2 gleich 4?“\nWas antwortet er?",
+      "options": [
+        "Ja",
+        "Vielleicht",
+        "Nein",
+        "Genau 4"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die wahre Antwort wäre Ja, ein Lügner muss also Nein sagen."
+    },
+    {
+      "id": "core.logic.e248",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "family",
+      "type": "number_input",
+      "timeLimitSec": 45,
+      "prompt": "Deine Mutter hat zwei Schwestern. Jede der Schwestern hat drei Kinder.\nWie viele Cousins und Cousinen hast du durch diese beiden Tanten?",
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "Die Kinder deiner Tanten sind deine Cousins und Cousinen: 2 · 3 = 6."
+    },
+    {
+      "id": "core.logic.e249",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Du stehst mittags in Deutschland mit dem Rücken zur Sonne und siehst deinen Schatten vor dir.\nIn welche Himmelsrichtung schaust du?",
+      "options": [
+        "Osten",
+        "Süden",
+        "Norden",
+        "Westen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Mittags steht die Sonne im Süden, dein Schatten fällt also nach Norden."
+    },
+    {
+      "id": "core.logic.e250",
+      "difficulty": "easy",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "single_choice",
+      "timeLimitSec": 45,
+      "prompt": "Welcher dieser Großbuchstaben sieht genauso aus, wenn man ihn um 180° dreht (auf den Kopf stellt)?",
+      "options": [
+        "L",
+        "E",
+        "N",
+        "T"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "N, gedreht um eine halbe Drehung, ergibt wieder ein N. E, T und L sehen danach anders aus."
+    },
+    {
+      "id": "core.logic.m102",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Welche Zahl setzt die Folge fort?\n1, 4, 10, 19, 31, ?",
+      "answer": {
+        "value": 46,
+        "tolerance": 0
+      },
+      "explanation": "Die Abstände sind 3, 6, 9, 12 – als Nächstes 15."
+    },
+    {
+      "id": "core.logic.m103",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Welche Zahl setzt die Folge fort?\n2, 6, 12, 20, 30, ?",
+      "answer": {
+        "value": 42,
+        "tolerance": 0
+      },
+      "explanation": "Die Abstände wachsen: 4, 6, 8, 10, dann 12."
+    },
+    {
+      "id": "core.logic.m105",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Welche Zahl setzt die Folge fort?\n4, 12, 10, 30, 28, 84, ?",
+      "answer": {
+        "value": 82,
+        "tolerance": 0
+      },
+      "explanation": "Abwechselnd mal 3 und minus 2: 84 − 2 = 82."
+    },
+    {
+      "id": "core.logic.m106",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Welche Zahl setzt die Folge fort?\n720, 360, 120, 30, ?",
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "Es wird durch 2, durch 3, durch 4 und dann durch 5 geteilt."
+    },
+    {
+      "id": "core.logic.m108",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Welche Zahl setzt die Folge fort?\n7, 8, 16, 17, 34, 35, ?",
+      "answer": {
+        "value": 70,
+        "tolerance": 0
+      },
+      "explanation": "Abwechselnd plus 1 und mal 2: 35 · 2 = 70."
+    },
+    {
+      "id": "core.logic.m109",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Welche Zahl setzt die Folge fort?\n1, 3, 4, 7, 11, 18, ?",
+      "answer": {
+        "value": 29,
+        "tolerance": 0
+      },
+      "explanation": "Jede Zahl ist die Summe der beiden vorherigen."
+    },
+    {
+      "id": "core.logic.m110",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Welcher Buchstabe setzt die Reihe fort?\nE, Z, D, V, F, S, ?",
+      "options": [
+        "A",
+        "N",
+        "T",
+        "S"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Es sind die Anfangsbuchstaben von Eins, Zwei, Drei, Vier, Fünf, Sechs – dann Sieben."
+    },
+    {
+      "id": "core.logic.m111",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Welcher Buchstabe setzt die Reihe fort?\nA, C, F, J, O, ?",
+      "options": [
+        "S",
+        "T",
+        "U",
+        "V"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Sprünge werden immer größer: +2, +3, +4, +5, dann +6."
+    },
+    {
+      "id": "core.logic.m112",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Welche Zahl setzt die Folge fort?\n100, 50, 52, 26, 28, 14, ?",
+      "answer": {
+        "value": 16,
+        "tolerance": 0
+      },
+      "explanation": "Abwechselnd wird halbiert und 2 addiert."
+    },
+    {
+      "id": "core.logic.m113",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Aus 48 Rosen und 18 Tulpen sollen lauter gleiche Sträuße entstehen, ohne dass Blumen übrig bleiben.\nWie viele Sträuße sind höchstens möglich?",
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "Gesucht ist der größte gemeinsame Teiler von 48 und 18: 6."
+    },
+    {
+      "id": "core.logic.m114",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Wie viele Vielfache von 7 gibt es zwischen 1 und 100?",
+      "answer": {
+        "value": 14,
+        "tolerance": 0
+      },
+      "explanation": "7 · 14 = 98 ist das letzte Vielfache unter 100."
+    },
+    {
+      "id": "core.logic.m115",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Drei aufeinanderfolgende Zahlen ergeben zusammen 72.\nWie groß ist die größte?",
+      "answer": {
+        "value": 25,
+        "tolerance": 0
+      },
+      "explanation": "Die mittlere ist 72 : 3 = 24, die größte also 25."
+    },
+    {
+      "id": "core.logic.m116",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Gesucht ist eine Zahl zwischen 40 und 50, die beim Teilen durch 7 den Rest 3 lässt.\nWie heißt sie?",
+      "answer": {
+        "value": 45,
+        "tolerance": 0
+      },
+      "explanation": "42 ist durch 7 teilbar, 42 + 3 = 45."
+    },
+    {
+      "id": "core.logic.m117",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Wie groß ist die Summe der ersten 10 ungeraden Zahlen (1, 3, 5, …)?",
+      "answer": {
+        "value": 100,
+        "tolerance": 0
+      },
+      "explanation": "Die ersten n ungeraden Zahlen ergeben immer n · n, hier 10 · 10."
+    },
+    {
+      "id": "core.logic.m118",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "An einer Haltestelle fährt Linie A alle 12 Minuten und Linie B alle 18 Minuten. Gerade fahren beide gleichzeitig ab.\nNach wie vielen Minuten passiert das wieder?",
+      "answer": {
+        "value": 36,
+        "tolerance": 0
+      },
+      "explanation": "36 ist das kleinste gemeinsame Vielfache von 12 und 18."
+    },
+    {
+      "id": "core.logic.m119",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Wie viele Quadratzahlen (1, 4, 9, …) sind kleiner als 200?",
+      "answer": {
+        "value": 14,
+        "tolerance": 0
+      },
+      "explanation": "14² = 196 passt noch, 15² = 225 nicht mehr."
+    },
+    {
+      "id": "core.logic.m120",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Eine zweistellige Zahl hat die Quersumme 9. Vertauscht man ihre Ziffern, ist die neue Zahl um 27 größer.\nWie heißt die ursprüngliche Zahl?",
+      "answer": {
+        "value": 36,
+        "tolerance": 0
+      },
+      "explanation": "36 und 63: Quersumme 9, Unterschied 27."
+    },
+    {
+      "id": "core.logic.m121",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Wie viele Primzahlen (nur durch 1 und sich selbst teilbar) liegen zwischen 20 und 40?",
+      "answer": {
+        "value": 4,
+        "tolerance": 0
+      },
+      "explanation": "Es sind 23, 29, 31 und 37."
+    },
+    {
+      "id": "core.logic.m122",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Zwei ganze Zahlen ergeben zusammen 30.\nWie groß kann ihr Produkt höchstens sein?",
+      "answer": {
+        "value": 225,
+        "tolerance": 0
+      },
+      "explanation": "Am größten ist es bei zwei gleichen Zahlen: 15 · 15."
+    },
+    {
+      "id": "core.logic.m123",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "4 gleich starke Pumpen leeren ein Becken in 6 Stunden.\nWie viele Stunden brauchen 3 dieser Pumpen?",
+      "answer": {
+        "value": 8,
+        "tolerance": 0
+      },
+      "explanation": "Die Arbeit entspricht 24 Pumpenstunden, und 24 : 3 = 8."
+    },
+    {
+      "id": "core.logic.m124",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Ein Auto fährt 2 Stunden lang 100 km/h und danach 1 Stunde lang 70 km/h.\nWie hoch ist die Durchschnittsgeschwindigkeit in km/h?",
+      "answer": {
+        "value": 90,
+        "tolerance": 0
+      },
+      "explanation": "270 km in 3 Stunden sind 90 km/h."
+    },
+    {
+      "id": "core.logic.m125",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Zwei Radfahrer sind 60 km voneinander entfernt und starten gleichzeitig aufeinander zu, mit 14 km/h und 16 km/h.\nNach wie vielen Stunden treffen sie sich?",
+      "answer": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "Der Abstand schrumpft pro Stunde um 30 km."
+    },
+    {
+      "id": "core.logic.m126",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Tom geht mit 4 km/h los. Eine Stunde später folgt ihm Mia auf dem Rad mit 12 km/h.\nNach wie vielen Minuten Fahrt hat Mia Tom eingeholt?",
+      "answer": {
+        "value": 30,
+        "tolerance": 0
+      },
+      "explanation": "4 km Vorsprung, Mia holt pro Stunde 8 km auf."
+    },
+    {
+      "id": "core.logic.m127",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Ein Zulauf füllt ein Becken in 10 Minuten, ein zweiter in 15 Minuten.\nWie viele Minuten dauert es mit beiden zusammen?",
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "Pro Minute fließt 1/10 + 1/15 = 1/6 des Beckens ein."
+    },
+    {
+      "id": "core.logic.m128",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Ein Auto verbraucht 6 Liter auf 100 km. Im Tank sind 48 Liter.\nWie viele Kilometer kommt es damit?",
+      "answer": {
+        "value": 800,
+        "tolerance": 0
+      },
+      "explanation": "48 : 6 = 8, also 8 mal 100 km."
+    },
+    {
+      "id": "core.logic.m129",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Ein Zug ist 150 m lang und fährt mit 30 m/s.\nWie viele Sekunden braucht er, um an einem Mast vollständig vorbeizufahren?",
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "Er muss nur seine eigene Länge zurücklegen."
+    },
+    {
+      "id": "core.logic.m130",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Anna tippt 40 Wörter pro Minute, Ben 60. Sie teilen sich einen Text mit 1000 Wörtern und tippen gleichzeitig.\nNach wie vielen Minuten sind sie bei idealer Aufteilung fertig?",
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "Zusammen schaffen sie 100 Wörter pro Minute."
+    },
+    {
+      "id": "core.logic.m131",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "mixture",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Du mischst 3 Liter Getränk mit 20 % Fruchtanteil mit 1 Liter Getränk mit 60 % Fruchtanteil.\nWie hoch ist der Fruchtanteil der Mischung?",
+      "options": [
+        "35 %",
+        "30 %",
+        "40 %",
+        "50 %"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "0,6 l + 0,6 l = 1,2 l Frucht in 4 l, also 30 %."
+    },
+    {
+      "id": "core.logic.m132",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "mixture",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Ein Händler mischt 1 kg Kaffee zu 8 € je kg mit 2 kg Kaffee zu 14 € je kg.\nWie viele Euro ist 1 kg der Mischung wert?",
+      "answer": {
+        "value": 12,
+        "tolerance": 0
+      },
+      "explanation": "36 € für 3 kg sind 12 € pro kg."
+    },
+    {
+      "id": "core.logic.m133",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "mixture",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "200 g Salzwasser enthalten 10 % Salz. Du lässt 100 g Wasser verdunsten.\nWie hoch ist der Salzanteil jetzt?",
+      "options": [
+        "20 %",
+        "15 %",
+        "19 %",
+        "30 %"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "20 g Salz bleiben, jetzt in 100 g Lösung."
+    },
+    {
+      "id": "core.logic.m134",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "mixture",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "4 Liter Saftschorle enthalten 25 % Saft.\nWie viele Liter reinen Saft musst du dazugießen, damit es 50 % Saft sind?",
+      "answer": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "1 l Saft + x in 4 l + x soll die Hälfte sein: x = 2."
+    },
+    {
+      "id": "core.logic.m135",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "mixture",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Zu 2 Litern mit 20 % Fruchtanteil gießt du Sirup mit 80 % Fruchtanteil.\nWie viele Liter Sirup brauchst du für eine Mischung mit 50 %?",
+      "answer": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "20 % und 80 % liegen gleich weit von 50 % entfernt – also gleiche Mengen."
+    },
+    {
+      "id": "core.logic.m136",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Ein Laden gibt 30 % Rabatt und an der Kasse noch 20 % auf den reduzierten Preis.\nWie hoch ist der Rabatt insgesamt?",
+      "options": [
+        "46 %",
+        "50 %",
+        "56 %",
+        "44 %"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "0,7 · 0,8 = 0,56, man zahlt also 56 %."
+    },
+    {
+      "id": "core.logic.m137",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Der Preis einer Ware steigt von 80 € auf 100 €.\nUm wie viel Prozent ist er gestiegen?",
+      "options": [
+        "20 %",
+        "40 %",
+        "25 %",
+        "80 %"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "20 € bezogen auf den alten Preis von 80 € sind ein Viertel."
+    },
+    {
+      "id": "core.logic.m138",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Nach einem Aufschlag von 20 % kostet eine Jacke 90 €.\nWie viele Euro kostete sie vorher?",
+      "answer": {
+        "value": 75,
+        "tolerance": 0
+      },
+      "explanation": "90 € sind 120 %, also 100 % = 90 : 1,2 = 75 €."
+    },
+    {
+      "id": "core.logic.m139",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Wie viel Prozent sind 40 % von 40 %?",
+      "options": [
+        "1,6 %",
+        "80 %",
+        "16 %",
+        "20 %"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "0,4 · 0,4 = 0,16."
+    },
+    {
+      "id": "core.logic.m140",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "In einer Klasse sind 60 % Mädchen. Die übrigen 12 Kinder sind Jungen.\nWie viele Kinder sind in der Klasse?",
+      "answer": {
+        "value": 30,
+        "tolerance": 0
+      },
+      "explanation": "12 Jungen sind 40 %, also sind 100 % = 30."
+    },
+    {
+      "id": "core.logic.m141",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Ein Kurs ist um 20 % gefallen.\nUm wie viel Prozent muss er steigen, um wieder den alten Wert zu erreichen?",
+      "options": [
+        "20 %",
+        "25 %",
+        "22 %",
+        "40 %"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Von 80 auf 100 fehlen 20, und 20 sind ein Viertel von 80."
+    },
+    {
+      "id": "core.logic.m142",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "growth",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "1000 € werden mit 10 % Zinsen pro Jahr angelegt, die Zinsen bleiben auf dem Konto.\nWie viele Euro sind es nach 2 Jahren?",
+      "answer": {
+        "value": 1210,
+        "tolerance": 0
+      },
+      "explanation": "Erst 1100 €, dann 10 % davon dazu: 1210 €."
+    },
+    {
+      "id": "core.logic.m143",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "growth",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Eine Bakterienkultur mit 5 Bakterien verdreifacht sich alle 2 Stunden.\nWie viele sind es nach 6 Stunden?",
+      "answer": {
+        "value": 135,
+        "tolerance": 0
+      },
+      "explanation": "Drei Verdreifachungen: 5 · 27 = 135."
+    },
+    {
+      "id": "core.logic.m144",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "growth",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Ein Ball erreicht nach jedem Aufprall nur noch die halbe Höhe. Er fällt aus 800 cm.\nWie viele cm hoch springt er nach dem 4. Aufprall?",
+      "answer": {
+        "value": 50,
+        "tolerance": 0
+      },
+      "explanation": "800 → 400 → 200 → 100 → 50."
+    },
+    {
+      "id": "core.logic.m145",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "growth",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Eine Person erzählt ein Gerücht 3 anderen. Jede neu Informierte erzählt es in der nächsten Runde wieder 3 Neuen.\nWie viele Menschen kennen es nach 4 Runden, die erste mitgezählt?",
+      "answer": {
+        "value": 121,
+        "tolerance": 0
+      },
+      "explanation": "1 + 3 + 9 + 27 + 81 = 121."
+    },
+    {
+      "id": "core.logic.m146",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "growth",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Du legst am 1. Tag 1 Cent zurück, am 2. Tag 2, am 3. Tag 4 und immer so weiter doppelt so viel.\nWie viele Cent hast du nach 10 Tagen insgesamt?",
+      "answer": {
+        "value": 1023,
+        "tolerance": 0
+      },
+      "explanation": "1 + 2 + 4 + … + 512 = 1024 − 1."
+    },
+    {
+      "id": "core.logic.m147",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Ein Vater ist 40, sein Sohn 10 Jahre alt.\nIn wie vielen Jahren ist der Vater genau doppelt so alt wie der Sohn?",
+      "answer": {
+        "value": 20,
+        "tolerance": 0
+      },
+      "explanation": "Mit 60 und 30 Jahren: 60 = 2 · 30."
+    },
+    {
+      "id": "core.logic.m148",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Anna ist doppelt so alt wie Bea, Cleo ist 4 Jahre jünger als Bea. Zusammen sind sie 36.\nWie alt ist Bea?",
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "4 · Bea − 4 = 36, also Bea = 10."
+    },
+    {
+      "id": "core.logic.m149",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Tom ist 19. Vor 4 Jahren war er dreimal so alt wie Ina.\nWie alt ist Ina heute?",
+      "answer": {
+        "value": 9,
+        "tolerance": 0
+      },
+      "explanation": "Vor 4 Jahren war Tom 15 und Ina 5."
+    },
+    {
+      "id": "core.logic.m150",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "In 6 Jahren wird Max dreimal so alt sein, wie er vor 6 Jahren war.\nWie alt ist Max heute?",
+      "answer": {
+        "value": 12,
+        "tolerance": 0
+      },
+      "explanation": "18 ist dreimal 6."
+    },
+    {
+      "id": "core.logic.m151",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Eine Mutter ist 24 Jahre älter als ihre Tochter und heute genau dreimal so alt.\nWie alt ist die Tochter?",
+      "answer": {
+        "value": 12,
+        "tolerance": 0
+      },
+      "explanation": "Die 24 Jahre Unterschied sind zweimal das Alter der Tochter."
+    },
+    {
+      "id": "core.logic.m152",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "5 Spielerinnen sind im Durchschnitt 20 Jahre alt. Mit der Trainerin beträgt der Durchschnitt 25 Jahre.\nWie alt ist die Trainerin?",
+      "answer": {
+        "value": 50,
+        "tolerance": 0
+      },
+      "explanation": "6 · 25 = 150 und 5 · 20 = 100."
+    },
+    {
+      "id": "core.logic.m153",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Peter ist 4 Jahre älter als Paul. In 5 Jahren sind sie zusammen 40.\nWie alt ist Paul heute?",
+      "answer": {
+        "value": 13,
+        "tolerance": 0
+      },
+      "explanation": "Heute sind sie zusammen 30: (30 − 4) : 2 = 13."
+    },
+    {
+      "id": "core.logic.m154",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Eine Uhr geht pro Stunde 3 Minuten nach. Um 8:00 Uhr wird sie richtig gestellt.\nWas zeigt sie, wenn es wirklich 18:00 Uhr ist?",
+      "options": [
+        "17:30 Uhr",
+        "18:30 Uhr",
+        "17:57 Uhr",
+        "17:27 Uhr"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In 10 Stunden verliert sie 30 Minuten."
+    },
+    {
+      "id": "core.logic.m155",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Welchen Winkel schließen die Zeiger einer Uhr um 2:20 Uhr ein?",
+      "options": [
+        "60°",
+        "45°",
+        "40°",
+        "50°"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Minutenzeiger bei 120°, Stundenzeiger bei 70°."
+    },
+    {
+      "id": "core.logic.m156",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Du schläfst um 22:40 Uhr ein und schläfst 7 Stunden und 35 Minuten.\nWann wachst du auf?",
+      "options": [
+        "5:15 Uhr",
+        "6:05 Uhr",
+        "7:15 Uhr",
+        "6:15 Uhr"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bis 5:40 Uhr sind es 7 Stunden, dazu 35 Minuten."
+    },
+    {
+      "id": "core.logic.m157",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Es ist Mitternacht (0:00 Uhr).\nWie spät ist es in 1000 Minuten?",
+      "options": [
+        "10:00 Uhr",
+        "16:00 Uhr",
+        "16:40 Uhr",
+        "17:20 Uhr"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "1000 Minuten sind 16 Stunden und 40 Minuten."
+    },
+    {
+      "id": "core.logic.m158",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Eine Digitaluhr läuft von 00:00 bis 23:59.\nWie oft am Tag zeigt sie bei Stunden und Minuten dieselbe Zahl (z. B. 12:12)?",
+      "answer": {
+        "value": 24,
+        "tolerance": 0
+      },
+      "explanation": "Für jede Stunde von 00 bis 23 genau einmal."
+    },
+    {
+      "id": "core.logic.m159",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Welchen kleineren Winkel schließen die Zeiger einer Uhr um 7:00 Uhr ein?",
+      "options": [
+        "210°",
+        "150°",
+        "120°",
+        "175°"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "5 Stundenschritte zu je 30° sind 150°."
+    },
+    {
+      "id": "core.logic.m160",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "calendar",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Der 1. Januar 2025 war ein Mittwoch.\nWelcher Wochentag war der 1. Januar 2026?",
+      "options": [
+        "Donnerstag",
+        "Mittwoch",
+        "Freitag",
+        "Dienstag"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "2025 hatte 365 Tage, also 52 Wochen und 1 Tag."
+    },
+    {
+      "id": "core.logic.m161",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "calendar",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Wie viele Tage liegen zwischen dem 10. Januar und dem 10. März 2025 (Differenz der Daten)?",
+      "answer": {
+        "value": 59,
+        "tolerance": 0
+      },
+      "explanation": "31 Tage bis zum 10. Februar, dann 28 bis zum 10. März."
+    },
+    {
+      "id": "core.logic.m162",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "calendar",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Der 17. eines Monats ist ein Samstag.\nWelcher Wochentag war der 1. dieses Monats?",
+      "options": [
+        "Donnerstag",
+        "Mittwoch",
+        "Freitag",
+        "Sonntag"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der 3. war auch ein Samstag, der 1. also zwei Tage davor."
+    },
+    {
+      "id": "core.logic.m163",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "calendar",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Wie viele Schaltjahre gibt es von 2001 bis 2100 (beide mitgezählt)?",
+      "answer": {
+        "value": 24,
+        "tolerance": 0
+      },
+      "explanation": "Jedes vierte Jahr sind es 25, aber 2100 ist keines."
+    },
+    {
+      "id": "core.logic.m164",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "symbols",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "🍎 + 🍌 = 7\n🍌 + 🍇 = 9\n🍎 + 🍇 = 8\nWelche Zahl ist 🍇?",
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "Alle drei Gleichungen ergeben 24, also alle Früchte 12; 12 − 7 = 5."
+    },
+    {
+      "id": "core.logic.m165",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "symbols",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "🐸 · 🐸 + 🐸 = 30\n🐸 ist eine positive Zahl. Welche?",
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "5 · 5 + 5 = 30."
+    },
+    {
+      "id": "core.logic.m166",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "symbols",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "🍓 + 🍓 · 🍓 = 12\n(Punkt vor Strich.) Welche positive Zahl ist 🍓?",
+      "answer": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "3 + 3 · 3 = 12."
+    },
+    {
+      "id": "core.logic.m167",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "symbols",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "▲ + ▲ + ■ = 17\n■ + ■ + ▲ = 19\nWelche Zahl ist ■?",
+      "answer": {
+        "value": 7,
+        "tolerance": 0
+      },
+      "explanation": "Zusammen ist ▲ + ■ = 12, also ■ = 19 − 12."
+    },
+    {
+      "id": "core.logic.m168",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "cryptarithm",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "AB + BA = 132\nA und B sind Ziffern, A ist um 2 größer als B.\nWelche zweistellige Zahl ist AB?",
+      "answer": {
+        "value": 75,
+        "tolerance": 0
+      },
+      "explanation": "A + B = 132 : 11 = 12, mit A − B = 2 also 7 und 5."
+    },
+    {
+      "id": "core.logic.m169",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "cryptarithm",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "AA + A = 96\nA steht für eine Ziffer, AA ist die zweistellige Zahl aus zwei A.\nWelche Ziffer ist A?",
+      "answer": {
+        "value": 8,
+        "tolerance": 0
+      },
+      "explanation": "88 + 8 = 96."
+    },
+    {
+      "id": "core.logic.m170",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "cryptarithm",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "ON + ON + ON + ON = GO\nGleiche Buchstaben sind gleiche Ziffern, verschiedene sind verschieden, keine Zahl beginnt mit 0.\nWelche zweistellige Zahl ist ON?",
+      "answer": {
+        "value": 23,
+        "tolerance": 0
+      },
+      "explanation": "23 · 4 = 92, also G = 9."
+    },
+    {
+      "id": "core.logic.m171",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "money",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "2 Kaffee und 1 Kuchen kosten 8,00 €. 1 Kaffee und 1 Kuchen kosten 5,50 €.\nWie viel kostet der Kuchen?",
+      "options": [
+        "2,50 €",
+        "3,50 €",
+        "2,00 €",
+        "3,00 €"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Unterschied ist 1 Kaffee (2,50 €), also Kuchen = 3,00 €."
+    },
+    {
+      "id": "core.logic.m172",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "money",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "In einer Kasse liegen 20 Münzen, nur 1-€- und 2-€-Stücke, zusammen 32 €.\nWie viele 2-€-Münzen sind es?",
+      "answer": {
+        "value": 12,
+        "tolerance": 0
+      },
+      "explanation": "Wären alle 1 €, hätte man 20 €; die fehlenden 12 € kommen von 2-€-Münzen."
+    },
+    {
+      "id": "core.logic.m173",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "money",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Tarif A kostet 10 € im Monat plus 5 Cent je Minute. Tarif B kostet pauschal 20 €.\nBei wie vielen Minuten kosten beide gleich viel?",
+      "answer": {
+        "value": 200,
+        "tolerance": 0
+      },
+      "explanation": "10 € Unterschied : 5 Cent = 200 Minuten."
+    },
+    {
+      "id": "core.logic.m174",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "In einem Beutel liegen 7 blaue und 3 rote Kugeln.\nWie viele Kugeln musst du blind herausnehmen, um ganz sicher mindestens eine rote zu haben?",
+      "answer": {
+        "value": 8,
+        "tolerance": 0
+      },
+      "explanation": "Im schlechtesten Fall ziehst du erst alle 7 blauen. Die 8. Kugel ist dann sicher rot."
+    },
+    {
+      "id": "core.logic.m175",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "In einer Liga spielen 4 Mannschaften. Jede spielt gegen jede andere zweimal: einmal zu Hause und einmal auswärts.\nWie viele Spiele sind das insgesamt?",
+      "answer": {
+        "value": 12,
+        "tolerance": 0
+      },
+      "explanation": "Jede der 4 Mannschaften hat 3 Heimspiele: 4 · 3 = 12."
+    },
+    {
+      "id": "core.logic.m176",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "strategy",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "5 Streichhölzer liegen auf dem Tisch. Ihr nehmt abwechselnd 1 oder 2 weg; wer das letzte nimmt, gewinnt. Du beginnst.\nWie viele Hölzer musst du nehmen, um sicher gewinnen zu können?",
+      "answer": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "Nimmst du 2, bleiben 3. Egal ob dein Gegenüber 1 oder 2 nimmt, du bekommst den Rest."
+    },
+    {
+      "id": "core.logic.m177",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Du schneidest von einem rechteckigen Blatt Papier mit einem geraden Schnitt eine Ecke ab (nicht durch eine andere Ecke).\nWie viele Ecken hat das große Stück jetzt?",
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "Eine Ecke verschwindet, dafür entstehen am Schnitt zwei neue: 4 − 1 + 2 = 5."
+    },
+    {
+      "id": "core.logic.m178",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "liars",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Welchen Satz kann jemand, der immer lügt, niemals sagen?",
+      "options": [
+        "„Ich lüge gerade.“",
+        "„Der Mond ist aus Käse.“",
+        "„Eis ist heiß.“",
+        "„Berlin liegt in Italien.“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Würde ein Lügner zugeben, dass er lügt, wäre das wahr – und das kann er nicht sagen."
+    },
+    {
+      "id": "core.logic.m179",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Wie viele Rechtecke (jeder Größe, Quadrate mitgezählt) enthält die gezeichnete Figur aus 4 Spalten und 2 Zeilen?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linecap='round'><line x1='20' y1='40' x2='180' y2='40'/><line x1='20' y1='100' x2='180' y2='100'/><line x1='20' y1='160' x2='180' y2='160'/><line x1='20' y1='40' x2='20' y2='160'/><line x1='60' y1='40' x2='60' y2='160'/><line x1='100' y1='40' x2='100' y2='160'/><line x1='140' y1='40' x2='140' y2='160'/><line x1='180' y1='40' x2='180' y2='160'/></g></svg>"
+      },
+      "answer": {
+        "value": 30,
+        "tolerance": 0
+      },
+      "explanation": "Ein Rechteck braucht 2 von 5 senkrechten und 2 von 3 waagerechten Linien: 10 · 3 = 30."
+    },
+    {
+      "id": "core.logic.m180",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Ein regelmäßiges Sechseck hat sechs gleiche Seiten und sechs gleiche Winkel.\nWie viel Grad hat jeder seiner Innenwinkel?",
+      "answer": {
+        "value": 120,
+        "tolerance": 0
+      },
+      "explanation": "Ein Sechseck lässt sich in 4 Dreiecke zerlegen: 4 · 180° = 720°, geteilt durch 6 Ecken sind 120°."
+    },
+    {
+      "id": "core.logic.m181",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Wie viele Dreiecke (jeder Größe) enthält die Figur?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linecap='round'><line x1='72' y1='70' x2='128' y2='70'/><line x1='44' y1='120' x2='156' y2='120'/><line x1='16' y1='170' x2='184' y2='170'/><line x1='100' y1='20' x2='184' y2='170'/><line x1='72' y1='70' x2='128' y2='170'/><line x1='44' y1='120' x2='72' y2='170'/><line x1='100' y1='20' x2='16' y2='170'/><line x1='128' y1='70' x2='72' y2='170'/><line x1='156' y1='120' x2='128' y2='170'/></g></svg>"
+      },
+      "answer": {
+        "value": 13,
+        "tolerance": 0
+      },
+      "explanation": "9 kleine, 3 mittlere (aus je 4 kleinen) und 1 großes Dreieck."
+    },
+    {
+      "id": "core.logic.m182",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Aus wie vielen Streichhölzern besteht dieses Gitter?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linecap='round'><line x1='31' y1='25' x2='69' y2='25'/><line x1='31' y1='75' x2='69' y2='75'/><line x1='31' y1='125' x2='69' y2='125'/><line x1='31' y1='175' x2='69' y2='175'/><line x1='81' y1='25' x2='119' y2='25'/><line x1='81' y1='75' x2='119' y2='75'/><line x1='81' y1='125' x2='119' y2='125'/><line x1='81' y1='175' x2='119' y2='175'/><line x1='131' y1='25' x2='169' y2='25'/><line x1='131' y1='75' x2='169' y2='75'/><line x1='131' y1='125' x2='169' y2='125'/><line x1='131' y1='175' x2='169' y2='175'/><line x1='25' y1='31' x2='25' y2='69'/><line x1='25' y1='81' x2='25' y2='119'/><line x1='25' y1='131' x2='25' y2='169'/><line x1='75' y1='31' x2='75' y2='69'/><line x1='75' y1='81' x2='75' y2='119'/><line x1='75' y1='131' x2='75' y2='169'/><line x1='125' y1='31' x2='125' y2='69'/><line x1='125' y1='81' x2='125' y2='119'/><line x1='125' y1='131' x2='125' y2='169'/><line x1='175' y1='31' x2='175' y2='69'/><line x1='175' y1='81' x2='175' y2='119'/><line x1='175' y1='131' x2='175' y2='169'/></g></svg>"
+      },
+      "answer": {
+        "value": 24,
+        "tolerance": 0
+      },
+      "explanation": "Es gibt 4 waagerechte und 4 senkrechte Reihen mit je 3 Hölzern: 8 · 3 = 24."
+    },
+    {
+      "id": "core.logic.m183",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Wie viele Dreiecke (jeder Größe) enthält die Figur?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linecap='round'><line x1='20' y1='20' x2='180' y2='20'/><line x1='20' y1='180' x2='180' y2='180'/><line x1='20' y1='20' x2='20' y2='180'/><line x1='180' y1='20' x2='180' y2='180'/><line x1='100' y1='20' x2='100' y2='180'/><line x1='20' y1='100' x2='180' y2='100'/><line x1='20' y1='20' x2='180' y2='180'/><line x1='180' y1='20' x2='20' y2='180'/></g></svg>"
+      },
+      "answer": {
+        "value": 16,
+        "tolerance": 0
+      },
+      "explanation": "8 kleine Dreiecke, 4 aus zwei kleinen an den Seiten und 4 große, die je ein halbes Quadrat füllen: 16."
+    },
+    {
+      "id": "core.logic.m184",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Dieses Netz wird zu einem Würfel gefaltet.\nWelches Zeichen liegt dann dem Kreis gegenüber?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linecap='round'><rect x='20' y='30' width='40' height='40'/><rect x='60' y='30' width='40' height='40'/><rect x='60' y='70' width='40' height='40'/><rect x='100' y='70' width='40' height='40'/><rect x='100' y='110' width='40' height='40'/><rect x='140' y='110' width='40' height='40'/><circle cx='40' cy='50' r='10'/><path d='M80 39 L91 59 L69 59 Z'/><line x1='70' y1='80' x2='90' y2='100'/><line x1='90' y1='80' x2='70' y2='100'/><rect x='111' y='81' width='18' height='18'/><line x1='109' y1='130' x2='131' y2='130'/><line x1='152' y1='120' x2='152' y2='140'/><line x1='168' y1='120' x2='168' y2='140'/></g></svg>"
+      },
+      "options": [
+        "Quadrat",
+        "Kreuz",
+        "Strich",
+        "Dreieck"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Rollst du den Würfel in Gedanken vom Kreis aus über das Netz, liegt nach drei Schritten das Quadrat unten – und der Kreis genau oben."
+    },
+    {
+      "id": "core.logic.m185",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Ida, Jan, Kim, Lu und Mo sitzen nebeneinander im Kino. Ida sitzt genau in der Mitte. Jan sitzt ganz links. Kim sitzt direkt neben Jan. Lu sitzt nicht neben Ida.\nWer sitzt direkt rechts neben Ida?",
+      "options": [
+        "Lu",
+        "Mo",
+        "Jan",
+        "Kim"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Plätze sind Jan, Kim, Ida. Lu darf nicht neben Ida, also sitzt Lu ganz rechts und Mo rechts neben Ida."
+    },
+    {
+      "id": "core.logic.m186",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Vier Personen A, B, C und D sitzen an einem runden Tisch mit vier Plätzen. A sitzt direkt links von B. C sitzt nicht neben B.\nWer sitzt B gegenüber?",
+      "options": [
+        "C",
+        "A",
+        "Niemand",
+        "D"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Neben B sitzen A und, weil C nicht neben B darf, D. Also sitzt C gegenüber."
+    },
+    {
+      "id": "core.logic.m187",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Fünf Bücher liegen in einem Stapel. Atlas liegt direkt unter dem Roman. Das Lexikon liegt ganz unten. Der Comic liegt ganz oben. Der Krimi liegt nicht direkt unter dem Comic.\nWelches Buch liegt in der Mitte?",
+      "options": [
+        "Der Atlas",
+        "Der Krimi",
+        "Der Comic",
+        "Der Roman"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Von oben: Comic, Roman, Atlas, Krimi, Lexikon. Der Krimi darf nicht an Platz 2, also steht das Paar Roman-Atlas dort."
+    },
+    {
+      "id": "core.logic.m188",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Fünf Autos parken nebeneinander. Das rote steht links vom blauen, aber rechts vom grünen. Das gelbe steht ganz rechts. Das weiße steht direkt zwischen dem roten und dem blauen.\nWelches Auto steht ganz links?",
+      "options": [
+        "Das weiße",
+        "Das grüne",
+        "Das blaue",
+        "Das rote"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Reihenfolge ist grün, rot, weiß, blau, gelb."
+    },
+    {
+      "id": "core.logic.m189",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Fünf Läufer erreichen nacheinander das Ziel. Uwe ist vor Vera, aber hinter Wim. Xia kommt direkt nach Vera an. Yan wird Erster.\nWer wird Vierter?",
+      "options": [
+        "Wim",
+        "Vera",
+        "Uwe",
+        "Xia"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Yan ist Erster, dann folgen Wim, Uwe, Vera und direkt danach Xia. Also wird Vera Vierte."
+    },
+    {
+      "id": "core.logic.m190",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Bei einem Rennen kommst du als 7. ins Ziel. Es kamen genau doppelt so viele Läufer hinter dir an wie vor dir.\nWie viele Läufer waren insgesamt im Ziel?",
+      "answer": {
+        "value": 19,
+        "tolerance": 0
+      },
+      "explanation": "Vor dir waren 6, hinter dir also 12. Mit dir sind es 6 + 1 + 12 = 19."
+    },
+    {
+      "id": "core.logic.m191",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Vier Geschwister: Ole ist jünger als Pia. Quin ist älter als Ole, aber jünger als Rosa. Pia ist älter als Rosa.\nWer ist das Zweitälteste?",
+      "options": [
+        "Rosa",
+        "Pia",
+        "Ole",
+        "Quin"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Von alt nach jung: Pia, Rosa, Quin, Ole."
+    },
+    {
+      "id": "core.logic.m192",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "In einer Schlange steht Tom an 5. Stelle von vorn und Lia an 8. Stelle von hinten. Zwischen ihnen stehen 3 Personen, und Tom steht vor Lia.\nWie viele Personen sind in der Schlange?",
+      "answer": {
+        "value": 16,
+        "tolerance": 0
+      },
+      "explanation": "Lia steht an Position 5 + 3 + 1 = 9. Hinter ihr stehen noch 7 Personen: 9 + 7 = 16."
+    },
+    {
+      "id": "core.logic.m193",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Auf einem Regal stehen nebeneinander: Vase, Buch, Uhr und Bild. Die Uhr steht nicht am Rand. Die Vase steht links vom Buch. Das Bild steht ganz rechts. Das Buch steht direkt neben dem Bild.\nWas steht ganz links?",
+      "options": [
+        "Die Uhr",
+        "Das Buch",
+        "Die Vase",
+        "Das Bild"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bild rechts, Buch daneben. Die Uhr darf nicht an den Rand, also Vase ganz links, Uhr an zweiter Stelle."
+    },
+    {
+      "id": "core.logic.m194",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Ari, Ben und Cleo spielen Geige, Flöte und Trommel – jeder ein anderes Instrument. Ari spielt weder Geige noch Trommel. Ben spielt nicht Trommel.\nWer spielt Geige?",
+      "options": [
+        "Das ist nicht eindeutig",
+        "Cleo",
+        "Ari",
+        "Ben"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ari bleibt nur die Flöte. Ben spielt nicht Trommel, also Geige – und Cleo trommelt."
+    },
+    {
+      "id": "core.logic.m195",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Anna, Ben, Clara oder David – genau eines der Kinder hat die Vase zerbrochen. Wenn Anna es war, dann war Ben dabei. Ben war aber den ganzen Tag weg und Clara bei der Oma.\nWer hat die Vase zerbrochen?",
+      "options": [
+        "Anna",
+        "Clara",
+        "Ben",
+        "David"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ben und Clara waren nicht da. Da Ben nicht dabei war, kann es auch Anna nicht gewesen sein. Bleibt David."
+    },
+    {
+      "id": "core.logic.m196",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "In einer Klasse mit 30 Kindern spielen 18 Fußball, 15 Handball und 5 keines von beidem.\nWie viele Kinder spielen beides?",
+      "answer": {
+        "value": 8,
+        "tolerance": 0
+      },
+      "explanation": "Mindestens eines spielen 30 − 5 = 25. 18 + 15 = 33, die 8 doppelt gezählten spielen beides."
+    },
+    {
+      "id": "core.logic.m197",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Von 40 Gästen mögen 25 Kaffee, 22 Tee und 10 beides.\nWie viele Gäste mögen keines von beiden?",
+      "answer": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "Mindestens eines mögen 25 + 22 − 10 = 37, also bleiben 3 Gäste."
+    },
+    {
+      "id": "core.logic.m198",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "In einem Dorf gilt: Jeder Bäcker steht früh auf. Wer früh aufsteht, geht früh ins Bett. Karl geht nicht früh ins Bett.\nWas folgt sicher?",
+      "options": [
+        "Karl ist kein Bäcker.",
+        "Karl steht früh auf.",
+        "Karl ist Bäcker.",
+        "Alle Frühaufsteher sind Bäcker."
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wäre Karl Bäcker, stünde er früh auf und ginge früh ins Bett. Also ist er keiner."
+    },
+    {
+      "id": "core.logic.m199",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Kein Pianist in diesem Orchester raucht. Einige Orchestermitglieder rauchen.\nWas folgt sicher?",
+      "options": [
+        "Alle Raucher spielen Geige.",
+        "Es gibt keine Pianisten im Orchester.",
+        "Alle Nichtraucher sind Pianisten.",
+        "Nicht alle Orchestermitglieder sind Pianisten."
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Wer raucht, kann kein Pianist sein – also gibt es im Orchester Mitglieder, die keine Pianisten sind."
+    },
+    {
+      "id": "core.logic.m200",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Mara, Nico, Ole und Pam wohnen in Berlin, Hamburg, Köln und München (jede Stadt einmal). Mara wohnt in Köln oder München. Nico wohnt in Hamburg. Ole wohnt nicht in München und nicht in Köln. Pam wohnt nicht in Köln.\nWo wohnt Pam?",
+      "options": [
+        "In Hamburg",
+        "In Köln",
+        "In München",
+        "In Berlin"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ole wohnt in Berlin, Nico in Hamburg. Pam darf nicht nach Köln, also wohnt Mara in Köln und Pam in München."
+    },
+    {
+      "id": "core.logic.m201",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "In einer Urne liegen 8 rote, 6 blaue und 4 grüne Kugeln.\nWie viele musst du blind ziehen, um sicher mindestens 3 Kugeln derselben Farbe zu haben?",
+      "answer": {
+        "value": 7,
+        "tolerance": 0
+      },
+      "explanation": "Mit 6 Kugeln könnten es je 2 pro Farbe sein. Die 7. Kugel macht eine Farbe dreimal."
+    },
+    {
+      "id": "core.logic.m202",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Der Dieb ist entweder der Gärtner oder der Butler. Wenn es der Butler war, brannte im Flur Licht. Im Flur brannte aber kein Licht.\nWer war es?",
+      "options": [
+        "Beide zusammen",
+        "Der Butler",
+        "Der Gärtner",
+        "Das bleibt offen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ohne Licht kann es nicht der Butler gewesen sein, also bleibt nur der Gärtner."
+    },
+    {
+      "id": "core.logic.m203",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Eine Zahl hat zwei Ziffern. Die Zehnerziffer ist um 3 größer als die Einerziffer. Die Quersumme ist 11.\nWie heißt die Zahl?",
+      "answer": {
+        "value": 74,
+        "tolerance": 0
+      },
+      "explanation": "Zwei Ziffern mit Summe 11 und Differenz 3 sind 7 und 4."
+    },
+    {
+      "id": "core.logic.m204",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Ein Code hat drei Ziffern. Die erste ist doppelt so groß wie die zweite, die dritte ist um 4 größer als die zweite, und die Summe aller drei ist 16.\nWie lautet der Code?",
+      "answer": {
+        "value": 637,
+        "tolerance": 0
+      },
+      "explanation": "Mit der zweiten Ziffer x gilt 2x + x + (x + 4) = 16, also x = 3: Code 637."
+    },
+    {
+      "id": "core.logic.m205",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "liars",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Jede Person lügt entweder immer oder sagt immer die Wahrheit.\nA sagt: „Wir sind beide Lügner.“\nWas sind A und B?",
+      "options": [
+        "Beide sagen die Wahrheit",
+        "A sagt die Wahrheit, B lügt",
+        "Beide lügen",
+        "A lügt, B sagt die Wahrheit"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ein Wahrheitssager könnte das nie sagen, also lügt A. Dann ist die Aussage falsch, also sagt B die Wahrheit."
+    },
+    {
+      "id": "core.logic.m206",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "liars",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Genau eine von drei Personen hat den Keks gegessen.\nPia: „Ich war es nicht.“\nQuentin: „Pia war es.“\nRita: „Quentin war es nicht.“\nNur eine Aussage ist wahr. Wer war es?",
+      "options": [
+        "Quentin",
+        "Pia",
+        "Rita",
+        "Das ist nicht eindeutig"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nur wenn Quentin der Dieb ist, ist genau eine Aussage (Pias) wahr."
+    },
+    {
+      "id": "core.logic.m207",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "liars",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Von drei Zeugen sagen genau zwei die Wahrheit.\nA: „Der Täter trug eine Mütze.“\nB: „Der Täter trug keine Brille.“\nC: „Der Täter trug eine Mütze oder eine Brille.“\nWas trug der Täter?",
+      "options": [
+        "Nur eine Brille",
+        "Weder Mütze noch Brille",
+        "Mütze und Brille",
+        "Nur eine Mütze"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bei Mütze und Brille sind genau A und C wahr. Bei nur Mütze wären alle drei wahr, ohne Mütze höchstens eine."
+    },
+    {
+      "id": "core.logic.m208",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "liars",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Jede Person lügt entweder immer oder sagt immer die Wahrheit.\nA sagt: „B und C sagen beide die Wahrheit.“\nB sagt: „A lügt.“\nC sagt: „B lügt.“\nWer sagt die Wahrheit?",
+      "options": [
+        "Nur B",
+        "Keiner",
+        "Nur A",
+        "B und C"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "B und C widersprechen sich, also sind nicht beide ehrlich und A lügt. Damit sagt B die Wahrheit und C lügt."
+    },
+    {
+      "id": "core.logic.m209",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "liars",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Auf einer Insel sagen Ritter immer die Wahrheit, Schurken lügen immer. Du triffst zwei Bewohner. Einer sagt: „Mindestens einer von uns beiden ist ein Schurke.“\nWas sind die beiden?",
+      "options": [
+        "Der Sprecher ist Schurke, der andere Ritter",
+        "Der Sprecher ist Ritter, der andere Schurke",
+        "Beide sind Ritter",
+        "Beide sind Schurken"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ein Schurke könnte das nicht sagen, denn dann wäre es wahr. Also ist der Sprecher ein Ritter und der andere ein Schurke."
+    },
+    {
+      "id": "core.logic.m210",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Aus 8 Personen wird ein Team aus genau 2 Personen gebildet (Reihenfolge egal).\nWie viele verschiedene Teams sind möglich?",
+      "answer": {
+        "value": 28,
+        "tolerance": 0
+      },
+      "explanation": "8 · 7 = 56 geordnete Paare, jedes Team zählt darin doppelt: 56 : 2 = 28."
+    },
+    {
+      "id": "core.logic.m211",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Auf wie viele verschiedene Arten kann man die Buchstaben des Wortes „ESSEN“ anordnen? (Das Wort selbst zählt mit.)",
+      "answer": {
+        "value": 30,
+        "tolerance": 0
+      },
+      "explanation": "5 Buchstaben haben 120 Reihenfolgen. Das doppelte E und das doppelte S halbieren die Zahl jeweils: 120 : 2 : 2 = 30."
+    },
+    {
+      "id": "core.logic.m212",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Wie viele dreistellige Zahlen kann man aus den Ziffern 0, 1, 2 und 3 bilden, wenn jede Ziffer höchstens einmal vorkommt?",
+      "answer": {
+        "value": 18,
+        "tolerance": 0
+      },
+      "explanation": "Vorn steht 1, 2 oder 3 (3 Möglichkeiten), dann 3 und dann 2: 3 · 3 · 2 = 18."
+    },
+    {
+      "id": "core.logic.m213",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Fünf Personen stellen sich in eine Reihe, zwei bestimmte von ihnen wollen unbedingt nebeneinanderstehen.\nWie viele Reihenfolgen sind möglich?",
+      "answer": {
+        "value": 48,
+        "tolerance": 0
+      },
+      "explanation": "Das Paar zählt als ein Block: 4! = 24 Reihen, mal 2 Anordnungen innerhalb des Paares."
+    },
+    {
+      "id": "core.logic.m214",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Beim Ligawettbewerb spielt jede Mannschaft genau einmal gegen jede andere. Es gibt 45 Spiele.\nWie viele Mannschaften nehmen teil?",
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "Bei n Mannschaften sind es n · (n − 1) : 2 Spiele; 10 · 9 : 2 = 45."
+    },
+    {
+      "id": "core.logic.m215",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Wie viele Zahlen zwischen 100 und 999 lesen sich vorwärts wie rückwärts (z. B. 121)?",
+      "answer": {
+        "value": 90,
+        "tolerance": 0
+      },
+      "explanation": "Die erste Ziffer (9 Möglichkeiten) bestimmt die letzte, die mittlere ist frei (10): 9 · 10 = 90."
+    },
+    {
+      "id": "core.logic.m216",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "In einem Rechteckgitter aus Straßen willst du 3 Blocks nach Osten und 2 Blocks nach Norden, ohne Umwege.\nWie viele verschiedene Wege gibt es?",
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "Von 5 Schritten wählst du die 2 Nord-Schritte: 5 · 4 : 2 = 10."
+    },
+    {
+      "id": "core.logic.m217",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Ein Zahlenschloss hat 4 Rädchen mit je den Ziffern 0 bis 9. Du probierst pro Sekunde eine Kombination.\nWie lange dauert es höchstens, alle durchzuprobieren?",
+      "options": [
+        "Knapp 1 Stunde",
+        "Knapp 3 Stunden",
+        "Gut 1 Tag",
+        "Rund 17 Minuten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Es gibt 10.000 Kombinationen, also 10.000 Sekunden ≈ 2 Stunden 47 Minuten."
+    },
+    {
+      "id": "core.logic.m218",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Du wirfst zweimal eine faire Münze.\nWie wahrscheinlich ist mindestens einmal „Zahl“?",
+      "options": [
+        "1/4",
+        "3/4",
+        "2/3",
+        "1/2"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nur bei zweimal Kopf (1/4) kommt keine Zahl vor; der Rest sind 3/4."
+    },
+    {
+      "id": "core.logic.m219",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Du wirfst zwei normale Würfel.\nWie wahrscheinlich ist ein Pasch (beide gleich)?",
+      "options": [
+        "1/6",
+        "1/36",
+        "1/12",
+        "1/3"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Von 36 Ergebnissen sind 6 ein Pasch."
+    },
+    {
+      "id": "core.logic.m220",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "In einem Topf liegen 4 Lose, 2 davon gewinnen. Du ziehst 2 Lose auf einmal.\nWie wahrscheinlich ist mindestens ein Gewinn dabei?",
+      "options": [
+        "3/4",
+        "2/3",
+        "5/6",
+        "1/2"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Von 6 möglichen Lospaaren enthält nur eines zwei Nieten."
+    },
+    {
+      "id": "core.logic.m221",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Drei Freunde losen mit drei Zetteln: einer trägt ein Kreuz. Nacheinander zieht jeder einen Zettel ohne Zurücklegen.\nWer hat die größte Chance auf das Kreuz?",
+      "options": [
+        "Wer zuletzt zieht",
+        "Wer zuerst zieht",
+        "Alle haben die gleiche",
+        "Wer als Zweiter zieht"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Jeder Platz im Ziehen hat dieselbe Chance von 1/3."
+    },
+    {
+      "id": "core.logic.m222",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "In einer Familie mit 3 Kindern sind Jungen und Mädchen gleich wahrscheinlich.\nWie wahrscheinlich sind alle 3 Kinder gleichen Geschlechts?",
+      "options": [
+        "1/8",
+        "1/2",
+        "1/3",
+        "1/4"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Von 8 gleich wahrscheinlichen Abfolgen sind nur „3 Jungen“ und „3 Mädchen“ gleichgeschlechtlich."
+    },
+    {
+      "id": "core.logic.m223",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Du wählst zufällig eine der Zahlen von 1 bis 20.\nWie wahrscheinlich ist eine Primzahl?",
+      "options": [
+        "1/4",
+        "1/2",
+        "2/5",
+        "3/10"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Primzahlen bis 20: 2, 3, 5, 7, 11, 13, 17, 19 – 8 von 20."
+    },
+    {
+      "id": "core.logic.m224",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "In Beutel A sind 2 rote und 2 blaue Kugeln, in Beutel B 1 rote und 3 blaue. Du wählst zufällig einen Beutel und ziehst eine Kugel.\nWie wahrscheinlich ist sie rot?",
+      "options": [
+        "3/8",
+        "1/4",
+        "3/4",
+        "1/2"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Mittelwert der beiden Anteile: (1/2 + 1/4) : 2 = 3/8."
+    },
+    {
+      "id": "core.logic.m225",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Ein Schütze trifft bei jedem Schuss mit 50 %. Er schießt 3-mal.\nWie wahrscheinlich trifft er mindestens einmal?",
+      "options": [
+        "50 %",
+        "87,5 %",
+        "75 %",
+        "100 %"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Dreimal daneben hat 1/8 Wahrscheinlichkeit, also 7/8 = 87,5 %."
+    },
+    {
+      "id": "core.logic.m226",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "strategy",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "21 Streichhölzer liegen auf dem Tisch. Ihr nehmt abwechselnd 1, 2 oder 3; wer das letzte nimmt, gewinnt. Du beginnst.\nWie viele musst du zuerst nehmen, um sicher gewinnen zu können?",
+      "answer": {
+        "value": 1,
+        "tolerance": 0
+      },
+      "explanation": "Nimm so, dass ein Vielfaches von 4 übrig bleibt: 21 − 1 = 20. Danach ergänzt du jeden Zug des Gegners auf 4."
+    },
+    {
+      "id": "core.logic.m227",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "strategy",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Zwei Spieler zählen abwechselnd hoch: Jeder darf 1 oder 2 weiterzählen, ausgehend von 0. Wer die 10 sagt, gewinnt.\nWelche Zahl musst du als Erster nennen, um sicher gewinnen zu können?",
+      "answer": {
+        "value": 1,
+        "tolerance": 0
+      },
+      "explanation": "Die sicheren Zahlen liegen im Abstand 3: 1, 4, 7, 10."
+    },
+    {
+      "id": "core.logic.m228",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "strategy",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Du darfst eine Zahl von 1 bis 100 erraten und erfährst nach jedem Versuch nur „höher“, „tiefer“ oder „richtig“.\nWie viele Versuche reichen bei bester Strategie auch im schlechtesten Fall?",
+      "answer": {
+        "value": 7,
+        "tolerance": 0
+      },
+      "explanation": "Halbierst du jedes Mal den Bereich, reichen 7 Fragen, denn 2⁷ − 1 = 127 ≥ 100."
+    },
+    {
+      "id": "core.logic.m229",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Vater und zwei Kinder wollen über einen Fluss. Das Boot trägt 100 kg, der Vater wiegt 100 kg, die Kinder je 50 kg. Jedes kann rudern.\nWie viele Überfahrten (hin und zurück zählen einzeln) braucht es mindestens?",
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "Kinder rüber, eines zurück, Vater rüber, das andere Kind zurück, beide Kinder rüber."
+    },
+    {
+      "id": "core.logic.m230",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Du hast einen vollen 8-Liter-Krug und leere Krüge für 5 und 3 Liter. Ohne Messmarken willst du die 8 Liter in zweimal 4 Liter teilen.\nWie viele Umfüllvorgänge braucht man mindestens?",
+      "options": [
+        "7",
+        "5",
+        "4",
+        "9"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die kürzeste Lösung: 8→5, 5→3, 3→8, 5→3, 8→5, 5→3, 3→8."
+    },
+    {
+      "id": "core.logic.m231",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Ein Aquarium ist innen 50 cm lang, 30 cm breit und 20 cm hoch.\nWie viele Liter Wasser passen hinein, wenn man es bis zum Rand füllt?",
+      "answer": {
+        "value": 30,
+        "tolerance": 0
+      },
+      "explanation": "50 · 30 · 20 = 30.000 cm³, und 1.000 cm³ sind 1 Liter."
+    },
+    {
+      "id": "core.logic.m232",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Du hast je ein Gewicht zu 1, 2, 4 und 8 Gramm und legst Gewichte nur auf eine Seite der Waage.\nBis zu wie viel Gramm kannst du jedes ganze Gewicht ohne Lücke zusammenstellen?",
+      "answer": {
+        "value": 15,
+        "tolerance": 0
+      },
+      "explanation": "Jede Zahl von 1 bis 15 lässt sich als Summe dieser Gewichte schreiben; alle vier zusammen sind 15 g."
+    },
+    {
+      "id": "core.logic.m233",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Ein Lastenaufzug trägt höchstens 400 kg. Der Fahrer wiegt 80 kg und muss immer mitfahren, jede Kiste wiegt 70 kg.\nWie viele Fahrten sind mindestens nötig, um 14 Kisten nach oben zu bringen?",
+      "answer": {
+        "value": 4,
+        "tolerance": 0
+      },
+      "explanation": "Neben dem Fahrer passen 320 kg, also 4 Kisten (280 kg). 14 Kisten : 4 ergibt aufgerundet 4 Fahrten."
+    },
+    {
+      "id": "core.logic.m234",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Ein Gefäß ist zu einem Viertel voll. Gießt man 3 Tassen Wasser dazu, ist es halb voll.\nWie viele Tassen fasst das ganze Gefäß?",
+      "answer": {
+        "value": 12,
+        "tolerance": 0
+      },
+      "explanation": "Die 3 Tassen füllen die Hälfte minus das Viertel, also ein Viertel. 4 · 3 = 12."
+    },
+    {
+      "id": "core.logic.m235",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Zwei Sanduhren: eine läuft 7 Minuten, die andere 4 Minuten. Du sollst genau 3 Minuten abmessen.\nWie geht das?",
+      "options": [
+        "Beide starten und bis zum Ende der 4er zählen",
+        "Die 7er bis zur Hälfte laufen lassen",
+        "Die 4er zweimal hintereinander starten",
+        "Beide starten und ab dem Ende der 4er zählen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Startest du beide gleichzeitig, bleiben nach Ende der 4-Minuten-Uhr noch 7 − 4 = 3 Minuten in der großen."
+    },
+    {
+      "id": "core.logic.m236",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Ein Fährmann darf nur einen Fahrgast mitnehmen: Wolf, Ziege oder Kohl. Unbeaufsichtigt frisst der Wolf die Ziege, die Ziege den Kohl.\nWie viele Überfahrten (auch leere Rückfahrten) sind mindestens nötig?",
+      "options": [
+        "7",
+        "9",
+        "5",
+        "3"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ziege hin, leer zurück, Wolf hin, Ziege zurück, Kohl hin, leer zurück, Ziege hin."
+    },
+    {
+      "id": "core.logic.m237",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "family",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Was ist die Schwester der Mutter deiner Mutter für dich?",
+      "options": [
+        "Deine Großtante",
+        "Deine Uroma",
+        "Deine Cousine",
+        "Deine Tante"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Geschwister der Großeltern heißen Großonkel und Großtante."
+    },
+    {
+      "id": "core.logic.m238",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "family",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Anna sagt über ein Foto: „Das ist die Tochter des einzigen Sohnes meiner Großmutter.“ Anna hat keine Schwestern, ihr Vater ist das einzige Kind dieser Großmutter.\nWer ist auf dem Foto?",
+      "options": [
+        "Anna selbst",
+        "Annas Tante",
+        "Annas Cousine",
+        "Annas Mutter"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der einzige Sohn der Großmutter ist Annas Vater, und seine einzige Tochter ist Anna."
+    },
+    {
+      "id": "core.logic.m239",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "family",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Paul ist der Bruder von Lisa. Lisa ist die Mutter von Tom. Tom hat eine Tochter Mia.\nWas ist Paul für Mia?",
+      "options": [
+        "Ihr Onkel",
+        "Ihr Großonkel",
+        "Ihr Opa",
+        "Ihr Cousin"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Paul ist Toms Onkel. Für Toms Tochter ist er damit Großonkel."
+    },
+    {
+      "id": "core.logic.m240",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "family",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Wie viele Urgroßeltern hat jeder Mensch biologisch, wenn niemand in der Familie verwandt geheiratet hat?",
+      "answer": {
+        "value": 8,
+        "tolerance": 0
+      },
+      "explanation": "2 Eltern, 4 Großeltern, 8 Urgroßeltern – in jeder Generation verdoppelt sich die Zahl."
+    },
+    {
+      "id": "core.logic.m241",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Du gehst nach Norden. Du biegst links ab, dann wieder links und dann rechts.\nIn welche Richtung gehst du jetzt?",
+      "options": [
+        "Süden",
+        "Westen",
+        "Norden",
+        "Osten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nach Norden: links = Westen, links = Süden, rechts = Westen."
+    },
+    {
+      "id": "core.logic.m242",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Drei Zahnräder greifen in einer Reihe ineinander. Das linke dreht sich im Uhrzeigersinn.\nWie dreht sich das rechte?",
+      "options": [
+        "Gegen den Uhrzeigersinn",
+        "Im Uhrzeigersinn",
+        "Gar nicht, alles blockiert",
+        "Das hängt von der Zahl der Zähne ab"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Jedes Zahnrad dreht sich entgegengesetzt zu seinem Nachbarn: rechts herum, links herum, rechts herum."
+    },
+    {
+      "id": "core.logic.m243",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Ein Würfel zeigt oben die 1 und vorn die 2; die 3 liegt rechts. Du kippst den Würfel einmal nach rechts (um die rechte Kante).\nWelche Zahl liegt jetzt oben? (Gegenüberliegende Seiten ergeben 7.)",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "4"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Beim Kippen nach rechts wandert die linke Seite nach oben. Links liegt 7 − 3 = 4."
+    },
+    {
+      "id": "core.logic.m244",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "trick",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Auf dem Tisch liegen 6 Äpfel. Du nimmst dir 4 davon.\nWie viele Äpfel hast du jetzt?",
+      "answer": {
+        "value": 4,
+        "tolerance": 0
+      },
+      "explanation": "Gefragt ist nicht, wie viele noch liegen, sondern wie viele du hast: genau die 4, die du dir genommen hast."
+    },
+    {
+      "id": "core.logic.m245",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "trick",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "In einem Zimmer steht in jeder der 4 Ecken eine Katze. Gegenüber jeder Katze sitzen 3 Katzen, und auf dem Schwanz jeder Katze sitzt eine Katze.\nWie viele Katzen sind im Zimmer?",
+      "options": [
+        "12",
+        "4",
+        "16",
+        "20"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Es sind nur die 4 Katzen: Jede sieht die 3 anderen und sitzt auf ihrem eigenen Schwanz."
+    },
+    {
+      "id": "core.logic.m246",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "trick",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Welches Wort wird in jedem Wörterbuch „falsch“ geschrieben?",
+      "options": [
+        "Das Wort „Fehler“",
+        "Das Wort „Rhythmus“",
+        "Das Wort „falsch“",
+        "Das Wort „richtig“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Wort „falsch“ steht dort genau so: f-a-l-s-c-h."
+    },
+    {
+      "id": "core.logic.m247",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "trick",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Ein Mann wohnt im 10. Stock. Morgens fährt er mit dem Aufzug bis ganz nach unten, abends nur bis zum 7. Stock und geht den Rest zu Fuß – außer an Regentagen.\nWarum?",
+      "options": [
+        "Er hat Höhenangst",
+        "Der Aufzug ist ab Stock 7 defekt",
+        "Er möchte sich mehr bewegen",
+        "Er ist klein und erreicht den Knopf 10 nicht"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Er erreicht nur den Knopf 7; an Regentagen drückt er den oberen Knopf mit dem Schirm."
+    },
+    {
+      "id": "core.logic.m248",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Gesucht ist eine Zahl zwischen 1 und 100. Sie ist durch 3 teilbar, ihre Quersumme ist 12, und die Einerziffer ist um 2 größer als die Zehnerziffer.\nWie heißt die Zahl?",
+      "answer": {
+        "value": 57,
+        "tolerance": 0
+      },
+      "explanation": "Quersumme 12 und Differenz 2 ergeben die Ziffern 5 und 7."
+    },
+    {
+      "id": "core.logic.m249",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Drei Personen Kim, Lou und Max sind Arzt, Koch und Pilot (je ein Beruf) und wohnen in Bonn, Ulm und Kiel (je eine Stadt). Der Pilot wohnt in Ulm. Kim ist nicht Koch und wohnt nicht in Ulm. Lou wohnt in Kiel. Der Arzt wohnt nicht in Kiel.\nWelchen Beruf hat Lou?",
+      "options": [
+        "Koch",
+        "Pilot",
+        "Das ist nicht eindeutig",
+        "Arzt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Lou wohnt in Kiel, ist also weder Pilot (Ulm) noch Arzt – bleibt Koch."
+    },
+    {
+      "id": "core.logic.m250",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Drei Personen verteilen 3 Jacken blind untereinander: Jede bekommt eine.\nBei wie vielen der möglichen Verteilungen bekommt niemand die eigene Jacke?",
+      "answer": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "Von den 6 Verteilungen sind nur die beiden „im Kreis weitergereichten“ ohne Treffer."
+    },
+    {
+      "id": "core.logic.m251",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "family",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Ein Mann heiratet die Schwester seiner Witwe.\nWas stimmt?",
+      "options": [
+        "Das ist unmöglich, er ist schon tot",
+        "Er ist dann mit seiner Schwägerin verheiratet",
+        "Das ist nur mit Scheidung möglich",
+        "Das ist in Deutschland verboten"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Wer eine Witwe hinterlässt, ist gestorben und kann nicht mehr heiraten."
+    },
+    {
+      "id": "core.logic.h58",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Stehst du auf einer fahrenden Rolltreppe, bist du in 30 Sekunden oben. Ist sie abgeschaltet und du gehst hinauf, brauchst du 60 Sekunden.\nWie viele Sekunden brauchst du, wenn du auf der fahrenden Rolltreppe gehst?",
+      "answer": {
+        "value": 20,
+        "tolerance": 0
+      },
+      "explanation": "1/30 + 1/60 = 1/20 der Treppe pro Sekunde."
+    },
+    {
+      "id": "core.logic.h59",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Welche Zahl setzt die Folge fort?\n1, 2, 5, 14, 41, ?",
+      "answer": {
+        "value": 122,
+        "tolerance": 0
+      },
+      "explanation": "Jede Zahl ist das Dreifache der vorherigen minus 1: 3 · 41 − 1 = 122."
+    },
+    {
+      "id": "core.logic.h60",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Welche Zahl setzt die Folge fort?\n2, 5, 12, 27, 58, ?",
+      "answer": {
+        "value": 121,
+        "tolerance": 0
+      },
+      "explanation": "Verdoppeln und dann 1, 2, 3, 4, 5 addieren: 2 · 58 + 5 = 121."
+    },
+    {
+      "id": "core.logic.h61",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Welche Zahl setzt die Folge fort?\n4, 6, 12, 30, 90, ?",
+      "answer": {
+        "value": 315,
+        "tolerance": 0
+      },
+      "explanation": "Die Faktoren wachsen: ·1,5, ·2, ·2,5, ·3, dann ·3,5."
+    },
+    {
+      "id": "core.logic.h62",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Welche Zahl setzt die Folge fort?\n0, 6, 24, 60, 120, ?",
+      "answer": {
+        "value": 210,
+        "tolerance": 0
+      },
+      "explanation": "Jede Zahl ist n³ − n für n = 1, 2, 3, …: 216 − 6 = 210."
+    },
+    {
+      "id": "core.logic.h63",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Welche Zahl setzt die Folge fort?\n1, 5, 14, 30, 55, ?",
+      "answer": {
+        "value": 91,
+        "tolerance": 0
+      },
+      "explanation": "Es kommen nacheinander die Quadratzahlen 4, 9, 16, 25, dann 36 dazu."
+    },
+    {
+      "id": "core.logic.h64",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Wie viele dreistellige Zahlen sind sowohl durch 4 als auch durch 6 ohne Rest teilbar?",
+      "answer": {
+        "value": 75,
+        "tolerance": 0
+      },
+      "explanation": "Das sind die Vielfachen von 12, von 108 bis 996: 75 Stück."
+    },
+    {
+      "id": "core.logic.h65",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Wie heißt die kleinste positive ganze Zahl mit genau 10 Teilern (1 und die Zahl selbst mitgezählt)?",
+      "answer": {
+        "value": 48,
+        "tolerance": 0
+      },
+      "explanation": "48 hat die Teiler 1, 2, 3, 4, 6, 8, 12, 16, 24 und 48."
+    },
+    {
+      "id": "core.logic.h66",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Wie groß ist die Summe aller Zahlen von 1 bis 100, die durch 3 teilbar sind?",
+      "answer": {
+        "value": 1683,
+        "tolerance": 0
+      },
+      "explanation": "3 · (1 + 2 + … + 33) = 3 · 561 = 1683."
+    },
+    {
+      "id": "core.logic.h67",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Du schreibst alle Zahlen von 1 bis 200 auf.\nWie oft schreibst du dabei die Ziffer 1?",
+      "answer": {
+        "value": 140,
+        "tolerance": 0
+      },
+      "explanation": "Einerstelle 20-mal, Zehnerstelle 20-mal, Hunderterstelle 100-mal (100 bis 199)."
+    },
+    {
+      "id": "core.logic.h68",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Ein Palindrom liest sich vorwärts wie rückwärts (z. B. 353).\nWie viele dreistellige Palindrome sind durch 9 teilbar?",
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "Bei ABA muss die Quersumme 2A + B gleich 9, 18 oder 27 sein; dafür gibt es 10 Paare."
+    },
+    {
+      "id": "core.logic.h69",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Anna und Ben schaffen eine Arbeit zusammen in 12 Tagen, Ben und Cem in 15 Tagen, Anna und Cem in 20 Tagen.\nWie viele Tage brauchen alle drei zusammen?",
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "Die drei Paare leisten zusammen 1/5 pro Tag, jede Person zählt doppelt – alle drei also 1/10."
+    },
+    {
+      "id": "core.logic.h70",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Ein Boot fährt 48 km flussaufwärts und wieder zurück und braucht dafür insgesamt 10 Stunden. Der Fluss fließt mit 2 km/h.\nWie schnell ist das Boot in stehendem Wasser (in km/h)?",
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "Bei 10 km/h: 48 : 8 = 6 Stunden hin und 48 : 12 = 4 Stunden zurück."
+    },
+    {
+      "id": "core.logic.h71",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Zwei Züge starten gleichzeitig an den Enden einer Strecke und fahren sich entgegen. Nach der Begegnung braucht Zug A noch 4 Stunden bis zum Ziel, Zug B noch 9 Stunden.\nWievielmal so schnell wie B ist A?",
+      "options": [
+        "2,25-mal",
+        "1,25-mal",
+        "1,5-mal",
+        "3-mal"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bis zum Treffpunkt vergeht t; es gilt t : 4 = 9 : t, also t = 6, und A ist 9 : 6 = 1,5-mal so schnell."
+    },
+    {
+      "id": "core.logic.h72",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "rates",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Ein Zulauf füllt einen Tank in 6 Stunden. Wegen eines Lecks dauert es jedoch 8 Stunden.\nIn wie vielen Stunden würde das Leck allein den vollen Tank leeren?",
+      "answer": {
+        "value": 24,
+        "tolerance": 0
+      },
+      "explanation": "1/6 − 1/8 = 1/24 des Tanks laufen pro Stunde aus."
+    },
+    {
+      "id": "core.logic.h73",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "mixture",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Ein Fass enthält 10 Liter reinen Saft. Du nimmst 1 Liter heraus und füllst 1 Liter Wasser nach. Nach gutem Umrühren machst du dasselbe noch einmal.\nWie viel Saft ist jetzt im Fass?",
+      "options": [
+        "8 Liter",
+        "8,1 Liter",
+        "8,2 Liter",
+        "7,9 Liter"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Jedes Mal bleiben 90 % des Safts: 10 · 0,9 · 0,9 = 8,1."
+    },
+    {
+      "id": "core.logic.h74",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "mixture",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "In einem Kanister sind 40 Liter Schorle mit 20 % Saft. Du lässt einen Teil ab und füllst genauso viel reinen Saft nach. Danach enthält die Schorle 40 % Saft.\nWie viele Liter hast du abgelassen?",
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "Jeder ausgetauschte Liter bringt 0,8 l Saft mehr (1 statt 0,2). Nötig sind 16 − 8 = 8 l mehr, und 8 : 0,8 = 10."
+    },
+    {
+      "id": "core.logic.h75",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "percent",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "100 kg Gurken bestehen zu 99 % aus Wasser. Sie trocknen, bis der Wasseranteil nur noch 98 % beträgt.\nWie viele kg wiegen sie dann?",
+      "answer": {
+        "value": 50,
+        "tolerance": 0
+      },
+      "explanation": "Die 1 kg Trockenmasse macht nun 2 % aus, also wiegt alles 50 kg."
+    },
+    {
+      "id": "core.logic.h77",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Vor 4 Jahren war Lea fünfmal so alt wie Jan. In 8 Jahren wird Lea doppelt so alt wie Jan sein.\nWie alt ist Lea heute?",
+      "answer": {
+        "value": 24,
+        "tolerance": 0
+      },
+      "explanation": "Jan ist 8 und Lea 24: vor 4 Jahren 20 = 5 · 4, in 8 Jahren 32 = 2 · 16."
+    },
+    {
+      "id": "core.logic.h78",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "ages",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Drei Kinder: Das Produkt ihrer Alter (ganze Jahre) ist 36, die Summe ist die Hausnummer. Wer die Hausnummer kennt, kann die Alter trotzdem noch nicht bestimmen. Erst der Hinweis „Das älteste Kind spielt Klavier“ (es gibt genau ein ältestes) klärt es.\nWie alt ist das älteste Kind?",
+      "answer": {
+        "value": 9,
+        "tolerance": 0
+      },
+      "explanation": "Nur die Summe 13 ist doppelt: (1, 6, 6) und (2, 2, 9). Mit genau einem ältesten Kind bleibt 2, 2, 9."
+    },
+    {
+      "id": "core.logic.h80",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Eine Zeigeruhr (12-Stunden-Zifferblatt) geht jeden Tag genau 12 Minuten vor. Jetzt zeigt sie die richtige Zeit.\nNach wie vielen Tagen zeigt sie das nächste Mal wieder die richtige Zeit?",
+      "answer": {
+        "value": 60,
+        "tolerance": 0
+      },
+      "explanation": "Sie muss volle 12 Stunden (720 Minuten) vorlaufen: 720 : 12 = 60 Tage."
+    },
+    {
+      "id": "core.logic.h81",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "calendar",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Welches ist nach 2025 das nächste Jahr mit genau demselben Kalender wie 2025 (jedes Datum auf demselben Wochentag)?",
+      "answer": {
+        "value": 2031,
+        "tolerance": 0
+      },
+      "explanation": "2031 ist kein Schaltjahr und beginnt wie 2025 an einem Mittwoch."
+    },
+    {
+      "id": "core.logic.h82",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "cryptarithm",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "ABC + ABC + ABC = BBB\nGleiche Buchstaben sind gleiche Ziffern, verschiedene sind verschieden, A ist nicht 0.\nWelche dreistellige Zahl ist ABC?",
+      "answer": {
+        "value": 148,
+        "tolerance": 0
+      },
+      "explanation": "148 + 148 + 148 = 444."
+    },
+    {
+      "id": "core.logic.h83",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "cryptarithm",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "AB · AB = CAB\nGleiche Buchstaben sind gleiche Ziffern, verschiedene sind verschieden, A und C sind nicht 0.\nWelche zweistellige Zahl ist AB?",
+      "answer": {
+        "value": 25,
+        "tolerance": 0
+      },
+      "explanation": "25 · 25 = 625: Das Ergebnis endet wieder auf 25."
+    },
+    {
+      "id": "core.logic.h84",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Wie viele Dreiecke (jeder Größe, auch auf dem Kopf stehende) enthält die Figur?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linecap='round'><line x1='79' y1='58' x2='121' y2='58'/><line x1='58' y1='96' x2='142' y2='96'/><line x1='37' y1='134' x2='163' y2='134'/><line x1='16' y1='172' x2='184' y2='172'/><line x1='100' y1='20' x2='184' y2='172'/><line x1='79' y1='58' x2='142' y2='172'/><line x1='58' y1='96' x2='100' y2='172'/><line x1='37' y1='134' x2='58' y2='172'/><line x1='100' y1='20' x2='16' y2='172'/><line x1='121' y1='58' x2='58' y2='172'/><line x1='142' y1='96' x2='100' y2='172'/><line x1='163' y1='134' x2='142' y2='172'/></g></svg>"
+      },
+      "answer": {
+        "value": 27,
+        "tolerance": 0
+      },
+      "explanation": "Aufrecht: 10 + 6 + 3 + 1 = 20. Auf dem Kopf: 6 kleine und 1 größeres. Zusammen 27."
+    },
+    {
+      "id": "core.logic.h85",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "geometry",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Wie viele Dreiecke (jeder Größe) enthält dieser Fünfstern?",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='currentColor' stroke-width='4' stroke-linecap='round'><line x1='100' y1='15' x2='152' y2='175'/><line x1='184' y1='76' x2='48' y2='175'/><line x1='152' y1='175' x2='16' y2='76'/><line x1='48' y1='175' x2='100' y2='15'/><line x1='16' y1='76' x2='184' y2='76'/></g></svg>"
+      },
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "5 kleine Dreiecke an den Zacken und 5 große, die jeweils aus zwei Zacken und dem Fünfeck in der Mitte bestehen: zusammen 10."
+    },
+    {
+      "id": "core.logic.h86",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "liars",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Jede Person lügt entweder immer oder sagt immer die Wahrheit.\nA sagt: „Mindestens zwei von uns dreien lügen.“\nB sagt: „A lügt.“\nC sagt: „A und ich sind entweder beide ehrlich oder beide Lügner.“\nWer sagt die Wahrheit?",
+      "options": [
+        "Nur B",
+        "Nur C",
+        "Nur A",
+        "A und C"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ob C ehrlich ist oder lügt: Aus Cs Satz folgt immer, dass A ehrlich ist. Dann lügt B, und weil mindestens zwei lügen, lügt auch C."
+    },
+    {
+      "id": "core.logic.h87",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Aus einem Skatblatt (32 Karten, je 8 pro Farbe) ziehst du blind 2 Karten ohne Zurücklegen.\nWie wahrscheinlich sind beide Herz?",
+      "options": [
+        "1/4",
+        "1/8",
+        "1/16",
+        "7/124"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Erste Karte 8/32, zweite 7/31: zusammen 7/124."
+    },
+    {
+      "id": "core.logic.h88",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "strategy",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Auf dem Tisch liegen zwei Stapel mit je 5 Münzen. Ihr nehmt abwechselnd beliebig viele Münzen, aber nur von einem Stapel. Wer die letzte Münze nimmt, gewinnt. Du darfst wählen, wer beginnt.\nWas tust du?",
+      "options": [
+        "Als Zweiter ziehen und spiegeln",
+        "Als Erster 1 Münze nehmen",
+        "Als Erster einen ganzen Stapel nehmen",
+        "Es kommt nur auf Glück an"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Als Zweiter kopierst du jeden Zug auf dem anderen Stapel und bekommst so immer den letzten Zug."
+    },
+    {
+      "id": "core.logic.h89",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Fünf Häuser stehen in einer Reihe (Platz 1 links bis 5 rechts) in Rot, Grün, Blau, Gelb und Weiß. Grün steht direkt links von Weiß. Rot steht auf Platz 3. Gelb steht an einem der beiden Enden. Blau steht neben Gelb. Grün steht nicht ganz links.\nWelche Farbe hat Platz 5?",
+      "options": [
+        "Weiß",
+        "Blau",
+        "Gelb",
+        "Grün"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Stünde Gelb rechts (mit Blau daneben), müsste Grün–Weiß ganz links stehen, was verboten ist. Also: Gelb, Blau, Rot, Grün, Weiß."
+    },
+    {
+      "id": "core.logic.h90",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Sechs Personen A, B, C, D, E und F laufen nacheinander durchs Ziel. A kommt vor B. C kommt direkt nach B. D ist Letzter oder Erster. E kommt direkt vor A. F kommt nach C, und D kommt nach F.\nWer wird Vierter?",
+      "options": [
+        "B",
+        "F",
+        "A",
+        "C"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "E, A, dann B und C direkt nacheinander. Da D nach F kommt, ist D Letzter und F Fünfter: E, A, B, C, F, D."
+    },
+    {
+      "id": "core.logic.h91",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "ordering",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Sechs Gäste A, B, C, D, E und F sitzen um einen runden Tisch mit 6 Plätzen. A sitzt B gegenüber. C sitzt direkt links von A. D sitzt nicht neben C und nicht neben A. E sitzt neben D.\nWer sitzt C gegenüber?",
+      "options": [
+        "F",
+        "E",
+        "D",
+        "B"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Nachbarn von A sind C und ein weiterer. D darf weder neben A noch neben C sitzen; dafür bleibt nur der Platz gegenüber von C."
+    },
+    {
+      "id": "core.logic.h92",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Von 100 Personen sprechen 70 Englisch, 60 Französisch und 50 Spanisch. Jede spricht mindestens eine dieser Sprachen, und genau 20 sprechen alle drei.\nWie viele sprechen genau zwei der drei Sprachen?",
+      "answer": {
+        "value": 40,
+        "tolerance": 0
+      },
+      "explanation": "Die Summe 180 zählt jede Person so oft, wie sie Sprachen spricht: 180 = 100 + (genau zwei) + 2 · (alle drei). Also 180 − 100 − 40 = 40."
+    },
+    {
+      "id": "core.logic.h93",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "deduction",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Drei Logiker sehen, dass jeder eine weiße oder schwarze Mütze trägt, nicht aber die eigene. Es gibt 3 weiße und 2 schwarze Mützen. Sie stehen in einer Reihe: Der Hinterste sieht die beiden vor ihm, der Mittlere den Vordersten, der Vorderste niemanden. Die beiden Hinteren sagen nacheinander: „Ich weiß meine Farbe nicht.“\nWelche Farbe trägt der Vorderste?",
+      "options": [
+        "Schwarz",
+        "Weiß",
+        "Das ist unmöglich zu sagen",
+        "Der Fall kann nicht eintreten"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Sähe der Hinterste zwei schwarze, wüsste er Weiß – also sind vorne nicht beide schwarz. Wäre der Vorderste schwarz, wüsste der Mittlere, dass er weiß trägt. Also ist der Vorderste weiß."
+    },
+    {
+      "id": "core.logic.h94",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "liars",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Auf einer Insel sagt jeder entweder immer die Wahrheit oder lügt immer. Zehn Bewohner stehen im Kreis, und jeder sagt: „Mein rechter Nachbar lügt.“\nWie viele Lügner stehen im Kreis?",
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "Auf einen Wahrheitssager folgt ein Lügner und auf einen Lügner ein Wahrheitssager. Sie wechseln sich also ab: 5 von jeder Sorte."
+    },
+    {
+      "id": "core.logic.h95",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "liars",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Von vier Personen hat genau eine den Ring genommen, und genau eine der vier Aussagen ist wahr.\nAdam: „Bea war es.“\nBea: „Dana war es.“\nCarl: „Ich war es nicht.“\nDana: „Bea lügt.“\nWer hat den Ring?",
+      "options": [
+        "Adam",
+        "Bea",
+        "Dana",
+        "Carl"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bea und Dana widersprechen einander, also sagt genau eine von beiden die Wahrheit. Dann lügt Carl – und hat den Ring."
+    },
+    {
+      "id": "core.logic.h96",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "liars",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "A, B und C sind in unbekannter Reihenfolge ein Ritter (sagt immer die Wahrheit), ein Schurke (lügt immer) und ein Spion (kann beides).\nA sagt: „Ich bin der Spion.“\nB sagt: „A sagt die Wahrheit.“\nC sagt: „Ich bin nicht der Spion.“\nWer ist der Ritter?",
+      "options": [
+        "B",
+        "C",
+        "Das ist nicht eindeutig",
+        "A"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "A kann nicht Ritter sein. Wäre A der Spion, wäre B der Ritter und C als Schurke würde die Wahrheit sagen. Also ist A Schurke, B Spion und C Ritter."
+    },
+    {
+      "id": "core.logic.h97",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Aus 5 Frauen und 4 Männern soll ein Ausschuss aus 3 Personen gebildet werden, in dem mindestens 1 Frau und mindestens 1 Mann sitzen.\nWie viele verschiedene Ausschüsse sind möglich?",
+      "answer": {
+        "value": 70,
+        "tolerance": 0
+      },
+      "explanation": "Alle Ausschüsse: 84. Davon nur Frauen 10, nur Männer 4: 84 − 14 = 70."
+    },
+    {
+      "id": "core.logic.h98",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "combinatorics",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Auf einem Kreis liegen 7 Punkte.\nWie viele verschiedene Dreiecke kann man mit drei dieser Punkte als Ecken zeichnen?",
+      "answer": {
+        "value": 35,
+        "tolerance": 0
+      },
+      "explanation": "Man wählt 3 aus 7 Punkten: 7 · 6 · 5 : 6 = 35."
+    },
+    {
+      "id": "core.logic.h99",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Du wirfst eine faire Münze, bis zum ersten Mal „Kopf“ erscheint.\nWie wahrscheinlich brauchst du dafür eine ungerade Zahl von Würfen (1, 3, 5, …)?",
+      "options": [
+        "3/4",
+        "1/3",
+        "2/3",
+        "1/2"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der erste Wurf gewinnt mit 1/2, der dritte mit 1/8 usw.: 1/2 + 1/8 + 1/32 + … = 2/3."
+    },
+    {
+      "id": "core.logic.h100",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Zwei Spieler würfeln je einmal. Wer die höhere Zahl hat, gewinnt, bei Gleichstand wird wiederholt. Anton würfelt allerdings mit einem Würfel mit den Zahlen 1, 1, 5, 5, 5, 5; Berta mit 3, 3, 3, 3, 4, 4.\nWie wahrscheinlich gewinnt Anton?",
+      "options": [
+        "1/2",
+        "5/9",
+        "2/3",
+        "1/3"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Anton gewinnt genau dann, wenn er eine 5 würfelt: 4 von 6 Fällen."
+    },
+    {
+      "id": "core.logic.h101",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "probability",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "In einem Beutel liegt eine Kugel, sie ist mit gleicher Wahrscheinlichkeit weiß oder schwarz. Du legst eine weiße Kugel dazu, schüttelst und ziehst eine Kugel: Sie ist weiß.\nWie wahrscheinlich ist die verbleibende Kugel auch weiß?",
+      "options": [
+        "1/3",
+        "2/3",
+        "3/4",
+        "1/2"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Von den drei gleich wahrscheinlichen Fällen, eine weiße zu ziehen, lassen zwei eine weiße Kugel zurück."
+    },
+    {
+      "id": "core.logic.h102",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Vier Personen müssen nachts über eine Brücke. Sie haben nur eine Taschenlampe, höchstens zwei dürfen zugleich gehen, immer mit Lampe. Sie brauchen 1, 2, 5 und 10 Minuten; zu zweit gilt das Tempo der langsameren Person.\nWie viele Minuten dauert es mindestens, bis alle drüben sind?",
+      "answer": {
+        "value": 17,
+        "tolerance": 0
+      },
+      "explanation": "1 und 2 gehen (2), 1 zurück (1), 5 und 10 gehen (10), 2 zurück (2), 1 und 2 gehen (2): 17 Minuten."
+    },
+    {
+      "id": "core.logic.h103",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "weighing",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Du hast einen Eimer für genau 7 Liter und einen für genau 4 Liter, beliebig viel Wasser und willst im großen Eimer genau 5 Liter haben. Jedes Füllen, Ausleeren oder Umgießen zählt als ein Schritt.\nWie viele Schritte braucht man mindestens?",
+      "answer": {
+        "value": 8,
+        "tolerance": 0
+      },
+      "explanation": "4 füllen, in 7 gießen, 4 füllen, in 7 gießen (1 l bleibt), 7 leeren, 1 l umfüllen, 4 füllen, in 7 gießen: 5 Liter."
+    },
+    {
+      "id": "core.logic.h104",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "strategy",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Auf dem Tisch liegen 30 Münzen. Ihr nehmt abwechselnd 1 bis 5 Münzen; wer die letzte Münze nehmen muss, verliert. Du beginnst.\nWie viele Münzen musst du im ersten Zug nehmen, um sicher zu gewinnen?",
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "Lass am Ende genau 1 übrig: Hinterlasse Zahlen der Form 6k + 1, also 25. Danach ergänzt du jeden Zug auf 6."
+    },
+    {
+      "id": "core.logic.h105",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "strategy",
+      "type": "single_choice",
+      "timeLimitSec": 120,
+      "prompt": "Drei Haufen mit 3, 5 und 7 Steinen: Ihr nehmt abwechselnd beliebig viele Steine von genau einem Haufen; wer den letzten Stein nimmt, gewinnt. Du beginnst.\nWelcher Zug führt sicher zum Sieg?",
+      "options": [
+        "2 Steine vom 7er-Haufen",
+        "2 Steine vom 5er-Haufen",
+        "Den ganzen 7er-Haufen",
+        "1 Stein vom 3er-Haufen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Aus 3, 5, 7 wird 2, 5, 7: In Zweierpotenzen zerlegt kommt dann jede Potenz gerade oft vor, das ist eine Verluststellung für den Gegner."
+    },
+    {
+      "id": "core.logic.h106",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Ein Quader aus 4 × 5 × 6 kleinen Würfeln wird außen komplett angemalt und dann zerlegt.\nWie viele kleine Würfel haben genau eine bemalte Fläche?",
+      "answer": {
+        "value": 52,
+        "tolerance": 0
+      },
+      "explanation": "Jede Seitenfläche zählt nur ihr Inneres: 2 · (2 · 3 + 2 · 4 + 3 · 4) = 52."
+    },
+    {
+      "id": "core.logic.h107",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "spatial",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Wie viele verschiedene Netze hat ein Würfel, wenn gedrehte und gespiegelte Netze als gleich gelten?",
+      "answer": {
+        "value": 11,
+        "tolerance": 0
+      },
+      "explanation": "Von den 35 möglichen Formen aus 6 Quadraten lassen sich genau 11 zu einem Würfel falten."
+    },
+    {
+      "id": "core.logic.m252",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "single_choice",
+      "timeLimitSec": 90,
+      "prompt": "Welche dieser Zahlen ist durch 11 teilbar?",
+      "options": [
+        "2.718",
+        "3.415",
+        "2.728",
+        "5.050"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "2.728 = 11 · 248. Tipp: Zieht man die Ziffern abwechselnd voneinander ab (2 − 7 + 2 − 8 = −11), muss ein Vielfaches von 11 herauskommen."
+    },
+    {
+      "id": "core.logic.h108",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "sequence",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Welche Zahl setzt die Folge fort?\n2, 3, 6, 18, 108, ?",
+      "answer": {
+        "value": 1944,
+        "tolerance": 0
+      },
+      "explanation": "Jede Zahl ist das Produkt der beiden vorherigen: 18 · 108 = 1944."
+    },
+    {
+      "id": "core.logic.m253",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "clock",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Uhr A geht pro Stunde 1 Minute vor, Uhr B pro Stunde 2 Minuten nach. Beide werden gleichzeitig richtig gestellt.\nNach wie vielen Stunden liegen ihre Anzeigen erstmals 1 Stunde auseinander?",
+      "answer": {
+        "value": 20,
+        "tolerance": 0
+      },
+      "explanation": "Der Abstand wächst um 3 Minuten pro Stunde: 60 : 3 = 20."
+    },
+    {
+      "id": "core.logic.m254",
+      "difficulty": "medium",
+      "category": "logic",
+      "subcategory": "growth",
+      "type": "number_input",
+      "timeLimitSec": 90,
+      "prompt": "Ein Bestand von 64 Tieren wächst jedes Jahr um 50 %.\nWie viele Tiere sind es nach 4 Jahren?",
+      "answer": {
+        "value": 324,
+        "tolerance": 0
+      },
+      "explanation": "64 → 96 → 144 → 216 → 324."
+    },
+    {
+      "id": "core.logic.h109",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "Gesucht ist die kleinste positive Zahl, die durch 7 teilbar ist und beim Teilen durch 2, 3, 4, 5 und 6 jeweils den Rest 1 lässt.\nWie heißt sie?",
+      "answer": {
+        "value": 301,
+        "tolerance": 0
+      },
+      "explanation": "Die Zahl muss 1 größer sein als ein Vielfaches von 60: 61, 121, 181, 241, 301. Erst 301 = 7 · 43 passt."
+    },
+    {
+      "id": "core.logic.h110",
+      "difficulty": "hard",
+      "category": "logic",
+      "subcategory": "number_theory",
+      "type": "number_input",
+      "timeLimitSec": 120,
+      "prompt": "100 Türen sind geschlossen. Person 1 ändert jede Tür, Person 2 jede zweite, Person 3 jede dritte und so weiter bis Person 100 (offen wird zu, zu wird offen).\nWie viele Türen sind am Ende offen?",
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "Offen bleiben Türen mit ungerader Teilerzahl, also die Quadratzahlen 1, 4, 9, …, 100 – das sind 10."
     }
   ]
 }

@@ -357,6 +357,7 @@
       "target": {
         "region": "IDN"
       },
+      "green": 3,
       "prompt": "Wo liegt Indonesien?",
       "explanation": "Indonesien ist ein Inselstaat in Südostasien, beiderseits des Äquators zwischen Asien und Australien."
     },
@@ -946,7 +947,8 @@
         "region": "CHE"
       },
       "prompt": "Wo liegt die Schweiz?",
-      "explanation": "Die Schweiz liegt in den Alpen zwischen Deutschland, Frankreich, Italien und Österreich."
+      "explanation": "Die Schweiz liegt in den Alpen zwischen Deutschland, Frankreich, Italien und Österreich.",
+      "retired": true
     },
     {
       "id": "core.map.m19",
@@ -960,7 +962,8 @@
         "region": "AUT"
       },
       "prompt": "Wo liegt Österreich?",
-      "explanation": "Österreich liegt südöstlich von Deutschland in den Ostalpen."
+      "explanation": "Österreich liegt südöstlich von Deutschland in den Ostalpen.",
+      "retired": true
     },
     {
       "id": "core.map.m20",
@@ -1203,7 +1206,6 @@
       "target": {
         "region": "LUX"
       },
-      "green": 10,
       "prompt": "Wo liegt Luxemburg?",
       "explanation": "Luxemburg liegt zwischen Belgien, Frankreich und Deutschland."
     },
@@ -1218,7 +1220,6 @@
       "target": {
         "region": "SVN"
       },
-      "green": 8,
       "prompt": "Wo liegt Slowenien?",
       "explanation": "Slowenien liegt südlich von Österreich und nordwestlich von Kroatien, mit einem kurzen Stück Adriaküste."
     },
@@ -1233,7 +1234,6 @@
       "target": {
         "region": "MKD"
       },
-      "green": 8,
       "prompt": "Wo liegt Nordmazedonien?",
       "explanation": "Nordmazedonien ist ein Binnenstaat auf dem Balkan, direkt nördlich von Griechenland."
     },
@@ -1248,7 +1248,6 @@
       "target": {
         "region": "MDA"
       },
-      "green": 8,
       "prompt": "Wo liegt die Republik Moldau?",
       "explanation": "Moldau liegt als Binnenstaat zwischen Rumänien und der Ukraine."
     },
@@ -1263,7 +1262,6 @@
       "target": {
         "region": "ALB"
       },
-      "green": 8,
       "prompt": "Wo liegt Albanien?",
       "explanation": "Albanien liegt an der Adria- und Ionischen Küste, nordwestlich von Griechenland."
     },
@@ -1298,8 +1296,8 @@
           35.9
         ]
       },
-      "prompt": "Wo liegt Valletta, die Hauptstadt Maltas?",
-      "explanation": "Malta liegt im Mittelmeer rund 90 km südlich von Sizilien."
+      "prompt": "Wo liegt Valletta?",
+      "explanation": "Valletta ist die Hauptstadt Maltas. Der Inselstaat liegt im Mittelmeer rund 90 km südlich von Sizilien."
     },
     {
       "id": "core.map.h19",
@@ -1449,7 +1447,6 @@
       "target": {
         "region": "DE-HH"
       },
-      "green": 10,
       "prompt": "Wo liegt Hamburg?",
       "explanation": "Hamburg liegt im Norden an der Elbe, zwischen Schleswig-Holstein und Niedersachsen."
     },
@@ -1663,7 +1660,6 @@
       "target": {
         "region": "DE-HB"
       },
-      "green": 12,
       "prompt": "Wo liegt Bremen?",
       "explanation": "Das Bundesland Bremen besteht aus Bremen und Bremerhaven an der Weser, beide umgeben von Niedersachsen."
     },
@@ -1682,7 +1678,8 @@
         ]
       },
       "prompt": "Wo liegt Frankfurt am Main?",
-      "explanation": "Frankfurt liegt im Süden Hessens am Main."
+      "explanation": "Frankfurt liegt im Süden Hessens am Main.",
+      "retired": true
     },
     {
       "id": "core.map.m42",
@@ -1699,7 +1696,8 @@
         ]
       },
       "prompt": "Wo liegt Stuttgart?",
-      "explanation": "Stuttgart liegt in der Mitte Baden-Württembergs am Neckar."
+      "explanation": "Stuttgart liegt in der Mitte Baden-Württembergs am Neckar.",
+      "retired": true
     },
     {
       "id": "core.map.m43",
@@ -1716,7 +1714,8 @@
         ]
       },
       "prompt": "Wo liegt Dresden?",
-      "explanation": "Dresden liegt im Osten Sachsens an der Elbe, nicht weit von Tschechien."
+      "explanation": "Dresden liegt im Osten Sachsens an der Elbe, nicht weit von Tschechien.",
+      "retired": true
     },
     {
       "id": "core.map.m44",
@@ -2569,7 +2568,8 @@
         ]
       },
       "prompt": "Wo liegt Erfurt?",
-      "explanation": "Thüringens Landeshauptstadt liegt in der Mitte des Bundeslandes."
+      "explanation": "Thüringens Landeshauptstadt liegt in der Mitte des Bundeslandes.",
+      "retired": true
     },
     {
       "id": "core.map.e92",
@@ -2620,7 +2620,8 @@
         ]
       },
       "prompt": "Wo liegt Schwerin?",
-      "explanation": "Mecklenburg-Vorpommerns Landeshauptstadt liegt im Westen des Landes am Schweriner See."
+      "explanation": "Mecklenburg-Vorpommerns Landeshauptstadt liegt im Westen des Landes am Schweriner See.",
+      "retired": true
     },
     {
       "id": "core.map.e95",
@@ -2671,7 +2672,8 @@
         ]
       },
       "prompt": "Wo liegt Kassel?",
-      "explanation": "Kassel liegt im Norden Hessens an der Fulda."
+      "explanation": "Kassel liegt im Norden Hessens an der Fulda.",
+      "retired": true
     },
     {
       "id": "core.map.e98",
@@ -2847,6 +2849,7 @@
       "target": {
         "region": "PHL"
       },
+      "green": 3,
       "prompt": "Wo liegen die Philippinen?",
       "explanation": "Die Philippinen sind ein Inselstaat im Westpazifik, nordöstlich von Borneo und südlich von Taiwan."
     },
@@ -3735,7 +3738,6 @@
         "region": "BIH"
       },
       "prompt": "Wo liegt Bosnien und Herzegowina?",
-      "green": 6,
       "explanation": "Das Land liegt auf dem Balkan, umschlossen von Kroatien, Serbien und Montenegro, mit nur einem winzigen Küstenstück."
     },
     {
@@ -3750,7 +3752,6 @@
         "region": "MNE"
       },
       "prompt": "Wo liegt Montenegro?",
-      "green": 8,
       "explanation": "Montenegro liegt an der südlichen Adria zwischen Kroatien und Albanien."
     },
     {
@@ -3765,7 +3766,6 @@
         "region": "KOS"
       },
       "prompt": "Wo liegt der Kosovo?",
-      "green": 8,
       "explanation": "Der Kosovo ist ein Binnenland auf dem Balkan zwischen Serbien, Albanien, Nordmazedonien und Montenegro."
     },
     {
@@ -3793,8 +3793,8 @@
       "target": {
         "region": "AND"
       },
+      "green": 5,
       "prompt": "Wo liegt Andorra?",
-      "green": 10,
       "explanation": "Der Zwergstaat liegt in den Pyrenäen zwischen Frankreich und Spanien."
     },
     {
@@ -3808,8 +3808,8 @@
       "target": {
         "region": "FRO"
       },
+      "green": 6,
       "prompt": "Wo liegen die Färöer?",
-      "green": 12,
       "explanation": "Die Färöer liegen im Nordatlantik zwischen Schottland und Island und gehören zu Dänemark."
     },
     {
@@ -3823,8 +3823,8 @@
       "target": {
         "region": "IMN"
       },
+      "green": 5,
       "prompt": "Wo liegt die Isle of Man?",
-      "green": 10,
       "explanation": "Die Isle of Man liegt in der Irischen See zwischen Großbritannien und Irland."
     },
     {
@@ -3912,6 +3912,5938 @@
       },
       "prompt": "Setze die Nadel auf das Hermannsdenkmal.",
       "explanation": "Das Denkmal steht im Teutoburger Wald bei Detmold im Osten Nordrhein-Westfalens."
+    },
+    {
+      "id": "core.map.e101",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "usa",
+      "target": {
+        "region": "US-FL"
+      },
+      "prompt": "Wo liegt Florida?",
+      "explanation": "Florida ist die große Halbinsel im Südosten zwischen Atlantik und Golf von Mexiko. Hier liegen auch die Sümpfe der Everglades."
+    },
+    {
+      "id": "core.map.e102",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "usa",
+      "target": {
+        "region": "US-TX"
+      },
+      "prompt": "Wo liegt Texas?",
+      "explanation": "Texas liegt im Süden und grenzt an Mexiko und den Golf von Mexiko. Die Hauptstadt ist Austin."
+    },
+    {
+      "id": "core.map.e103",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "usa",
+      "target": {
+        "region": "US-CA"
+      },
+      "prompt": "Wo liegt Kalifornien?",
+      "explanation": "Kalifornien zieht sich lang an der Pazifikküste im Westen entlang. Die Hauptstadt ist Sacramento."
+    },
+    {
+      "id": "core.map.e104",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "usa",
+      "target": {
+        "region": "US-AK"
+      },
+      "orange": 40,
+      "prompt": "Wo liegt Alaska?",
+      "explanation": "Alaska liegt ganz im Nordwesten Amerikas neben Kanada; auf der Karte sitzt es in einem Kasten unten links. Die USA kauften es 1867 von Russland."
+    },
+    {
+      "id": "core.map.e105",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "usa",
+      "target": {
+        "region": "US-HI"
+      },
+      "green": 14,
+      "orange": 40,
+      "prompt": "Wo liegt Hawaii?",
+      "explanation": "Hawaii ist eine Inselkette mitten im Pazifik; auf der Karte sitzt sie in einem Kasten unten links. Die Inseln sind vulkanischen Ursprungs."
+    },
+    {
+      "id": "core.map.e106",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "usa",
+      "target": {
+        "region": "US-NY"
+      },
+      "prompt": "Wo liegt der Bundesstaat New York?",
+      "explanation": "Der Bundesstaat New York reicht vom Atlantik bei New York City bis zu den Großen Seen und nach Kanada. Seine Hauptstadt ist Albany."
+    },
+    {
+      "id": "core.map.e107",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "usa_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "usa",
+      "target": {
+        "point": [
+          -77.037,
+          38.898
+        ]
+      },
+      "prompt": "Wo steht das Weiße Haus?",
+      "explanation": "Es steht in der Hauptstadt Washington, D.C. an der Ostküste, zwischen Maryland und Virginia. Das Büro des Präsidenten darin heißt Oval Office."
+    },
+    {
+      "id": "core.map.e108",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "usa_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "usa",
+      "target": {
+        "point": [
+          -115.14,
+          36.17
+        ]
+      },
+      "prompt": "Wo liegt Las Vegas?",
+      "explanation": "Las Vegas liegt in der Wüste im Süden Nevadas. Die berühmte Casino-Meile heißt „Strip“."
+    },
+    {
+      "id": "core.map.e109",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "usa_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "usa",
+      "target": {
+        "point": [
+          -122.478,
+          37.82
+        ]
+      },
+      "prompt": "Wo steht die Golden Gate Bridge?",
+      "explanation": "Die rote Hängebrücke steht in San Francisco an der kalifornischen Pazifikküste. Sie wurde 1937 eröffnet."
+    },
+    {
+      "id": "core.map.e110",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "usa_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "usa",
+      "target": {
+        "point": [
+          -74.045,
+          40.689
+        ]
+      },
+      "prompt": "Wo steht die Freiheitsstatue?",
+      "explanation": "Sie steht auf einer kleinen Insel im Hafen von New York an der Ostküste. Sie war ein Geschenk Frankreichs."
+    },
+    {
+      "id": "core.map.e111",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "usa_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "usa",
+      "target": {
+        "point": [
+          -118.322,
+          34.134
+        ]
+      },
+      "prompt": "Wo steht der Hollywood-Schriftzug?",
+      "explanation": "Er steht in den Hügeln von Los Angeles im Süden Kaliforniens. Ursprünglich warb er für eine Wohnsiedlung und lautete „Hollywoodland“."
+    },
+    {
+      "id": "core.map.e112",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "usa_culture",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "usa",
+      "target": {
+        "point": [
+          -81.564,
+          28.385
+        ]
+      },
+      "prompt": "Wo liegt Walt Disney World?",
+      "explanation": "Das Freizeitresort liegt bei Orlando in der Mitte Floridas. Eröffnet wurde es 1971."
+    },
+    {
+      "id": "core.map.e113",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "usa_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "usa",
+      "target": {
+        "point": [
+          -73.986,
+          40.748
+        ]
+      },
+      "prompt": "Wo steht das Empire State Building?",
+      "explanation": "Das Empire State Building steht in Manhattan, mitten in New York City an der Ostküste der USA. Es wurde 1931 eröffnet und war lange das höchste Gebäude der Welt."
+    },
+    {
+      "id": "core.map.e114",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "usa_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "usa",
+      "target": {
+        "point": [
+          -122.03,
+          37.37
+        ]
+      },
+      "prompt": "Wo liegt das Silicon Valley?",
+      "explanation": "Das Silicon Valley liegt in Kalifornien an der Westküste, südlich von San Francisco rund um San José. Der Name spielt auf Silizium an, das Material vieler Computerchips."
+    },
+    {
+      "id": "core.map.e115",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          31.134,
+          29.979
+        ]
+      },
+      "prompt": "Wo stehen die Pyramiden von Gizeh?",
+      "explanation": "Sie liegen am Rand der Wüste bei Kairo im Nordosten Afrikas. Die größte wurde für den Pharao Cheops errichtet."
+    },
+    {
+      "id": "core.map.e116",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          78.042,
+          27.175
+        ]
+      },
+      "prompt": "Wo steht das Taj Mahal?",
+      "explanation": "Es steht in Agra im Norden Indiens am Fluss Yamuna. Ein Großmogul ließ es als Grabmal für seine verstorbene Frau bauen."
+    },
+    {
+      "id": "core.map.e117",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          151.215,
+          -33.857
+        ]
+      },
+      "prompt": "Wo steht das Opernhaus von Sydney?",
+      "explanation": "Es steht in Sydney an der Südostküste Australiens. Entworfen hat es der dänische Architekt Jørn Utzon."
+    },
+    {
+      "id": "core.map.e118",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -43.21,
+          -22.952
+        ]
+      },
+      "prompt": "Wo steht die Christusstatue von Rio de Janeiro?",
+      "explanation": "Sie überblickt Rio de Janeiro an der Atlantikküste Brasiliens. Eingeweiht wurde sie 1931."
+    },
+    {
+      "id": "core.map.e119",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          116.391,
+          39.916
+        ]
+      },
+      "prompt": "Wo steht die Verbotene Stadt?",
+      "explanation": "Die Verbotene Stadt liegt mitten in Peking im Nordosten Chinas. Sie war der Palast der Kaiser der Ming- und Qing-Dynastie und ist heute ein Museum."
+    },
+    {
+      "id": "core.map.e120",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          73.3,
+          3.5
+        ]
+      },
+      "green": 14,
+      "prompt": "Wo liegen die Malediven?",
+      "explanation": "Die Malediven liegen im Indischen Ozean, südwestlich von Indien und Sri Lanka. Der Inselstaat besteht aus Atollen mit vielen kleinen Koralleninseln."
+    },
+    {
+      "id": "core.map.e121",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          32.601,
+          25.74
+        ]
+      },
+      "prompt": "Wo liegt das Tal der Könige?",
+      "explanation": "Das Tal der Könige liegt in Oberägypten am Westufer des Nils gegenüber von Luxor. Dort wurde 1922 das Grab des Tutanchamun entdeckt."
+    },
+    {
+      "id": "core.map.e122",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -77.3,
+          18.1
+        ]
+      },
+      "prompt": "Wo liegt Jamaika?",
+      "explanation": "Jamaika ist eine Karibikinsel südlich von Kuba und westlich von Haiti. Von hier stammt die Reggae-Musik, die Bob Marley weltberühmt machte."
+    },
+    {
+      "id": "core.map.e123",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -73.57,
+          45.5
+        ]
+      },
+      "prompt": "Wo liegt Montreal?",
+      "explanation": "Montreal liegt im Osten Kanadas in der Provinz Québec, auf einer Insel im Sankt-Lorenz-Strom. Die Amtssprache der Provinz ist Französisch."
+    },
+    {
+      "id": "core.map.e124",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          35.22,
+          31.78
+        ]
+      },
+      "prompt": "Wo liegt Jerusalem?",
+      "explanation": "Jerusalem liegt im Nahen Osten im Bergland zwischen Mittelmeer und Totem Meer. Die Stadt ist Juden, Christen und Muslimen heilig."
+    },
+    {
+      "id": "core.map.e125",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_sea",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "sea-Atlantic_Ocean"
+      },
+      "prompt": "Wo liegt der Atlantische Ozean?",
+      "explanation": "Der Atlantik liegt zwischen Amerika auf der einen und Europa und Afrika auf der anderen Seite. In ihm sank 1912 die Titanic."
+    },
+    {
+      "id": "core.map.e126",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_sea",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "sea-Pacific_Ocean"
+      },
+      "prompt": "Wo liegt der Pazifische Ozean?",
+      "explanation": "Der Pazifik liegt zwischen Asien und Australien im Westen und Amerika im Osten. Auch der Marianengraben, die tiefste Stelle der Meere, gehört zu ihm."
+    },
+    {
+      "id": "core.map.e127",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          9.0,
+          23.5
+        ]
+      },
+      "green": 28,
+      "prompt": "Wo liegt die Sahara?",
+      "explanation": "Die Sahara erstreckt sich quer durch Nordafrika vom Atlantik bis zum Roten Meer. Neben Sanddünen gibt es dort weite Stein- und Kiesflächen."
+    },
+    {
+      "id": "core.map.e128",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -63.0,
+          -4.5
+        ]
+      },
+      "green": 22,
+      "prompt": "Wo liegt der Amazonas-Regenwald?",
+      "explanation": "Der Amazonas-Regenwald liegt im Norden Südamerikas, größtenteils in Brasilien. Er reicht auch in Länder wie Peru und Kolumbien und ist enorm artenreich."
+    },
+    {
+      "id": "core.map.e129",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          84.0,
+          28.5
+        ]
+      },
+      "green": 15,
+      "prompt": "Wo liegt der Himalaya?",
+      "explanation": "Der Himalaya zieht sich nördlich von Indien durch Asien, über Länder wie Nepal und Bhutan bis nach Tibet. An der Grenze Nepal–China ragt der Mount Everest auf."
+    },
+    {
+      "id": "core.map.e130",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -70.0,
+          26.0
+        ]
+      },
+      "green": 20,
+      "prompt": "Wo liegt das Bermudadreieck?",
+      "explanation": "Das Bermudadreieck liegt im Atlantik etwa zwischen Florida, Bermuda und Puerto Rico. Für übernatürliche Ursachen verschwundener Schiffe gibt es keine Belege."
+    },
+    {
+      "id": "core.map.e131",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -82.38,
+          23.11
+        ]
+      },
+      "prompt": "Wo liegt Havanna?",
+      "explanation": "Havanna liegt an der Nordwestküste Kubas gegenüber von Florida. Die Altstadt gehört zum UNESCO-Welterbe."
+    },
+    {
+      "id": "core.map.e132",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -86.85,
+          21.16
+        ]
+      },
+      "prompt": "Wo liegt Cancún?",
+      "explanation": "Cancún liegt in Mexiko an der Nordostspitze der Halbinsel Yucatán am Karibischen Meer. In der Region befinden sich berühmte Maya-Stätten wie Chichén Itzá."
+    },
+    {
+      "id": "core.map.e133",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          18.41,
+          -33.96
+        ]
+      },
+      "prompt": "Wo liegt der Tafelberg?",
+      "explanation": "Der Tafelberg erhebt sich über Kapstadt an der Südwestspitze Südafrikas. Sein flaches Gipfelplateau ist oft von einer Wolkendecke verhüllt, dem „Tischtuch“."
+    },
+    {
+      "id": "core.map.e134",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          77.21,
+          28.61
+        ]
+      },
+      "prompt": "Wo liegt Neu-Delhi?",
+      "explanation": "Neu-Delhi liegt im Norden Indiens. Es ist der Regierungssitz des Landes und Teil der Millionenmetropole Delhi."
+    },
+    {
+      "id": "core.map.e135",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -77.3,
+          24.6
+        ]
+      },
+      "green": 12,
+      "prompt": "Wo liegen die Bahamas?",
+      "explanation": "Die Bahamas liegen im Atlantik südöstlich von Florida und nördlich von Kuba. Auf einer dieser Inseln betrat Kolumbus 1492 vermutlich zum ersten Mal amerikanischen Boden."
+    },
+    {
+      "id": "core.map.e136",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          138.727,
+          35.361
+        ]
+      },
+      "prompt": "Wo liegt der Fuji?",
+      "explanation": "Der Fuji liegt auf Japans Hauptinsel Honshu südwestlich von Tokio. Er ist der höchste Berg des Landes."
+    },
+    {
+      "id": "core.map.e137",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          55.274,
+          25.197
+        ]
+      },
+      "prompt": "Wo steht der Burj Khalifa?",
+      "explanation": "Der Turm steht in Dubai am Persischen Golf. Er ist mehr als 800 Meter hoch."
+    },
+    {
+      "id": "core.map.e138",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          39.826,
+          21.423
+        ]
+      },
+      "prompt": "Wo liegt Mekka?",
+      "explanation": "Mekka liegt im Westen Saudi-Arabiens nahe dem Roten Meer. In der Großen Moschee steht die Kaaba."
+    },
+    {
+      "id": "core.map.e139",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          32.35,
+          30.6
+        ]
+      },
+      "prompt": "Setze die Nadel auf den Suezkanal.",
+      "explanation": "Der Kanal verbindet in Ägypten das Mittelmeer mit dem Roten Meer. Er wurde 1869 eröffnet."
+    },
+    {
+      "id": "core.map.e140",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "TUN"
+      },
+      "prompt": "Wo liegt Tunesien?",
+      "explanation": "Tunesien liegt an der Mittelmeerküste Nordafrikas zwischen Algerien und Libyen. Nahe der Hauptstadt Tunis befinden sich die Ruinen von Karthago."
+    },
+    {
+      "id": "core.map.e141",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          46.0,
+          23.0
+        ]
+      },
+      "green": 25,
+      "prompt": "Wo liegt die Arabische Halbinsel?",
+      "explanation": "Die Arabische Halbinsel liegt in Südwestasien zwischen Rotem Meer und Persischem Golf. Den größten Teil davon nimmt Saudi-Arabien ein."
+    },
+    {
+      "id": "core.map.e142",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          100.0,
+          62.0
+        ]
+      },
+      "green": 45,
+      "prompt": "Wo liegt Sibirien?",
+      "explanation": "Sibirien ist der riesige asiatische Teil Russlands östlich des Urals, im Norden vom Eismeer begrenzt. Hier liegt der Baikalsee, der tiefste See der Erde."
+    },
+    {
+      "id": "core.map.e143",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          121.47,
+          31.23
+        ]
+      },
+      "prompt": "Wo liegt Shanghai?",
+      "explanation": "Shanghai liegt an der Ostküste Chinas an der Mündung des Jangtse. Es hat einen der größten Häfen der Welt."
+    },
+    {
+      "id": "core.map.e144",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          54.37,
+          24.45
+        ]
+      },
+      "prompt": "Wo liegt Abu Dhabi?",
+      "explanation": "Abu Dhabi liegt auf der Arabischen Halbinsel am Persischen Golf, südwestlich von Dubai. Es ist die Hauptstadt der Vereinigten Arabischen Emirate."
+    },
+    {
+      "id": "core.map.e145",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "ISR"
+      },
+      "green": 3,
+      "prompt": "Wo liegt Israel?",
+      "explanation": "Israel liegt am östlichen Rand des Mittelmeers und grenzt unter anderem an Ägypten, Jordanien und den Libanon. Im Süden reicht es mit der Stadt Eilat ans Rote Meer."
+    },
+    {
+      "id": "core.map.e146",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          115.1,
+          -8.4
+        ]
+      },
+      "prompt": "Wo liegt Bali?",
+      "explanation": "Bali ist eine Insel Indonesiens, direkt östlich von Java. Anders als im überwiegend muslimischen Indonesien leben hier vor allem Hindus."
+    },
+    {
+      "id": "core.map.e147",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -49.95,
+          41.73
+        ]
+      },
+      "green": 14,
+      "prompt": "Wo liegt das Wrack der Titanic?",
+      "explanation": "Das Wrack der Titanic liegt im Nordatlantik, südöstlich der kanadischen Insel Neufundland. Entdeckt wurde es erst 1985, in fast 4000 Metern Tiefe."
+    },
+    {
+      "id": "core.map.e148",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          126.98,
+          37.57
+        ]
+      },
+      "prompt": "Wo liegt Seoul?",
+      "explanation": "Seoul liegt im Nordwesten Südkoreas am Fluss Han, nicht weit von der Grenze zu Nordkorea. 1988 fanden dort die Olympischen Sommerspiele statt."
+    },
+    {
+      "id": "core.map.e149",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          100.5,
+          13.76
+        ]
+      },
+      "prompt": "Wo liegt Bangkok?",
+      "explanation": "Bangkok liegt in Thailand am Fluss Chao Phraya nahe dem Golf von Thailand. Die Stadt ist für ihre Tempel und schwimmenden Märkte bekannt."
+    },
+    {
+      "id": "core.map.e150",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -79.38,
+          43.65
+        ]
+      },
+      "prompt": "Wo liegt Toronto?",
+      "explanation": "Toronto liegt im Südosten Kanadas am Ontariosee. Es ist die größte Stadt des Landes."
+    },
+    {
+      "id": "core.map.e151",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          146.6,
+          -42.0
+        ]
+      },
+      "green": 12,
+      "prompt": "Wo liegt Tasmanien?",
+      "explanation": "Tasmanien ist eine große Insel vor der Südostküste Australiens und zugleich ein Bundesstaat. Dort lebt der Tasmanische Teufel, ein Raubbeutler."
+    },
+    {
+      "id": "core.map.e152",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          132.455,
+          34.385
+        ]
+      },
+      "prompt": "Wo liegt Hiroshima?",
+      "explanation": "Hiroshima liegt im Westen der japanischen Hauptinsel Honshu. Heute erinnert dort ein Friedenspark an die Opfer des Atombombenabwurfs vom 6. August 1945."
+    },
+    {
+      "id": "core.map.e153",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_sea",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          35.48,
+          31.5
+        ]
+      },
+      "prompt": "Wo liegt das Tote Meer?",
+      "explanation": "Das Tote Meer liegt zwischen Jordanien im Osten, Israel und dem Westjordanland. Sein Ufer ist die tiefstgelegene Landfläche der Erde."
+    },
+    {
+      "id": "core.map.e154",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          98.35,
+          7.95
+        ]
+      },
+      "prompt": "Wo liegt Phuket?",
+      "explanation": "Phuket ist eine Insel im Süden Thailands, vor der Westküste in der Andamanensee. Eine Brücke verbindet sie mit dem Festland."
+    },
+    {
+      "id": "core.map.e155",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          -15.6,
+          28.2
+        ]
+      },
+      "prompt": "Wo liegen die Kanarischen Inseln?",
+      "explanation": "Die Kanarischen Inseln liegen im Atlantik vor der Küste Marokkos und gehören zu Spanien. Auf Teneriffa ragt der Teide auf, Spaniens höchster Berg."
+    },
+    {
+      "id": "core.map.e156",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "LBY"
+      },
+      "prompt": "Wo liegt Libyen?",
+      "explanation": "Libyen liegt in Nordafrika am Mittelmeer westlich von Ägypten. Der größte Teil des Landes ist Wüste."
+    },
+    {
+      "id": "core.map.e157",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          147.7,
+          -18.3
+        ]
+      },
+      "green": 15,
+      "prompt": "Wo liegt das Great Barrier Reef?",
+      "explanation": "Es zieht sich vor der Nordostküste Australiens durch das Korallenmeer. Es ist über 2000 Kilometer lang."
+    },
+    {
+      "id": "core.map.e158",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "point": [
+          141.03,
+          37.42
+        ]
+      },
+      "prompt": "Wo liegt das Kernkraftwerk Fukushima?",
+      "explanation": "Es liegt an der Ostküste der japanischen Hauptinsel Honshu nördlich von Tokio. Auslöser der Reaktorkatastrophe von 2011 waren ein Erdbeben und ein Tsunami."
+    },
+    {
+      "id": "core.map.e159",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "world",
+      "target": {
+        "region": "PAN"
+      },
+      "green": 3,
+      "prompt": "Wo liegt Panama?",
+      "explanation": "Panama ist die schmale Landbrücke zwischen Costa Rica und Kolumbien. Der Panamakanal verbindet dort Atlantik und Pazifik."
+    },
+    {
+      "id": "core.map.e160",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          2.294,
+          48.858
+        ]
+      },
+      "prompt": "Wo steht der Eiffelturm?",
+      "explanation": "Er steht in Paris im Norden Frankreichs, direkt an der Seine. Er wurde zur Weltausstellung 1889 errichtet."
+    },
+    {
+      "id": "core.map.e161",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          -0.125,
+          51.501
+        ]
+      },
+      "prompt": "Wo steht der Big Ben?",
+      "explanation": "Big Ben hängt im Turm des Parlamentsgebäudes in London im Südosten Englands. Der Name meint eigentlich die Glocke, nicht den Turm."
+    },
+    {
+      "id": "core.map.e162",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          12.492,
+          41.89
+        ]
+      },
+      "prompt": "Wo steht das Kolosseum?",
+      "explanation": "Das Kolosseum steht in Rom, in der Mitte Italiens. In dem antiken Amphitheater fanden Gladiatorenkämpfe statt."
+    },
+    {
+      "id": "core.map.e163",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          10.397,
+          43.723
+        ]
+      },
+      "prompt": "Wo steht der Schiefe Turm von Pisa?",
+      "explanation": "Er steht in Pisa in der Toskana, nahe der italienischen Westküste. Er ist der Glockenturm des Doms und neigt sich wegen des weichen Untergrunds."
+    },
+    {
+      "id": "core.map.e164",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          23.726,
+          37.972
+        ]
+      },
+      "prompt": "Wo steht die Akropolis?",
+      "explanation": "Die Akropolis liegt in Athen im Südosten Griechenlands. Der Parthenon war der Göttin Athene geweiht."
+    },
+    {
+      "id": "core.map.e165",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          25.0,
+          67.8
+        ]
+      },
+      "green": 45,
+      "prompt": "Wo liegt Lappland?",
+      "explanation": "Lappland liegt im hohen Norden Europas, vor allem in Finnland und Schweden nördlich und um den Polarkreis. Es ist Teil des Siedlungsgebiets der Samen."
+    },
+    {
+      "id": "core.map.e166",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          -2.24,
+          53.48
+        ]
+      },
+      "prompt": "Wo liegt Manchester?",
+      "explanation": "Manchester liegt im Nordwesten Englands, östlich von Liverpool. Die Stadt war ein Zentrum der industriellen Revolution."
+    },
+    {
+      "id": "core.map.e167",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          14.487,
+          40.75
+        ]
+      },
+      "prompt": "Wo liegt Pompeji?",
+      "explanation": "Pompeji liegt in Süditalien bei Neapel, am Fuß des Vesuvs. Die Asche des Ausbruchs von 79 n. Chr. hat die römische Stadt erstaunlich gut konserviert."
+    },
+    {
+      "id": "core.map.e168",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          -4.7,
+          37.5
+        ]
+      },
+      "green": 35,
+      "prompt": "Wo liegt Andalusien?",
+      "explanation": "Andalusien liegt ganz im Süden Spaniens an Mittelmeer und Atlantik, Hauptstadt ist Sevilla. Die Region gilt als Heimat des Flamenco."
+    },
+    {
+      "id": "core.map.e169",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          11.1,
+          43.4
+        ]
+      },
+      "green": 28,
+      "prompt": "Wo liegt die Toskana?",
+      "explanation": "Die Toskana liegt in Mittelitalien an der Westküste, ihre Hauptstadt ist Florenz. Von dort ging im 15. Jahrhundert die Renaissance aus."
+    },
+    {
+      "id": "core.map.e170",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          13.045,
+          47.8
+        ]
+      },
+      "prompt": "Wo liegt Salzburg?",
+      "explanation": "Salzburg liegt im Westen Österreichs direkt an der Grenze zu Bayern. Mozarts Geburtshaus in der Getreidegasse ist heute ein Museum."
+    },
+    {
+      "id": "core.map.e171",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          4.48,
+          51.92
+        ]
+      },
+      "prompt": "Wo liegt Rotterdam?",
+      "explanation": "Rotterdam liegt im Westen der Niederlande in der Provinz Südholland, südlich von Den Haag. Sein Hafen ist einer der wichtigsten Europas."
+    },
+    {
+      "id": "core.map.e172",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          37.62,
+          55.754
+        ]
+      },
+      "prompt": "Wo liegt der Rote Platz?",
+      "explanation": "Der Rote Platz liegt neben dem Kreml mitten in Moskau, im Westen Russlands. Dort steht auch die Basilius-Kathedrale mit ihren bunten Zwiebeltürmen."
+    },
+    {
+      "id": "core.map.e173",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          12.454,
+          41.902
+        ]
+      },
+      "prompt": "Wo steht der Petersdom?",
+      "explanation": "Der Petersdom steht in der Vatikanstadt, die vollständig von Rom umschlossen ist. An seiner berühmten Kuppel arbeitete Michelangelo."
+    },
+    {
+      "id": "core.map.e174",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          2.78,
+          48.87
+        ]
+      },
+      "prompt": "Wo liegt Disneyland Paris?",
+      "explanation": "Disneyland Paris liegt in Marne-la-Vallée, östlich der französischen Hauptstadt. Der Park wurde 1992 unter dem Namen „Euro Disney“ eröffnet."
+    },
+    {
+      "id": "core.map.e175",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          24.5,
+          46.4
+        ]
+      },
+      "green": 30,
+      "prompt": "Wo liegt Transsilvanien?",
+      "explanation": "Transsilvanien, auch Siebenbürgen, liegt im Zentrum Rumäniens, umrahmt von den Karpaten. Bram Stoker machte die Region als Heimat Draculas berühmt."
+    },
+    {
+      "id": "core.map.e176",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          30.52,
+          50.45
+        ]
+      },
+      "prompt": "Wo liegt Kiew?",
+      "explanation": "Die Hauptstadt der Ukraine liegt im Norden des Landes am Dnepr. Berühmt ist ihr Höhlenkloster."
+    },
+    {
+      "id": "core.map.e177",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          -4.2,
+          56.8
+        ]
+      },
+      "green": 40,
+      "prompt": "Wo liegt Schottland?",
+      "explanation": "Schottland nimmt den Norden der Insel Großbritannien ein und grenzt im Süden an England. Das Nationaltier Schottlands ist das Einhorn."
+    },
+    {
+      "id": "core.map.e178",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          -0.142,
+          51.501
+        ]
+      },
+      "prompt": "Wo steht der Buckingham Palace?",
+      "explanation": "Der Buckingham Palace steht im Zentrum Londons im Südosten Englands. Weht dort die königliche Standarte, ist der Monarch zu Hause."
+    },
+    {
+      "id": "core.map.e179",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          -2.98,
+          53.41
+        ]
+      },
+      "prompt": "Wo liegt Liverpool?",
+      "explanation": "Liverpool liegt im Nordwesten Englands an der Mündung des Mersey in die Irische See. Die Stadt ist die Heimat der Beatles und des FC Liverpool."
+    },
+    {
+      "id": "core.map.e180",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          12.336,
+          45.438
+        ]
+      },
+      "prompt": "Wo steht die Rialtobrücke?",
+      "explanation": "Die Rialtobrücke steht in Venedig im Nordosten Italiens. Sie überspannt den Canal Grande und ist mit kleinen Läden bebaut."
+    },
+    {
+      "id": "core.map.e181",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          4.884,
+          52.375
+        ]
+      },
+      "prompt": "Wo steht das Anne-Frank-Haus?",
+      "explanation": "Das Anne-Frank-Haus steht in Amsterdam im Westen der Niederlande. Die Stadt ist von zahlreichen Grachten durchzogen."
+    },
+    {
+      "id": "core.map.e182",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          -1.826,
+          51.179
+        ]
+      },
+      "prompt": "Wo steht Stonehenge?",
+      "explanation": "Stonehenge liegt im Süden Englands, südwestlich von London. Die ältesten Teile der Anlage sind rund 5000 Jahre alt."
+    },
+    {
+      "id": "core.map.e183",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          19.18,
+          50.03
+        ]
+      },
+      "prompt": "Wo liegt die Gedenkstätte Auschwitz?",
+      "explanation": "Die Gedenkstätte liegt in Oświęcim im Süden Polens, westlich von Krakau. Sie erinnert an die Opfer des NS-Konzentrations- und Vernichtungslagers, vor allem Jüdinnen und Juden."
+    },
+    {
+      "id": "core.map.e184",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          2.12,
+          48.805
+        ]
+      },
+      "prompt": "Wo steht das Schloss Versailles?",
+      "explanation": "Das Schloss Versailles steht südwestlich von Paris. Im dortigen Spiegelsaal wurde 1919 der Versailler Vertrag unterzeichnet."
+    },
+    {
+      "id": "core.map.e185",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          19.8,
+          39.6
+        ]
+      },
+      "green": 20,
+      "prompt": "Wo liegt Korfu?",
+      "explanation": "Korfu ist eine griechische Insel im Ionischen Meer, vor der Küste Albaniens. Kaiserin Elisabeth („Sisi“) ließ sich dort das Achilleion bauen."
+    },
+    {
+      "id": "core.map.e186",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          -3.8,
+          52.3
+        ]
+      },
+      "green": 25,
+      "prompt": "Wo liegt Wales?",
+      "explanation": "Wales liegt im Westen der Insel Großbritannien und grenzt im Osten an England, Hauptstadt ist Cardiff. Seine Flagge zeigt einen roten Drachen."
+    },
+    {
+      "id": "core.map.e187",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          16.312,
+          48.185
+        ]
+      },
+      "prompt": "Wo steht das Schloss Schönbrunn?",
+      "explanation": "Das Schloss Schönbrunn steht in Wien im Osten Österreichs. Es war die Sommerresidenz der Habsburger und hat einen Tiergarten im Schlosspark."
+    },
+    {
+      "id": "core.map.e189",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          11.39,
+          47.27
+        ]
+      },
+      "prompt": "Wo liegt Innsbruck?",
+      "explanation": "Innsbruck liegt im Westen Österreichs im Inntal und ist die Hauptstadt Tirols. Die Stadt war 1964 und 1976 Gastgeber der Olympischen Winterspiele."
+    },
+    {
+      "id": "core.map.e190",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          30.71,
+          36.89
+        ]
+      },
+      "prompt": "Wo liegt Antalya?",
+      "explanation": "Antalya liegt an der Südküste der Türkei am Mittelmeer, vor dem Taurusgebirge. Die Region wird wegen ihrer Küste auch „Türkische Riviera“ genannt."
+    },
+    {
+      "id": "core.map.e191",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          12.694,
+          47.074
+        ]
+      },
+      "prompt": "Wo liegt der Großglockner?",
+      "explanation": "Der Großglockner liegt in den Hohen Tauern an der Grenze von Tirol und Kärnten. Er ist der höchste Berg Österreichs."
+    },
+    {
+      "id": "core.map.e192",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          14.42,
+          35.9
+        ]
+      },
+      "green": 20,
+      "prompt": "Wo liegt die Insel Malta?",
+      "explanation": "Malta liegt mitten im Mittelmeer südlich von Sizilien. Die Landessprache Maltesisch ist eng mit dem Arabischen verwandt."
+    },
+    {
+      "id": "core.map.e193",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          0.8,
+          42.65
+        ]
+      },
+      "green": 30,
+      "prompt": "Wo liegen die Pyrenäen?",
+      "explanation": "Die Pyrenäen bilden die natürliche Grenze zwischen Spanien und Frankreich, vom Atlantik bis zum Mittelmeer. Mittendrin liegt der Zwergstaat Andorra."
+    },
+    {
+      "id": "core.map.e194",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          7.27,
+          43.7
+        ]
+      },
+      "prompt": "Wo liegt Nizza?",
+      "explanation": "Nizza liegt im Südosten Frankreichs an der Côte d’Azur, nahe der italienischen Grenze. Berühmt ist die Uferstraße „Promenade des Anglais“."
+    },
+    {
+      "id": "core.map.e195",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          30.1,
+          51.39
+        ]
+      },
+      "prompt": "Wo liegt Tschernobyl?",
+      "explanation": "Tschernobyl liegt im Norden der Ukraine nahe der Grenze zu Belarus, nördlich von Kiew. 1986 explodierte dort ein Reaktor des Kernkraftwerks."
+    },
+    {
+      "id": "core.map.e196",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          -4.45,
+          57.32
+        ]
+      },
+      "green": 20,
+      "prompt": "Wo liegt Loch Ness?",
+      "explanation": "Loch Ness liegt im schottischen Hochland im Norden Großbritanniens. Der See ist lang, schmal und sehr tief."
+    },
+    {
+      "id": "core.map.e197",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          7.659,
+          45.976
+        ]
+      },
+      "prompt": "Setze die Nadel auf das Matterhorn.",
+      "explanation": "Der pyramidenförmige Gipfel liegt in den Alpen auf der Grenze zwischen der Schweiz und Italien. An seinem Fuß liegt der autofreie Ort Zermatt."
+    },
+    {
+      "id": "core.map.e198",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          12.599,
+          55.693
+        ]
+      },
+      "prompt": "Wo sitzt die Kleine Meerjungfrau?",
+      "explanation": "Die Bronzefigur sitzt am Hafen von Kopenhagen, im Osten Dänemarks auf der Insel Seeland. Sie geht auf ein Märchen von Hans Christian Andersen zurück."
+    },
+    {
+      "id": "core.map.e199",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          0.0,
+          49.0
+        ]
+      },
+      "green": 32,
+      "prompt": "Wo liegt die Normandie?",
+      "explanation": "Die Normandie liegt im Nordwesten Frankreichs am Ärmelkanal. An ihren Stränden landeten im Juni 1944 die Alliierten."
+    },
+    {
+      "id": "core.map.e200",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          -1.4,
+          52.6
+        ]
+      },
+      "green": 40,
+      "prompt": "Wo liegt England?",
+      "explanation": "England nimmt den Süden und die Mitte der Insel Großbritannien ein, zwischen Wales und Nordsee. Von hier stammen die modernen Fußballregeln."
+    },
+    {
+      "id": "core.map.e201",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          28.98,
+          41.009
+        ]
+      },
+      "prompt": "Wo steht die Hagia Sophia?",
+      "explanation": "Die Hagia Sophia steht in Istanbul auf der europäischen Seite des Bosporus. Sie wurde als Kirche erbaut, später Moschee, Museum und wieder Moschee."
+    },
+    {
+      "id": "core.map.e202",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          1.36,
+          51.135
+        ]
+      },
+      "prompt": "Wo liegen die Kreidefelsen von Dover?",
+      "explanation": "Die Kreidefelsen von Dover liegen an der Südostküste Englands am Ärmelkanal. Bei klarem Wetter kann man von dort bis nach Frankreich sehen."
+    },
+    {
+      "id": "core.map.e203",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          14.27,
+          40.85
+        ]
+      },
+      "prompt": "Wo liegt Neapel?",
+      "explanation": "Neapel liegt an der Westküste Süditaliens am Fuß des Vesuvs. Die Pizza Margherita soll nach Königin Margherita benannt sein."
+    },
+    {
+      "id": "core.map.e204",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          9.19,
+          45.464
+        ]
+      },
+      "prompt": "Wo liegt Mailand?",
+      "explanation": "Mailand liegt im Norden Italiens in der Lombardei, südlich der Alpen. Die Stadt ist für Mode, ihren Dom und die Scala bekannt."
+    },
+    {
+      "id": "core.map.e205",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          8.54,
+          47.377
+        ]
+      },
+      "prompt": "Wo liegt Zürich?",
+      "explanation": "Zürich liegt im Norden der Schweiz am Zürichsee. Es ist die größte Stadt des Landes, aber nicht die Hauptstadt."
+    },
+    {
+      "id": "core.map.e206",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          1.43,
+          38.98
+        ]
+      },
+      "green": 20,
+      "prompt": "Wo liegt Ibiza?",
+      "explanation": "Ibiza gehört zu den Balearen und liegt südwestlich von Mallorca. Die Insel ist für ihr Nachtleben bekannt."
+    },
+    {
+      "id": "core.map.e207",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          10.67,
+          45.6
+        ]
+      },
+      "green": 20,
+      "prompt": "Wo liegt der Gardasee?",
+      "explanation": "Der Gardasee liegt in Norditalien zwischen Mailand und Venedig am Südrand der Alpen. Er ist der größte See Italiens."
+    },
+    {
+      "id": "core.map.e208",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          7.425,
+          43.737
+        ]
+      },
+      "prompt": "Wo liegt Monaco?",
+      "explanation": "Monaco liegt an der Mittelmeerküste, von Frankreich umschlossen und nahe der italienischen Grenze. Durch die Straßen führt jedes Jahr ein Formel-1-Rennen."
+    },
+    {
+      "id": "core.map.e209",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          2.174,
+          41.404
+        ]
+      },
+      "prompt": "Wo steht die Basilika Sagrada Família?",
+      "explanation": "Sie steht in Barcelona an der Nordostküste Spaniens. Der Architekt Antoni Gaudí prägte den Bau, der 1882 begonnen wurde."
+    },
+    {
+      "id": "core.map.e210",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "point": [
+          14.412,
+          50.087
+        ]
+      },
+      "prompt": "Wo steht die Karlsbrücke?",
+      "explanation": "Die Karlsbrücke steht in Prag, der Hauptstadt Tschechiens. Sie ist mit zahlreichen Heiligenfiguren geschmückt."
+    },
+    {
+      "id": "core.map.e211",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.378,
+          52.516
+        ]
+      },
+      "prompt": "Wo steht das Brandenburger Tor?",
+      "explanation": "Das Tor steht in Berlin, das im Nordosten liegt und ganz von Brandenburg umschlossen ist. Oben thront die Quadriga, ein Wagen mit vier Pferden."
+    },
+    {
+      "id": "core.map.e212",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          6.958,
+          50.941
+        ]
+      },
+      "prompt": "Wo steht der Kölner Dom?",
+      "explanation": "Der Kölner Dom steht im Westen Deutschlands in Nordrhein-Westfalen. Von der Grundsteinlegung bis zur Vollendung vergingen über 600 Jahre."
+    },
+    {
+      "id": "core.map.e213",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_culture",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.55,
+          48.131
+        ]
+      },
+      "prompt": "Wo ist das Oktoberfest?",
+      "explanation": "Die Wiesn findet in München im Süden Bayerns statt. Das erste Fest 1810 feierte die Hochzeit von Kronprinz Ludwig und Therese."
+    },
+    {
+      "id": "core.map.e214",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.984,
+          53.541
+        ]
+      },
+      "prompt": "Wo steht die Elbphilharmonie?",
+      "explanation": "Das Konzerthaus steht im Hafen von Hamburg im Norden. Sein gläserner Aufbau sitzt auf einem alten Kaispeicher."
+    },
+    {
+      "id": "core.map.e215",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.742,
+          51.052
+        ]
+      },
+      "prompt": "Wo steht die Dresdner Frauenkirche?",
+      "explanation": "Die Kirche steht in Dresden an der Elbe im Osten Sachsens. 2005 wurde sie nach dem Wiederaufbau neu geweiht."
+    },
+    {
+      "id": "core.map.e216",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.787,
+          52.433
+        ]
+      },
+      "prompt": "Wo liegt Wolfsburg?",
+      "explanation": "VW sitzt in Wolfsburg im Osten Niedersachsens. Die Stadt wurde erst 1938 rund um das Werk gegründet."
+    },
+    {
+      "id": "core.map.e217",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.234,
+          48.788
+        ]
+      },
+      "prompt": "Wo steht das Mercedes-Benz-Museum?",
+      "explanation": "Das Museum steht in Stuttgart in Baden-Württemberg. Die Ausstellung führt auf spiralförmigen Wegen von oben nach unten durch die Geschichte des Autos."
+    },
+    {
+      "id": "core.map.e218",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.703,
+          50.109
+        ]
+      },
+      "prompt": "Wo steht die Europäische Zentralbank?",
+      "explanation": "Die EZB sitzt in Frankfurt am Main in Hessen. Ihr Hochhaus wurde an der ehemaligen Großmarkthalle gebaut."
+    },
+    {
+      "id": "core.map.e219",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.076,
+          49.458
+        ]
+      },
+      "prompt": "Wo steht die Nürnberger Burg?",
+      "explanation": "Die Nürnberger Burg steht über der Altstadt von Nürnberg in Franken, im Norden Bayerns. Kaiser und Könige hielten sich hier im Mittelalter oft auf."
+    },
+    {
+      "id": "core.map.e220",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_culture",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.807,
+          53.076
+        ]
+      },
+      "prompt": "Wo stehen die Bremer Stadtmusikanten?",
+      "explanation": "Die Bremer Stadtmusikanten stehen neben dem Rathaus in Bremen an der Weser. Die Figur schuf der Bildhauer Gerhard Marcks."
+    },
+    {
+      "id": "core.map.e221",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.2,
+          48.2
+        ]
+      },
+      "green": 70,
+      "prompt": "Wo liegt der Schwarzwald?",
+      "explanation": "Das Mittelgebirge liegt im Südwesten Baden-Württembergs, östlich des Rheins. Dort entspringen die Quellflüsse der Donau."
+    },
+    {
+      "id": "core.map.e222",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_culture",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.452,
+          51.493
+        ]
+      },
+      "prompt": "Wo steht das Westfalenstadion (Signal Iduna Park)?",
+      "explanation": "Borussia Dortmund spielt im östlichen Ruhrgebiet in Nordrhein-Westfalen. Die Südtribüne gilt als Herzstück des Stadions."
+    },
+    {
+      "id": "core.map.e223",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.85,
+          47.996
+        ]
+      },
+      "prompt": "Wo liegt Freiburg im Breisgau?",
+      "explanation": "Freiburg liegt im Südwesten am Rand des Schwarzwalds. Durch die Altstadt fließen kleine Wasserläufe, die „Bächle“."
+    },
+    {
+      "id": "core.map.e224",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_culture",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.687,
+          53.866
+        ]
+      },
+      "prompt": "Wo steht das Holstentor?",
+      "explanation": "Lübeck liegt im Südosten Schleswig-Holsteins nahe der Ostsee. Die Stadt war eine führende Hansestadt."
+    },
+    {
+      "id": "core.map.e225",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.72,
+          48.266
+        ]
+      },
+      "prompt": "Wo liegt der Europa-Park?",
+      "explanation": "Der Europa-Park liegt in Rust in Baden-Württemberg, nahe Freiburg und der französischen Grenze. Viele Themenbereiche sind europäischen Ländern gewidmet."
+    },
+    {
+      "id": "core.map.e226",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          6.7,
+          50.3
+        ]
+      },
+      "green": 60,
+      "prompt": "Wo liegt die Eifel?",
+      "explanation": "Die Eifel liegt im Westen an der Grenze zu Belgien und Luxemburg. Ihre runden Maarseen sind durch Vulkanismus entstanden."
+    },
+    {
+      "id": "core.map.e227",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_culture",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.48,
+          53.45
+        ]
+      },
+      "green": 60,
+      "prompt": "Wo liegt Ostfriesland?",
+      "explanation": "Ostfriesland liegt im äußersten Nordwesten Niedersachsens an der Nordsee. Zum Tee gehören dort traditionell Kandis und Sahne."
+    },
+    {
+      "id": "core.map.e228",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.7,
+          51.75
+        ]
+      },
+      "green": 50,
+      "prompt": "Wo liegt der Harz?",
+      "explanation": "Der Harz ist ein Mittelgebirge in Norddeutschland in Niedersachsen, Sachsen-Anhalt und Thüringen. Auf dem Brocken sollen der Sage nach Hexen tanzen."
+    },
+    {
+      "id": "core.map.e229",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.94,
+          53.17
+        ]
+      },
+      "green": 60,
+      "prompt": "Wo liegt die Lüneburger Heide?",
+      "explanation": "Die Heidelandschaft liegt im Nordosten Niedersachsens zwischen Hamburg und Hannover. Dort weiden die Heidschnucken, eine alte Schafrasse."
+    },
+    {
+      "id": "core.map.e230",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          6.947,
+          50.335
+        ]
+      },
+      "prompt": "Wo liegt der Nürburgring?",
+      "explanation": "Der Nürburgring liegt in der Eifel im Norden von Rheinland-Pfalz. Die lange Nordschleife trägt den Spitznamen „Grüne Hölle“."
+    },
+    {
+      "id": "core.map.e231",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.038,
+          52.404
+        ]
+      },
+      "prompt": "Wo steht Schloss Sanssouci?",
+      "explanation": "Das Schloss steht in Potsdam, direkt südwestlich von Berlin. Berühmt sind die Weinbergterrassen davor."
+    },
+    {
+      "id": "core.map.e232",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.068,
+          51.554
+        ]
+      },
+      "prompt": "Wo steht die Veltins-Arena auf Schalke?",
+      "explanation": "Die Veltins-Arena steht in Gelsenkirchen im Ruhrgebiet in Nordrhein-Westfalen. Ihr Rasen lässt sich komplett aus dem Stadion herausfahren."
+    },
+    {
+      "id": "core.map.e233",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.963,
+          53.55
+        ]
+      },
+      "prompt": "Wo liegt die Reeperbahn?",
+      "explanation": "Die Vergnügungsmeile liegt im Stadtteil St. Pauli in Hamburg, im Norden Deutschlands. Ganz in der Nähe spielten die Beatles in ihren Anfangsjahren."
+    },
+    {
+      "id": "core.map.e234",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.662,
+          54.573
+        ]
+      },
+      "prompt": "Wo liegen die Kreidefelsen auf Rügen?",
+      "explanation": "Die Felsen liegen auf der Halbinsel Jasmund im Nordosten von Rügen. Bekanntester Aussichtspunkt ist der Königsstuhl."
+    },
+    {
+      "id": "core.map.e235",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.1,
+          49.0
+        ]
+      },
+      "green": 50,
+      "prompt": "Wo liegt der Bayerische Wald?",
+      "explanation": "Der Bayerische Wald liegt im Osten Bayerns an der Grenze zu Tschechien. Hier wurde 1970 der erste Nationalpark Deutschlands gegründet."
+    },
+    {
+      "id": "core.map.e236",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.409,
+          52.521
+        ]
+      },
+      "prompt": "Wo steht der Berliner Fernsehturm?",
+      "explanation": "Der Berliner Fernsehturm steht am Alexanderplatz in Berlins Mitte. Er wurde 1969 zur Zeit der DDR eröffnet und hat eine drehbare Kugelebene."
+    },
+    {
+      "id": "core.map.e237",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.625,
+          48.219
+        ]
+      },
+      "prompt": "Wo steht die Allianz Arena?",
+      "explanation": "Das Stadion steht im Norden von München in Bayern. Seine Außenhülle aus Luftkissen kann in verschiedenen Farben leuchten."
+    },
+    {
+      "id": "core.map.e238",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_culture",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.0,
+          50.58
+        ]
+      },
+      "green": 60,
+      "prompt": "Wo liegt das Erzgebirge?",
+      "explanation": "Das Erzgebirge bildet im Süden Sachsens die Grenze zu Tschechien. Sein Name stammt vom früheren Bergbau."
+    },
+    {
+      "id": "core.map.e239",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.15,
+          51.256
+        ]
+      },
+      "prompt": "Wo fährt die Wuppertaler Schwebebahn?",
+      "explanation": "Die Schwebebahn verkehrt in Wuppertal, östlich von Düsseldorf. Seit 1901 fährt sie großteils direkt über dem Fluss Wupper."
+    },
+    {
+      "id": "core.map.e241",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.15,
+          51.5
+        ]
+      },
+      "green": 60,
+      "prompt": "Wo liegt das Ruhrgebiet?",
+      "explanation": "Das Ruhrgebiet liegt in Nordrhein-Westfalen mit Städten wie Essen und Dortmund. Die einstige Kohle- und Stahlregion war 2010 Kulturhauptstadt Europas."
+    },
+    {
+      "id": "core.map.e242",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.715,
+          49.41
+        ]
+      },
+      "prompt": "Wo steht das Heidelberger Schloss?",
+      "explanation": "Das Heidelberger Schloss thront über dem Neckar im Norden Baden-Württembergs. In seinem Keller steht das riesige „Große Fass“ für Wein."
+    },
+    {
+      "id": "core.map.e243",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.99,
+          48.4
+        ]
+      },
+      "prompt": "Wo liegt Ulm?",
+      "explanation": "Ulm liegt an der Donau an der Grenze zu Bayern. Albert Einstein wurde hier geboren, und das Münster hat einen außergewöhnlich hohen Kirchturm."
+    },
+    {
+      "id": "core.map.e244",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.63,
+          54.3
+        ]
+      },
+      "prompt": "Wo liegt St. Peter-Ording?",
+      "explanation": "St. Peter-Ording liegt an der Nordseeküste Schleswig-Holsteins auf der Halbinsel Eiderstedt. Typisch sind die Pfahlbauten auf dem sehr breiten Sandstrand."
+    },
+    {
+      "id": "core.map.e245",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.58,
+          53.54
+        ]
+      },
+      "prompt": "Wo liegt Bremerhaven?",
+      "explanation": "Bremerhaven liegt an der Mündung der Weser in die Nordsee und gehört zum Land Bremen. Das Deutsche Auswandererhaus erinnert an Millionen Auswanderer."
+    },
+    {
+      "id": "core.map.e246",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.57,
+          50.033
+        ]
+      },
+      "prompt": "Wo liegt der Frankfurter Flughafen?",
+      "explanation": "Der Frankfurter Flughafen liegt in Hessen, südwestlich der Frankfurter Innenstadt. Er ist das wichtigste Drehkreuz der Lufthansa."
+    },
+    {
+      "id": "core.map.e247",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          6.644,
+          49.76
+        ]
+      },
+      "prompt": "Wo steht die Porta Nigra?",
+      "explanation": "Die Porta Nigra steht in Trier an der Mosel in Rheinland-Pfalz, nahe Luxemburg. Das römische Stadttor verdankt seinen Namen dem dunkel gewordenen Stein."
+    },
+    {
+      "id": "core.map.e248",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          14.1,
+          50.93
+        ]
+      },
+      "green": 35,
+      "prompt": "Wo liegt die Sächsische Schweiz?",
+      "explanation": "Die Sächsische Schweiz liegt südöstlich von Dresden an der Elbe, nahe Tschechien. Berühmt ist die Basteibrücke zwischen bizarren Sandsteinfelsen."
+    },
+    {
+      "id": "core.map.e249",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.468,
+          48.27
+        ]
+      },
+      "prompt": "Wo liegt die KZ-Gedenkstätte Dachau?",
+      "explanation": "Die KZ-Gedenkstätte Dachau liegt in Bayern, nordwestlich von München. Sie erinnert an die Opfer eines der ersten NS-Konzentrationslager, errichtet 1933."
+    },
+    {
+      "id": "core.map.e250",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.096,
+          47.492
+        ]
+      },
+      "prompt": "Wo liegt Garmisch-Partenkirchen?",
+      "explanation": "Der Ort liegt am Fuß der Zugspitze im Süden Bayerns. 1936 fanden hier Olympische Winterspiele statt."
+    },
+    {
+      "id": "core.map.m101",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-WA"
+      },
+      "prompt": "Wo liegt der Bundesstaat Washington?",
+      "explanation": "Washington liegt ganz im Nordwesten am Pazifik, an der Grenze zu Kanada. Die größte Stadt ist Seattle, die Hauptstadt aber Olympia."
+    },
+    {
+      "id": "core.map.m102",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-OR"
+      },
+      "prompt": "Wo liegt Oregon?",
+      "explanation": "Oregon liegt an der Pazifikküste zwischen Washington und Kalifornien. Dort befindet sich der tiefe Kratersee Crater Lake."
+    },
+    {
+      "id": "core.map.m103",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-NV"
+      },
+      "prompt": "Wo liegt Nevada?",
+      "explanation": "Nevada liegt im Westen, direkt östlich von Kalifornien, und ist größtenteils Wüste und Gebirge. Die Hauptstadt ist Carson City."
+    },
+    {
+      "id": "core.map.m104",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-AZ"
+      },
+      "prompt": "Wo liegt Arizona?",
+      "explanation": "Arizona liegt im Südwesten an der Grenze zu Mexiko. Durch den Norden fließt der Colorado River im Grand Canyon."
+    },
+    {
+      "id": "core.map.m105",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-UT"
+      },
+      "prompt": "Wo liegt Utah?",
+      "explanation": "Utah liegt im Westen zwischen Nevada und Colorado. Bekannt ist es für den Großen Salzsee."
+    },
+    {
+      "id": "core.map.m106",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-CO"
+      },
+      "prompt": "Wo liegt Colorado?",
+      "explanation": "Colorado ist das fast rechteckige Gebiet östlich von Utah, durch das die Rocky Mountains verlaufen. Die Hauptstadt ist Denver."
+    },
+    {
+      "id": "core.map.m107",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-NM"
+      },
+      "prompt": "Wo liegt New Mexico?",
+      "explanation": "New Mexico liegt im Südwesten zwischen Arizona und Texas an der Grenze zu Mexiko. Die Hauptstadt ist Santa Fe."
+    },
+    {
+      "id": "core.map.m108",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-MN"
+      },
+      "prompt": "Wo liegt Minnesota?",
+      "explanation": "Minnesota liegt im Norden an der Grenze zu Kanada, westlich des Oberen Sees. Es ist für seine vielen tausend Seen bekannt."
+    },
+    {
+      "id": "core.map.m109",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-MI"
+      },
+      "prompt": "Wo liegt Michigan?",
+      "explanation": "Michigan besteht aus zwei Halbinseln zwischen den Großen Seen. Seine Hauptstadt ist Lansing."
+    },
+    {
+      "id": "core.map.m110",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-IL"
+      },
+      "prompt": "Wo liegt Illinois?",
+      "explanation": "Illinois liegt im Mittleren Westen zwischen dem Mississippi und dem Michigansee. Die größte Stadt ist Chicago."
+    },
+    {
+      "id": "core.map.m111",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-OH"
+      },
+      "prompt": "Wo liegt Ohio?",
+      "explanation": "Ohio liegt zwischen dem Eriesee im Norden und dem Ohio River im Süden. Die Hauptstadt ist Columbus."
+    },
+    {
+      "id": "core.map.m112",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-PA"
+      },
+      "prompt": "Wo liegt Pennsylvania?",
+      "explanation": "Pennsylvania liegt im Nordosten zwischen New York im Norden und Maryland im Süden. In Philadelphia wurde 1776 die Unabhängigkeitserklärung beschlossen."
+    },
+    {
+      "id": "core.map.m113",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-MA"
+      },
+      "prompt": "Wo liegt Massachusetts?",
+      "explanation": "Massachusetts liegt in Neuengland am Atlantik, mit der hakenförmigen Halbinsel Cape Cod. Die Hauptstadt ist Boston."
+    },
+    {
+      "id": "core.map.m114",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-ME"
+      },
+      "prompt": "Wo liegt Maine?",
+      "explanation": "Maine ist der Zipfel ganz im Nordosten, der fast ganz von Kanada und dem Atlantik umschlossen ist. Es ist berühmt für seinen Hummer."
+    },
+    {
+      "id": "core.map.m115",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-VA"
+      },
+      "prompt": "Wo liegt Virginia?",
+      "explanation": "Virginia liegt an der Ostküste südlich von Washington, D.C. Mehrere frühe US-Präsidenten, darunter George Washington, stammten von hier."
+    },
+    {
+      "id": "core.map.m116",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-NC"
+      },
+      "prompt": "Wo liegt North Carolina?",
+      "explanation": "North Carolina liegt an der Atlantikküste zwischen Virginia und South Carolina. Bei Kitty Hawk gelang den Brüdern Wright der erste Motorflug."
+    },
+    {
+      "id": "core.map.m117",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-GA"
+      },
+      "prompt": "Wo liegt der US-Bundesstaat Georgia?",
+      "explanation": "Georgia liegt im Südosten direkt nördlich von Florida. Die Hauptstadt Atlanta ist der Sitz von Coca-Cola."
+    },
+    {
+      "id": "core.map.m118",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-LA"
+      },
+      "prompt": "Wo liegt Louisiana?",
+      "explanation": "Louisiana liegt am Golf von Mexiko rund um die Mündung des Mississippi. Sein französisches Erbe zeigt sich in der Cajun-Küche."
+    },
+    {
+      "id": "core.map.m119",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-TN"
+      },
+      "prompt": "Wo liegt Tennessee?",
+      "explanation": "Tennessee ist ein langer, schmaler Staat im Südosten, der im Westen am Mississippi endet. Die Hauptstadt ist Nashville."
+    },
+    {
+      "id": "core.map.m120",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-OK"
+      },
+      "prompt": "Wo liegt Oklahoma?",
+      "explanation": "Oklahoma liegt direkt nördlich von Texas und hat im Westen einen schmalen „Pfannenstiel“. Die Hauptstadt heißt Oklahoma City."
+    },
+    {
+      "id": "core.map.m121",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-KS"
+      },
+      "prompt": "Wo liegt Kansas?",
+      "explanation": "Kansas liegt fast genau in der Mitte der USA und ist weitgehend Prärie. Hier beginnt die Geschichte von „Der Zauberer von Oz“."
+    },
+    {
+      "id": "core.map.m122",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "region": "US-NJ"
+      },
+      "prompt": "Wo liegt New Jersey?",
+      "explanation": "New Jersey liegt am Atlantik zwischen New York und Pennsylvania. Es ist sehr dicht besiedelt, die Hauptstadt ist Trenton."
+    },
+    {
+      "id": "core.map.m123",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "point": [
+          -71.06,
+          42.36
+        ]
+      },
+      "prompt": "Wo liegt Boston?",
+      "explanation": "Boston liegt im Nordosten an der Atlantikküste von Massachusetts. 1773 fand hier die „Boston Tea Party“ statt."
+    },
+    {
+      "id": "core.map.m124",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "point": [
+          -122.33,
+          47.61
+        ]
+      },
+      "prompt": "Wo liegt Seattle?",
+      "explanation": "Seattle liegt ganz im Nordwesten in Washington, nahe der Grenze zu Kanada. Sein Wahrzeichen ist der Aussichtsturm Space Needle."
+    },
+    {
+      "id": "core.map.m125",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "point": [
+          -95.37,
+          29.76
+        ]
+      },
+      "prompt": "Wo liegt Houston?",
+      "explanation": "Houston liegt im Südosten von Texas nahe dem Golf von Mexiko. Hier befindet sich das Kontrollzentrum der NASA."
+    },
+    {
+      "id": "core.map.m126",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "point": [
+          -96.8,
+          32.78
+        ]
+      },
+      "prompt": "Wo liegt Dallas?",
+      "explanation": "Dallas liegt im Nordosten von Texas. 1963 wurde hier Präsident John F. Kennedy erschossen."
+    },
+    {
+      "id": "core.map.m127",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "point": [
+          -104.99,
+          39.74
+        ]
+      },
+      "prompt": "Wo liegt Denver?",
+      "explanation": "Denver liegt in Colorado am Ostrand der Rocky Mountains. Wegen seiner Höhe von rund einer Meile heißt es „Mile High City“."
+    },
+    {
+      "id": "core.map.m128",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "point": [
+          -90.07,
+          29.95
+        ]
+      },
+      "prompt": "Wo liegt New Orleans?",
+      "explanation": "New Orleans liegt in Louisiana nahe der Mündung des Mississippi. Die Stadt gilt als Wiege des Jazz."
+    },
+    {
+      "id": "core.map.m129",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "point": [
+          -75.165,
+          39.95
+        ]
+      },
+      "prompt": "Wo liegt Philadelphia?",
+      "explanation": "Philadelphia liegt im Südosten Pennsylvanias, zwischen New York und Washington, D.C. Hier hängt die berühmte Freiheitsglocke."
+    },
+    {
+      "id": "core.map.m130",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "point": [
+          -84.39,
+          33.75
+        ]
+      },
+      "prompt": "Wo liegt Atlanta?",
+      "explanation": "Atlanta liegt im Norden Georgias im Südosten der USA. 1996 fanden hier die Olympischen Sommerspiele statt."
+    },
+    {
+      "id": "core.map.m131",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "point": [
+          -83.05,
+          42.33
+        ]
+      },
+      "prompt": "Wo liegt Detroit?",
+      "explanation": "Detroit liegt im Südosten Michigans direkt an der Grenze zu Kanada. Die Stadt ist als Zentrum der Autoindustrie bekannt."
+    },
+    {
+      "id": "core.map.m132",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "point": [
+          -103.459,
+          43.879
+        ]
+      },
+      "prompt": "Wo liegt Mount Rushmore?",
+      "explanation": "Das Denkmal liegt in den Black Hills im Westen von South Dakota. Es zeigt Washington, Jefferson, Theodore Roosevelt und Lincoln."
+    },
+    {
+      "id": "core.map.m133",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "point": [
+          -110.55,
+          44.6
+        ]
+      },
+      "green": 25,
+      "prompt": "Wo liegt der Yellowstone-Nationalpark?",
+      "explanation": "Er liegt vor allem im Nordwesten Wyomings. Er wurde 1872 gegründet und ist für den Geysir Old Faithful bekannt."
+    },
+    {
+      "id": "core.map.m134",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "point": [
+          -80.6,
+          28.39
+        ]
+      },
+      "prompt": "Wo liegt Cape Canaveral?",
+      "explanation": "Das Kap liegt an der Atlantikküste Floridas. Gleich daneben befindet sich das Kennedy Space Center."
+    },
+    {
+      "id": "core.map.m135",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "usa_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "usa",
+      "target": {
+        "point": [
+          -86.78,
+          36.16
+        ]
+      },
+      "prompt": "Wo liegt Nashville?",
+      "explanation": "Nashville liegt in der Mitte Tennessees. Von dort kommt die traditionsreiche Radioshow „Grand Ole Opry“."
+    },
+    {
+      "id": "core.map.m136",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          174.76,
+          -36.85
+        ]
+      },
+      "prompt": "Wo liegt Auckland?",
+      "explanation": "Auckland liegt im Norden der Nordinsel Neuseelands zwischen zwei Häfen. Es ist die größte Stadt des Landes, Hauptstadt ist aber Wellington."
+    },
+    {
+      "id": "core.map.m137",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -75.13,
+          -14.74
+        ]
+      },
+      "prompt": "Wo liegen die Nazca-Linien?",
+      "explanation": "Die Nazca-Linien liegen in einer Wüste im Süden Perus, nahe der Pazifikküste. Die riesigen Figuren sind am besten aus der Luft zu erkennen."
+    },
+    {
+      "id": "core.map.m138",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          33.81,
+          27.26
+        ]
+      },
+      "prompt": "Wo liegt der Badeort Hurghada?",
+      "explanation": "Hurghada liegt in Ägypten an der Westküste des Roten Meeres. Der Ort ist besonders bei Tauchern beliebt."
+    },
+    {
+      "id": "core.map.m139",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          74.0,
+          15.35
+        ]
+      },
+      "prompt": "Wo liegt Goa?",
+      "explanation": "Goa ist ein kleiner Bundesstaat an der Westküste Indiens am Arabischen Meer, südlich von Mumbai. Er stand jahrhundertelang unter portugiesischer Herrschaft."
+    },
+    {
+      "id": "core.map.m140",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          106.83,
+          -6.18
+        ]
+      },
+      "prompt": "Wo liegt Jakarta?",
+      "explanation": "Jakarta liegt an der Nordwestküste der indonesischen Insel Java. In der niederländischen Kolonialzeit hieß die Stadt Batavia."
+    },
+    {
+      "id": "core.map.m141",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "SDN"
+      },
+      "prompt": "Wo liegt der Sudan?",
+      "explanation": "Der Sudan liegt südlich von Ägypten und hat eine Küste am Roten Meer. In der Hauptstadt Khartum vereinigen sich Weißer und Blauer Nil."
+    },
+    {
+      "id": "core.map.m142",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "SOM"
+      },
+      "prompt": "Wo liegt Somalia?",
+      "explanation": "Somalia liegt am Horn von Afrika am Indischen Ozean. Seine Hauptstadt ist Mogadischu."
+    },
+    {
+      "id": "core.map.m143",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          55.45,
+          -4.68
+        ]
+      },
+      "green": 12,
+      "prompt": "Wo liegen die Seychellen?",
+      "explanation": "Die Seychellen liegen im Indischen Ozean östlich von Ostafrika und nördlich von Madagaskar. Dort wächst die Seychellenpalme mit ihren riesigen Samen."
+    },
+    {
+      "id": "core.map.m144",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "SYR"
+      },
+      "prompt": "Wo liegt Syrien?",
+      "explanation": "Syrien liegt am östlichen Mittelmeer südlich der Türkei und westlich des Irak. Die Hauptstadt Damaskus gehört zu den ältesten durchgehend bewohnten Städten."
+    },
+    {
+      "id": "core.map.m145",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "YEM"
+      },
+      "prompt": "Wo liegt der Jemen?",
+      "explanation": "Der Jemen liegt an der Südspitze der Arabischen Halbinsel. Er grenzt an Saudi-Arabien und Oman."
+    },
+    {
+      "id": "core.map.m146",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "MYS"
+      },
+      "prompt": "Wo liegt Malaysia?",
+      "explanation": "Malaysia liegt in Südostasien und besteht aus einem Teil südlich von Thailand und einem Teil auf Borneo. Die Hauptstadt ist Kuala Lumpur."
+    },
+    {
+      "id": "core.map.m147",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "BGD"
+      },
+      "prompt": "Wo liegt Bangladesch?",
+      "explanation": "Bangladesch liegt am Golf von Bengalen und ist fast ganz von Indien umschlossen. Große Teile des Landes bilden das Delta von Ganges und Brahmaputra."
+    },
+    {
+      "id": "core.map.m148",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          57.55,
+          -20.25
+        ]
+      },
+      "green": 12,
+      "prompt": "Wo liegt Mauritius?",
+      "explanation": "Mauritius liegt im Indischen Ozean östlich von Madagaskar. Nur dort lebte der Dodo, ein flugunfähiger Vogel, der im 17. Jahrhundert ausstarb."
+    },
+    {
+      "id": "core.map.m149",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "CRI"
+      },
+      "prompt": "Wo liegt Costa Rica?",
+      "explanation": "Costa Rica liegt in Mittelamerika zwischen Nicaragua und Panama. Das Land hat seine Armee 1948 abgeschafft."
+    },
+    {
+      "id": "core.map.m150",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "TZA"
+      },
+      "prompt": "Wo liegt Tansania?",
+      "explanation": "Tansania liegt in Ostafrika am Indischen Ozean südlich von Kenia. Dort befinden sich der Kilimandscharo und die Serengeti."
+    },
+    {
+      "id": "core.map.m151",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "JOR"
+      },
+      "prompt": "Wo liegt Jordanien?",
+      "explanation": "Jordanien liegt östlich von Israel und nordwestlich von Saudi-Arabien. Dort befindet sich die Felsenstadt Petra."
+    },
+    {
+      "id": "core.map.m152",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "region": "DOM"
+      },
+      "green": 3,
+      "prompt": "Wo liegt die Dominikanische Republik?",
+      "explanation": "Sie nimmt den Osten der Karibikinsel Hispaniola ein, den Westen bildet Haiti. Hauptstadt ist Santo Domingo."
+    },
+    {
+      "id": "core.map.m153",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          28.05,
+          -26.2
+        ]
+      },
+      "prompt": "Wo liegt Johannesburg?",
+      "explanation": "Johannesburg liegt im Nordosten Südafrikas im Landesinneren, nahe der Hauptstadt Pretoria. Die Stadt wuchs durch einen Goldrausch ab 1886."
+    },
+    {
+      "id": "core.map.m154",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          39.3,
+          -6.13
+        ]
+      },
+      "prompt": "Wo liegt Sansibar?",
+      "explanation": "Sansibar liegt vor der Küste Ostafrikas im Indischen Ozean und gehört zu Tansania. Die Inselgruppe ist als Gewürzinsel bekannt, vor allem für Nelken."
+    },
+    {
+      "id": "core.map.m155",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -68.4,
+          18.6
+        ]
+      },
+      "prompt": "Wo liegt Punta Cana?",
+      "explanation": "Punta Cana liegt an der Ostspitze der Dominikanischen Republik auf der Karibikinsel Hispaniola. Den Westen der Insel nimmt der Staat Haiti ein."
+    },
+    {
+      "id": "core.map.m156",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          135.5,
+          34.69
+        ]
+      },
+      "prompt": "Wo liegt Osaka?",
+      "explanation": "Osaka liegt in Japan auf der Hauptinsel Honshu, südwestlich von Tokio in der Nähe von Kyoto. Die Stadt ist für ihre Küche bekannt, etwa für Takoyaki."
+    },
+    {
+      "id": "core.map.m157",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          36.82,
+          -1.29
+        ]
+      },
+      "prompt": "Wo liegt Nairobi?",
+      "explanation": "Nairobi liegt im Süden Kenias im Hochland. Am Stadtrand befindet sich ein Nationalpark mit Giraffen und Nashörnern."
+    },
+    {
+      "id": "core.map.m158",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          3.38,
+          6.52
+        ]
+      },
+      "prompt": "Wo liegt Lagos (Nigeria)?",
+      "explanation": "Lagos liegt im Südwesten Nigerias am Golf von Guinea. Bis 1991 war es die Hauptstadt des Landes."
+    },
+    {
+      "id": "core.map.m159",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          51.39,
+          35.69
+        ]
+      },
+      "prompt": "Wo liegt Teheran?",
+      "explanation": "Teheran liegt im Norden des Iran südlich des Elburs-Gebirges. Nördlich davon folgt das Kaspische Meer."
+    },
+    {
+      "id": "core.map.m160",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          44.37,
+          33.31
+        ]
+      },
+      "prompt": "Wo liegt Bagdad?",
+      "explanation": "Bagdad liegt in der Mitte des Irak am Tigris. Im Mittelalter war es ein bedeutendes Zentrum der Wissenschaft."
+    },
+    {
+      "id": "core.map.m161",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -77.04,
+          -12.05
+        ]
+      },
+      "prompt": "Wo liegt Lima?",
+      "explanation": "Lima liegt an der Pazifikküste Perus. Gegründet wurde die Stadt vom spanischen Eroberer Francisco Pizarro."
+    },
+    {
+      "id": "core.map.m162",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -74.07,
+          4.71
+        ]
+      },
+      "prompt": "Wo liegt Bogotá?",
+      "explanation": "Bogotá liegt im Inneren Kolumbiens auf einer Hochebene der Anden. Die Stadt liegt rund 2600 Meter hoch."
+    },
+    {
+      "id": "core.map.m163",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -7.59,
+          33.57
+        ]
+      },
+      "prompt": "Wo liegt Casablanca?",
+      "explanation": "Casablanca liegt an der Atlantikküste Marokkos, südwestlich der Hauptstadt Rabat. Die Moschee Hassan II. dort ragt teils über das Meer hinaus."
+    },
+    {
+      "id": "core.map.m164",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -123.12,
+          49.28
+        ]
+      },
+      "prompt": "Wo liegt Vancouver?",
+      "explanation": "Vancouver liegt an der Westküste Kanadas nahe der Grenze zu den USA. 2010 wurden dort Olympische Winterspiele ausgetragen."
+    },
+    {
+      "id": "core.map.m165",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          144.96,
+          -37.81
+        ]
+      },
+      "prompt": "Wo liegt Melbourne?",
+      "explanation": "Melbourne liegt im Südosten Australiens an der Bucht Port Phillip. Dort werden jedes Jahr die Australian Open im Tennis gespielt."
+    },
+    {
+      "id": "core.map.m166",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -50.0,
+          0.0
+        ]
+      },
+      "prompt": "Setze die Nadel auf die Mündung des Amazonas.",
+      "explanation": "Der Amazonas mündet im Norden Brasiliens nahe dem Äquator in den Atlantik. Kein anderer Fluss führt so viel Wasser."
+    },
+    {
+      "id": "core.map.m167",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          33.8,
+          29.4
+        ]
+      },
+      "prompt": "Wo liegt die Sinai-Halbinsel?",
+      "explanation": "Die Sinai-Halbinsel gehört zu Ägypten und liegt zwischen Mittelmeer und Rotem Meer, neben Israel. Sie bildet eine Landbrücke zwischen Afrika und Asien."
+    },
+    {
+      "id": "core.map.m168",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          105.0,
+          42.5
+        ]
+      },
+      "green": 15,
+      "prompt": "Wo liegt die Wüste Gobi?",
+      "explanation": "Die Wüste Gobi liegt in Zentralasien im Süden der Mongolei und im Norden Chinas. Sie ist für Funde von Dinosaurierfossilien bekannt."
+    },
+    {
+      "id": "core.map.m169",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -90.5,
+          -0.6
+        ]
+      },
+      "green": 12,
+      "prompt": "Wo liegen die Galápagos-Inseln?",
+      "explanation": "Die Inseln liegen im Pazifik westlich von Ecuador, zu dem sie gehören. Beobachtungen dort prägten Charles Darwins Evolutionstheorie."
+    },
+    {
+      "id": "core.map.m170",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_sea",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          51.5,
+          27.0
+        ]
+      },
+      "green": 15,
+      "prompt": "Wo liegt der Persische Golf?",
+      "explanation": "Der Persische Golf liegt zwischen dem Iran und der Arabischen Halbinsel. Durch die Straße von Hormus ist er mit dem offenen Meer verbunden."
+    },
+    {
+      "id": "core.map.m171",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          18.47,
+          -34.36
+        ]
+      },
+      "prompt": "Setze die Nadel auf das Kap der Guten Hoffnung.",
+      "explanation": "Es liegt an der Südwestspitze Südafrikas südlich von Kapstadt. Der Portugiese Bartolomeu Dias umsegelte es 1488 als erster Europäer."
+    },
+    {
+      "id": "core.map.m172",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          108.0,
+          53.5
+        ]
+      },
+      "green": 15,
+      "prompt": "Wo liegt der Baikalsee?",
+      "explanation": "Der Baikalsee liegt im Süden Sibiriens nördlich der Mongolei. Er ist der tiefste See der Erde."
+    },
+    {
+      "id": "core.map.m173",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          33.0,
+          -1.0
+        ]
+      },
+      "green": 12,
+      "prompt": "Wo liegt der Viktoriasee?",
+      "explanation": "Der Viktoriasee liegt in Ostafrika zwischen Uganda, Kenia und Tansania. Er ist der größte See Afrikas."
+    },
+    {
+      "id": "core.map.m174",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -69.4,
+          -15.85
+        ]
+      },
+      "prompt": "Wo liegt der Titicacasee?",
+      "explanation": "Der Titicacasee liegt in den Anden an der Grenze zwischen Peru und Bolivien. Er liegt rund 3800 Meter hoch."
+    },
+    {
+      "id": "core.map.m175",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -7.99,
+          31.63
+        ]
+      },
+      "prompt": "Wo liegt Marrakesch?",
+      "explanation": "Marrakesch liegt im Inneren Marokkos nördlich des Atlasgebirges. Berühmt ist der Marktplatz Djemaa el Fna."
+    },
+    {
+      "id": "core.map.m176",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          114.0,
+          0.5
+        ]
+      },
+      "green": 15,
+      "prompt": "Wo liegt die Insel Borneo?",
+      "explanation": "Borneo liegt in Südostasien südwestlich der Philippinen. Die Insel teilen sich Indonesien, Malaysia und Brunei."
+    },
+    {
+      "id": "core.map.m177",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -149.45,
+          -17.65
+        ]
+      },
+      "green": 12,
+      "prompt": "Wo liegt die Südseeinsel Tahiti?",
+      "explanation": "Tahiti liegt mitten im Südpazifik und gehört zu Französisch-Polynesien. Der Maler Paul Gauguin lebte dort."
+    },
+    {
+      "id": "core.map.m178",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          106.7,
+          10.78
+        ]
+      },
+      "prompt": "Wo liegt Ho-Chi-Minh-Stadt (früher Saigon)?",
+      "explanation": "Die Stadt liegt im Süden Vietnams nördlich des Mekong-Deltas. Sie ist die größte Stadt des Landes."
+    },
+    {
+      "id": "core.map.m179",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -46.63,
+          -23.55
+        ]
+      },
+      "prompt": "Wo liegt São Paulo?",
+      "explanation": "São Paulo liegt im Südosten Brasiliens, unweit der Atlantikküste und westlich von Rio de Janeiro. Hauptstadt des Landes ist aber keine der beiden, sondern Brasília."
+    },
+    {
+      "id": "core.map.m180",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          88.36,
+          22.57
+        ]
+      },
+      "prompt": "Wo liegt Kalkutta?",
+      "explanation": "Kalkutta liegt im Osten Indiens nahe der Grenze zu Bangladesch. Dort wirkte Mutter Teresa."
+    },
+    {
+      "id": "core.map.m181",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          103.867,
+          13.412
+        ]
+      },
+      "prompt": "Wo steht die Tempelanlage Angkor Wat?",
+      "explanation": "Angkor Wat liegt im Nordwesten Kambodschas bei der Stadt Siem Reap. Die Anlage ist auf der Flagge des Landes abgebildet."
+    },
+    {
+      "id": "core.map.m182",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "world_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "world",
+      "target": {
+        "point": [
+          -109.35,
+          -27.12
+        ]
+      },
+      "green": 12,
+      "prompt": "Wo liegt die Osterinsel?",
+      "explanation": "Die Osterinsel liegt weit draußen im Südostpazifik und gehört zu Chile. Die riesigen Steinfiguren dort heißen Moai."
+    },
+    {
+      "id": "core.map.m183",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          11.97,
+          57.71
+        ]
+      },
+      "prompt": "Wo liegt Göteborg?",
+      "explanation": "Göteborg liegt an der Westküste Schwedens am Kattegat, an der Mündung des Flusses Göta älv. Es ist nach Stockholm die zweitgrößte Stadt des Landes."
+    },
+    {
+      "id": "core.map.m184",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          20.46,
+          44.82
+        ]
+      },
+      "prompt": "Wo liegt Belgrad?",
+      "explanation": "Die Hauptstadt Serbiens liegt im Norden des Landes. Dort mündet die Save in die Donau."
+    },
+    {
+      "id": "core.map.m185",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          23.32,
+          42.7
+        ]
+      },
+      "prompt": "Wo liegt Sofia?",
+      "explanation": "Die Hauptstadt Bulgariens liegt im Westen des Landes, nahe der Grenze zu Serbien. Direkt vor der Stadt erhebt sich das Witoscha-Gebirge."
+    },
+    {
+      "id": "core.map.m186",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          15.98,
+          45.81
+        ]
+      },
+      "prompt": "Wo liegt Zagreb?",
+      "explanation": "Die Hauptstadt Kroatiens liegt im Norden des Landes, unweit von Slowenien. Die Save fließt durch die Stadt."
+    },
+    {
+      "id": "core.map.m187",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          -8.2,
+          37.15
+        ]
+      },
+      "green": 22,
+      "prompt": "Wo liegt die Algarve?",
+      "explanation": "Die Algarve ist die südlichste Region Portugals am Atlantik, ihre Hauptstadt ist Faro. Bekannt ist sie für Felsklippen, Grotten und Sandstrände."
+    },
+    {
+      "id": "core.map.m188",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          17.11,
+          48.15
+        ]
+      },
+      "prompt": "Wo liegt Bratislava?",
+      "explanation": "Die Hauptstadt der Slowakei liegt an der Donau im äußersten Südwesten, direkt an der Grenze zu Österreich. Wien ist nur etwa 60 Kilometer entfernt."
+    },
+    {
+      "id": "core.map.m189",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          24.11,
+          56.95
+        ]
+      },
+      "prompt": "Wo liegt Riga?",
+      "explanation": "Die Hauptstadt Lettlands liegt an der Mündung der Düna in die Ostsee. Sie ist für ihre Jugendstilhäuser bekannt."
+    },
+    {
+      "id": "core.map.m190",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          24.75,
+          59.44
+        ]
+      },
+      "prompt": "Wo liegt Tallinn?",
+      "explanation": "Die Hauptstadt Estlands liegt an der Nordküste am Finnischen Meerbusen, gegenüber von Helsinki. Ihre mittelalterliche Altstadt ist Welterbe."
+    },
+    {
+      "id": "core.map.m191",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          14.51,
+          46.05
+        ]
+      },
+      "prompt": "Wo liegt Ljubljana?",
+      "explanation": "Die Hauptstadt Sloweniens liegt in der Mitte des Landes. Ihr Wahrzeichen ist der Drache."
+    },
+    {
+      "id": "core.map.m192",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          18.41,
+          43.86
+        ]
+      },
+      "prompt": "Wo liegt Sarajevo?",
+      "explanation": "Die Hauptstadt von Bosnien und Herzegowina liegt in einem von Bergen umgebenen Tal. 1984 fanden hier die Olympischen Winterspiele statt."
+    },
+    {
+      "id": "core.map.m193",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          32.85,
+          39.93
+        ]
+      },
+      "prompt": "Wo liegt Ankara?",
+      "explanation": "Die Hauptstadt der Türkei liegt im Inneren Anatoliens. Sie löste 1923 Istanbul als Hauptstadt ab."
+    },
+    {
+      "id": "core.map.m194",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          27.56,
+          53.9
+        ]
+      },
+      "prompt": "Wo liegt Minsk?",
+      "explanation": "Die Hauptstadt von Belarus liegt etwa in der Mitte des Landes. Nach schweren Zerstörungen im Zweiten Weltkrieg wurde sie weitgehend neu aufgebaut."
+    },
+    {
+      "id": "core.map.m195",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          4.835,
+          45.764
+        ]
+      },
+      "prompt": "Wo liegt Lyon?",
+      "explanation": "Lyon liegt im Südosten Frankreichs, wo Rhône und Saône zusammenfließen. Die Stadt ist für ihre Küche berühmt."
+    },
+    {
+      "id": "core.map.m196",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          -0.58,
+          44.84
+        ]
+      },
+      "prompt": "Wo liegt Bordeaux?",
+      "explanation": "Bordeaux liegt im Südwesten Frankreichs an der Garonne, nahe dem Atlantik. Die Umgebung ist eines der bekanntesten Weinbaugebiete der Welt."
+    },
+    {
+      "id": "core.map.m197",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          -8.61,
+          41.15
+        ]
+      },
+      "prompt": "Wo liegt Porto?",
+      "explanation": "Porto liegt im Norden Portugals an der Mündung des Douro. Die Stadt gab dem Portwein seinen Namen."
+    },
+    {
+      "id": "core.map.m198",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          -5.98,
+          37.39
+        ]
+      },
+      "prompt": "Wo liegt Sevilla?",
+      "explanation": "Sevilla ist die Hauptstadt Andalusiens im Südwesten Spaniens. Durch die Stadt fließt der Guadalquivir."
+    },
+    {
+      "id": "core.map.m199",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          19.94,
+          50.06
+        ]
+      },
+      "prompt": "Wo liegt Krakau?",
+      "explanation": "Krakau liegt im Süden Polens an der Weichsel. Auf dem Wawel-Hügel wurden die polnischen Könige gekrönt."
+    },
+    {
+      "id": "core.map.m200",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          9.126,
+          55.735
+        ]
+      },
+      "prompt": "Wo liegt das Legoland Billund?",
+      "explanation": "Das Legoland Billund liegt in Dänemark, mitten auf der Halbinsel Jütland. In Billund wurde auch der Lego-Stein erfunden."
+    },
+    {
+      "id": "core.map.m201",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          -5.93,
+          54.6
+        ]
+      },
+      "prompt": "Wo liegt Belfast?",
+      "explanation": "Belfast ist die Hauptstadt Nordirlands und liegt an der Ostküste der irischen Insel. In den Werften der Stadt wurde die Titanic gebaut."
+    },
+    {
+      "id": "core.map.m202",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          6.14,
+          46.204
+        ]
+      },
+      "prompt": "Wo liegt Genf?",
+      "explanation": "Genf liegt ganz im Südwesten der Schweiz, am Genfersee nahe der französischen Grenze. Hier befindet sich der europäische Sitz der Vereinten Nationen."
+    },
+    {
+      "id": "core.map.m203",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          22.94,
+          40.64
+        ]
+      },
+      "prompt": "Wo liegt Thessaloniki?",
+      "explanation": "Thessaloniki liegt im Norden Griechenlands an einer Bucht der Ägäis. Es ist die zweitgrößte Stadt des Landes."
+    },
+    {
+      "id": "core.map.m204",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          14.995,
+          37.751
+        ]
+      },
+      "green": 20,
+      "prompt": "Setze die Nadel auf den Ätna.",
+      "explanation": "Der Ätna liegt im Osten Siziliens nahe der Stadt Catania. Er ist einer der aktivsten Vulkane der Erde."
+    },
+    {
+      "id": "core.map.m205",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          28.0,
+          36.18
+        ]
+      },
+      "green": 20,
+      "prompt": "Wo liegt die Insel Rhodos?",
+      "explanation": "Rhodos liegt im Südosten der Ägäis, ganz nah vor der türkischen Küste. In der Antike stand dort der Koloss von Rhodos."
+    },
+    {
+      "id": "core.map.m206",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          12.57,
+          44.06
+        ]
+      },
+      "prompt": "Wo liegt Rimini?",
+      "explanation": "Rimini liegt in Norditalien an der Adriaküste, in der Region Emilia-Romagna. Der Regisseur Federico Fellini wurde dort geboren."
+    },
+    {
+      "id": "core.map.m207",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          25.43,
+          36.41
+        ]
+      },
+      "green": 20,
+      "prompt": "Wo liegt Santorin?",
+      "explanation": "Santorin gehört zu den Kykladen und liegt nördlich von Kreta in der Ägäis. Die Sichelform der Insel entstand durch einen gewaltigen Vulkanausbruch."
+    },
+    {
+      "id": "core.map.m208",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          7.75,
+          48.58
+        ]
+      },
+      "prompt": "Wo liegt Straßburg?",
+      "explanation": "Straßburg liegt im Elsass ganz im Osten Frankreichs, direkt am Rhein. Berühmt ist auch sein Münster."
+    },
+    {
+      "id": "core.map.m209",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          4.341,
+          50.895
+        ]
+      },
+      "prompt": "Wo steht das Atomium?",
+      "explanation": "Das Atomium steht in Brüssel in der Mitte Belgiens. Es wurde zur Weltausstellung 1958 gebaut und stellt eine Eisen-Kristallzelle dar."
+    },
+    {
+      "id": "core.map.m210",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          18.09,
+          42.65
+        ]
+      },
+      "prompt": "Wo liegt Dubrovnik?",
+      "explanation": "Dubrovnik liegt ganz im Süden Kroatiens an der Adria. Die Altstadt diente als Drehort für die Serie „Game of Thrones“."
+    },
+    {
+      "id": "core.map.m211",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          -3.588,
+          37.176
+        ]
+      },
+      "prompt": "Wo steht die Alhambra?",
+      "explanation": "Die Alhambra steht in Granada in Andalusien im Süden Spaniens, vor der Sierra Nevada. Die maurische Palastanlage ist nach ihrer rötlichen Farbe benannt."
+    },
+    {
+      "id": "core.map.m212",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.442,
+          49.317
+        ]
+      },
+      "prompt": "Wo steht der Speyerer Dom?",
+      "explanation": "Der Speyerer Dom steht in Speyer am Rhein in Rheinland-Pfalz, südlich von Mannheim. In seiner Krypta sind mehrere römisch-deutsche Kaiser begraben."
+    },
+    {
+      "id": "core.map.m213",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.43,
+          51.906
+        ]
+      },
+      "prompt": "Wo liegt Goslar?",
+      "explanation": "Goslar liegt in Niedersachsen am nördlichen Rand des Harzes. Altstadt und das Erzbergwerk Rammelsberg gehören zum UNESCO-Welterbe."
+    },
+    {
+      "id": "core.map.m214",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_culture",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.32,
+          47.65
+        ]
+      },
+      "green": 60,
+      "prompt": "Wo liegt das Allgäu?",
+      "explanation": "Das Allgäu liegt im Südwesten Bayerns und reicht bis nach Baden-Württemberg. Größte Stadt ist Kempten."
+    },
+    {
+      "id": "core.map.m215",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.11,
+          53.53
+        ]
+      },
+      "prompt": "Wo liegt Wilhelmshaven?",
+      "explanation": "Wilhelmshaven liegt in Niedersachsen am Jadebusen an der Nordsee, nordwestlich von Bremen. Die Stadt ist der größte Standort der Deutschen Marine."
+    },
+    {
+      "id": "core.map.m216",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          6.879,
+          50.8
+        ]
+      },
+      "prompt": "Wo liegt das Phantasialand?",
+      "explanation": "Das Phantasialand liegt in Brühl in Nordrhein-Westfalen, zwischen Köln und Bonn. Der Freizeitpark wurde 1967 eröffnet."
+    },
+    {
+      "id": "core.map.m217",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.878,
+          53.025
+        ]
+      },
+      "prompt": "Wo liegt der Heide-Park?",
+      "explanation": "Der Heide-Park liegt in Soltau in der Lüneburger Heide in Niedersachsen, zwischen Hamburg und Hannover. Er ist vor allem für seine Achterbahnen bekannt."
+    },
+    {
+      "id": "core.map.m218",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.606,
+          50.364
+        ]
+      },
+      "prompt": "Wo liegt das Deutsche Eck?",
+      "explanation": "Das Deutsche Eck liegt in Koblenz im Norden von Rheinland-Pfalz. Dort steht ein großes Reiterdenkmal für Kaiser Wilhelm I."
+    },
+    {
+      "id": "core.map.m219",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.045,
+          51.486
+        ]
+      },
+      "prompt": "Wo steht die Zeche Zollverein?",
+      "explanation": "Die Zeche steht in Essen mitten im Ruhrgebiet. Früher wurde hier Steinkohle gefördert, heute ist sie ein Kulturort."
+    },
+    {
+      "id": "core.map.m220",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          6.762,
+          51.435
+        ]
+      },
+      "prompt": "Wo liegt Duisburg?",
+      "explanation": "Duisburg liegt am westlichen Rand des Ruhrgebiets, wo die Ruhr in den Rhein mündet. Sein Binnenhafen ist einer der bedeutendsten der Welt."
+    },
+    {
+      "id": "core.map.m221",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.466,
+          49.487
+        ]
+      },
+      "prompt": "Wo liegt Mannheim?",
+      "explanation": "Mannheim liegt im Nordwesten Baden-Württembergs, wo der Neckar in den Rhein mündet. Carl Benz baute dort sein erstes Automobil."
+    },
+    {
+      "id": "core.map.m222",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.97,
+          51.482
+        ]
+      },
+      "prompt": "Wo liegt Halle an der Saale?",
+      "explanation": "Halle liegt im Süden Sachsen-Anhalts, nahe bei Leipzig. Der Komponist Georg Friedrich Händel wurde hier geboren."
+    },
+    {
+      "id": "core.map.m223",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.589,
+          50.927
+        ]
+      },
+      "prompt": "Wo liegt Jena?",
+      "explanation": "Jena liegt in Thüringen im Tal der Saale. Die Stadt ist für ihre Optikindustrie rund um Carl Zeiss bekannt."
+    },
+    {
+      "id": "core.map.m224",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.33,
+          50.98
+        ]
+      },
+      "prompt": "Wo liegt Weimar?",
+      "explanation": "Weimar liegt in Thüringen östlich von Erfurt. Hier wurde 1919 auch das Bauhaus gegründet."
+    },
+    {
+      "id": "core.map.m225",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          14.334,
+          51.76
+        ]
+      },
+      "prompt": "Wo liegt Cottbus?",
+      "explanation": "Cottbus liegt im Südosten Brandenburgs an der Spree. Die Stadt ist ein Zentrum der sorbischen und wendischen Kultur."
+    },
+    {
+      "id": "core.map.m226",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.78,
+          54.0
+        ]
+      },
+      "prompt": "Wo liegt Timmendorfer Strand?",
+      "explanation": "Timmendorfer Strand liegt in Schleswig-Holstein an der Lübecker Bucht, nördlich von Lübeck. Das Ostseebad ist ein beliebtes Ziel für Hamburger."
+    },
+    {
+      "id": "core.map.m227",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.047,
+          52.279
+        ]
+      },
+      "prompt": "Wo liegt Osnabrück?",
+      "explanation": "Osnabrück liegt im Südwesten Niedersachsens nahe Nordrhein-Westfalen. Hier wurde 1648 ein Teil des Westfälischen Friedens geschlossen."
+    },
+    {
+      "id": "core.map.m228",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.424,
+          48.765
+        ]
+      },
+      "prompt": "Wo liegt Ingolstadt?",
+      "explanation": "Audi sitzt in Ingolstadt an der Donau, nördlich von München. 1516 wurde dort das bayerische Reinheitsgebot für Bier erlassen."
+    },
+    {
+      "id": "core.map.m229",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_culture",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.578,
+          49.946
+        ]
+      },
+      "prompt": "Wo liegt Bayreuth?",
+      "explanation": "Bayreuth liegt in Oberfranken im Nordosten Bayerns. Jedes Jahr finden dort die Richard-Wagner-Festspiele statt."
+    },
+    {
+      "id": "core.map.m230",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          12.413,
+          51.312
+        ]
+      },
+      "prompt": "Wo steht das Völkerschlachtdenkmal?",
+      "explanation": "Das Völkerschlachtdenkmal steht in Leipzig in Sachsen. Es erinnert an die Niederlage Napoleons von 1813 und wurde 100 Jahre später eingeweiht."
+    },
+    {
+      "id": "core.map.m231",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.96,
+          51.86
+        ]
+      },
+      "green": 45,
+      "prompt": "Wo liegt der Spreewald?",
+      "explanation": "Der Spreewald liegt südöstlich von Berlin in Brandenburg. Er ist für seine Kahnfahrten und Gurken bekannt."
+    },
+    {
+      "id": "core.map.m232",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.196,
+          47.705
+        ]
+      },
+      "prompt": "Wo liegt die Insel Mainau?",
+      "explanation": "Die Insel Mainau liegt im Bodensee bei Konstanz in Baden-Württemberg. Als „Blumeninsel“ ist sie für ihre Gärten und das Barockschloss bekannt."
+    },
+    {
+      "id": "core.map.m233",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_sea",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.7,
+          53.89
+        ]
+      },
+      "green": 40,
+      "prompt": "Wo liegt die Mündung der Elbe?",
+      "explanation": "Die Mündung liegt bei Cuxhaven zwischen Niedersachsen und Schleswig-Holstein. Entsprungen ist der Fluss im tschechischen Riesengebirge."
+    },
+    {
+      "id": "core.map.m234",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.24,
+          50.082
+        ]
+      },
+      "prompt": "Wo liegt Wiesbaden?",
+      "explanation": "Wiesbaden liegt am Rhein gegenüber von Mainz. Die Stadt ist für ihre heißen Quellen bekannt."
+    },
+    {
+      "id": "core.map.m235",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_culture",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          12.648,
+          51.866
+        ]
+      },
+      "prompt": "Wo liegt Wittenberg?",
+      "explanation": "Wittenberg liegt an der Elbe im Osten Sachsen-Anhalts. Martin Luther soll hier 1517 seine 95 Thesen an die Kirchentür geschlagen haben."
+    },
+    {
+      "id": "core.map.m236",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.307,
+          50.966
+        ]
+      },
+      "prompt": "Wo steht die Wartburg?",
+      "explanation": "Die Burg steht oberhalb von Eisenach im Westen Thüringens. Martin Luther übersetzte dort das Neue Testament ins Deutsche."
+    },
+    {
+      "id": "core.map.m237",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_culture",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.357,
+          52.104
+        ]
+      },
+      "prompt": "Wo liegt Hameln?",
+      "explanation": "Hameln liegt an der Weser südwestlich von Hannover. Die Geschichte vom Rattenfänger ist weltweit bekannt."
+    },
+    {
+      "id": "core.map.m238",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_culture",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          6.442,
+          51.195
+        ]
+      },
+      "prompt": "Wo liegt Mönchengladbach?",
+      "explanation": "Mönchengladbach liegt westlich von Düsseldorf am Niederrhein. Der Fußballclub Borussia trägt den Spitznamen „Die Fohlen“."
+    },
+    {
+      "id": "core.map.m239",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.31,
+          47.9
+        ]
+      },
+      "green": 30,
+      "prompt": "Wo liegt der Starnberger See?",
+      "explanation": "Der See liegt südwestlich von München. König Ludwig II. kam dort 1886 ums Leben."
+    },
+    {
+      "id": "core.map.m240",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          6.67,
+          53.59
+        ]
+      },
+      "prompt": "Wo liegt die Insel Borkum?",
+      "explanation": "Borkum ist die westlichste der Ostfriesischen Inseln, nahe den Niederlanden. Die Insel wird mit Fähren von Emden und Eemshaven aus angesteuert."
+    },
+    {
+      "id": "core.map.m241",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.179,
+          49.377
+        ]
+      },
+      "prompt": "Wo liegt Rothenburg ob der Tauber?",
+      "explanation": "Rothenburg liegt in Franken im Westen Bayerns. Die Stadt ist für ihre weitgehend begehbare Stadtmauer und Fachwerkhäuser berühmt."
+    },
+    {
+      "id": "core.map.m242",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.565,
+          49.328
+        ]
+      },
+      "prompt": "Wo liegt der Hockenheimring?",
+      "explanation": "Der Hockenheimring liegt in Baden-Württemberg südlich von Mannheim, nahe Heidelberg. Auf der Strecke wurde oft der Große Preis von Deutschland ausgetragen."
+    },
+    {
+      "id": "core.map.m243",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_culture",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.769,
+          49.444
+        ]
+      },
+      "prompt": "Wo liegt Kaiserslautern?",
+      "explanation": "Kaiserslautern liegt in der Pfalz im Süden von Rheinland-Pfalz. Das Stadion auf dem Betzenberg ist nach Fritz Walter benannt."
+    },
+    {
+      "id": "core.map.m244",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_culture",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.002,
+          51.038
+        ]
+      },
+      "prompt": "Wo liegt Leverkusen?",
+      "explanation": "Leverkusen liegt am Rhein direkt nördlich von Köln. Die Stadt ist eng mit dem Chemie- und Pharmakonzern Bayer verbunden."
+    },
+    {
+      "id": "core.map.m245",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.337,
+          50.205
+        ]
+      },
+      "prompt": "Wo steht die Burg Eltz?",
+      "explanation": "Die Burg Eltz steht in Rheinland-Pfalz in einem Seitental der Mosel, südwestlich von Koblenz. Sie zierte früher den 500-DM-Schein."
+    },
+    {
+      "id": "core.map.m246",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.75,
+          50.65
+        ]
+      },
+      "green": 45,
+      "prompt": "Wo liegt der Thüringer Wald?",
+      "explanation": "Der Thüringer Wald ist ein Mittelgebirge im Südwesten Thüringens. Über seinen Kamm führt der bekannte Wanderweg Rennsteig."
+    },
+    {
+      "id": "core.map.m247",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          12.227,
+          51.839
+        ]
+      },
+      "prompt": "Wo steht das Bauhaus Dessau?",
+      "explanation": "Das Bauhaus Dessau steht in Dessau-Roßlau in Sachsen-Anhalt, nördlich von Leipzig. Den Bau der berühmten Kunstschule entwarf Walter Gropius."
+    },
+    {
+      "id": "core.map.m248",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.434,
+          54.679
+        ]
+      },
+      "prompt": "Setze die Nadel auf Kap Arkona.",
+      "explanation": "Die Steilküste liegt an der Nordspitze der Insel Rügen. Dort stehen zwei Leuchttürme und die Reste einer slawischen Burg."
+    },
+    {
+      "id": "core.map.m249",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          12.922,
+          47.555
+        ]
+      },
+      "prompt": "Setze die Nadel auf den Watzmann.",
+      "explanation": "Der Berg liegt in den Berchtesgadener Alpen im Südosten Bayerns, westlich des Königssees. Seine Ostwand ist bei Bergsteigern berühmt."
+    },
+    {
+      "id": "core.map.m250",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          6.545,
+          49.501
+        ]
+      },
+      "prompt": "Wo liegt die Saarschleife?",
+      "explanation": "Die Saarschleife liegt bei Mettlach im Nordwesten des Saarlands. Sie gilt als Wahrzeichen des Landes."
+    },
+    {
+      "id": "core.map.h51",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-MT"
+      },
+      "prompt": "Wo liegt Montana?",
+      "explanation": "Montana liegt im Nordwesten an der Grenze zu Kanada. Dort befindet sich der Glacier-Nationalpark."
+    },
+    {
+      "id": "core.map.h52",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-SC"
+      },
+      "prompt": "Wo liegt South Carolina?",
+      "explanation": "South Carolina liegt am Atlantik zwischen North Carolina und Georgia. Die Hauptstadt ist Columbia."
+    },
+    {
+      "id": "core.map.h53",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-AL"
+      },
+      "prompt": "Wo liegt Alabama?",
+      "explanation": "Alabama liegt im Süden zwischen Mississippi und Georgia und berührt den Golf von Mexiko. Die Hauptstadt ist Montgomery."
+    },
+    {
+      "id": "core.map.h54",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-AR"
+      },
+      "prompt": "Wo liegt Arkansas?",
+      "explanation": "Arkansas liegt westlich des Mississippi zwischen Missouri und Louisiana. Die Hauptstadt ist Little Rock."
+    },
+    {
+      "id": "core.map.h55",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-CT"
+      },
+      "prompt": "Wo liegt Connecticut?",
+      "explanation": "Connecticut liegt in Neuengland zwischen New York und Rhode Island. Dort befindet sich die Yale University."
+    },
+    {
+      "id": "core.map.h56",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-DE"
+      },
+      "prompt": "Wo liegt Delaware?",
+      "explanation": "Delaware ist ein kleiner Staat an der Ostküste neben Maryland. Er ratifizierte 1787 als erster die US-Verfassung."
+    },
+    {
+      "id": "core.map.h57",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-ID"
+      },
+      "prompt": "Wo liegt Idaho?",
+      "explanation": "Idaho liegt im Nordwesten zwischen Washington, Oregon und Montana. Es ist berühmt für seine Kartoffeln."
+    },
+    {
+      "id": "core.map.h58",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-IN"
+      },
+      "prompt": "Wo liegt Indiana?",
+      "explanation": "Indiana liegt im Mittleren Westen zwischen Illinois und Ohio. In Indianapolis findet das Autorennen Indy 500 statt."
+    },
+    {
+      "id": "core.map.h59",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-IA"
+      },
+      "prompt": "Wo liegt Iowa?",
+      "explanation": "Iowa liegt zwischen den Flüssen Mississippi und Missouri, südlich von Minnesota. Es ist ein Zentrum des Maisanbaus."
+    },
+    {
+      "id": "core.map.h60",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-KY"
+      },
+      "prompt": "Wo liegt Kentucky?",
+      "explanation": "Kentucky liegt südlich des Ohio River und nördlich von Tennessee. Bekannt ist es für das Pferderennen Kentucky Derby und für Bourbon."
+    },
+    {
+      "id": "core.map.h61",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-MD"
+      },
+      "prompt": "Wo liegt Maryland?",
+      "explanation": "Maryland liegt an der Ostküste rund um die Chesapeake Bay und umschließt Washington, D.C. von drei Seiten. Die größte Stadt ist Baltimore."
+    },
+    {
+      "id": "core.map.h62",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-MS"
+      },
+      "prompt": "Wo liegt der US-Bundesstaat Mississippi?",
+      "explanation": "Der Bundesstaat liegt im Süden östlich des gleichnamigen Flusses, zwischen Louisiana und Alabama. Die Hauptstadt ist Jackson."
+    },
+    {
+      "id": "core.map.h63",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-MO"
+      },
+      "prompt": "Wo liegt der US-Bundesstaat Missouri?",
+      "explanation": "Missouri liegt in der Mitte der USA westlich des Mississippi. In St. Louis steht der große Bogen „Gateway Arch“."
+    },
+    {
+      "id": "core.map.h64",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-NE"
+      },
+      "prompt": "Wo liegt Nebraska?",
+      "explanation": "Nebraska liegt in den Great Plains zwischen South Dakota und Kansas. Die größte Stadt ist Omaha."
+    },
+    {
+      "id": "core.map.h65",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-NH"
+      },
+      "prompt": "Wo liegt New Hampshire?",
+      "explanation": "New Hampshire liegt in Neuengland zwischen Vermont und Maine. Dort ragt der Mount Washington auf."
+    },
+    {
+      "id": "core.map.h66",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-ND"
+      },
+      "prompt": "Wo liegt North Dakota?",
+      "explanation": "North Dakota liegt ganz im Norden der Great Plains an der Grenze zu Kanada. Die Hauptstadt ist Bismarck."
+    },
+    {
+      "id": "core.map.h67",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-RI"
+      },
+      "prompt": "Wo liegt Rhode Island?",
+      "explanation": "Rhode Island liegt in Neuengland zwischen Connecticut und Massachusetts am Atlantik. Es ist der flächenmäßig kleinste US-Bundesstaat."
+    },
+    {
+      "id": "core.map.h68",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-SD"
+      },
+      "prompt": "Wo liegt South Dakota?",
+      "explanation": "South Dakota liegt in den Great Plains zwischen North Dakota und Nebraska. In den Black Hills steht das Denkmal Mount Rushmore."
+    },
+    {
+      "id": "core.map.h69",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-VT"
+      },
+      "prompt": "Wo liegt Vermont?",
+      "explanation": "Vermont liegt in Neuengland zwischen New York und New Hampshire und grenzt an Kanada. Es ist für seinen Ahornsirup bekannt."
+    },
+    {
+      "id": "core.map.h70",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-WV"
+      },
+      "prompt": "Wo liegt West Virginia?",
+      "explanation": "West Virginia ist ein bergiger Staat in den Appalachen westlich von Virginia. Er spaltete sich im Bürgerkrieg von Virginia ab."
+    },
+    {
+      "id": "core.map.h71",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-WI"
+      },
+      "prompt": "Wo liegt Wisconsin?",
+      "explanation": "Wisconsin liegt zwischen dem Michigansee und dem Mississippi, südlich des Oberen Sees. Es ist berühmt für seinen Käse."
+    },
+    {
+      "id": "core.map.h72",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_state",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "region": "US-WY"
+      },
+      "prompt": "Wo liegt Wyoming?",
+      "explanation": "Wyoming ist das fast rechteckige Gebiet südlich von Montana in den Rocky Mountains. Hier liegt der größte Teil des Yellowstone-Nationalparks."
+    },
+    {
+      "id": "core.map.h73",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_culture",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "point": [
+          -90.026,
+          35.048
+        ]
+      },
+      "prompt": "Wo steht Graceland?",
+      "explanation": "Graceland steht in Memphis ganz im Südwesten Tennessees nahe dem Mississippi. Heute ist es ein Museum."
+    },
+    {
+      "id": "core.map.h74",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "point": [
+          -110.11,
+          36.98
+        ]
+      },
+      "green": 20,
+      "prompt": "Wo liegt das Monument Valley?",
+      "explanation": "Es liegt an der Grenze zwischen Arizona und Utah auf dem Gebiet der Navajo. Es war Kulisse vieler Western."
+    },
+    {
+      "id": "core.map.h75",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "point": [
+          -104.715,
+          44.59
+        ]
+      },
+      "prompt": "Wo steht der Devils Tower?",
+      "explanation": "Er steht im Nordosten Wyomings. 1906 wurde er zum ersten National Monument der USA erklärt."
+    },
+    {
+      "id": "core.map.h76",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "usa_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "usa",
+      "target": {
+        "point": [
+          -75.67,
+          36.02
+        ]
+      },
+      "prompt": "Wo liegt Kitty Hawk?",
+      "explanation": "Kitty Hawk liegt auf den schmalen Küsteninseln der Outer Banks vor North Carolina. Den Brüdern Wright gelang hier 1903 der erste Motorflug."
+    },
+    {
+      "id": "core.map.h77",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "TKM"
+      },
+      "prompt": "Wo liegt Turkmenistan?",
+      "explanation": "Turkmenistan liegt in Zentralasien östlich des Kaspischen Meeres und nördlich des Iran. Große Teile bedeckt die Wüste Karakum."
+    },
+    {
+      "id": "core.map.h78",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "LAO"
+      },
+      "prompt": "Wo liegt Laos?",
+      "explanation": "Laos liegt in Südostasien zwischen Thailand und Vietnam und hat keinen Zugang zum Meer. Der Mekong prägt das Land."
+    },
+    {
+      "id": "core.map.h79",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "SUR"
+      },
+      "prompt": "Wo liegt Suriname?",
+      "explanation": "Suriname liegt an der Nordküste Südamerikas zwischen Guyana und Französisch-Guayana. Amtssprache ist Niederländisch."
+    },
+    {
+      "id": "core.map.h80",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "BFA"
+      },
+      "prompt": "Wo liegt Burkina Faso?",
+      "explanation": "Burkina Faso liegt in Westafrika ohne Meereszugang, südlich von Mali und nördlich von Ghana. Die Hauptstadt heißt Ouagadougou."
+    },
+    {
+      "id": "core.map.h81",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "BWA"
+      },
+      "prompt": "Wo liegt Botswana?",
+      "explanation": "Botswana liegt im südlichen Afrika nördlich von Südafrika und östlich von Namibia. Dort befindet sich das Okavango-Delta."
+    },
+    {
+      "id": "core.map.h82",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_country",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "region": "BLZ"
+      },
+      "green": 3,
+      "prompt": "Wo liegt Belize?",
+      "explanation": "Belize liegt an der Karibikküste Mittelamerikas südlich von Mexiko und östlich von Guatemala. Amtssprache ist Englisch."
+    },
+    {
+      "id": "core.map.h83",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "point": [
+          -3.01,
+          16.77
+        ]
+      },
+      "prompt": "Wo liegt Timbuktu?",
+      "explanation": "Timbuktu liegt in Mali am Südrand der Sahara nahe dem Niger. Es war einst ein Zentrum des Karawanenhandels und der Gelehrsamkeit."
+    },
+    {
+      "id": "core.map.h84",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "world_city",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "world",
+      "target": {
+        "point": [
+          66.975,
+          39.655
+        ]
+      },
+      "prompt": "Wo liegt Samarkand?",
+      "explanation": "Samarkand liegt in Usbekistan und war eine wichtige Station an der Seidenstraße. Der Eroberer Timur machte die Stadt zu seiner Hauptstadt."
+    },
+    {
+      "id": "core.map.h85",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          28.83,
+          47.01
+        ]
+      },
+      "prompt": "Wo liegt Chișinău?",
+      "explanation": "Die Hauptstadt der Republik Moldau liegt in der Mitte des Landes zwischen Rumänien und der Ukraine. Die Umgebung ist für ihren Weinbau bekannt."
+    },
+    {
+      "id": "core.map.h86",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          19.26,
+          42.44
+        ]
+      },
+      "prompt": "Wo liegt Podgorica?",
+      "explanation": "Die Hauptstadt Montenegros liegt im Süden des Landes, nahe dem Skutarisee. Zur Zeit Jugoslawiens hieß sie Titograd."
+    },
+    {
+      "id": "core.map.h87",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_capital",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          21.43,
+          42.0
+        ]
+      },
+      "prompt": "Wo liegt Skopje?",
+      "explanation": "Die Hauptstadt Nordmazedoniens liegt im Norden des Landes am Fluss Vardar. Ein schweres Erdbeben zerstörte 1963 große Teile der Stadt."
+    },
+    {
+      "id": "core.map.h88",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          14.9,
+          55.13
+        ]
+      },
+      "green": 20,
+      "prompt": "Wo liegt die Insel Bornholm?",
+      "explanation": "Bornholm liegt in der Ostsee südlich von Schweden, gehört aber zu Dänemark. Die Insel ist für ihre Rundkirchen und Räuchereien bekannt."
+    },
+    {
+      "id": "core.map.h89",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          31.4,
+          60.85
+        ]
+      },
+      "green": 25,
+      "prompt": "Wo liegt der Ladogasee?",
+      "explanation": "Der Ladogasee liegt im Nordwesten Russlands nordöstlich von Sankt Petersburg. Er ist der größte See Europas."
+    },
+    {
+      "id": "core.map.h90",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          13.9,
+          68.2
+        ]
+      },
+      "green": 25,
+      "prompt": "Wo liegen die Lofoten?",
+      "explanation": "Die Inselgruppe liegt vor der Küste Nordnorwegens nördlich des Polarkreises. Sie ist für den Fang und das Trocknen von Kabeljau bekannt."
+    },
+    {
+      "id": "core.map.h91",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          20.0,
+          60.2
+        ]
+      },
+      "green": 20,
+      "prompt": "Wo liegen die Ålandinseln?",
+      "explanation": "Die Inselgruppe liegt in der Ostsee zwischen Schweden und Finnland. Sie gehört zu Finnland, ist aber autonom und schwedischsprachig."
+    },
+    {
+      "id": "core.map.h92",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          -1.27,
+          60.35
+        ]
+      },
+      "green": 20,
+      "prompt": "Wo liegen die Shetlandinseln?",
+      "explanation": "Die Inselgruppe liegt nordöstlich von Schottland zwischen Atlantik und Nordsee. Von dort stammen die kleinen Shetlandponys."
+    },
+    {
+      "id": "core.map.h93",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "europe_city",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "europe",
+      "target": {
+        "point": [
+          44.51,
+          48.71
+        ]
+      },
+      "prompt": "Wo liegt Wolgograd?",
+      "explanation": "Wolgograd liegt im Süden des europäischen Russlands am Unterlauf der Wolga. Früher hieß es Stalingrad; die Schlacht 1942/43 war ein Wendepunkt des Zweiten Weltkriegs."
+    },
+    {
+      "id": "core.map.h94",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.935,
+          51.533
+        ]
+      },
+      "prompt": "Wo liegt Göttingen?",
+      "explanation": "Göttingen liegt im Süden Niedersachsens nahe Hessen und Thüringen. Frisch Promovierte küssen dort traditionell die Figur des Gänseliesel-Brunnens."
+    },
+    {
+      "id": "core.map.h95",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.887,
+          49.892
+        ]
+      },
+      "prompt": "Wo liegt Bamberg?",
+      "explanation": "Bamberg liegt in Oberfranken im Norden Bayerns. Die Altstadt gehört zum UNESCO-Welterbe."
+    },
+    {
+      "id": "core.map.h96",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          14.987,
+          51.153
+        ]
+      },
+      "prompt": "Wo liegt Görlitz?",
+      "explanation": "Görlitz ist eine der östlichsten Städte Deutschlands und liegt in Sachsen an der Neiße. Auf der anderen Flussseite liegt das polnische Zgorzelec."
+    },
+    {
+      "id": "core.map.h97",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.56,
+          48.88
+        ]
+      },
+      "green": 30,
+      "prompt": "Wo liegt das Nördlinger Ries?",
+      "explanation": "Das Ries liegt im Westen Bayerns zwischen Schwäbischer und Fränkischer Alb. Der Krater entstand vor rund 15 Millionen Jahren durch einen Meteoriteneinschlag."
+    },
+    {
+      "id": "core.map.h98",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.11,
+          54.57
+        ]
+      },
+      "prompt": "Wo liegt die Insel Hiddensee?",
+      "explanation": "Die schmale Insel liegt westlich von Rügen in der Ostsee. Private Autos sind dort weitgehend tabu."
+    },
+    {
+      "id": "core.map.h99",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.107,
+          51.413
+        ]
+      },
+      "prompt": "Wo steht das Kyffhäuserdenkmal?",
+      "explanation": "Das Denkmal steht im Norden Thüringens südlich des Harzes. Der Sage nach schläft Kaiser Barbarossa in dem Berg."
+    },
+    {
+      "id": "core.map.h100",
+      "difficulty": "hard",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 40,
+      "map": "germany",
+      "target": {
+        "point": [
+          7.67,
+          48.09
+        ]
+      },
+      "prompt": "Wo liegt der Kaiserstuhl?",
+      "explanation": "Das kleine Gebirge liegt in der Rheinebene nordwestlich von Freiburg. Es ist vulkanischen Ursprungs und für seinen Wein bekannt."
+    },
+    {
+      "id": "core.map.m251",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.03,
+          50.98
+        ]
+      },
+      "prompt": "Wo liegt Erfurt?",
+      "explanation": "Thüringens Landeshauptstadt liegt in der Mitte des Bundeslandes."
+    },
+    {
+      "id": "core.map.e251",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          8.68,
+          50.11
+        ]
+      },
+      "prompt": "Wo liegt Frankfurt am Main?",
+      "explanation": "Frankfurt liegt im Süden Hessens am Main."
+    },
+    {
+      "id": "core.map.m252",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          11.41,
+          53.63
+        ]
+      },
+      "prompt": "Wo liegt Schwerin?",
+      "explanation": "Mecklenburg-Vorpommerns Landeshauptstadt liegt im Westen des Landes am Schweriner See."
+    },
+    {
+      "id": "core.map.e252",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.18,
+          48.78
+        ]
+      },
+      "prompt": "Wo liegt Stuttgart?",
+      "explanation": "Stuttgart liegt in der Mitte Baden-Württembergs am Neckar."
+    },
+    {
+      "id": "core.map.m253",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          9.48,
+          51.31
+        ]
+      },
+      "prompt": "Wo liegt Kassel?",
+      "explanation": "Kassel liegt im Norden Hessens an der Fulda."
+    },
+    {
+      "id": "core.map.e253",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "germany_city",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "germany",
+      "target": {
+        "point": [
+          13.74,
+          51.05
+        ]
+      },
+      "prompt": "Wo liegt Dresden?",
+      "explanation": "Dresden liegt im Osten Sachsens an der Elbe, nicht weit von Tschechien."
+    },
+    {
+      "id": "core.map.m254",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "germany_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "germany",
+      "target": {
+        "point": [
+          10.3,
+          48.424
+        ]
+      },
+      "prompt": "Wo liegt das Legoland Deutschland?",
+      "explanation": "Das Legoland Deutschland liegt in Günzburg in Bayerisch-Schwaben, zwischen Ulm und Augsburg. Es wurde 2002 eröffnet."
+    },
+    {
+      "id": "core.map.e254",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "CHE"
+      },
+      "prompt": "Wo liegt die Schweiz?",
+      "explanation": "Die Schweiz liegt in den Alpen zwischen Deutschland, Frankreich, Italien und Österreich."
+    },
+    {
+      "id": "core.map.m255",
+      "difficulty": "medium",
+      "category": "map",
+      "subcategory": "europe_landmark",
+      "type": "map_pin",
+      "timeLimitSec": 35,
+      "map": "europe",
+      "target": {
+        "point": [
+          16.44,
+          43.51
+        ]
+      },
+      "prompt": "Wo liegt Split?",
+      "explanation": "Split liegt in Kroatien an der Adriaküste in der Region Dalmatien. Die Altstadt entstand in und um den Palast des römischen Kaisers Diokletian."
+    },
+    {
+      "id": "core.map.e255",
+      "difficulty": "easy",
+      "category": "map",
+      "subcategory": "europe_country",
+      "type": "map_pin",
+      "timeLimitSec": 30,
+      "map": "europe",
+      "target": {
+        "region": "AUT"
+      },
+      "prompt": "Wo liegt Österreich?",
+      "explanation": "Österreich liegt südöstlich von Deutschland in den Ostalpen."
     }
   ]
 }

@@ -149,7 +149,7 @@
         "Robin",
         "Lily",
         "Der Mutter",
-        "Stella"
+        "Der Kellnerin Wendy"
       ],
       "answer": {
         "correctIndex": 2
@@ -211,7 +211,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "„Legen – wait for it – dary!“ In der deutschen Fassung wird daraus „Legen – warte, warte – där!“."
+      "explanation": "„Legen – wait for it – dary!“ gehört zu Barneys bekanntesten Sprüchen."
     },
     {
       "id": "core.himym.e12",
@@ -225,7 +225,7 @@
         "Jason Segel",
         "Josh Radnor",
         "Neil Patrick Harris",
-        "Matthew Perry"
+        "Joseph Gordon-Levitt"
       ],
       "answer": {
         "correctIndex": 2
@@ -477,7 +477,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Im „Playbook“ stehen absurde Maschen wie „The Naked Man“ oder „The Lorenzo Von Matterhorn“."
+      "explanation": "Im „Playbook“ stehen absurde Maschen wie „The Scuba Diver“ oder „The Lorenzo Von Matterhorn“."
     },
     {
       "id": "core.himym.e26",
@@ -496,7 +496,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Barney und Robin heiraten im Finale der Staffel 9. Die Ehe hält laut Finale aber nur drei Jahre."
+      "explanation": "Barney und Robin heiraten gegen Ende der neunten Staffel. Die Ehe hält laut Finale aber nur drei Jahre."
     },
     {
       "id": "core.himym.e27",
@@ -736,7 +736,7 @@
       "prompt": "Welches Motiv hat Teds peinliches Tattoo am unteren Rücken?",
       "options": [
         "Ein Schmetterling",
-        "Ein Delfin",
+        "Ein springender Delfin",
         "Eine Rose",
         "Ein Herz"
       ],
@@ -752,7 +752,7 @@
       "subcategory": "episodes",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Was liegt in der Folge „The Pineapple Incident“ nach einer durchzechten Nacht in Teds Bett?",
+      "prompt": "Was findet Ted in Staffel 1 nach einer durchzechten Nacht neben seinem Bett?",
       "options": [
         "Ein Hund",
         "Eine Wassermelone",
@@ -762,7 +762,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Woher die Ananas stammt, bleibt in der Folge ein Rätsel. Die Auflösung gibt es erst als Szene auf der DVD."
+      "explanation": "Die Folge heißt „The Pineapple Incident“. Woher die Ananas stammt, bleibt in der Folge ein Rätsel. Die Auflösung gibt es erst als Szene auf der DVD."
     },
     {
       "id": "core.himym.m08",
@@ -885,7 +885,7 @@
       "subcategory": "running_gags",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Was steckt hinter Barneys Trick „The Naked Man“?",
+      "prompt": "Was steckt hinter dem Trick „The Naked Man“?",
       "options": [
         "Nackt auf der Couch warten, wenn das Date kurz den Raum verlässt",
         "Nackt durch die Bar laufen",
@@ -895,7 +895,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Barney behauptet, der Trick funktioniere in zwei von drei Fällen. Sogar Ted und Robin probieren ihn aus."
+      "explanation": "Robins Date Mitch behauptet, der Trick funktioniere in zwei von drei Fällen. Auch Ted, Lily und Barney probieren ihn aus."
     },
     {
       "id": "core.himym.m15",
@@ -926,7 +926,7 @@
       "prompt": "Wie heißt der zweite Robin-Sparkles-Song, eine Ballade, die die Clique entdeckt?",
       "options": [
         "„Ocean Love“",
-        "„Starlight Canada“",
+        "„Total Eclipse of the Heart“",
         "„Sandcastles in the Sand“",
         "„Summer in Toronto“"
       ],
@@ -980,17 +980,17 @@
       "subcategory": "running_gags",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Was hält die Clique hoch, wenn sie eine „Intervention“ für einen Freund veranstaltet?",
+      "prompt": "Was hängt bei einer „Intervention“ der Clique immer an der Wand?",
       "options": [
         "Fotos aus der Vergangenheit",
-        "Rote Karten",
-        "Ein Megafon",
-        "Ein Transparent mit „Intervention“"
+        "Eine rote Karte",
+        "Eine Uhr",
+        "Ein großes Banner"
       ],
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Das „Intervention“-Banner wird in der Serie immer wieder hervorgeholt – selbst für kleine Marotten."
+      "explanation": "Auf dem Banner steht „Intervention“. Es wird immer wieder hervorgeholt – selbst für kleine Marotten."
     },
     {
       "id": "core.himym.m20",
@@ -1170,7 +1170,7 @@
       "subcategory": "running_gags",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Was muss Barney ein Jahr lang tragen, um zwei Ohrfeigen der Slap Bet zu entgehen?",
+      "prompt": "Was muss Barney nach einer verlorenen Wette gegen Marshall und Lily ein Jahr lang tragen?",
       "options": [
         "Einen Hut mit Feder",
         "Eine Krawatte mit Entchen",
@@ -1180,7 +1180,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Barney wählt die „Ducky Tie“."
+      "explanation": "Um die „Ducky Tie“ vorzeitig loszuwerden, nimmt Barney drei zusätzliche Ohrfeigen in Kauf."
     },
     {
       "id": "core.himym.m30",
@@ -1194,7 +1194,7 @@
         "Auf einem Bahnsteig",
         "Im MacLaren's",
         "In einem Hörsaal",
-        "Im Flugzeug"
+        "In einem Flugzeug nach Chicago"
       ],
       "answer": {
         "correctIndex": 0
@@ -1436,7 +1436,7 @@
       "subcategory": "guest_stars",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Welcher kanadische Star singt im Video zu „Sandcastles in the Sand“ mit?",
+      "prompt": "Welcher kanadische Star tritt im Video zu „Sandcastles in the Sand“ auf?",
       "options": [
         "William Shatner",
         "Michael J. Fox",
@@ -1759,7 +1759,7 @@
       "subcategory": "finale",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Wie heißt das dritte Kind von Marshall und Lily?",
+      "prompt": "Wie heißt das zweite Kind von Marshall und Lily?",
       "options": [
         "Marvin",
         "Penny",
@@ -1769,7 +1769,7 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Daisy ist das jüngste Kind der Eriksens. Ihr Bruder Marvin ist der Erstgeborene."
+      "explanation": "Daisy kommt nach Marvin zur Welt. Das dritte Kind bleibt namenlos."
     },
     {
       "id": "core.himym.h28",
@@ -1856,8 +1856,8 @@
       "timeLimitSec": 30,
       "prompt": "Wie gelangt der gelbe Regenschirm von Ted zurück zur Mutter?",
       "options": [
-        "Barney verkauft ihn auf einem Flohmarkt",
-        "Ted vergisst ihn bei Cindy, der Mitbewohnerin der Mutter",
+        "Barney verkauft ihn ohne Teds Wissen auf einem Flohmarkt",
+        "Ted vergisst ihn bei der Mitbewohnerin der Mutter",
         "Lily schenkt ihn ihr zum Geburtstag",
         "Ted gibt ihn im Fundbüro ab"
       ],
@@ -2046,10 +2046,10 @@
       "timeLimitSec": 20,
       "prompt": "Was tut Barney nach eigener Aussage, wenn er traurig ist?",
       "options": [
-        "Er hört auf, traurig zu sein, und ist stattdessen „awesome“",
+        "Er hört auf, traurig zu sein, und ist „awesome“",
         "Er zieht einen neuen Anzug an",
         "Er ruft seine Mutter an",
-        "Er geht in die Bar und bestellt Scotch"
+        "Er geht in die Bar und bestellt einen doppelten Scotch"
       ],
       "answer": {
         "correctIndex": 0
@@ -2141,7 +2141,7 @@
       "timeLimitSec": 20,
       "prompt": "Was lehnt Barney über viele Staffeln strikt ab?",
       "options": [
-        "Alkohol",
+        "Alkoholische Getränke",
         "Feste Beziehungen",
         "Anzüge",
         "Wetten"
@@ -2445,9 +2445,9 @@
       "timeLimitSec": 20,
       "prompt": "Wie nennt Barney Robin oft?",
       "options": [
-        "„Robbie“",
+        "„Kleine Kanadierin“",
         "„Canada“",
-        "Mit ihrem Nachnamen „Scherbatsky“",
+        "„Scherbatsky“",
         "„Sparkles“"
       ],
       "answer": {
@@ -2466,7 +2466,7 @@
       "options": [
         "Robin zieht zurück nach Kanada",
         "Ted verliebt sich in Victoria",
-        "Barney gesteht Robin seine Liebe",
+        "Barney gesteht Robin plötzlich seine große Liebe",
         "Ted will Heirat und Kinder, Robin nicht"
       ],
       "answer": {
@@ -2738,7 +2738,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "„Woo Girls“ rufen bei jeder Gelegenheit „Woo!“. Robin wird in einer Folge selbst zu einem."
+      "explanation": "„Woo Girls“ rufen bei jeder Gelegenheit „Woo!“. Robin wird in einer Folge selbst zum Woo Girl."
     },
     {
       "id": "core.himym.e80",
@@ -2757,7 +2757,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Marshalls Versuche zu zwinkern sehen eher aus, als hätte er Schmerzen – ein wiederkehrender Gag."
+      "explanation": "Marshalls Versuche zu zwinkern sehen eher aus, als hätte er Schmerzen – ein wiederkehrender Gag.",
+      "retired": true
     },
     {
       "id": "core.himym.e81",
@@ -2776,7 +2777,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Cranston spielt Hammond Druthers, Teds arroganten Chef, der Ted schließlich feuert."
+      "explanation": "Cranston spielt Hammond Druthers, Teds arroganten Chef, den Ted später selbst feuern muss."
     },
     {
       "id": "core.himym.e82",
@@ -2902,7 +2903,7 @@
       "prompt": "Welche Lebensregel vertritt Barney ganz grundsätzlich?",
       "options": [
         "„Old is gold.“",
-        "„Less is more.“",
+        "„The customer is always right.“",
         "„New is always better.“",
         "„Safety first.“"
       ],
@@ -3137,7 +3138,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Erst spät kommt heraus: P.L.E.A.S.E. steht für „Provide Legal Exculpation And Sign Everything“ – Barney ist der Sündenbock seiner Firma."
+      "explanation": "Erst spät kommt heraus: P.L.E.A.S.E. steht für „Provide Legal Exculpation And Sign Everything“ – Barney ist der Sündenbock seiner Firma.",
+      "retired": true
     },
     {
       "id": "core.himym.h35",
@@ -3547,7 +3549,7 @@
       "timeLimitSec": 25,
       "prompt": "Welche Schauspielerin spielt Teds Tochter, die auf der Couch zuhört?",
       "options": [
-        "Ashley Benson",
+        "Alexandra Daddario",
         "Lucy Hale",
         "Kaley Cuoco",
         "Lyndsy Fonseca"
@@ -3574,7 +3576,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Rachel Bilson („O.C., California“) spielt Cindy, mit der Ted kurz ausgeht, bevor er die Mutter kennt."
+      "explanation": "Rachel Bilson („O.C., California“) spielt Cindy, mit der Ted kurz ausgeht, bevor er die Mutter kennt.",
+      "retired": true
     },
     {
       "id": "core.himym.m51",
@@ -3719,7 +3722,7 @@
       "prompt": "Was werfen Teds Kinder ihrem Vater am Ende der Erzählung vor?",
       "options": [
         "Dass er die Hälfte erfunden hat",
-        "Dass die Geschichte viel zu kurz war",
+        "Dass die Geschichte viel zu kurz und lückenhaft war",
         "Dass die Geschichte eigentlich von Robin handelt",
         "Dass Barney die Hauptfigur ist"
       ],
@@ -3796,7 +3799,7 @@
       "options": [
         "Nie beim ersten Date über Exfreunde reden",
         "Nie etwas mit jemandem anfangen, den man regelmäßig sieht",
-        "Immer bezahlen, wenn man eingeladen hat",
+        "Immer die Rechnung bezahlen, wenn man jemanden eingeladen hat",
         "Nie jemanden aus dem MacLaren's daten"
       ],
       "answer": {
@@ -4326,7 +4329,7 @@
       "timeLimitSec": 25,
       "prompt": "Wer spielt Marshalls muskulösen Studienfreund Brad?",
       "options": [
-        "Channing Tatum",
+        "Matthew McConaughey",
         "Chris Pratt",
         "Taylor Kitsch",
         "Joe Manganiello"
@@ -4365,14 +4368,14 @@
       "prompt": "Wer spielt Teds Schwester Heather?",
       "options": [
         "Jenna Fischer",
-        "Busy Philipps",
+        "Erin Cahill",
         "Kaley Cuoco",
         "Zooey Deschanel"
       ],
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Busy Philipps kannte man aus „Dawson's Creek“ und später aus „Cougar Town“."
+      "explanation": "Erin Cahill war vorher als Jen in „Power Rangers Time Force“ zu sehen."
     },
     {
       "id": "core.himym.m103",
@@ -4440,7 +4443,7 @@
       "timeLimitSec": 25,
       "prompt": "Wo lernt Ted seine Freundin Victoria kennen?",
       "options": [
-        "In einem Café, in dem sie Kellnerin ist",
+        "In einem Café, in dem sie nebenbei als Kellnerin arbeitet",
         "In einer Vorlesung an der Universität",
         "Auf einer Hochzeit, für die sie die Torte gemacht hat",
         "Im Wartezimmer einer Arztpraxis"
@@ -4495,7 +4498,7 @@
       "subcategory": "guest_stars",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Welche spätere „Glee“-Darstellerin spielt Mary, die Barney Ted in der ersten Staffel als angebliche Prostituierte vorstellt?",
+      "prompt": "Welche spätere „Glee“-Darstellerin spielt in der Folge „Okay Awesome“ das Garderobenmädchen im Club?",
       "options": [
         "Lea Michele",
         "Jayma Mays",
@@ -4505,7 +4508,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Mary ist in Wahrheit Anwaltsgehilfin – daher der Folgentitel „Mary the Paralegal“. In „Glee“ spielte Jayma Mays die Vertrauenslehrerin Emma."
+      "explanation": "In „Glee“ spielte Jayma Mays die Vertrauenslehrerin Emma Pillsbury."
     },
     {
       "id": "core.himym.m110",
@@ -4554,8 +4557,8 @@
       "timeLimitSec": 25,
       "prompt": "Was besagt Teds „Dobler-Dahmer-Theorie“?",
       "options": [
-        "Eine große romantische Geste wirkt nur romantisch, wenn das Interesse gegenseitig ist – sonst wirkt sie unheimlich",
-        "Wer zuerst „Ich liebe dich“ sagt, hat in der Beziehung verloren",
+        "Große Gesten wirken nur romantisch, wenn das Interesse erwidert wird",
+        "Wer zuerst „Ich liebe dich“ sagt, hat in der Beziehung schon verloren",
         "Ein Date ist nur gut, wenn es nach Mitternacht endet",
         "Ex-Partner von Freunden sind nach zwei Jahren wieder erlaubt"
       ],
@@ -4595,7 +4598,7 @@
         "„Garden State“",
         "„(500) Days of Summer“",
         "„Happythankyoumoreplease“",
-        "„Begin Again“"
+        "„The Perks of Being a Wallflower“"
       ],
       "answer": {
         "correctIndex": 2
@@ -4753,6 +4756,63 @@
         "correctIndex": 3
       },
       "explanation": "Die Serie von Paul Feig und Judd Apatow lief nur eine Staffel, machte aber auch Seth Rogen und James Franco bekannt."
+    },
+    {
+      "id": "core.himym.e103",
+      "difficulty": "easy",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt die Clique das rätselhafte Tier, das in Marshalls und Teds Wohnung auftaucht?",
+      "options": [
+        "Ratzilla",
+        "Cockamouse",
+        "Hamsterbiber",
+        "Spinnenkatze"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Halb Kakerlake, halb Maus: Beim Versuch, sie zu fangen, fliegt die „Cockamouse“ am Ende sogar davon."
+    },
+    {
+      "id": "core.himym.m123",
+      "difficulty": "medium",
+      "category": "himym",
+      "subcategory": "running_gags",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was antwortet Barney jahrelang auf die Frage nach seinem Job?",
+      "options": [
+        "„Please.“",
+        "„Classified.“",
+        "„Money.“",
+        "„Suits.“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Erst spät kommt heraus: P.L.E.A.S.E. steht für „Provide Legal Exculpation And Sign Everything“ – Barney ist der Sündenbock seiner Firma."
+    },
+    {
+      "id": "core.himym.h51",
+      "difficulty": "hard",
+      "category": "himym",
+      "subcategory": "guest_stars",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer spielt Cindy, die Mitbewohnerin der Mutter?",
+      "options": [
+        "Mischa Barton",
+        "Alexis Bledel",
+        "Rachel Bilson",
+        "Kristen Bell"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Rachel Bilson („O.C., California“) spielt Cindy, mit der Ted kurz ausgeht, bevor er die Mutter kennt."
     }
   ]
 }

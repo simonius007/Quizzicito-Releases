@@ -192,7 +192,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Er erhielt dafür 1930 den Nobelpreis. Sein Geburtstag, der 14. Juni, ist heute der Weltblutspendetag."
+      "explanation": "Er erhielt dafür 1930 den Nobelpreis. Sein Geburtstag, der 14. Juni, ist heute der Weltblutspendetag.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e011",
@@ -394,7 +395,7 @@
       "prompt": "Warum sind wir morgens etwas größer als abends?",
       "options": [
         "Die Knochen wachsen nachts",
-        "Die Fußsohlen schwellen ab",
+        "Die Fußsohlen schwellen über Nacht ab",
         "Die Bandscheiben saugen sich voll",
         "Die Kopfhaut entspannt sich"
       ],
@@ -424,17 +425,17 @@
       "subcategory": "body_curious",
       "type": "single_choice",
       "timeLimitSec": 20,
-      "prompt": "Wie heißt der Reflex, beim Blick in grelles Licht niesen zu müssen?",
+      "prompt": "Was löst bei manchen Menschen reflexartig ein Niesen aus?",
       "options": [
-        "Photischer Niesreflex",
-        "Würgereflex",
-        "Hustenreflex",
-        "Moro-Reflex"
+        "Der Blick in helles Licht",
+        "Sehr laute Musik über Kopfhörer",
+        "Kalte Hände",
+        "Langes Sitzen"
       ],
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Je nach Studie hat ihn etwa jeder Fünfte bis jeder Dritte, und er ist erblich. Vermutlich laufen Signale von Seh- und Gesichtsnerv im Hirnstamm „über Kreuz“."
+      "explanation": "Den photischen Niesreflex hat je nach Studie etwa jeder Fünfte bis jeder Dritte, er ist erblich. Vermutlich laufen Signale von Seh- und Gesichtsnerv im Hirnstamm „über Kreuz“."
     },
     {
       "id": "core.bodymind.e024",
@@ -466,7 +467,7 @@
       "options": [
         "20 bis 30 Sekunden",
         "3 bis 5 Sekunden",
-        "2 bis 3 Minuten",
+        "Mindestens 2 bis 3 Minuten",
         "5 Minuten"
       ],
       "answer": {
@@ -785,7 +786,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Ursprünglich bilden Säugetiere nach dem Abstillen kaum noch das Enzym Laktase. Dass viele Erwachsene Milch vertragen, liegt an Mutationen, die sich vor allem in Nordeuropa verbreitet haben."
+      "explanation": "Ursprünglich bilden Säugetiere nach dem Abstillen kaum noch das Enzym Laktase. Dass viele Erwachsene Milch vertragen, liegt an Mutationen, die sich vor allem in Nordeuropa verbreitet haben.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e043",
@@ -796,7 +798,7 @@
       "timeLimitSec": 20,
       "prompt": "Woraus entstehen die Darmgase größtenteils?",
       "options": [
-        "Verdunstende Magensäure",
+        "Verdunstende Säure aus dem Magensaft",
         "Luft aus der Lunge",
         "Gärung durch Darmbakterien",
         "Zerfallende Darmzellen"
@@ -834,7 +836,7 @@
       "timeLimitSec": 20,
       "prompt": "Wo liegt die Schilddrüse?",
       "options": [
-        "Hinter dem Brustbein",
+        "Hinter dem Brustbein, direkt vor dem Herzen",
         "Im Kopf hinter den Augen",
         "Vorn am Hals unter dem Kehlkopf",
         "In der Achselhöhle"
@@ -913,7 +915,7 @@
         "In den Lungenbläschen",
         "In den Bronchien",
         "In der Luftröhre",
-        "Im Rippenfell"
+        "Im Rippenfell rund um die Lunge"
       ],
       "answer": {
         "correctIndex": 0
@@ -967,7 +969,7 @@
       "timeLimitSec": 20,
       "prompt": "Haben eineiige Zwillinge identische Fingerabdrücke?",
       "options": [
-        "Ja, sie sind exakt gleich",
+        "Ja, sie sind exakt gleich geformt",
         "Nein, sie unterscheiden sich",
         "Nur an den Daumen",
         "Nur bis zur Pubertät"
@@ -1003,17 +1005,17 @@
       "subcategory": "body_curious",
       "type": "single_choice",
       "timeLimitSec": 20,
-      "prompt": "Wie heißt der stechende Kopfschmerz, der beim hastigen Essen von Speiseeis auftreten kann?",
+      "prompt": "Woher kommt der kurze, stechende Kopfschmerz beim hastigen Essen von Speiseeis?",
       "options": [
-        "Eiskopfschmerz",
-        "Migräne",
-        "Spannungskopfschmerz",
-        "Clusterkopfschmerz"
+        "Vom vielen Zucker",
+        "Von der Kälte am Gaumen",
+        "Vom Luftanhalten",
+        "Vom Fett in der Sahne"
       ],
       "answer": {
-        "correctIndex": 0
+        "correctIndex": 1
       },
-      "explanation": "Kälte am Gaumen lässt Blutgefäße sich erst zusammenziehen und dann rasch weiten; der Schmerz wird in die Stirn projiziert. Er vergeht meist nach Sekunden – es hilft, die Zunge an den Gaumen zu drücken."
+      "explanation": "Die Kälte lässt Blutgefäße sich erst zusammenziehen und dann rasch weiten; der Schmerz wird in die Stirn projiziert. Er vergeht meist nach Sekunden – es hilft, die Zunge an den Gaumen zu drücken."
     },
     {
       "id": "core.bodymind.e055",
@@ -1027,7 +1029,7 @@
         "Ein Stechen in der Wade",
         "Ein Krampf im Kiefer",
         "Plötzliche Schmerzen im unteren Rücken",
-        "Ein Stechen in der Brust"
+        "Ein Stechen im Brustkorb beim tiefen Einatmen"
       ],
       "answer": {
         "correctIndex": 2
@@ -1081,7 +1083,7 @@
       "timeLimitSec": 20,
       "prompt": "Woher kommt das Knacken beim Fingerknacken?",
       "options": [
-        "Die Knochen reiben aneinander",
+        "Die Knochenenden reiben trocken aneinander",
         "Gasbläschen in der Gelenkflüssigkeit",
         "Sehnen reißen ein wenig ein",
         "Der Knorpel bricht"
@@ -1141,7 +1143,7 @@
         "Kristalle aus Calciumphosphat",
         "Eingelagertes Eisen",
         "Keratin",
-        "Kieselsäure"
+        "Kristalle aus reiner Kieselsäure"
       ],
       "answer": {
         "correctIndex": 0
@@ -1272,7 +1274,7 @@
       "prompt": "Was ist ein „Sixpack“ anatomisch gesehen?",
       "options": [
         "Sechs einzelne Muskeln",
-        "Ein Teil der Rippen",
+        "Der untere, sichtbare Teil des Rippenbogens",
         "Verhärtetes Bauchfett",
         "Ein Muskelpaar, durch Sehnen unterteilt"
       ],
@@ -1386,7 +1388,7 @@
       "prompt": "Wie entsteht Karies?",
       "options": [
         "Ein Virus befällt den Zahnnerv",
-        "Zahnstein drückt auf den Zahn",
+        "Zahnstein drückt dauerhaft auf den Zahn",
         "Kälte lässt den Zahn springen",
         "Bakteriensäuren lösen Zahnschmelz"
       ],
@@ -1406,7 +1408,7 @@
       "options": [
         "Paracetamol",
         "Acetylsalicylsäure",
-        "Ibuprofen",
+        "Ibuprofen-Natriumdihydrat",
         "Koffein"
       ],
       "answer": {
@@ -1421,17 +1423,17 @@
       "subcategory": "body_sleep",
       "type": "single_choice",
       "timeLimitSec": 20,
-      "prompt": "Wie nennt man das plötzliche Zucken beim Einschlafen, oft verbunden mit einem Fallgefühl?",
+      "prompt": "Was ist ein plötzliches Zucken beim Einschlafen, oft mit einem Fallgefühl, in der Regel?",
       "options": [
-        "Restless-Legs-Syndrom",
-        "Einschlafzuckung",
-        "Schlafwandeln",
-        "Zähneknirschen"
+        "Ein leichter Krampfanfall",
+        "Harmlos und ganz normal",
+        "Ein Zeichen für Herzprobleme",
+        "Ein Hinweis auf Blutarmut"
       ],
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Sie ist harmlos und kommt bei den meisten Menschen gelegentlich vor. Stress, Koffein und Schlafmangel machen sie häufiger."
+      "explanation": "Diese Einschlafzuckungen kennen die meisten Menschen. Stress, Koffein und Schlafmangel machen sie häufiger."
     },
     {
       "id": "core.bodymind.e077",
@@ -1450,7 +1452,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Dabei können Kräfte auftreten, die weit über denen beim normalen Kauen liegen. Eine Aufbissschiene schützt die Zähne vor Abrieb."
+      "explanation": "Dabei können Kräfte auftreten, die weit über denen beim normalen Kauen liegen. Eine Aufbissschiene schützt die Zähne vor Abrieb.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e078",
@@ -1520,7 +1523,7 @@
       "options": [
         "Getrocknete Tränen und Schleim",
         "Abgebrochene Wimpern",
-        "Staub aus der Raumluft",
+        "Eingetrockneter Staub aus der Raumluft",
         "Abgestorbene Lidhaut"
       ],
       "answer": {
@@ -1597,7 +1600,7 @@
         "Etwa 20 bis 30 Minuten",
         "Etwa 2 Sekunden",
         "Etwa 3 Stunden",
-        "Etwa einen Tag"
+        "Ungefähr einen ganzen Tag"
       ],
       "answer": {
         "correctIndex": 0
@@ -1729,7 +1732,7 @@
       "options": [
         "Den Blutzucker",
         "Den Blutdruck",
-        "Den Cholesterinwert",
+        "Den Cholesterinwert und die Blutfette",
         "Die Sauerstoffsättigung des Blutes"
       ],
       "answer": {
@@ -1803,7 +1806,7 @@
       "timeLimitSec": 20,
       "prompt": "Woher stammt die bekannte Empfehlung von 10.000 Schritten am Tag ursprünglich?",
       "options": [
-        "Aus einer WHO-Langzeitstudie",
+        "Aus einer Langzeitstudie der WHO zum Gehen",
         "Aus dem Training der US-Armee",
         "Aus der Werbung für einen Schrittzähler",
         "Aus einem Olympia-Trainingsplan"
@@ -1900,7 +1903,7 @@
       "options": [
         "Zungenspitzen-Phänomen",
         "Déjà-vu",
-        "Lampenfieber",
+        "Kurzzeitgedächtnisverlust",
         "Tunnelblick"
       ],
       "answer": {
@@ -1920,7 +1923,8 @@
         "value": 7,
         "tolerance": 0
       },
-      "explanation": "Neuere Forschung setzt die Grenze eher bei etwa vier „Brocken“ an. Deshalb gliedert man Telefonnummern in Blöcke – das nennt man Chunking."
+      "explanation": "Neuere Forschung setzt die Grenze eher bei etwa vier „Brocken“ an. Deshalb gliedert man Telefonnummern in Blöcke – das nennt man Chunking.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e103",
@@ -1939,7 +1943,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Ebbinghaus lernte dafür Tausende sinnlose Silben wie „DAX“ oder „BOK“. Ergebnis: Das meiste vergisst man in den ersten Stunden und Tagen, danach flacht die Kurve ab."
+      "explanation": "Ebbinghaus lernte dafür Tausende sinnlose Silben wie „DAX“ oder „BOK“. Ergebnis: Das meiste vergisst man in den ersten Stunden und Tagen, danach flacht die Kurve ab.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e104",
@@ -1996,7 +2001,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Die Methode stammt aus der Antike (lateinisch loci = Orte). Fast alle Gedächtnis-Weltmeister nutzen solche „Gedächtnispaläste“, um sich z. B. Kartenstapel zu merken."
+      "explanation": "Die Methode stammt aus der Antike (lateinisch loci = Orte). Fast alle Gedächtnis-Weltmeister nutzen solche „Gedächtnispaläste“, um sich z. B. Kartenstapel zu merken.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e107",
@@ -2110,7 +2116,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Ekmans sechs sind Freude, Trauer, Wut, Angst, Ekel und Überraschung. Ihre Gesichtsausdrücke wurden sogar von Menschen in Papua-Neuguinea erkannt, die kaum Kontakt zur westlichen Welt hatten."
+      "explanation": "Ekmans sechs sind Freude, Trauer, Wut, Angst, Ekel und Überraschung. Ihre Gesichtsausdrücke wurden sogar von Menschen in Papua-Neuguinea erkannt, die kaum Kontakt zur westlichen Welt hatten. Wie universell sie sind, ist bis heute umstritten.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e113",
@@ -2138,7 +2145,7 @@
       "subcategory": "mind_emotions",
       "type": "single_choice",
       "timeLimitSec": 20,
-      "prompt": "Wie heißt ein echtes, spontanes Lächeln, bei dem sich auch die Augenpartie zusammenzieht – benannt nach einem französischen Neurologen?",
+      "prompt": "Wie heißt ein Lächeln, bei dem sich auch die Augenpartie zusammenzieht – benannt nach einem französischen Neurologen?",
       "options": [
         "Duchenne-Lächeln",
         "Mona-Lisa-Lächeln",
@@ -2148,7 +2155,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Guillaume Duchenne reizte im 19. Jahrhundert Gesichtsmuskeln mit Strom. Beim höflichen „Pan-Am-Lächeln“ (benannt nach Flugbegleiterinnen) bleiben die Augen dagegen meist unbeteiligt."
+      "explanation": "Guillaume Duchenne reizte im 19. Jahrhundert Gesichtsmuskeln mit Strom. Lange galt es als sicheres Zeichen echter Freude, es lässt sich aber auch nachahmen. Beim höflichen „Pan-Am-Lächeln“ (benannt nach Flugbegleiterinnen) bleiben die Augen dagegen meist unbeteiligt.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e115",
@@ -2167,7 +2175,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Lachen ist vor allem ein soziales Signal: Die meisten Lacher folgen gar nicht auf Witze, sondern auf ganz banale Sätze im Gespräch."
+      "explanation": "Lachen ist vor allem ein soziales Signal: Die meisten Lacher folgen gar nicht auf Witze, sondern auf ganz banale Sätze im Gespräch.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e116",
@@ -2199,7 +2208,7 @@
       "options": [
         "großer Höhe",
         "engen, geschlossenen Räumen",
-        "offenem Wasser",
+        "weiten Plätzen und Menschenmengen",
         "Dunkelheit"
       ],
       "answer": {
@@ -2219,7 +2228,7 @@
         "Kampf-oder-Flucht-Reaktion",
         "Placebo-Effekt",
         "Halo-Effekt",
-        "Dunning-Kruger-Effekt"
+        "Pawlowscher bedingter Reflex"
       ],
       "answer": {
         "correctIndex": 0
@@ -2281,7 +2290,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Johannes Hofer beschrieb damit Söldner fern der Heimat, die vor Heimweh regelrecht krank wurden. Das Wort setzt sich aus griechisch nóstos (Heimkehr) und álgos (Schmerz) zusammen."
+      "explanation": "Johannes Hofer beschrieb damit Söldner fern der Heimat, die vor Heimweh regelrecht krank wurden. Das Wort setzt sich aus griechisch nóstos (Heimkehr) und álgos (Schmerz) zusammen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e122",
@@ -2357,7 +2367,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Der Raum ist in Wahrheit schief und trapezförmig, wirkt durch ein Guckloch aber rechteckig. Das Gehirn hält lieber an einem „normalen“ Raum fest als an normalen Körpergrößen."
+      "explanation": "Der Raum ist in Wahrheit schief und trapezförmig, wirkt durch ein Guckloch aber rechteckig. Das Gehirn hält lieber an einem „normalen“ Raum fest als an normalen Körpergrößen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e126",
@@ -2376,7 +2387,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Hört man die Silbe „ba“, sieht aber Lippen, die „ga“ formen, versteht man oft „da“. Der Effekt tritt sogar auf, wenn man den Trick kennt – Hören ist also auch ein bisschen Sehen."
+      "explanation": "Hört man die Silbe „ba“, sieht aber Lippen, die „ga“ formen, versteht man oft „da“. Der Effekt tritt sogar auf, wenn man den Trick kennt – Hören ist also auch ein bisschen Sehen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e127",
@@ -2461,11 +2473,11 @@
       "subcategory": "mind_perception",
       "type": "single_choice",
       "timeLimitSec": 20,
-      "prompt": "Man spürt das Handy in der Tasche vibrieren – doch es kam gar keine Nachricht. Wie nennt man dieses Phänomen?",
+      "prompt": "Man meint, das Handy in der Hosentasche zu spüren – doch es kam gar keine Nachricht. Wie nennt man das?",
       "options": [
-        "Restless-Legs-Syndrom",
+        "Vibrationsalarm",
         "Phantomvibration",
-        "Tinnitus",
+        "Handystarre",
         "Nocebo-Effekt"
       ],
       "answer": {
@@ -2509,7 +2521,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Die Knochenleitung überträgt vor allem tiefe Töne, deshalb klingt die eigene Stimme im Kopf voller. Auf der Aufnahme fehlt dieser Anteil – so hören uns alle anderen."
+      "explanation": "Die Knochenleitung überträgt vor allem tiefe Töne, deshalb klingt die eigene Stimme im Kopf voller. Auf der Aufnahme fehlt dieser Anteil – so hören uns alle anderen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e134",
@@ -2528,7 +2541,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Der Kognitionsforscher Colin Cherry beschrieb ihn 1953. Das Gehirn filtert unbeachtete Gespräche, prüft sie aber offenbar im Hintergrund auf Wichtiges wie den eigenen Namen."
+      "explanation": "Der Kognitionsforscher Colin Cherry beschrieb ihn 1953. Das Gehirn filtert unbeachtete Gespräche, prüft sie aber offenbar im Hintergrund auf Wichtiges wie den eigenen Namen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e135",
@@ -2585,7 +2599,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Kennt man das Ergebnis, erinnert man sich an die eigene frühere Einschätzung als treffsicherer, als sie war. Baruch Fischhoff wies das in den 1970ern nach."
+      "explanation": "Kennt man das Ergebnis, erinnert man sich an die eigene frühere Einschätzung als treffsicherer, als sie war. Baruch Fischhoff wies das in den 1970ern nach.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e138",
@@ -2623,7 +2638,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "In einem Klassiker von Tversky und Kahneman drehten Teilnehmende ein manipuliertes Glücksrad (10 oder 65). Danach schätzten sie den Anteil afrikanischer Länder in der UNO deutlich höher, wenn 65 kam."
+      "explanation": "In einem Klassiker von Tversky und Kahneman drehten Teilnehmende ein manipuliertes Glücksrad (10 oder 65). Danach schätzten sie den Anteil afrikanischer Länder in der UNO deutlich höher, wenn 65 kam.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e140",
@@ -2642,7 +2658,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Angeregt wurde die Studie von 1999 durch einen Bankräuber, der sich Zitronensaft ins Gesicht rieb – im Glauben, ihn mache das für Überwachungskameras unsichtbar."
+      "explanation": "Angeregt wurde die Studie von 1999 durch einen Bankräuber, der sich Zitronensaft ins Gesicht rieb – im Glauben, ihn mache das für Überwachungskameras unsichtbar. Wie viel davon ein rein statistischer Effekt ist, wird heute diskutiert."
     },
     {
       "id": "core.bodymind.e141",
@@ -2661,7 +2677,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Bertram Forer gab 1948 allen Studierenden denselben „persönlichen“ Text aus Horoskop-Sätzen. Im Schnitt bewerteten sie ihn mit über 4 von 5 Punkten als zutreffend."
+      "explanation": "Bertram Forer gab 1948 allen Studierenden denselben „persönlichen“ Text aus Horoskop-Sätzen. Im Schnitt bewerteten sie ihn mit über 4 von 5 Punkten als zutreffend.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e142",
@@ -2737,7 +2754,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "In einem Versuch mussten Studierende ein peinliches T-Shirt mit dem Sänger Barry Manilow tragen. Sie dachten, die Hälfte der Anwesenden hätte es bemerkt – tatsächlich war es nur etwa ein Viertel."
+      "explanation": "In einem Versuch mussten Studierende ein peinliches T-Shirt mit dem Sänger Barry Manilow tragen. Sie dachten, die Hälfte der Anwesenden hätte es bemerkt – tatsächlich war es nur etwa ein Viertel.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e146",
@@ -2775,7 +2793,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Es fahren nicht mehr dieser Autos herum – die Aufmerksamkeit ist nur neu justiert. Der Linguist Arnold Zwicky prägte 2005 den Begriff; im Englischen heißt es auch „Baader-Meinhof-Phänomen“."
+      "explanation": "Es fahren nicht mehr dieser Autos herum – die Aufmerksamkeit ist nur neu justiert. Der Linguist Arnold Zwicky prägte 2005 den Begriff; im Englischen heißt es auch „Baader-Meinhof-Phänomen“.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e148",
@@ -2813,7 +2832,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Robert Zajonc zeigte 1968: Schon bloßes wiederholtes Sehen macht Dinge sympathischer – sogar Fantasiewörter oder chinesische Schriftzeichen, die die Versuchspersonen gar nicht verstanden."
+      "explanation": "Robert Zajonc zeigte 1968: Schon bloßes wiederholtes Sehen macht Dinge sympathischer – sogar Fantasiewörter oder chinesische Schriftzeichen, die die Versuchspersonen gar nicht verstanden.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e150",
@@ -2846,7 +2866,8 @@
         "value": 150,
         "tolerance": 0
       },
-      "explanation": "Dunbar leitete sie aus dem Verhältnis von Großhirnrinde zu Gruppengröße bei Primaten ab. Laut Dunbar lagen auch viele historische Dörfer und militärische Einheiten in dieser Größenordnung."
+      "explanation": "Dunbar leitete sie aus dem Verhältnis von Großhirnrinde zu Gruppengröße bei Primaten ab. Laut Dunbar lagen auch viele historische Dörfer und militärische Einheiten in dieser Größenordnung.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e152",
@@ -2859,7 +2880,7 @@
       "options": [
         "Gruppendenken",
         "Zuschauereffekt",
-        "Mitläufereffekt",
+        "Soziale Erleichterung",
         "Soziales Faulenzen"
       ],
       "answer": {
@@ -2884,7 +2905,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Danach folgt die persönliche Zone bis gut einen Meter. In vollen Aufzügen wird die intime Zone verletzt – deshalb starren dort alle so angestrengt auf die Anzeige oder ihr Handy."
+      "explanation": "Danach folgt die persönliche Zone bis gut einen Meter. In vollen Aufzügen wird die intime Zone verletzt – deshalb starren dort alle so angestrengt auf die Anzeige oder ihr Handy.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e154",
@@ -2896,7 +2918,7 @@
       "prompt": "Wie lange muss man ein fremdes Gesicht laut Studien mindestens sehen, um es spontan als vertrauenswürdig oder nicht einzuschätzen?",
       "options": [
         "Etwa eine Zehntelsekunde",
-        "Etwa zehn Sekunden",
+        "Etwa zehn volle Sekunden lang",
         "Etwa eine Minute",
         "Etwa eine Stunde"
       ],
@@ -2998,7 +3020,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Die Aufgabe war kinderleicht – trotzdem schlossen sich rund drei Viertel mindestens einmal der falschen Mehrheit an. Insgesamt war etwa jede dritte Antwort angepasst."
+      "explanation": "Die Aufgabe war kinderleicht – trotzdem schlossen sich rund drei Viertel mindestens einmal der falschen Mehrheit an. Insgesamt war etwa jede dritte Antwort angepasst.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e160",
@@ -3031,7 +3054,8 @@
         "value": 6,
         "tolerance": 0
       },
-      "explanation": "Studenten spielten Wärter und Gefangene; die Lage eskalierte schnell. Heute wird der Versuch stark kritisiert: Die Wärter wurden offenbar zu hartem Auftreten angeleitet."
+      "explanation": "Studenten spielten Wärter und Gefangene; die Lage eskalierte schnell. Heute wird der Versuch stark kritisiert: Die Wärter wurden offenbar zu hartem Auftreten angeleitet.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e162",
@@ -3050,7 +3074,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Wer für nur einen Dollar gelogen hatte, konnte die Lüge nicht mit dem Geld rechtfertigen – also passte er seine Meinung an. Diese innere Spannung nennt man kognitive Dissonanz."
+      "explanation": "Wer für nur einen Dollar gelogen hatte, konnte die Lüge nicht mit dem Geld rechtfertigen – also passte er seine Meinung an. Diese innere Spannung nennt man kognitive Dissonanz.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e163",
@@ -3088,7 +3113,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Die Äffchen tranken nur kurz bei der Drahtmutter und kuschelten sonst mit der Stoffmutter. Das widerlegte die Idee, Bindung entstehe vor allem durchs Füttern – die Versuche gelten heute als ethisch höchst problematisch."
+      "explanation": "Die Äffchen tranken nur kurz bei der Drahtmutter und kuschelten sonst mit der Stoffmutter. Das widerlegte die Idee, Bindung entstehe vor allem durchs Füttern – die Versuche gelten heute als ethisch höchst problematisch.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e165",
@@ -3126,7 +3152,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Chartrand und Bargh zeigten 1999: Wer unbemerkt gespiegelt wird, findet sein Gegenüber sympathischer und das Gespräch angenehmer."
+      "explanation": "Chartrand und Bargh zeigten 1999: Wer unbemerkt gespiegelt wird, findet sein Gegenüber sympathischer und das Gespräch angenehmer.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e167",
@@ -3145,7 +3172,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Jedes Mal, wenn Albert die Ratte berührte, schlug jemand laut auf eine Eisenstange. Die Angst übertrug sich später auch auf ein Kaninchen, einen Pelzmantel und eine Weihnachtsmann-Maske."
+      "explanation": "Jedes Mal, wenn Albert die Ratte berührte, schlug jemand laut auf eine Eisenstange. Die Angst übertrug sich später auch auf ein Kaninchen, einen Pelzmantel und eine Weihnachtsmann-Maske.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e168",
@@ -3157,7 +3185,7 @@
       "prompt": "Elizabeth Loftus zeigte Unfall-Videos und fragte, wie schnell die Autos waren, als sie sich … – bei welchem Verb schätzten Zeugen das Tempo am höchsten?",
       "options": [
         "„berührten“",
-        "„trafen“",
+        "„aneinanderstießen“",
         "„streiften“",
         "„zerschmetterten“"
       ],
@@ -3183,7 +3211,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Jean Piaget beobachtete, dass jüngere Babys nach einem verdeckten Gegenstand gar nicht erst suchen. Deshalb begeistert auch das „Kuckuck-da“-Spiel so: Das Gesicht verschwindet – und ist wieder da!"
+      "explanation": "Jean Piaget beobachtete, dass jüngere Babys nach einem verdeckten Gegenstand gar nicht erst suchen. Deshalb begeistert auch das „Kuckuck-da“-Spiel so: Das Gesicht verschwindet – und ist wieder da!",
+      "retired": true
     },
     {
       "id": "core.bodymind.e170",
@@ -3194,7 +3223,7 @@
       "timeLimitSec": 20,
       "prompt": "Ab etwa welchem Alter erkennen sich die meisten Kinder selbst im Spiegel?",
       "options": [
-        "Mit etwa 3 Monaten",
+        "Schon mit etwa 3 bis 4 Monaten",
         "Mit etwa 5 Jahren",
         "Mit etwa 1,5 bis 2 Jahren",
         "Mit etwa 8 Jahren"
@@ -3202,7 +3231,7 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Getestet wird mit einem Farbklecks auf der Nase: Wer sich an die eigene Nase fasst, erkennt sich. Diesen „Rouge-Test“ bestehen auch Menschenaffen, Elefanten und Elstern."
+      "explanation": "Getestet wird mit einem Farbklecks auf der Nase: Wer sich an die eigene Nase fasst, erkennt sich. Diesen „Rouge-Test“ bestehen auch Schimpansen; bei Elefanten und Elstern sind die Befunde umstritten."
     },
     {
       "id": "core.bodymind.e171",
@@ -3235,7 +3264,7 @@
         "Autonomiephase",
         "Latenzphase",
         "Oralphase",
-        "Adoleszenz"
+        "Präpubertätsphase"
       ],
       "answer": {
         "correctIndex": 0
@@ -3259,7 +3288,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Der klassische Test stammt aus Salzburg (1983): „Maxi“ legt Schokolade in einen Schrank, die Mutter räumt sie heimlich um. Jüngere Kinder sagen, Maxi sucht am neuen Ort – Ältere wissen es besser."
+      "explanation": "Der klassische Test stammt aus Salzburg (1983): „Maxi“ legt Schokolade in einen Schrank, die Mutter räumt sie heimlich um. Jüngere Kinder sagen, Maxi sucht am neuen Ort – Ältere wissen es besser.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e174",
@@ -3291,7 +3321,7 @@
       "options": [
         "Der präfrontale Kortex",
         "Der Hirnstamm",
-        "Das Kleinhirn",
+        "Das Kleinhirn im Hinterkopf",
         "Der Hypothalamus"
       ],
       "answer": {
@@ -3328,7 +3358,7 @@
       "prompt": "Was können Babys in den ersten Lebensmonaten, das die meisten Erwachsenen nicht mehr können?",
       "options": [
         "Ultraschall hören",
-        "Im Dunkeln Farben sehen",
+        "Auch in völliger Dunkelheit noch Farben erkennen",
         "Sprachlaute aller Sprachen unterscheiden",
         "Magnetfelder spüren"
       ],
@@ -3482,7 +3512,8 @@
         "value": 11,
         "tolerance": 0
       },
-      "explanation": "Es waren rund 264 Stunden. Er hatte Konzentrationsprobleme, Stimmungsschwankungen und Wahrnehmungsstörungen. Das Guinness-Buch nimmt solche Rekorde wegen der Gesundheitsrisiken heute nicht mehr auf."
+      "explanation": "Es waren rund 264 Stunden. Er hatte Konzentrationsprobleme, Stimmungsschwankungen und Wahrnehmungsstörungen. Das Guinness-Buch nimmt solche Rekorde wegen der Gesundheitsrisiken heute nicht mehr auf.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e186",
@@ -3495,7 +3526,7 @@
       "options": [
         "Wer mit Schwarz-Weiß-TV aufwuchs",
         "Kinder unter zehn Jahren",
-        "Menschen mit Brille",
+        "Menschen, die seit der Kindheit Brille tragen",
         "Linkshänder"
       ],
       "answer": {
@@ -3513,7 +3544,7 @@
       "prompt": "Wie träumen Menschen, die von Geburt an blind sind?",
       "options": [
         "Gar nicht",
-        "Nur in Schwarz-Weiß",
+        "Ausschließlich in Schwarz-Weiß-Bildern",
         "Mit Tönen, Gerüchen und Berührungen",
         "Nur in einer einzigen Farbe"
       ],
@@ -3653,7 +3684,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Paul Broca untersuchte 1861 einen Patienten, der alles verstand, aber nur noch die Silbe „Tan“ sagen konnte. Nach dessen Tod fand er eine Schädigung im linken Stirnlappen."
+      "explanation": "Paul Broca untersuchte 1861 einen Patienten, der alles verstand, aber nur noch die Silbe „Tan“ sagen konnte. Nach dessen Tod fand er eine Schädigung im linken Stirnlappen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e195",
@@ -3664,7 +3696,7 @@
       "timeLimitSec": 20,
       "prompt": "Welche für das Gedächtnis zentrale Hirnstruktur ist nach einem Meerestier benannt, dem sie ähnelt?",
       "options": [
-        "Amygdala",
+        "Basalganglien",
         "Hippocampus",
         "Thalamus",
         "Pons"
@@ -3691,7 +3723,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Amygdala ist griechisch für Mandel – deshalb auch „Mandelkern“. Eine Patientin, bei der beide Mandelkerne durch eine seltene Krankheit zerstört waren, zeigte kaum noch Furcht, selbst vor Schlangen."
+      "explanation": "Amygdala ist griechisch für Mandel – deshalb auch „Mandelkern“. Eine Patientin, bei der beide Mandelkerne durch eine seltene Krankheit zerstört waren, zeigte kaum noch Furcht, selbst vor Schlangen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e197",
@@ -3710,7 +3743,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Der Balken (Corpus callosum) besteht aus rund 200 Millionen Nervenfasern. Bei „Split-Brain“-Patienten wurde er durchtrennt – Roger Sperry erhielt für ihre Erforschung 1981 den Nobelpreis."
+      "explanation": "Der Balken (Corpus callosum) besteht aus rund 200 Millionen Nervenfasern. Bei „Split-Brain“-Patienten wurde er durchtrennt – Roger Sperry erhielt für ihre Erforschung 1981 den Nobelpreis.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e198",
@@ -3729,7 +3763,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Vor allem das Kleinhirn sagt voraus, wie sich eine eigene Bewegung anfühlen wird, und dämpft das Signal. Mit einem zeitverzögerten Kitzel-Roboter klappt es dagegen wieder etwas."
+      "explanation": "Vor allem das Kleinhirn sagt voraus, wie sich eine eigene Bewegung anfühlen wird, und dämpft das Signal. Mit einem zeitverzögerten Kitzel-Roboter klappt es dagegen wieder etwas.",
+      "retired": true
     },
     {
       "id": "core.bodymind.e199",
@@ -3900,7 +3935,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Die Leber, die größte Drüse des Körpers, wächst nach dem Entfernen großer Teile innerhalb von Wochen bis Monaten nach. Deshalb sind Leber-Lebendspenden möglich – bei Spender und Empfänger wächst das Organ wieder."
+      "explanation": "Die Leber, die größte Drüse des Körpers, wächst nach dem Entfernen großer Teile innerhalb von Wochen bis Monaten nach. Deshalb sind Leber-Lebendspenden möglich – bei Spender und Empfänger wächst das Organ wieder.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m008",
@@ -4052,7 +4088,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Jedes Haar hat einen eigenen Haaraufrichtemuskel. Bei Tieren mit dichtem Fell plustert das die Isolierschicht auf oder lässt sie größer wirken – beim Menschen ist es ein Überbleibsel."
+      "explanation": "Jedes Haar hat einen eigenen Haaraufrichtemuskel. Bei Tieren mit dichtem Fell plustert das die Isolierschicht auf oder lässt sie größer wirken – beim Menschen ist es ein Überbleibsel.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m016",
@@ -4102,7 +4139,7 @@
       "prompt": "Welches Hormon wird vor allem in den ersten Tiefschlafphasen der Nacht ausgeschüttet?",
       "options": [
         "Adrenalin",
-        "Insulin",
+        "Schilddrüsenhormon",
         "Wachstumshormon",
         "Cortisol"
       ],
@@ -4128,7 +4165,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Das „Hicks“ ist das Geräusch der zuschnappenden Stimmritze. Der US-Amerikaner Charles Osborne hatte Schluckauf von 1922 bis 1990 – 68 Jahre lang."
+      "explanation": "Das „Hicks“ ist das Geräusch der zuschnappenden Stimmritze. Der US-Amerikaner Charles Osborne hatte Schluckauf von 1922 bis 1990 – 68 Jahre lang.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m020",
@@ -4161,7 +4199,8 @@
         "value": 3,
         "tolerance": 0
       },
-      "explanation": "Sie sind am empfindlichsten für kurz-, mittel- und langwelliges Licht (grob: Blau, Grün, Rot). Alle anderen Farben errechnet das Gehirn aus dem Verhältnis ihrer Signale."
+      "explanation": "Sie sind am empfindlichsten für kurz-, mittel- und langwelliges Licht (grob: Blau, Grün, Rot). Alle anderen Farben errechnet das Gehirn aus dem Verhältnis ihrer Signale.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m022",
@@ -4193,7 +4232,7 @@
       "options": [
         "der Schneidermuskel am Oberschenkel",
         "der große Gesäßmuskel",
-        "der breite Rückenmuskel",
+        "der breite Rückenmuskel unter den Schulterblättern",
         "der Zwillingswadenmuskel"
       ],
       "answer": {
@@ -4237,7 +4276,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Weil sie gegen den hohen Druck des Körperkreislaufs anpumpen muss, ist ihre Wand etwa dreimal so dick wie die der rechten Kammer, die nur die nahe Lunge versorgt."
+      "explanation": "Weil sie gegen den hohen Druck des Körperkreislaufs anpumpen muss, ist ihre Wand etwa dreimal so dick wie die der rechten Kammer, die nur die nahe Lunge versorgt.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m026",
@@ -4402,7 +4442,7 @@
       "options": [
         "Sie spaltet Eiweiße.",
         "Sie zerteilt Fette in feine Tröpfchen.",
-        "Sie spaltet Stärke in Zucker.",
+        "Sie spaltet Stärke in einzelne Zuckerbausteine.",
         "Sie macht den Magen sauer."
       ],
       "answer": {
@@ -4465,7 +4505,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Bei der häufigsten Form erschlaffen die Rachenmuskeln, und die Atemwege fallen zusammen. Typisch sind lautes Schnarchen mit Pausen und starke Tagesmüdigkeit, weil der Schlaf ständig unterbrochen wird."
+      "explanation": "Bei der häufigsten Form erschlaffen die Rachenmuskeln, und die Atemwege fallen zusammen. Typisch sind lautes Schnarchen mit Pausen und starke Tagesmüdigkeit, weil der Schlaf ständig unterbrochen wird.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m038",
@@ -4484,7 +4525,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Ein MRT-Video zeigte 2015 die Blasenbildung im Gelenk. Dass Fingerknacken Arthrose verursacht, ist nicht belegt: Ein Arzt knackte 60 Jahre lang nur die Finger einer Hand – und bekam dafür 2009 den Ig-Nobelpreis."
+      "explanation": "Ein MRT-Video zeigte 2015 die Blasenbildung im Gelenk. Dass Fingerknacken Arthrose verursacht, ist nicht belegt: Ein Arzt knackte 60 Jahre lang nur die Finger einer Hand – und bekam dafür 2009 den Ig-Nobelpreis.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m039",
@@ -4503,7 +4545,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Die Formel geht auf den belgischen Statistiker Adolphe Quetelet im 19. Jahrhundert zurück. Sie unterscheidet nicht zwischen Muskeln und Fett – sehr muskulöse Sportler gelten danach oft als übergewichtig."
+      "explanation": "Die Formel geht auf den belgischen Statistiker Adolphe Quetelet im 19. Jahrhundert zurück. Sie unterscheidet nicht zwischen Muskeln und Fett – sehr muskulöse Sportler gelten danach oft als übergewichtig.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m040",
@@ -4631,7 +4674,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Dass Venen durch die Haut bläulich schimmern, ist ein optischer Effekt: Die Haut lässt rotes Licht tiefer eindringen und wirft vor allem bläuliche Anteile zurück."
+      "explanation": "Dass Venen durch die Haut bläulich schimmern, ist ein optischer Effekt: Die Haut lässt rotes Licht tiefer eindringen und wirft vor allem bläuliche Anteile zurück.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m047",
@@ -4796,7 +4840,7 @@
       "options": [
         "den Druck beim Erschlaffen des Herzens",
         "den Druck in den Venen",
-        "den Druck in der Lunge",
+        "den Druck in den Blutgefäßen der Lungen",
         "den Druck beim Zusammenziehen"
       ],
       "answer": {
@@ -4821,7 +4865,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Schätzungsweise 70–80 % der Menschen haben braune Augen. Blaue Augen enthalten gar kein blaues Pigment – ihre Farbe entsteht durch Lichtstreuung in der Iris."
+      "explanation": "Schätzungsweise 70–80 % der Menschen haben braune Augen. Blaue Augen enthalten gar kein blaues Pigment – ihre Farbe entsteht durch Lichtstreuung in der Iris.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m057",
@@ -4859,7 +4904,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Sie heißen „Mouches volantes“ – „fliegende Mücken“. Weil sie im gelartigen Glaskörper schwimmen, folgen sie jeder Augenbewegung mit leichter Verzögerung. Treten plötzlich sehr viele auf, sollte man zum Augenarzt."
+      "explanation": "Sie heißen „Mouches volantes“ – „fliegende Mücken“. Weil sie im gelartigen Glaskörper schwimmen, folgen sie jeder Augenbewegung mit leichter Verzögerung. Treten plötzlich sehr viele auf, sollte man zum Augenarzt.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m059",
@@ -4873,7 +4919,7 @@
         "Verschluss eines Hirngefäßes",
         "eine Hirnblutung",
         "ein Hirntumor",
-        "eine Hirnhautentzündung"
+        "eine eitrige Hirnhautentzündung"
       ],
       "answer": {
         "correctIndex": 0
@@ -4954,7 +5000,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Frischer Schweiß riecht kaum. Die Duftdrüsen in den Achseln geben aber Stoffe ab, die Hautbakterien zu stark riechenden Verbindungen umbauen."
+      "explanation": "Frischer Schweiß riecht kaum. Die Duftdrüsen in den Achseln geben aber Stoffe ab, die Hautbakterien zu stark riechenden Verbindungen umbauen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m064",
@@ -5058,7 +5105,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Im leeren Zustand läuft etwa alle 1,5 bis 2 Stunden eine „Putzwelle“ durch Magen und Darm, die Reste weiterschiebt. Weil kein Brei dämpft, ist sie dann besonders gut zu hören."
+      "explanation": "Im leeren Zustand läuft etwa alle 1,5 bis 2 Stunden eine „Putzwelle“ durch Magen und Darm, die Reste weiterschiebt. Weil kein Brei dämpft, ist sie dann besonders gut zu hören.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m070",
@@ -5466,7 +5514,7 @@
         "Kaumuskel",
         "Stirnmuskel",
         "Großer Jochbeinmuskel",
-        "Halshautmuskel"
+        "Oberflächlicher Halshautmuskel"
       ],
       "answer": {
         "correctIndex": 2
@@ -5551,12 +5599,12 @@
       "subcategory": "body_health",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Woher stammt Vitamin B12 ursprünglich?",
+      "prompt": "Wer stellt Vitamin B12 ursprünglich her?",
       "options": [
-        "Pflanzen bei der Photosynthese",
-        "Die Leber stellt es selbst her.",
-        "Es entsteht beim Kochen.",
-        "Mikroorganismen bilden es."
+        "Pflanzen",
+        "Die menschliche Leber",
+        "Insekten",
+        "Mikroorganismen"
       ],
       "answer": {
         "correctIndex": 3
@@ -5574,7 +5622,7 @@
       "options": [
         "Rote Blutkörperchen",
         "Nervenzellen",
-        "Leberzellen",
+        "Leberzellen und Gallengangzellen",
         "T-Helferzellen des Immunsystems"
       ],
       "answer": {
@@ -5751,7 +5799,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Das ist der Spacing-Effekt, den schon Ebbinghaus beschrieb. Markieren bringt erstaunlich wenig, und für feste „Lerntypen“ gibt es keine belastbaren Belege."
+      "explanation": "Das ist der Spacing-Effekt, den schon Ebbinghaus beschrieb. Markieren bringt erstaunlich wenig, und für feste „Lerntypen“ gibt es keine belastbaren Belege.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m107",
@@ -5988,7 +6037,7 @@
       "subcategory": "mind_emotions",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Woran erkennt man typischerweise ein echtes, sogenanntes Duchenne-Lächeln?",
+      "prompt": "Was kennzeichnet das sogenannte Duchenne-Lächeln?",
       "options": [
         "Der Mund bleibt geschlossen",
         "Die Nasenflügel blähen sich",
@@ -5998,7 +6047,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Beim echten Freudenlächeln zieht der Ringmuskel ums Auge die Wangen hoch, es entstehen Lachfältchen. Benannt ist es nach dem französischen Neurologen Guillaume Duchenne, der im 19. Jahrhundert Gesichtsmuskeln mit Strom reizte."
+      "explanation": "Beim echten Freudenlächeln zieht der Ringmuskel ums Auge die Wangen hoch, es entstehen Lachfältchen. Benannt ist es nach dem französischen Neurologen Guillaume Duchenne, der im 19. Jahrhundert Gesichtsmuskeln mit Strom reizte.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m120",
@@ -6086,7 +6136,7 @@
       "prompt": "Zwei gleich lange Linien wirken unterschiedlich lang, weil an ihren Enden nach innen bzw. nach außen zeigende Pfeilspitzen sitzen. Wie heißt diese Täuschung?",
       "options": [
         "Müller-Lyer-Täuschung",
-        "Ponzo-Täuschung",
+        "Vertikal-Horizontal-Täuschung",
         "Ebbinghaus-Täuschung",
         "Kanizsa-Dreieck"
       ],
@@ -6169,7 +6219,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Der „Gorilla“ läuft gemächlich durchs Bild und trommelt sich sogar auf die Brust. Das Phänomen heißt Unaufmerksamkeitsblindheit: Was wir nicht beachten, sehen wir oft schlicht nicht."
+      "explanation": "Der „Gorilla“ läuft gemächlich durchs Bild und trommelt sich sogar auf die Brust. Das Phänomen heißt Unaufmerksamkeitsblindheit: Was wir nicht beachten, sehen wir oft schlicht nicht.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m129",
@@ -6188,7 +6239,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Das Gehirn hat auf Gesichter spezialisierte Areale und schlägt lieber einmal zu oft Alarm als einmal zu wenig. Studien zufolge sehen auch Rhesusaffen Gesichter in Gegenständen."
+      "explanation": "Das Gehirn hat auf Gesichter spezialisierte Areale und schlägt lieber einmal zu oft Alarm als einmal zu wenig. Studien zufolge sehen auch Rhesusaffen Gesichter in Gegenständen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m130",
@@ -6219,7 +6271,7 @@
       "prompt": "Wie heißt die Störung, bei der man Gesichter – selbst die von Angehörigen – kaum wiedererkennt, obwohl man sonst normal sieht?",
       "options": [
         "Dyskalkulie",
-        "Pareidolie",
+        "Depersonalisation",
         "Prosopagnosie",
         "Aphasie"
       ],
@@ -6321,7 +6373,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Englisch „Confirmation Bias“. Peter Wason zeigte ihn 1960 mit einer Zahlenreihen-Aufgabe: Die meisten testeten nur Beispiele, die zu ihrer Vermutung passten, statt sie zu widerlegen."
+      "explanation": "Englisch „Confirmation Bias“. Peter Wason zeigte ihn 1960 mit einer Zahlenreihen-Aufgabe: Die meisten testeten nur Beispiele, die zu ihrer Vermutung passten, statt sie zu widerlegen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m137",
@@ -6359,7 +6412,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Ola Svensons Befund ist ein Paradebeispiel für die Überlegenheitsillusion: Rein rechnerisch können nicht fast alle besser als der Durchschnitt sein."
+      "explanation": "Ola Svensons Befund ist ein Paradebeispiel für die Überlegenheitsillusion: Höchstens die Hälfte kann sicherer fahren als der mittlere Fahrer."
     },
     {
       "id": "core.bodymind.m139",
@@ -6454,7 +6507,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "„Halo“ ist der Heiligenschein: Eine auffällige Eigenschaft überstrahlt alle anderen. Edward Thorndike prägte den Begriff 1920, als er Beurteilungen von Soldaten durch ihre Vorgesetzten auswertete."
+      "explanation": "„Halo“ ist der Heiligenschein: Eine auffällige Eigenschaft überstrahlt alle anderen. Edward Thorndike prägte den Begriff 1920, als er Beurteilungen von Soldaten durch ihre Vorgesetzten auswertete.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m144",
@@ -6465,7 +6519,7 @@
       "timeLimitSec": 25,
       "prompt": "Nach Berichten über Flugzeugabstürze halten viele das Fliegen für gefährlicher als das Autofahren. Welche Denkabkürzung steckt dahinter?",
       "options": [
-        "Besitztumseffekt",
+        "Repräsentativitätsheuristik",
         "Verfügbarkeitsheuristik",
         "Sunk-Cost-Effekt",
         "Ankereffekt"
@@ -6511,7 +6565,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Diese Verlustaversion erklärt, warum viele eine faire Münzwette um ±100 € ablehnen. Kahneman erhielt 2002 dafür den Wirtschaftsnobelpreis – Tversky war bereits 1996 gestorben."
+      "explanation": "Diese Verlustaversion erklärt, warum viele eine faire Münzwette um ±100 € ablehnen. Kahneman erhielt 2002 dafür den Wirtschaftsnobelpreis – Tversky war bereits 1996 gestorben.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m147",
@@ -6587,7 +6642,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "John Darley und Bibb Latané zeigten 1968: Glaubten Versuchspersonen, als Einzige einen Anfall mitzuhören, holten die meisten Hilfe – bei vermeintlich vier weiteren Zuhörern deutlich weniger. Die Verantwortung verteilt sich gefühlt auf alle."
+      "explanation": "John Darley und Bibb Latané zeigten 1968: Glaubten Versuchspersonen, als Einzige einen Anfall mitzuhören, holten die meisten Hilfe – bei vermeintlich vier weiteren Zuhörern deutlich weniger. Die Verantwortung verteilt sich gefühlt auf alle.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m151",
@@ -6599,7 +6655,7 @@
       "prompt": "Jemand drängelt sich vor – wir halten ihn sofort für rücksichtslos, statt an Eile oder einen Notfall zu denken. Wie heißt diese Neigung?",
       "options": [
         "Rückschaufehler",
-        "Sunk-Cost-Effekt",
+        "Illusion der eigenen Unverwundbarkeit",
         "Mere-Exposure-Effekt",
         "Fundamentaler Attributionsfehler"
       ],
@@ -6620,7 +6676,7 @@
         "Pygmalion-Effekt",
         "Ankereffekt",
         "Zuschauereffekt",
-        "Placebo-Effekt"
+        "Mere-Exposure-Effekt"
       ],
       "answer": {
         "correctIndex": 0
@@ -6637,7 +6693,7 @@
       "prompt": "Je öfter man etwas sieht oder hört, desto sympathischer findet man es meist – auch ohne es bewusst zu bemerken. Wie heißt dieser Effekt?",
       "options": [
         "Framing-Effekt",
-        "Halo-Effekt",
+        "Dunning-Kruger-Effekt",
         "Mere-Exposure-Effekt",
         "Barnum-Effekt"
       ],
@@ -6663,7 +6719,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Der französische Agraringenieur Maximilien Ringelmann maß schon um 1900: Je mehr Leute zogen, desto geringer die Zugkraft pro Kopf. Wird die Einzelleistung sichtbar gemacht, schrumpft der Effekt deutlich."
+      "explanation": "Der französische Agraringenieur Maximilien Ringelmann maß schon um 1900: Je mehr Leute zogen, desto geringer die Zugkraft pro Kopf. Wird die Einzelleistung sichtbar gemacht, schrumpft der Effekt deutlich.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m155",
@@ -6682,7 +6739,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "In eingeschworenen Gruppen wird Harmonie wichtiger als kritisches Prüfen – Zweifel werden heruntergeschluckt. Janis prägte den Begriff „Groupthink“ 1972."
+      "explanation": "In eingeschworenen Gruppen wird Harmonie wichtiger als kritisches Prüfen – Zweifel werden heruntergeschluckt. Janis prägte den Begriff „Groupthink“ 1972.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m156",
@@ -6694,7 +6752,7 @@
       "prompt": "In Muzafer Sherifs Ferienlager-Experiment waren zwei Jungen-Gruppen verfeindet. Was baute die Feindschaft schließlich ab?",
       "options": [
         "Mehr sportliche Wettkämpfe",
-        "Strikte Trennung der Gruppen",
+        "Strikte räumliche Trennung der beiden Gruppen",
         "Gemeinsame Mahlzeiten",
         "Ziele, die nur gemeinsam erreichbar waren"
       ],
@@ -6867,7 +6925,7 @@
         "versteckte Dinge weiterexistieren",
         "Wörter mehrere Bedeutungen haben",
         "andere etwas Falsches glauben können",
-        "Mengen beim Umfüllen gleich bleiben"
+        "Mengen beim Umfüllen in andere Gefäße gleich bleiben"
       ],
       "answer": {
         "correctIndex": 2
@@ -6929,7 +6987,7 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Er ist nach dem Wiener Kinderarzt Ernst Moro benannt und verschwindet meist bis zum 4. bis 6. Lebensmonat. Ärzte prüfen ihn bei Vorsorgeuntersuchungen."
+      "explanation": "Er ist nach dem österreichischen Kinderarzt Ernst Moro benannt und verschwindet meist bis zum 4. bis 6. Lebensmonat. Ärzte prüfen ihn bei Vorsorgeuntersuchungen."
     },
     {
       "id": "core.bodymind.m169",
@@ -6989,7 +7047,7 @@
       "options": [
         "Mit etwa 6 bis 8 Monaten",
         "Mit etwa 4 Jahren",
-        "Mit etwa 2 Wochen",
+        "Schon mit etwa 2 bis 3 Wochen",
         "Mit etwa 2 Jahren"
       ],
       "answer": {
@@ -7014,7 +7072,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Die Lähmung verhindert, dass wir Träume ausagieren. Bei der REM-Schlaf-Verhaltensstörung fehlt sie – Betroffene schlagen oder treten dann im Traum tatsächlich um sich."
+      "explanation": "Die Lähmung verhindert, dass wir Träume ausagieren. Bei der REM-Schlaf-Verhaltensstörung fehlt sie – Betroffene schlagen oder treten dann im Traum tatsächlich um sich.",
+      "retired": true
     },
     {
       "id": "core.bodymind.m174",
@@ -7083,7 +7142,7 @@
       "prompt": "Erfolgreiche Menschen halten ihren Erfolg trotzdem für unverdient und fürchten, als „Schwindler“ aufzufliegen. Wie heißt dieses Phänomen?",
       "options": [
         "Hochstapler-Syndrom",
-        "Stockholm-Syndrom",
+        "Münchhausen-Stellvertreter-Syndrom",
         "Helfersyndrom",
         "Burn-out"
       ],
@@ -7140,7 +7199,7 @@
       "prompt": "Welche Aussage über Lernen und Schlaf ist durch die Forschung gut belegt?",
       "options": [
         "Nur Mittagsschlaf hilft beim Lernen",
-        "Schlafentzug verbessert das Behalten",
+        "Schlafentzug verbessert das Behalten deutlich",
         "Schlaf nach dem Lernen festigt das Gelernte",
         "Schlaf beeinflusst das Gedächtnis nicht"
       ],
@@ -7198,7 +7257,7 @@
       "options": [
         "Der Balken (Corpus callosum)",
         "Der Hirnstamm",
-        "Das Rückenmark",
+        "Das Rückenmark im Halsbereich",
         "Der Sehnerv"
       ],
       "answer": {
@@ -7369,7 +7428,7 @@
       "options": [
         "Sie scheinen nach oben zu wandern",
         "Sie scheinen zu schrumpfen",
-        "Sie wirken farblos",
+        "Sie wirken plötzlich völlig farblos",
         "Sie verschwimmen völlig"
       ],
       "answer": {
@@ -7489,7 +7548,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Für 20 Dollar hatte man einen guten Grund zu flunkern. Wer nur 1 Dollar bekam, löste den inneren Widerspruch (die kognitive Dissonanz), indem er die Aufgabe nachträglich aufwertete."
+      "explanation": "Für 20 Dollar hatte man einen guten Grund zu flunkern. Wer nur 1 Dollar bekam, löste den inneren Widerspruch (die kognitive Dissonanz), indem er die Aufgabe nachträglich aufwertete. Eine große Wiederholung konnte den Effekt 2024 allerdings nicht bestätigen."
     },
     {
       "id": "core.bodymind.m199",
@@ -7520,7 +7579,7 @@
       "prompt": "Was steht an der Spitze der berühmten Bedürfnispyramide nach Abraham Maslow?",
       "options": [
         "Anerkennung",
-        "Soziale Bindung",
+        "Soziale Bindung und Liebe",
         "Selbstverwirklichung",
         "Sicherheit"
       ],
@@ -7584,7 +7643,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "In den drei Bogengängen des Innenohrs bewegt sich die Endolymphe wegen ihrer Trägheit noch weiter, wenn der Körper schon stillsteht. Das Gehirn meldet deshalb eine Drehung in die Gegenrichtung."
+      "explanation": "In den drei Bogengängen des Innenohrs bewegt sich die Endolymphe wegen ihrer Trägheit noch weiter, wenn der Körper schon stillsteht. Das Gehirn meldet deshalb eine Drehung in die Gegenrichtung.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h004",
@@ -7669,7 +7729,7 @@
       "subcategory": "body_skeleton",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Sesambeine sind Knochen, die in eine Sehne eingebettet sind. Welcher ist das größte Sesambein des Menschen?",
+      "prompt": "Sesambeine sind Knochen, die in eine Sehne eingebettet sind. Welcher Knochen ist das größte Sesambein des Menschen?",
       "options": [
         "Das Schlüsselbein",
         "Die Kniescheibe",
@@ -7717,7 +7777,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Beim Auseinanderziehen sinkt der Druck in der Gelenkflüssigkeit, und es bildet sich schlagartig ein Gashohlraum – MRT-Aufnahmen haben das 2015 gezeigt. Ein Arzt knackte 60 Jahre nur die Finger der linken Hand und fand keinen Arthrose-Unterschied: Ig-Nobelpreis 2009."
+      "explanation": "Beim Auseinanderziehen sinkt der Druck in der Gelenkflüssigkeit, und es bildet sich schlagartig ein Gashohlraum – MRT-Aufnahmen haben das 2015 gezeigt. Ein Arzt knackte 60 Jahre nur die Finger der linken Hand und fand keinen Arthrose-Unterschied: Ig-Nobelpreis 2009.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h011",
@@ -7774,7 +7835,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Der Energieträger ATP wird gebraucht, damit sich die Eiweißköpfe des Myosins wieder vom Aktin lösen. Ist er verbraucht, bleiben die Fasern verhakt – bis Enzyme die Eiweiße nach ein bis zwei Tagen zersetzen."
+      "explanation": "Der Energieträger ATP wird gebraucht, damit sich die Eiweißköpfe des Myosins wieder vom Aktin lösen. Ist er verbraucht, bleiben die Fasern verhakt – bis Enzyme die Eiweiße nach ein bis zwei Tagen zersetzen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h014",
@@ -7850,7 +7912,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Die Hautleisten bilden sich etwa zwischen der 10. und 17. Schwangerschaftswoche – beeinflusst von Lage, Druck und Wachstum im Mutterleib. Die Grundmuster ähneln sich bei Zwillingen, die Details nicht."
+      "explanation": "Die Hautleisten bilden sich etwa zwischen der 10. und 17. Schwangerschaftswoche – beeinflusst von Lage, Druck und Wachstum im Mutterleib. Die Grundmuster ähneln sich bei Zwillingen, die Details nicht.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h018",
@@ -7945,7 +8008,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Der erste Ton entsteht, wenn sich die Klappen zwischen Vorhöfen und Kammern schließen, der zweite beim Schließen der Klappen zu den großen Schlagadern. Zusätzliche Geräusche verraten Ärzten undichte oder verengte Klappen."
+      "explanation": "Der erste Ton entsteht, wenn sich die Klappen zwischen Vorhöfen und Kammern schließen, der zweite beim Schließen der Klappen zu den großen Schlagadern. Zusätzliche Geräusche verraten Ärzten undichte oder verengte Klappen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h023",
@@ -7994,7 +8058,7 @@
       "timeLimitSec": 30,
       "prompt": "Wie viele Nervenzellen besitzt das eigene Nervensystem des Darms ungefähr?",
       "options": [
-        "Mehrere hundert Millionen",
+        "Über hundert Millionen",
         "Einige tausend",
         "Etwa eine Million",
         "Rund 100 Milliarden"
@@ -8002,7 +8066,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Das „Bauchhirn“ hat mehr Nervenzellen als das Rückenmark und steuert die Verdauung weitgehend selbstständig. Die meisten Signale laufen sogar vom Darm zum Gehirn, nicht umgekehrt."
+      "explanation": "Das „Bauchhirn“ hat ähnlich viele Nervenzellen wie das Rückenmark und steuert die Verdauung weitgehend selbstständig. Die meisten Signale laufen sogar vom Darm zum Gehirn, nicht umgekehrt."
     },
     {
       "id": "core.bodymind.h026",
@@ -8078,7 +8142,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Über 99 % davon holen die Nieren wieder zurück, übrig bleiben rund 1,5 Liter Urin. Das gesamte Blutplasma wird so etwa 60-mal am Tag gereinigt."
+      "explanation": "Über 99 % davon holen die Nieren wieder zurück, übrig bleiben rund 1,5 Liter Urin. Das gesamte Blutplasma wird so etwa 60-mal am Tag gereinigt.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h030",
@@ -8135,7 +8200,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Das Zwerchfell zieht sich krampfartig zusammen, Luft strömt ein – und Sekundenbruchteile später schlägt die Stimmritze zu. Der Amerikaner Charles Osborne hatte laut Guinness-Buch 68 Jahre lang Schluckauf."
+      "explanation": "Das Zwerchfell zieht sich krampfartig zusammen, Luft strömt ein – und Sekundenbruchteile später schlägt die Stimmritze zu. Der Amerikaner Charles Osborne hatte laut Guinness-Buch 68 Jahre lang Schluckauf.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h033",
@@ -8147,7 +8213,7 @@
       "prompt": "Bei vielen Menschen – Schätzungen reichen von etwa jedem fünften bis jedem dritten – löst ein bestimmter Reiz zuverlässig Niesen aus. Welcher?",
       "options": [
         "Ein plötzlicher Blick ins helle Licht",
-        "Kaltes Wasser an den Füßen",
+        "Ein Schwall kaltes Wasser an den nackten Füßen",
         "Ein süßer Geschmack im Mund",
         "Ein lautes Geräusch"
       ],
@@ -8249,7 +8315,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Der letzte natürliche Fall trat 1977 in Somalia auf – nach einer weltweiten Impfkampagne. Es ist bis heute die einzige ausgerottete Krankheit des Menschen."
+      "explanation": "Der letzte natürliche Fall trat 1977 in Somalia auf – nach einer weltweiten Impfkampagne. Es ist bis heute die einzige ausgerottete Krankheit des Menschen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h039",
@@ -8260,7 +8327,7 @@
       "timeLimitSec": 30,
       "prompt": "Der Schiffsarzt James Lind teilte 1747 skorbutkranke Matrosen in Gruppen mit verschiedenen Zusatzmitteln ein. Welches heilte sie?",
       "options": [
-        "Apfelwein",
+        "Stark vergorener Apfelwein",
         "Essig",
         "Orangen und Zitronen",
         "Meerwasser"
@@ -8281,7 +8348,7 @@
       "options": [
         "Regelmäßigem Lüften",
         "Händedesinfektion mit Chlorkalk",
-        "Abkochen der Bettwäsche",
+        "Gründlichem Auskochen der Bettwäsche",
         "Einer neuen Impfung"
       ],
       "answer": {
@@ -8363,7 +8430,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Eine einzige Genvariante entscheidet: Trockenes Ohrenschmalz ist in Ostasien häufig, in Europa und Afrika selten. Dieselbe Variante sorgt auch für weniger Achselgeruch."
+      "explanation": "Eine einzige Genvariante entscheidet: Trockenes Ohrenschmalz ist in Ostasien häufig, in Europa und Afrika selten. Dieselbe Variante sorgt auch für weniger Achselgeruch.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h045",
@@ -8382,7 +8450,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Beim Sprechen leiten die Schädelknochen den Schall zusätzlich direkt ins Innenohr und betonen dabei tiefe Frequenzen. Auf der Aufnahme fehlt dieser Anteil – so hören einen alle anderen."
+      "explanation": "Beim Sprechen leiten die Schädelknochen den Schall zusätzlich direkt ins Innenohr und betonen dabei tiefe Frequenzen. Auf der Aufnahme fehlt dieser Anteil – so hören einen alle anderen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h046",
@@ -8401,7 +8470,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Die „Mouches volantes“ (fliegende Mücken) sind verklumpte Fasern im gallertigen Glaskörper, die Schatten auf die Netzhaut werfen. Treten plötzlich sehr viele mit Lichtblitzen auf, sollte man zum Augenarzt."
+      "explanation": "Die „Mouches volantes“ (fliegende Mücken) sind verklumpte Fasern im gallertigen Glaskörper, die Schatten auf die Netzhaut werfen. Treten plötzlich sehr viele mit Lichtblitzen auf, sollte man zum Augenarzt.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h047",
@@ -8410,10 +8480,10 @@
       "subcategory": "body_digestion",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Nach einer vollständigen Magenentfernung braucht man lebenslang Vitamin-B12-Spritzen. Warum?",
+      "prompt": "Nach einer vollständigen Magenentfernung muss man lebenslang Vitamin B12 zuführen, meist per Spritze. Warum?",
       "options": [
         "Der Magen speichert das Vitamin",
-        "Magensäure stellt das Vitamin her",
+        "Die Magensäure stellt das Vitamin selbst her",
         "Der Magen bildet einen nötigen Hilfsstoff",
         "B12 wird nur im Magen verdaut"
       ],
@@ -8439,7 +8509,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Ursprünglich verlieren Säugetiere die Fähigkeit nach dem Abstillen. Eine Genvariante, die das Enzym lebenslang aktiv hält, verbreitete sich vor allem bei Viehzüchtern – etwa in Nordeuropa."
+      "explanation": "Ursprünglich verlieren Säugetiere die Fähigkeit nach dem Abstillen. Eine Genvariante, die das Enzym lebenslang aktiv hält, verbreitete sich vor allem bei Viehzüchtern – etwa in Nordeuropa.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h049",
@@ -8451,7 +8522,7 @@
       "prompt": "Wodurch bekommt Stuhl seine typisch braune Farbe?",
       "options": [
         "Abbauprodukte des roten Blutfarbstoffs",
-        "Farbstoffe aus Kaffee und Kakao",
+        "Farbstoffe aus Kaffee, Kakao und anderen Lebensmitteln",
         "Verdautes Blattgrün",
         "Eisen aus der Nahrung"
       ],
@@ -8488,7 +8559,7 @@
       "timeLimitSec": 35,
       "prompt": "Patient „H. M.“ wurden 1953 beidseitig Teile der inneren Schläfenlappen entfernt – danach konnte er keine neuen bewussten Langzeit-Erinnerungen mehr bilden. Welche der entfernten Strukturen gilt als entscheidend dafür?",
       "options": [
-        "Kleinhirn",
+        "Kleinhirnrinde",
         "Amygdala",
         "Hippocampus",
         "Thalamus"
@@ -8510,7 +8581,8 @@
         "value": 7,
         "tolerance": 0
       },
-      "explanation": "Neuere Forschung geht eher von etwa vier sinnvollen Einheiten („Chunks“) aus. Durch Bündeln – etwa Telefonnummern in Dreiergruppen – passt aber deutlich mehr hinein."
+      "explanation": "Neuere Forschung geht eher von etwa vier sinnvollen Einheiten („Chunks“) aus. Durch Bündeln – etwa Telefonnummern in Dreiergruppen – passt aber deutlich mehr hinein.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h053",
@@ -8519,7 +8591,7 @@
       "subcategory": "mind_memory",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Der britische Musiker Clive Wearing verlor 1985 durch eine Hirnentzündung fast sein ganzes Gedächtnis; Neues vergisst er nach Sekunden. Was kann er trotzdem bis heute?",
+      "prompt": "Der britische Musiker Clive Wearing verlor 1985 durch eine Hirnentzündung fast sein ganzes Gedächtnis; Neues vergaß er nach Sekunden. Was konnte er trotzdem weiterhin?",
       "options": [
         "Neue Gesichter wiedererkennen",
         "Klavier spielen und dirigieren",
@@ -8605,7 +8677,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Beim McGurk-Effekt (1976) verschmilzt das Gehirn Gesehenes und Gehörtes zu einem Kompromiss. Schließt man die Augen, hört man sofort wieder „ba“."
+      "explanation": "Beim McGurk-Effekt (1976) verschmilzt das Gehirn Gesehenes und Gehörtes zu einem Kompromiss. Schließt man die Augen, hört man sofort wieder „ba“.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h058",
@@ -8624,7 +8697,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Daniel Simons und Christopher Chabris zeigten 1999, wie stark Aufmerksamkeit filtert („Unaufmerksamkeitsblindheit“). Der Gorilla blieb sogar stehen und trommelte sich auf die Brust."
+      "explanation": "Daniel Simons und Christopher Chabris zeigten 1999, wie stark Aufmerksamkeit filtert („Unaufmerksamkeitsblindheit“). Der Gorilla blieb sogar stehen und trommelte sich auf die Brust.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h059",
@@ -8643,7 +8717,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Der Spiegel lässt den gesunden Arm an der Stelle des fehlenden erscheinen – das Gehirn „sieht“ ihn sich bewegen und entspannen. Der Neurologe V. S. Ramachandran machte die Methode in den 1990ern bekannt."
+      "explanation": "Der Spiegel lässt den gesunden Arm an der Stelle des fehlenden erscheinen – das Gehirn „sieht“ ihn sich bewegen und entspannen. Der Neurologe V. S. Ramachandran machte die Methode in den 1990ern bekannt.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h060",
@@ -8657,7 +8732,7 @@
         "Die eigene Hand wird taub",
         "Die Gummihand fühlt sich wie die eigene an",
         "Das Streicheln wird schmerzhaft",
-        "Man sieht die Gummihand doppelt"
+        "Man sieht plötzlich die Gummihand doppelt vor sich"
       ],
       "answer": {
         "correctIndex": 1
@@ -8871,7 +8946,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "26 von 40 Teilnehmern gingen bis zum Schluss – befragte Psychiater hatten nur einen Bruchteil eines Prozents erwartet. Der „Schüler“ war ein Schauspieler und bekam keine echten Stromschläge."
+      "explanation": "26 von 40 Teilnehmern gingen bis zum Schluss – befragte Psychiater hatten nur einen Bruchteil eines Prozents erwartet. Der „Schüler“ war ein Schauspieler und bekam keine echten Stromschläge.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h072",
@@ -8903,7 +8979,7 @@
       "options": [
         "Mit zwei gleichgültigen Eingeweihten",
         "Allein im Raum",
-        "Mit zwei anderen Ahnungslosen",
+        "Mit zwei anderen ahnungslosen Fremden",
         "Es gab keinen Unterschied"
       ],
       "answer": {
@@ -8928,7 +9004,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Bloßer Kontakt half nicht – gemeinsame Mahlzeiten endeten in Essensschlachten. Erst Probleme, die nur zusammen lösbar waren, etwa eine „kaputte“ Wasserleitung, einten die Gruppen."
+      "explanation": "Bloßer Kontakt half nicht – gemeinsame Mahlzeiten endeten in Essensschlachten. Erst Probleme, die nur zusammen lösbar waren, etwa eine „kaputte“ Wasserleitung, einten die Gruppen.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h075",
@@ -8960,7 +9037,7 @@
       "options": [
         "… mit Geld belohnt hatte",
         "… um einen kleinen Gefallen gebeten hatte",
-        "… vor Unfällen gewarnt hatte",
+        "… ausführlich vor Verkehrsunfällen gewarnt hatte",
         "… gar nicht kontaktiert hatte"
       ],
       "answer": {
@@ -9042,7 +9119,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Die Äffchen tranken nur kurz bei der Drahtmutter und klammerten sich sonst an die weiche Stoffmutter – vor allem, wenn sie Angst hatten. Bindung entsteht also nicht nur durch Füttern. Die Versuche gelten heute als ethisch höchst problematisch."
+      "explanation": "Die Äffchen tranken nur kurz bei der Drahtmutter und klammerten sich sonst an die weiche Stoffmutter – vor allem, wenn sie Angst hatten. Bindung entsteht also nicht nur durch Füttern. Die Versuche gelten heute als ethisch höchst problematisch.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h081",
@@ -9130,7 +9208,7 @@
       "prompt": "Bei „Split-Brain“-Patienten ist die Verbindung der Hirnhälften durchtrennt. Sie sehen ein Wort nur im linken Gesichtsfeld (rechte Hirnhälfte). Was passiert typischerweise?",
       "options": [
         "Sie können es nicht sagen, aber ertasten",
-        "Sie können es laut vorlesen",
+        "Sie können es mühelos und sofort laut vorlesen",
         "Sie sehen gar nichts",
         "Sie lesen es rückwärts"
       ],
@@ -9244,7 +9322,7 @@
       "prompt": "Versuchspersonen hielten eine Hand 60 Sekunden in schmerzhaft kaltes Wasser, ein anderes Mal 90 Sekunden, wobei es am Ende etwas wärmer wurde. Welchen Durchgang wollten die meisten wiederholen?",
       "options": [
         "Den kürzeren",
-        "Beide gleich gern",
+        "Beide Durchgänge genau gleich gern",
         "Den längeren mit wärmerem Ende",
         "Keinen von beiden"
       ],
@@ -9298,11 +9376,11 @@
       "subcategory": "mind_sleep_dreams",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Wie gelang es Ende der 1970er-Jahre erstmals, dass Klarträumer aus dem Schlaf heraus Signale an die Forscher sendeten?",
+      "prompt": "Wie gelang es in den 1970er-Jahren erstmals, dass Klarträumer aus dem Schlaf heraus Signale an die Forscher sendeten?",
       "options": [
         "Durch Sprechen im Schlaf",
         "Durch Händeklatschen",
-        "Durch kurzes Aufsetzen",
+        "Durch kurzes, vorher geübtes Aufsetzen",
         "Mit verabredeten Augenbewegungen"
       ],
       "answer": {
@@ -9327,7 +9405,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Bei der Schlafparalyse ist man schon wach, aber die Muskellähmung des REM-Schlafs noch aktiv; Traumbilder mischen sich ein. Das Gemälde „Der Nachtmahr“ von Johann Heinrich Füssli (1781) wird oft damit verbunden."
+      "explanation": "Bei der Schlafparalyse ist man schon wach, aber die Muskellähmung des REM-Schlafs noch aktiv; Traumbilder mischen sich ein. Das Gemälde „Der Nachtmahr“ von Johann Heinrich Füssli (1781) wird oft damit verbunden.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h096",
@@ -9346,7 +9425,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Stattdessen spielen Geräusche, Berührungen, Gerüche und Geschmack eine größere Rolle. Wer erst später erblindet, sieht im Traum oft noch lange Bilder."
+      "explanation": "Stattdessen spielen Geräusche, Berührungen, Gerüche und Geschmack eine größere Rolle. Wer erst später erblindet, sieht im Traum oft noch lange Bilder.",
+      "retired": true
     },
     {
       "id": "core.bodymind.h097",
@@ -9423,6 +9503,3411 @@
         "correctIndex": 1
       },
       "explanation": "Der Psychologe Oskar Pfungst zeigte 1907: Wusste der Fragende die Antwort nicht oder war er nicht zu sehen, lag das Pferd daneben. Es reagierte auf winzige Bewegungen, wenn die richtige Zahl erreicht war – auch sein Besitzer gab die Signale unbewusst."
+    },
+    {
+      "id": "core.bodymind.m201",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_blood_heart",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer entdeckte 1901 die Blutgruppen A, B und 0?",
+      "options": [
+        "Robert Koch",
+        "Karl Landsteiner",
+        "Rudolf Virchow",
+        "Louis Pasteur"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Er erhielt dafür 1930 den Nobelpreis. Sein Geburtstag, der 14. Juni, ist heute der Weltblutspendetag."
+    },
+    {
+      "id": "core.bodymind.m202",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_memory",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bei welcher Merktechnik „legt“ man Begriffe gedanklich an Stationen eines gut bekannten Weges ab, etwa in der eigenen Wohnung?",
+      "options": [
+        "Pomodoro-Technik",
+        "Loci-Methode",
+        "Karteikasten-Methode",
+        "Feynman-Methode"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Methode stammt aus der Antike (lateinisch loci = Orte). Fast alle Gedächtnis-Weltmeister nutzen solche „Gedächtnispaläste“, um sich z. B. Kartenstapel zu merken."
+    },
+    {
+      "id": "core.bodymind.m203",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche dieser Emotionen gehört NICHT zu den sechs Basisemotionen nach Paul Ekman?",
+      "options": [
+        "Ekel",
+        "Eifersucht",
+        "Angst",
+        "Überraschung"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ekmans sechs sind Freude, Trauer, Wut, Angst, Ekel und Überraschung. Ihre Gesichtsausdrücke wurden sogar von Menschen in Papua-Neuguinea erkannt, die kaum Kontakt zur westlichen Welt hatten. Wie universell sie sind, ist bis heute umstritten."
+    },
+    {
+      "id": "core.bodymind.m204",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt ein Lächeln, bei dem sich auch die Augenpartie zusammenzieht – benannt nach einem französischen Neurologen?",
+      "options": [
+        "Duchenne-Lächeln",
+        "Mona-Lisa-Lächeln",
+        "Pan-Am-Lächeln",
+        "Cheshire-Lächeln"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Guillaume Duchenne reizte im 19. Jahrhundert Gesichtsmuskeln mit Strom. Lange galt es als sicheres Zeichen echter Freude, es lässt sich aber auch nachahmen. Beim höflichen „Pan-Am-Lächeln“ (benannt nach Flugbegleiterinnen) bleiben die Augen dagegen meist unbeteiligt."
+    },
+    {
+      "id": "core.bodymind.m205",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viel häufiger lachen Menschen laut Forscher Robert Provine in Gesellschaft als allein?",
+      "options": [
+        "Gleich oft",
+        "Etwa 1,2-mal so oft",
+        "Etwa doppelt so oft",
+        "Etwa 30-mal so oft"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Lachen ist vor allem ein soziales Signal: Die meisten Lacher folgen gar nicht auf Witze, sondern auf ganz banale Sätze im Gespräch."
+    },
+    {
+      "id": "core.bodymind.m206",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Das Wort „Nostalgie“ prägte 1688 ein Schweizer Medizinstudent. Was bezeichnete es ursprünglich?",
+      "options": [
+        "Krankhaftes Heimweh",
+        "Liebeskummer",
+        "Höhenangst",
+        "Schlaflosigkeit"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Johannes Hofer beschrieb damit Söldner fern der Heimat, die vor Heimweh regelrecht krank wurden. Das Wort setzt sich aus griechisch nóstos (Heimkehr) und álgos (Schmerz) zusammen."
+    },
+    {
+      "id": "core.bodymind.m207",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_perception",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Raum wirken zwei gleich große Menschen je nach Ecke wie ein Riese und ein Zwerg?",
+      "options": [
+        "Faraday-Käfig",
+        "Camera obscura",
+        "Schalltoter Raum",
+        "Ames-Raum"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Raum ist in Wahrheit schief und trapezförmig, wirkt durch ein Guckloch aber rechteckig. Das Gehirn hält lieber an einem „normalen“ Raum fest als an normalen Körpergrößen."
+    },
+    {
+      "id": "core.bodymind.m208",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_perception",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf einer lauten Party hört man plötzlich seinen eigenen Namen aus dem Stimmengewirr heraus. Wie heißt dieses Phänomen?",
+      "options": [
+        "Doppler-Effekt",
+        "Lombard-Effekt",
+        "Cocktailparty-Effekt",
+        "Stroop-Effekt"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Kognitionsforscher Colin Cherry beschrieb ihn 1953. Das Gehirn filtert unbeachtete Gespräche, prüft sie aber offenbar im Hintergrund auf Wichtiges wie den eigenen Namen."
+    },
+    {
+      "id": "core.bodymind.m209",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_biases",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "„Das hab ich doch gleich gewusst!“ – Welcher Denkfehler steckt oft hinter diesem Satz, wenn der Ausgang schon bekannt ist?",
+      "options": [
+        "Spielerfehlschluss",
+        "Rückschaufehler",
+        "Halo-Effekt",
+        "Ankereffekt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Kennt man das Ergebnis, erinnert man sich an die eigene frühere Einschätzung als treffsicherer, als sie war. Baruch Fischhoff wies das in den 1970ern nach."
+    },
+    {
+      "id": "core.bodymind.m210",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_biases",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Eine völlig zufällige Zahl beeinflusst eine anschließende Schätzung. Wie heißt dieser Effekt?",
+      "options": [
+        "Placebo-Effekt",
+        "Zuschauereffekt",
+        "Ankereffekt",
+        "Mere-Exposure-Effekt"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In einem Klassiker von Tversky und Kahneman drehten Teilnehmende ein manipuliertes Glücksrad (10 oder 65). Danach schätzten sie den Anteil afrikanischer Länder in der UNO deutlich höher, wenn 65 kam."
+    },
+    {
+      "id": "core.bodymind.m211",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_biases",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Vage Beschreibungen wie „Du bist nach außen selbstsicher, innerlich aber manchmal unsicher“ halten viele für erstaunlich treffend. Wie heißt das?",
+      "options": [
+        "Barnum-Effekt",
+        "Halo-Effekt",
+        "Zeigarnik-Effekt",
+        "Ankereffekt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bertram Forer gab 1948 allen Studierenden denselben „persönlichen“ Text aus Horoskop-Sätzen. Im Schnitt bewerteten sie ihn mit über 4 von 5 Punkten als zutreffend."
+    },
+    {
+      "id": "core.bodymind.m212",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_biases",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Man glaubt, alle starren auf den Fleck auf dem eigenen T-Shirt – dabei bemerken ihn kaum welche. Wie heißt dieser Effekt?",
+      "options": [
+        "Spotlight-Effekt",
+        "Zuschauereffekt",
+        "Barnum-Effekt",
+        "Placebo-Effekt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In einem Versuch mussten Studierende ein peinliches T-Shirt mit dem Sänger Barry Manilow tragen. Sie dachten, die Hälfte der Anwesenden hätte es bemerkt – tatsächlich war es nur etwa ein Viertel."
+    },
+    {
+      "id": "core.bodymind.m213",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_biases",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Kaum hat man ein bestimmtes Automodell gekauft, sieht man es plötzlich überall. Wie heißt dieses Phänomen?",
+      "options": [
+        "Déjà-vu",
+        "Ankereffekt",
+        "Frequenz-Illusion",
+        "Spielerfehlschluss"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Es fahren nicht mehr dieser Autos herum – die Aufmerksamkeit ist nur neu justiert. Der Linguist Arnold Zwicky prägte 2005 den Begriff; im Englischen heißt es auch „Baader-Meinhof-Phänomen“."
+    },
+    {
+      "id": "core.bodymind.m214",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_social",
+      "type": "number_input",
+      "timeLimitSec": 25,
+      "prompt": "Der Anthropologe Robin Dunbar nannte eine Zahl für die ungefähre Obergrenze stabiler sozialer Beziehungen eines Menschen („Dunbar-Zahl“). Welche?",
+      "answer": {
+        "value": 150,
+        "tolerance": 0
+      },
+      "explanation": "Dunbar leitete sie aus dem Verhältnis von Großhirnrinde zu Gruppengröße bei Primaten ab. Laut Dunbar lagen auch viele historische Dörfer und militärische Einheiten in dieser Größenordnung."
+    },
+    {
+      "id": "core.bodymind.m215",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_social",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bis zu welchem Abstand reicht laut dem Anthropologen Edward T. Hall ungefähr die „intime Zone“, in die wir nur Vertraute lassen?",
+      "options": [
+        "Etwa 5 cm",
+        "Etwa 45 cm",
+        "Etwa 2 m",
+        "Etwa 5 m"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Danach folgt die persönliche Zone bis gut einen Meter. In vollen Aufzügen wird die intime Zone verletzt – deshalb starren dort alle so angestrengt auf die Anzeige oder ihr Handy."
+    },
+    {
+      "id": "core.bodymind.m216",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_classics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Im Konformitätsexperiment von Solomon Asch widersprachen eingeweihte Mitspieler bewusst der Wahrheit. Was sollten die Teilnehmenden beurteilen?",
+      "options": [
+        "Die Länge von Linien",
+        "Das Gewicht von Steinen",
+        "Die Lautstärke von Tönen",
+        "Den Geschmack von Saft"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Aufgabe war kinderleicht – trotzdem schlossen sich rund drei Viertel mindestens einmal der falschen Mehrheit an. Insgesamt war etwa jede dritte Antwort angepasst."
+    },
+    {
+      "id": "core.bodymind.m217",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_classics",
+      "type": "number_input",
+      "timeLimitSec": 25,
+      "prompt": "Das Stanford-Prison-Experiment von 1971 war auf zwei Wochen angelegt. Nach wie vielen Tagen wurde es abgebrochen?",
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "Studenten spielten Wärter und Gefangene; die Lage eskalierte schnell. Heute wird der Versuch stark kritisiert: Die Wärter wurden offenbar zu hartem Auftreten angeleitet."
+    },
+    {
+      "id": "core.bodymind.m218",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_classics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Harry Harlow bot jungen Rhesusaffen zwei „Ersatzmütter“ an. Bei welcher verbrachten sie die meiste Zeit?",
+      "options": [
+        "Bei der Drahtmutter mit Milchflasche",
+        "Bei keiner der beiden",
+        "Abwechselnd genau gleich lang",
+        "Bei der weichen Stoffmutter ohne Milch"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Äffchen tranken nur kurz bei der Drahtmutter und kuschelten sonst mit der Stoffmutter. Das widerlegte die Idee, Bindung entstehe vor allem durchs Füttern – die Versuche gelten heute als ethisch höchst problematisch."
+    },
+    {
+      "id": "core.bodymind.m219",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_social",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man es, wenn man unbewusst Gestik, Haltung oder Sprechweise seines Gegenübers nachahmt?",
+      "options": [
+        "Pygmalion-Effekt",
+        "Chamäleon-Effekt",
+        "Placebo-Effekt",
+        "Halo-Effekt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Chartrand und Bargh zeigten 1999: Wer unbemerkt gespiegelt wird, findet sein Gegenüber sympathischer und das Gespräch angenehmer."
+    },
+    {
+      "id": "core.bodymind.m220",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_classics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wovor brachten John B. Watson und Rosalie Rayner dem Kleinkind „Little Albert“ 1920 bei, sich zu fürchten?",
+      "options": [
+        "Vor einer weißen Ratte",
+        "Vor Spinnen",
+        "Vor Dunkelheit",
+        "Vor einer schwarzen Katze"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Jedes Mal, wenn Albert die Ratte berührte, schlug jemand laut auf eine Eisenstange. Die Angst übertrug sich später auch auf ein Kaninchen, einen Pelzmantel und eine Weihnachtsmann-Maske."
+    },
+    {
+      "id": "core.bodymind.m221",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_development",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man das Wissen eines Babys, dass ein Spielzeug noch existiert, auch wenn es unter einer Decke versteckt ist?",
+      "options": [
+        "Nachahmungslernen",
+        "Objektpermanenz",
+        "Fremdeln",
+        "Egozentrismus"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Jean Piaget beobachtete, dass jüngere Babys nach einem verdeckten Gegenstand gar nicht erst suchen. Deshalb begeistert auch das „Kuckuck-da“-Spiel so: Das Gesicht verschwindet – und ist wieder da!"
+    },
+    {
+      "id": "core.bodymind.m222",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_development",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ab etwa welchem Alter verstehen Kinder typischerweise, dass jemand anderes etwas Falsches glauben kann („Theory of Mind“)?",
+      "options": [
+        "Mit etwa 1 Jahr",
+        "Mit etwa 4 Jahren",
+        "Mit etwa 10 Jahren",
+        "Mit etwa 14 Jahren"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der klassische Test stammt aus Salzburg (1983): „Maxi“ legt Schokolade in einen Schrank, die Mutter räumt sie heimlich um. Jüngere Kinder sagen, Maxi sucht am neuen Ort – Ältere wissen es besser."
+    },
+    {
+      "id": "core.bodymind.m223",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_sleep_dreams",
+      "type": "number_input",
+      "timeLimitSec": 25,
+      "prompt": "1964 blieb der US-Schüler Randy Gardner für ein Schulprojekt ohne Schlaf. Wie viele Tage hielt er durch (gerundet)?",
+      "answer": {
+        "value": 11,
+        "tolerance": 0
+      },
+      "explanation": "Es waren rund 264 Stunden. Er hatte Konzentrationsprobleme, Stimmungsschwankungen und Wahrnehmungsstörungen. Das Guinness-Buch nimmt solche Rekorde wegen der Gesundheitsrisiken heute nicht mehr auf."
+    },
+    {
+      "id": "core.bodymind.m224",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_brain",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Hirnareal, wichtig für das Sprechen, ist nach einem französischen Arzt benannt?",
+      "options": [
+        "Wernicke-Areal",
+        "Hippocampus",
+        "Thalamus",
+        "Broca-Areal"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Paul Broca untersuchte 1861 einen Patienten, der alles verstand, aber nur noch die Silbe „Tan“ sagen konnte. Nach dessen Tod fand er eine Schädigung im linken Stirnlappen."
+    },
+    {
+      "id": "core.bodymind.m225",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_brain",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche mandelförmige Hirnstruktur spielt eine zentrale Rolle bei Angst?",
+      "options": [
+        "Hypophyse",
+        "Kleinhirn",
+        "Amygdala",
+        "Balken"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Amygdala ist griechisch für Mandel – deshalb auch „Mandelkern“. Eine Patientin, bei der beide Mandelkerne durch eine seltene Krankheit zerstört waren, zeigte kaum noch Furcht, selbst vor Schlangen."
+    },
+    {
+      "id": "core.bodymind.m226",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_brain",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche dicke Nervenfaser-Verbindung verbindet die linke und die rechte Großhirnhälfte?",
+      "options": [
+        "Das Rückenmark",
+        "Der Sehnerv",
+        "Die Hirnanhangsdrüse",
+        "Der Balken"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Balken (Corpus callosum) besteht aus rund 200 Millionen Nervenfasern. Bei „Split-Brain“-Patienten wurde er durchtrennt – Roger Sperry erhielt für ihre Erforschung 1981 den Nobelpreis."
+    },
+    {
+      "id": "core.bodymind.e201",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_senses",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Augenfarbe ist weltweit mit großem Abstand am häufigsten?",
+      "options": [
+        "Blau",
+        "Grün",
+        "Braun",
+        "Grau"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Schätzungsweise 70–80 % der Menschen haben braune Augen. Blaue Augen enthalten gar kein blaues Pigment – ihre Farbe entsteht durch Lichtstreuung in der Iris."
+    },
+    {
+      "id": "core.bodymind.m227",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Krankheit erklärte die Weltgesundheitsorganisation 1980 als weltweit ausgerottet?",
+      "options": [
+        "Kinderlähmung",
+        "Masern",
+        "Tuberkulose",
+        "Pocken"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der letzte natürliche Fall trat 1977 in Somalia auf – nach einer weltweiten Impfkampagne. Es ist bis heute die einzige ausgerottete Krankheit des Menschen."
+    },
+    {
+      "id": "core.bodymind.e202",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_senses",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Sinne unterscheidet man klassisch beim Menschen?",
+      "options": [
+        "7",
+        "5",
+        "10",
+        "3"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Klassisch zählt man Sehen, Hören, Riechen, Schmecken und Tasten. Die Forschung kennt noch weitere, etwa den Gleichgewichtssinn."
+    },
+    {
+      "id": "core.bodymind.e203",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Körpertemperatur gilt beim gesunden Menschen als ungefähr normal?",
+      "options": [
+        "32 °C",
+        "40 °C",
+        "43 °C",
+        "37 °C"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Normal sind etwa 36 bis 37,5 °C. Im Tagesverlauf schwankt die Temperatur leicht."
+    },
+    {
+      "id": "core.bodymind.e204",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_skeleton",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die ersten Zähne eines Kindes, die später ausfallen?",
+      "options": [
+        "Weisheitszähne",
+        "Milchzähne",
+        "Stiftzähne",
+        "Backenzähne"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die ersten Zähne sind die Milchzähne. Ein vollständiges Milchgebiss hat 20 davon."
+    },
+    {
+      "id": "core.bodymind.e205",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_skeleton",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißen die hintersten Backenzähne, die oft erst bei Erwachsenen durchbrechen?",
+      "options": [
+        "Schneidezähne",
+        "Milchzähne",
+        "Weisheitszähne",
+        "Eckzähne"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Weisheitszähne sind die dritten großen Backenzähne. Bei manchen Menschen werden sie gar nicht erst angelegt."
+    },
+    {
+      "id": "core.bodymind.e206",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_organs",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Organ baut den größten Teil des getrunkenen Alkohols ab?",
+      "options": [
+        "die Milz",
+        "die Harnblase",
+        "die Lunge",
+        "die Leber"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Leber baut Alkohol vor allem mithilfe bestimmter Enzyme ab. Dauerhaft viel Alkohol kann sie schwer schädigen."
+    },
+    {
+      "id": "core.bodymind.e207",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_senses",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Auf welchem Körperteil sitzen die meisten Geschmacksknospen?",
+      "options": [
+        "auf der Zunge",
+        "in der Nase",
+        "auf den Zähnen",
+        "auf den Lippen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die meisten Geschmacksknospen sitzen auf der Zunge. Einige gibt es auch am Gaumen und im Rachen."
+    },
+    {
+      "id": "core.bodymind.e208",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_skin_hair",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wozu schwitzt der Körper bei Hitze vor allem?",
+      "options": [
+        "um sich aufzuwärmen",
+        "um Fett abzubauen",
+        "um braun zu werden",
+        "um sich abzukühlen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Verdunstender Schweiß entzieht der Haut Wärme. Bei sehr feuchter Luft klappt das schlechter."
+    },
+    {
+      "id": "core.bodymind.e209",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_organs",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Gas aus der Atemluft braucht der menschliche Körper zum Leben?",
+      "options": [
+        "Sauerstoff",
+        "Helium",
+        "Stickstoff",
+        "Wasserstoff"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Zellen brauchen Sauerstoff zur Energiegewinnung. Die Luft besteht zu rund 21 % daraus."
+    },
+    {
+      "id": "core.bodymind.e210",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_organs",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Gas atmet der Mensch als Abfallprodukt seines Stoffwechsels verstärkt aus?",
+      "options": [
+        "Methan",
+        "Kohlendioxid",
+        "Helium",
+        "Sauerstoff"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Kohlendioxid entsteht bei der Energiegewinnung in den Zellen. Ausgeatmete Luft enthält davon rund 4 %."
+    },
+    {
+      "id": "core.bodymind.e211",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_skeleton",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Knochen bilden rund um Herz und Lunge einen schützenden Korb?",
+      "options": [
+        "die Kniescheiben",
+        "die Fingerknochen",
+        "die Rippen",
+        "die Schienbeine"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Rippen, Brustbein und Brustwirbel bilden den Brustkorb. Er bewegt sich bei jedem Atemzug mit."
+    },
+    {
+      "id": "core.bodymind.e212",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_skeleton",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher knöcherne Teil des Körpers schützt das Gehirn?",
+      "options": [
+        "der Brustkorb",
+        "das Becken",
+        "das Schulterblatt",
+        "der Schädel"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Schädel umschließt das Gehirn wie ein Helm. Er besteht aus mehreren fest verbundenen Knochen."
+    },
+    {
+      "id": "core.bodymind.e213",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_skeleton",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die bewegliche Knochensäule, die den Rücken stützt?",
+      "options": [
+        "Wirbelsäule",
+        "Schlüsselbein",
+        "Brustbein",
+        "Becken"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Wirbelsäule stützt den Körper und schützt das Rückenmark. Von der Seite gesehen hat sie eine doppelte S-Form."
+    },
+    {
+      "id": "core.bodymind.e214",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_skeleton",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man einen Knochenbruch in der medizinischen Fachsprache?",
+      "options": [
+        "Prellung",
+        "Infektion",
+        "Fraktur",
+        "Zerrung"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ein Knochenbruch heißt Fraktur. Knochen können nach einem Bruch vollständig verheilen."
+    },
+    {
+      "id": "core.bodymind.e215",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_blood_heart",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Organ wird mit einem EKG untersucht?",
+      "options": [
+        "das Herz",
+        "die Leber",
+        "die Niere",
+        "der Magen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ein EKG zeichnet die elektrische Aktivität des Herzens auf. Das geschieht mit Elektroden auf der Haut."
+    },
+    {
+      "id": "core.bodymind.e216",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_digestion",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie sieht Urin meist aus, wenn man viel zu wenig getrunken hat?",
+      "options": [
+        "fast farblos",
+        "grasgrün",
+        "dunkelgelb",
+        "milchig weiß"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bei Flüssigkeitsmangel spart der Körper Wasser, der Urin wird konzentrierter. Dadurch wirkt er dunkler."
+    },
+    {
+      "id": "core.bodymind.e217",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Stoff in vielen Zahnpasten härtet den Zahnschmelz und beugt Karies vor?",
+      "options": [
+        "Koffein",
+        "Fluorid",
+        "Chlorophyll",
+        "Alkohol"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Fluorid macht den Zahnschmelz widerstandsfähiger gegen Säuren. Auch manches Speisesalz enthält es."
+    },
+    {
+      "id": "core.bodymind.e218",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_muscles",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Nährstoff liefert vor allem die Bausteine für den Aufbau von Muskeln?",
+      "options": [
+        "Zucker",
+        "Wasser",
+        "Alkohol",
+        "Eiweiß"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Muskeln bestehen neben Wasser vor allem aus Eiweiß. Dessen Bausteine heißen Aminosäuren."
+    },
+    {
+      "id": "core.bodymind.e219",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_digestion",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Lebensmittel ist besonders für sein Kalzium bekannt, das die Knochen stärkt?",
+      "options": [
+        "Honig",
+        "Apfelsaft",
+        "Weißbrot",
+        "Milch"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Milch und Milchprodukte liefern viel Kalzium. Es steckt auch in manchem grünen Gemüse."
+    },
+    {
+      "id": "core.bodymind.e220",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Stoff im Tabak macht vor allem süchtig?",
+      "options": [
+        "Teer",
+        "Nikotin",
+        "Koffein",
+        "Kohlendioxid"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Nikotin erreicht beim Rauchen in Sekunden das Gehirn. Die Pflanze bildet es als Schutz gegen Fraßfeinde."
+    },
+    {
+      "id": "core.bodymind.e221",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die allergische Reaktion auf Pollen mit Niesen und juckenden Augen?",
+      "options": [
+        "Sonnenstich",
+        "Keuchhusten",
+        "Heuschnupfen",
+        "Grippe"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Beim Heuschnupfen reagiert das Immunsystem auf eigentlich harmlosen Blütenstaub. Er tritt vor allem zur Blütezeit auf."
+    },
+    {
+      "id": "core.bodymind.e222",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_blood_heart",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "An welcher Stelle fühlt man üblicherweise den Puls mit zwei Fingern?",
+      "options": [
+        "an der Kniescheibe",
+        "am Handgelenk",
+        "am Ohrläppchen",
+        "an der Nasenspitze"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Am Handgelenk verläuft eine Schlagader dicht unter der Haut. Auch am Hals lässt sich der Puls gut tasten."
+    },
+    {
+      "id": "core.bodymind.e223",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Nummer wählt man in der EU, um den Rettungsdienst zu rufen?",
+      "options": [
+        "112",
+        "110",
+        "911",
+        "115"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die 112 gilt in der ganzen EU und ist kostenlos. In Deutschland erreicht man die Polizei unter 110."
+    },
+    {
+      "id": "core.bodymind.e224",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_senses",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was passiert mit den Pupillen, wenn helles Licht ins Auge fällt?",
+      "options": [
+        "Sie werden kleiner",
+        "Sie verfärben sich",
+        "Sie werden größer",
+        "Sie werden eckig"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bei Helligkeit verengen sich die Pupillen und schützen so die Netzhaut. Das geschieht unwillkürlich."
+    },
+    {
+      "id": "core.bodymind.e225",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_sleep",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was tut man oft mit weit geöffnetem Mund, wenn man müde ist – und steckt damit andere an?",
+      "options": [
+        "Gähnen",
+        "Schlucken",
+        "Husten",
+        "Niesen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gähnen wirkt ansteckend, oft reicht schon der Anblick. Wozu es genau dient, ist noch nicht abschließend geklärt."
+    },
+    {
+      "id": "core.bodymind.e226",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_sleep",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was kann einen Jetlag auslösen?",
+      "options": [
+        "ein Essen mit zu viel Salz",
+        "ein Bad in sehr kaltem Wasser",
+        "ein Flug über mehrere Zeitzonen",
+        "eine lange Fahrt mit dem Aufzug"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Beim Jetlag passt die innere Uhr nicht mehr zur Ortszeit. Sie stellt sich erst nach und nach um."
+    },
+    {
+      "id": "core.bodymind.e227",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man einen Menschen, der meist mit einem guten Ausgang rechnet?",
+      "options": [
+        "Pessimist",
+        "Realist",
+        "Egoist",
+        "Optimist"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Optimisten erwarten eher Gutes. Das Wort geht auf das lateinische „optimus“ (der Beste) zurück."
+    },
+    {
+      "id": "core.bodymind.e228",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_social",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man jemanden, der offen und gesellig ist und gern auf andere zugeht?",
+      "options": [
+        "extrovertiert",
+        "introvertiert",
+        "phlegmatisch",
+        "nostalgisch"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Extrovertierte Menschen sind nach außen gewandt. Das Gegenstück nennt man introvertiert."
+    },
+    {
+      "id": "core.bodymind.e229",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_classics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was tat Pawlows Hund nach einigem Training, sobald er nur das Signal für das Futter wahrnahm?",
+      "options": [
+        "Er speichelte",
+        "Er schlief ein",
+        "Er lief weg",
+        "Er knurrte"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Hund hatte das Signal mit Futter verknüpft. Dieses Lernen heißt klassische Konditionierung."
+    },
+    {
+      "id": "core.bodymind.e230",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was passiert bei vielen Menschen im Gesicht, wenn sie sich schämen?",
+      "options": [
+        "Sie werden rot",
+        "Sie bekommen Falten",
+        "Sie bekommen Sommersprossen",
+        "Sie werden gelb"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Beim Erröten weiten sich die Blutgefäße im Gesicht. Willentlich steuern lässt sich das nicht."
+    },
+    {
+      "id": "core.bodymind.e231",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die Nervosität kurz vor einem Auftritt?",
+      "options": [
+        "Lampenfieber",
+        "Höhenrausch",
+        "Heimweh",
+        "Fernweh"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Lampenfieber kennen auch erfahrene Bühnenprofis. Ein wenig Anspannung kann die Leistung sogar fördern."
+    },
+    {
+      "id": "core.bodymind.e232",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_social",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die Fähigkeit, sich in die Gefühle anderer hineinzuversetzen?",
+      "options": [
+        "Fantasie",
+        "Ironie",
+        "Empathie",
+        "Arroganz"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Empathie heißt auch Einfühlungsvermögen. Sie ist eine wichtige Grundlage für das Zusammenleben."
+    },
+    {
+      "id": "core.bodymind.e233",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_memory",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welche Krankheit ist vor allem ein fortschreitender Gedächtnisverlust im Alter typisch?",
+      "options": [
+        "Rheuma",
+        "Alzheimer",
+        "Diabetes",
+        "Asthma"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Alzheimer ist die häufigste Form der Demenz. Benannt ist sie nach dem deutschen Arzt Alois Alzheimer."
+    },
+    {
+      "id": "core.bodymind.e234",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_memory",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lautet der Fachbegriff für einen Gedächtnisverlust?",
+      "options": [
+        "Arthrose",
+        "Anämie",
+        "Allergie",
+        "Amnesie"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Eine Amnesie kann etwa nach einer Kopfverletzung auftreten. Das Wort stammt aus dem Griechischen."
+    },
+    {
+      "id": "core.bodymind.e235",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_memory",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Gedächtnis hält eine eben gehörte Telefonnummer nur für Sekunden fest?",
+      "options": [
+        "Kurzzeitgedächtnis",
+        "Muskelgedächtnis",
+        "fotografisches Gedächtnis",
+        "Langzeitgedächtnis"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das Kurzzeitgedächtnis fasst nur wenig und vergisst schnell. Durch Wiederholen gelangt Wissen eher ins Langzeitgedächtnis."
+    },
+    {
+      "id": "core.bodymind.e236",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_perception",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man es, wenn jemand Dinge sieht oder hört, die gar nicht da sind?",
+      "options": [
+        "Halluzination",
+        "Meditation",
+        "Inspiration",
+        "Konzentration"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bei einer Halluzination fehlt der äußere Reiz. Auslöser können etwa hohes Fieber, Drogen oder Schlafmangel sein."
+    },
+    {
+      "id": "core.bodymind.e237",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_perception",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wobei hilft es besonders, mit zwei Augen statt nur mit einem zu sehen?",
+      "options": [
+        "beim Hören leiser Töne",
+        "beim Abschätzen von Entfernungen",
+        "beim Erkennen von Gerüchen",
+        "beim Sehen im Schlaf"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Beide Augen sehen leicht verschiedene Bilder. Daraus errechnet das Gehirn räumliche Tiefe."
+    },
+    {
+      "id": "core.bodymind.e238",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_sleep_dreams",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man es, wenn man im Wachzustand gedanklich abschweift und sich etwas ausmalt?",
+      "options": [
+        "Nickerchen",
+        "Filmriss",
+        "Tagtraum",
+        "Albtraum"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Tagträume sind ganz alltäglich. Sie treten oft bei eintönigen Tätigkeiten auf."
+    },
+    {
+      "id": "core.bodymind.e239",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_sleep_dreams",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was passiert meist mit einem Traum in den Minuten nach dem Aufwachen?",
+      "options": [
+        "Man erinnert sich immer genauer",
+        "Man behält jede Einzelheit",
+        "Man vergisst ihn schnell",
+        "Man träumt ihn sofort noch einmal"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die meisten Träume verblassen sehr rasch. Sofortiges Aufschreiben hilft, sie festzuhalten."
+    },
+    {
+      "id": "core.bodymind.e240",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_biases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man eine vorgefasste Meinung über Menschen, die man gar nicht richtig kennt?",
+      "options": [
+        "Geständnis",
+        "Versprechen",
+        "Kompliment",
+        "Vorurteil"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Vorurteile entstehen ohne ausreichende Prüfung. Persönlicher Kontakt kann sie oft abbauen."
+    },
+    {
+      "id": "core.bodymind.e241",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_biases",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Durch welche „Brille“ sieht man laut Redensart, wenn man alles viel zu positiv wahrnimmt?",
+      "options": [
+        "durch die schwarze",
+        "durch die rosarote",
+        "durch die graue",
+        "durch die gelbe"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mit der rosaroten Brille übersieht man leicht Schwächen. Die Redensart wird gern auf Verliebte angewendet."
+    },
+    {
+      "id": "core.bodymind.e242",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_social",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man den Druck, sich so zu verhalten wie alle anderen in der Clique?",
+      "options": [
+        "Schulpflicht",
+        "Lampenfieber",
+        "Heimweh",
+        "Gruppenzwang"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Beim Gruppenzwang passt man sich an, um dazuzugehören. Besonders stark erleben das oft Jugendliche."
+    },
+    {
+      "id": "core.bodymind.e243",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_social",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man es, wenn jemand in Schule oder Beruf wiederholt gezielt schikaniert wird?",
+      "options": [
+        "Coaching",
+        "Networking",
+        "Jobsharing",
+        "Mobbing"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Mobbing bezeichnet wiederholtes Schikanieren über längere Zeit. Im Internet spricht man von Cybermobbing."
+    },
+    {
+      "id": "core.bodymind.e244",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man den Zustand völliger Erschöpfung durch lange Überlastung, oft im Beruf?",
+      "options": [
+        "Blackout",
+        "Knock-out",
+        "Burn-out",
+        "Jetlag"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Burn-out bedeutet wörtlich „ausbrennen“. Typisch sind Erschöpfung und innere Distanz zur Arbeit."
+    },
+    {
+      "id": "core.bodymind.e245",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Erkrankung ist durch wochenlange Niedergeschlagenheit und Antriebslosigkeit geprägt?",
+      "options": [
+        "Epilepsie",
+        "Neurodermitis",
+        "Depression",
+        "Migräne"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Eine Depression ist mehr als schlechte Laune. Sie lässt sich meist gut behandeln."
+    },
+    {
+      "id": "core.bodymind.e246",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_social",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man jemanden, der extrem selbstverliebt ist und ständig Bewunderung sucht?",
+      "options": [
+        "Altruist",
+        "Narzisst",
+        "Nostalgiker",
+        "Pazifist"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Begriff geht auf Narziss aus der griechischen Mythologie zurück. Dieser verliebte sich in sein Spiegelbild."
+    },
+    {
+      "id": "core.bodymind.e247",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_development",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die Phase, in der sich ein Kind körperlich zum Erwachsenen entwickelt?",
+      "options": [
+        "Wechseljahre",
+        "Trimester",
+        "Pubertät",
+        "Säuglingsalter"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In der Pubertät setzt die Geschlechtsreife ein. Ausgelöst wird sie durch Hormone."
+    },
+    {
+      "id": "core.bodymind.e248",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_development",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie bewegen sich viele Babys fort, bevor sie laufen können?",
+      "options": [
+        "Sie rennen rückwärts",
+        "Sie krabbeln",
+        "Sie klettern auf Bäume",
+        "Sie hüpfen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Viele Babys krabbeln, bevor sie laufen. Manche lassen diese Phase allerdings aus."
+    },
+    {
+      "id": "core.bodymind.e249",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_development",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wodurch machen Neugeborene vor allem darauf aufmerksam, dass ihnen etwas fehlt?",
+      "options": [
+        "durch Wörter",
+        "durch Schreien",
+        "durch Winken",
+        "durch Zeigen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Schreien ist das stärkste Signal von Neugeborenen. Es kann Hunger, Schmerz oder den Wunsch nach Nähe bedeuten."
+    },
+    {
+      "id": "core.bodymind.e250",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_classics",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen IQ-Wert hat man, wenn man genau im Durchschnitt liegt?",
+      "options": [
+        "100",
+        "200",
+        "500",
+        "50"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Tests werden so geeicht, dass der Mittelwert 100 ist. Etwa zwei Drittel liegen zwischen 85 und 115."
+    },
+    {
+      "id": "core.bodymind.e251",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_senses",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches dünne Häutchen am Ende des Gehörgangs wird durch Schall in Schwingung versetzt?",
+      "options": [
+        "Netzhaut",
+        "Trommelfell",
+        "Hornhaut",
+        "Zwerchfell"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Trommelfell gibt die Schwingungen an die Gehörknöchelchen weiter. Kleine Risse heilen oft von selbst."
+    },
+    {
+      "id": "core.bodymind.e252",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_organs",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches gilt als das wichtigste männliche Geschlechtshormon?",
+      "options": [
+        "Östrogen",
+        "Melatonin",
+        "Testosteron",
+        "Insulin"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Testosteron wird vor allem in den Hoden gebildet. Auch Frauen haben es in kleineren Mengen."
+    },
+    {
+      "id": "core.bodymind.e253",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wozu dient ein Defibrillator im Notfall?",
+      "options": [
+        "Vergiftungen aus dem Magen spülen",
+        "Fieber durch Kühlung senken",
+        "gebrochene Knochen ruhigstellen",
+        "Herzflimmern per Stromstoß beenden"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ein Defibrillator kann gefährliches Kammerflimmern beenden. Öffentliche Geräte leiten Laien per Ansage an."
+    },
+    {
+      "id": "core.bodymind.e254",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_organs",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Organ wächst ein Baby vor der Geburt heran?",
+      "options": [
+        "Harnblase",
+        "Gebärmutter",
+        "Dickdarm",
+        "Magen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Baby wächst in der Gebärmutter heran. Sie ist ein sehr dehnbarer Muskel."
+    },
+    {
+      "id": "core.bodymind.e255",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_curious",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lange dauert eine Schwangerschaft beim Menschen normalerweise?",
+      "options": [
+        "Etwa 5 Monate",
+        "Etwa 12 Monate",
+        "Etwa 15 Monate",
+        "Etwa 9 Monate"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Eine Schwangerschaft dauert rund neun Monate. Gerechnet wird meist in Wochen, etwa 40 ab der letzten Periode."
+    },
+    {
+      "id": "core.bodymind.e256",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_skin_hair",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bildet sich auf einer Schürfwunde, während sie heilt?",
+      "options": [
+        "Ein Muttermal",
+        "Eine Schwiele",
+        "Eine Kruste (Schorf)",
+        "Ein Hühnerauge"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Schorf entsteht vor allem aus geronnenem Blut. Er schützt die neue Haut darunter."
+    },
+    {
+      "id": "core.bodymind.e257",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was tut man bei einer kleinen Verbrennung am Finger zuerst?",
+      "options": [
+        "Mit kühlem Wasser kühlen",
+        "Mit Mehl bestäuben",
+        "Mit einer Wärmflasche wärmen",
+        "Mit Butter einreiben"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Kühles, fließendes Wasser lindert den Schmerz. Eis und Hausmittel wie Butter können der Haut zusätzlich schaden."
+    },
+    {
+      "id": "core.bodymind.e258",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie legt man eine bewusstlose Person, die normal atmet?",
+      "options": [
+        "In die stabile Seitenlage",
+        "Mit dem Gesicht in ein Kissen",
+        "Flach auf den Rücken",
+        "Aufrecht auf einen Stuhl"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In der stabilen Seitenlage bleiben die Atemwege frei. Erbrochenes kann so abfließen."
+    },
+    {
+      "id": "core.bodymind.e259",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wo drückt man bei einer Herzdruckmassage?",
+      "options": [
+        "In der Mitte des Brustkorbs",
+        "Am seitlichen Hals",
+        "Auf den Oberbauch",
+        "Unter der linken Achsel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gedrückt wird in der Mitte des Brustkorbs, auf der unteren Hälfte des Brustbeins. Man drückt kräftig und schnell."
+    },
+    {
+      "id": "core.bodymind.e260",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_skin_hair",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bedeutet die Abkürzung „LSF“ auf Sonnencreme?",
+      "options": [
+        "Langzeit-Sonnenfarbe",
+        "Luftschadstofffilter",
+        "Leichte Spezialformel",
+        "Lichtschutzfaktor"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "LSF steht für Lichtschutzfaktor. Je höher er ist, desto stärker schützt die Creme vor allem vor UV-B-Strahlung."
+    },
+    {
+      "id": "core.bodymind.e261",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_skin_hair",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißen die kleinen hellbraunen Pünktchen, die bei vielen in der Sonne im Gesicht stärker werden?",
+      "options": [
+        "Sommersprossen",
+        "Pickel",
+        "Mitesser",
+        "Schuppenflechte"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sommersprossen entstehen, weil sich an diesen Stellen mehr Farbstoff bildet. Die Veranlagung dazu ist erblich."
+    },
+    {
+      "id": "core.bodymind.e262",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_curious",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchen Zähnen beißt man typischerweise ein Stück von einem Apfel ab?",
+      "options": [
+        "Backenzähne",
+        "Mahlzähne",
+        "Schneidezähne",
+        "Weisheitszähne"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Schneidezähne sitzen vorne und haben eine scharfe Kante. Die Backenzähne zermahlen die Nahrung anschließend."
+    },
+    {
+      "id": "core.bodymind.e263",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_skeleton",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welchen Finger kann man den anderen gegenüberstellen, um gut zu greifen?",
+      "options": [
+        "Daumen",
+        "Zeigefinger",
+        "Mittelfinger",
+        "Ringfinger"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Daumen ist sehr beweglich. Er hat nur zwei Fingerglieder, die anderen Finger haben drei."
+    },
+    {
+      "id": "core.bodymind.e264",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_muscles",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man den muskulösen hinteren Teil des Unterschenkels?",
+      "options": [
+        "Leiste",
+        "Kniekehle",
+        "Hüfte",
+        "Wade"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Wadenmuskeln setzen über die Achillessehne an der Ferse an. Sie sind beim Gehen und Springen wichtig."
+    },
+    {
+      "id": "core.bodymind.e265",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welcher Untersuchung stellt man meist fest, ob ein Knochen gebrochen ist?",
+      "options": [
+        "Hörtest",
+        "Röntgen",
+        "Urinprobe",
+        "Blutdruckmessung"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Knochen lassen Röntgenstrahlen schlecht durch und erscheinen deshalb hell. Entdeckt wurden die Strahlen 1895 von Wilhelm Conrad Röntgen."
+    },
+    {
+      "id": "core.bodymind.e266",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Verfahren sieht man sich in der Schwangerschaft üblicherweise das Baby an?",
+      "options": [
+        "Magenspiegelung",
+        "Röntgen",
+        "Ultraschall",
+        "Elektrokardiogramm"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Beim Ultraschall werden Schallwellen ausgesendet und ihr Echo zu einem Bild verrechnet. Er kommt ohne Röntgenstrahlen aus."
+    },
+    {
+      "id": "core.bodymind.e267",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt das Instrument, mit dem Ärztinnen und Ärzte Herz und Lunge abhören?",
+      "options": [
+        "Skalpell",
+        "Endoskop",
+        "Mikroskop",
+        "Stethoskop"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Stethoskop leitet Körpergeräusche zu den Ohren. Erfunden hat es der französische Arzt René Laennec."
+    },
+    {
+      "id": "core.bodymind.e268",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_digestion",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Klebereiweiß in Weizen vertragen manche Menschen nicht?",
+      "options": [
+        "Laktose",
+        "Gluten",
+        "Koffein",
+        "Cholesterin"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gluten steckt auch in Roggen und Gerste. Bei Zöliakie schädigt es die Dünndarmschleimhaut."
+    },
+    {
+      "id": "core.bodymind.e269",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_digestion",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Zucker liefert besonders schnell Energie, weil er direkt ins Blut gehen kann?",
+      "options": [
+        "Süßstoff",
+        "Ballaststoff",
+        "Traubenzucker",
+        "Milchzucker"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Traubenzucker (Glukose) muss nicht erst gespalten werden. Er ist auch der wichtigste Brennstoff für das Gehirn."
+    },
+    {
+      "id": "core.bodymind.e270",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wovon sollte man bei hohem Blutdruck eher wenig essen?",
+      "options": [
+        "Äpfel",
+        "Gurken",
+        "Salz",
+        "Haferflocken"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Viel Salz kann den Blutdruck erhöhen. Ein großer Teil davon steckt versteckt in Brot, Wurst und Fertiggerichten."
+    },
+    {
+      "id": "core.bodymind.e271",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Die Ernährungsregel „5 am Tag“ empfiehlt fünf Portionen wovon?",
+      "options": [
+        "Milch und Käse",
+        "Obst und Gemüse",
+        "Brot und Nudeln",
+        "Fleisch und Wurst"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gemeint sind fünf Portionen Obst und Gemüse am Tag, davon möglichst mehr Gemüse. Als Maß für eine Portion dient die eigene Hand."
+    },
+    {
+      "id": "core.bodymind.e272",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_curious",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man den stechenden Schmerz unter den Rippen, der oft beim Laufen auftritt?",
+      "options": [
+        "Muskelkater",
+        "Seitenstechen",
+        "Sodbrennen",
+        "Hexenschuss"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die genaue Ursache von Seitenstechen ist noch nicht geklärt. Oft hilft es, langsamer zu werden und ruhig zu atmen."
+    },
+    {
+      "id": "core.bodymind.e273",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_muscles",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man ein plötzliches, schmerzhaftes Zusammenziehen eines Muskels?",
+      "options": [
+        "Verstauchung",
+        "Prellung",
+        "Zerrung",
+        "Krampf"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Krämpfe treten oft in der Wade auf, auch nachts. Sanftes Dehnen löst sie meist."
+    },
+    {
+      "id": "core.bodymind.e274",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wohin niest man am besten, wenn man kein Taschentuch zur Hand hat?",
+      "options": [
+        "In die Armbeuge",
+        "In den Hemdkragen",
+        "In die Handfläche",
+        "Frei in den Raum"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In die Armbeuge zu niesen verteilt weniger Erreger. Mit den Händen fasst man danach viele Dinge an."
+    },
+    {
+      "id": "core.bodymind.e275",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches kleine Spinnentier kann beim Stich Borreliose übertragen?",
+      "options": [
+        "Kreuzspinne",
+        "Weberknecht",
+        "Hausstaubmilbe",
+        "Zecke"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Zecken können Borrelien übertragen, die man mit Antibiotika behandelt. Auch die Viruskrankheit FSME wird durch sie verbreitet."
+    },
+    {
+      "id": "core.bodymind.e276",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man jemanden, bei dem immer alles völlig fehlerfrei sein muss?",
+      "options": [
+        "Optimist",
+        "Perfektionist",
+        "Pazifist",
+        "Selbstdarsteller"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Perfektionisten stellen sehr hohe Ansprüche, vor allem an sich selbst. Übertrieben kann das stark belasten."
+    },
+    {
+      "id": "core.bodymind.e277",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was plagt jemanden, der heimlich genascht hat und sich deshalb schuldig fühlt?",
+      "options": [
+        "Ein Ohrwurm",
+        "Ein hartnäckiger Schluckauf",
+        "Ein schlechtes Gewissen",
+        "Fernweh"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das schlechte Gewissen zeigt, dass man gegen eigene Maßstäbe verstoßen hat. Es kann dazu bewegen, etwas wiedergutzumachen."
+    },
+    {
+      "id": "core.bodymind.e278",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Wort ergänzt die Redensart „den inneren … überwinden“?",
+      "options": [
+        "Schweinehund",
+        "Angsthasen",
+        "Pechvogel",
+        "Brummbär"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gemeint ist die Trägheit, die einen etwa vom Sport abhält. Feste Zeiten und kleine Ziele helfen dabei, sie zu besiegen."
+    },
+    {
+      "id": "core.bodymind.e279",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man das Gefühl, wenn man selbst gern hätte, was ein anderer hat?",
+      "options": [
+        "Mitleid",
+        "Neid",
+        "Stolz",
+        "Reue"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Neid richtet sich auf das, was andere haben. Eifersucht meint dagegen meist die Angst, jemanden an andere zu verlieren."
+    },
+    {
+      "id": "core.bodymind.e280",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man die Sehnsucht nach fernen Ländern und Reisen?",
+      "options": [
+        "Lampenfieber",
+        "Heimweh",
+        "Fernweh",
+        "Höhenangst"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Fernweh ist das Gegenstück zum Heimweh. Das deutsche Wort „Wanderlust“ wurde sogar ins Englische übernommen."
+    },
+    {
+      "id": "core.bodymind.e281",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_social",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man den Mut, in der Öffentlichkeit für andere einzutreten, die bedrängt werden?",
+      "options": [
+        "Höflichkeit",
+        "Schadenfreude",
+        "Gruppenzwang",
+        "Zivilcourage"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Zivilcourage heißt, nicht wegzusehen. Man kann auch helfen, indem man andere gezielt anspricht oder den Notruf wählt."
+    },
+    {
+      "id": "core.bodymind.e282",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_memory",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man den Moment, in dem man plötzlich etwas versteht?",
+      "options": [
+        "Blackout",
+        "Déjà-vu-Erlebnis",
+        "Aha-Erlebnis",
+        "Tagtraum"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Beim Aha-Erlebnis fügt sich die Lösung scheinbar auf einen Schlag zusammen. Geprägt hat den Begriff der Psychologe Karl Bühler."
+    },
+    {
+      "id": "core.bodymind.e283",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_sleep_dreams",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die Mittagsruhe, die vor allem in Spanien bekannt ist?",
+      "options": [
+        "Siesta",
+        "Fiesta",
+        "Sauna",
+        "Tapas"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Siesta überbrückt die heißeste Zeit des Tages. Das Wort geht auf die lateinische „sechste Stunde“ zurück."
+    },
+    {
+      "id": "core.bodymind.e284",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_perception",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man umgangssprachlich ein Gerät, das beim Verhör Puls, Atmung und Schwitzen misst?",
+      "options": [
+        "Metalldetektor",
+        "Lügendetektor",
+        "Schrittzähler",
+        "Geigerzähler"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Polygraf misst nur Körperreaktionen, nicht die Wahrheit selbst. Deshalb gilt er als unzuverlässig."
+    },
+    {
+      "id": "core.bodymind.e285",
+      "difficulty": "easy",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man jemanden, der ständig fürchtet, ernsthaft krank zu sein, obwohl er gesund ist?",
+      "options": [
+        "Simulant",
+        "Hypochonder",
+        "Pessimist",
+        "Hausstauballergiker"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Hypochonder deuten harmlose Zeichen als schwere Krankheit. Ein Simulant täuscht Beschwerden dagegen absichtlich vor."
+    },
+    {
+      "id": "core.bodymind.m228",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_muscles",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Muskel an der Rückseite des Oberarms streckt den Ellbogen?",
+      "options": [
+        "Deltamuskel",
+        "Trapezmuskel",
+        "Bizeps",
+        "Trizeps"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Trizeps ist der Gegenspieler des Bizeps. Sein Name bedeutet „dreiköpfig“."
+    },
+    {
+      "id": "core.bodymind.m229",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_skeleton",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welchen beiden Knochen besteht das Skelett des Unterschenkels?",
+      "options": [
+        "Fersenbein und Sprungbein",
+        "Elle und Speiche",
+        "Schienbein und Wadenbein",
+        "Oberschenkel- und Sitzbein"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Schienbein trägt den größten Teil des Gewichts. Das Wadenbein ist deutlich dünner."
+    },
+    {
+      "id": "core.bodymind.m230",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_skeleton",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißen die halbmondförmigen Knorpelscheiben im Kniegelenk?",
+      "options": [
+        "Kreuzbänder",
+        "Menisken",
+        "Schleimbeutel",
+        "Bandscheiben"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Menisken dämpfen Stöße und verteilen den Druck. Jedes Knie hat einen inneren und einen äußeren."
+    },
+    {
+      "id": "core.bodymind.m231",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_skeleton",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man den Gelenkverschleiß, bei dem der Knorpel nach und nach abgebaut wird?",
+      "options": [
+        "Arthrose",
+        "Osteoporose",
+        "Arthritis",
+        "Thrombose"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Arthrose betrifft häufig Knie und Hüfte. Eine Arthritis ist dagegen eine Gelenkentzündung."
+    },
+    {
+      "id": "core.bodymind.m232",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bei welcher Krankheit nimmt die Knochendichte ab, sodass Knochen leichter brechen?",
+      "options": [
+        "Skoliose",
+        "Gicht",
+        "Arthrose",
+        "Osteoporose"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Osteoporose wird auch Knochenschwund genannt. Sie betrifft besonders Frauen nach den Wechseljahren."
+    },
+    {
+      "id": "core.bodymind.m233",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_blood_heart",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Erkrankung, bei der ein Blutgerinnsel ein Gefäß verengt oder verstopft?",
+      "options": [
+        "Thrombose",
+        "Hämatom",
+        "Aneurysma",
+        "Arthrose"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Eine Thrombose entsteht oft in den Beinvenen. Löst sich das Gerinnsel, droht eine Lungenembolie."
+    },
+    {
+      "id": "core.bodymind.m234",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_blood_heart",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bei welcher Erbkrankheit gerinnt das Blut nur sehr schlecht?",
+      "options": [
+        "Leukämie",
+        "Anämie",
+        "Diabetes",
+        "Hämophilie"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bei Hämophilie fehlen bestimmte Gerinnungsfaktoren. Sie betrifft vor allem Männer."
+    },
+    {
+      "id": "core.bodymind.m235",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_organs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man eine Entzündung der Leber?",
+      "options": [
+        "Bronchitis",
+        "Nephritis",
+        "Hepatitis",
+        "Gastritis"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Hepatitis wird oft durch Viren ausgelöst. Gegen die Typen A und B kann man sich impfen lassen."
+    },
+    {
+      "id": "core.bodymind.m236",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_organs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Drüse liegt beim Mann direkt unterhalb der Harnblase?",
+      "options": [
+        "Schilddrüse",
+        "Prostata",
+        "Hypophyse",
+        "Thymus"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Prostata bildet einen Teil der Samenflüssigkeit. Sie umschließt die Harnröhre."
+    },
+    {
+      "id": "core.bodymind.m237",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_senses",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Verbindung zwischen Mittelohr und Rachen, die für den Druckausgleich sorgt?",
+      "options": [
+        "Gehörgang",
+        "Hörschnecke",
+        "Ohrtrompete",
+        "Bogengang"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Ohrtrompete heißt auch Eustachische Röhre. Beim Schlucken oder Gähnen öffnet sie sich."
+    },
+    {
+      "id": "core.bodymind.m238",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_senses",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man die Trübung der Augenlinse, die meist im Alter auftritt?",
+      "options": [
+        "Grauer Star",
+        "Bindehautentzündung",
+        "Gerstenkorn",
+        "Grüner Star"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Beim Grauen Star (Katarakt) wird die Sicht verschwommen. Die trübe Linse kann durch eine künstliche ersetzt werden."
+    },
+    {
+      "id": "core.bodymind.m239",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_organs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Organ wird die Gallenflüssigkeit gespeichert und eingedickt?",
+      "options": [
+        "Gallenblase",
+        "Blinddarm",
+        "Harnblase",
+        "Milz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Gallenblase liegt unter der Leber. Nach fettem Essen zieht sie sich zusammen."
+    },
+    {
+      "id": "core.bodymind.m240",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_digestion",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt der erste Abschnitt des Dünndarms, direkt hinter dem Magen?",
+      "options": [
+        "Zwölffingerdarm",
+        "Blinddarm mit Wurmfortsatz",
+        "Grimmdarm",
+        "Mastdarm"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "In den Zwölffingerdarm münden die Gänge von Galle und Bauchspeicheldrüse. Er ist etwa 25 bis 30 cm lang."
+    },
+    {
+      "id": "core.bodymind.m241",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_digestion",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man die weitgehend unverdaulichen Pflanzenfasern in der Nahrung, die den Darm anregen?",
+      "options": [
+        "Spurenelemente",
+        "Fettsäuren",
+        "Aminosäuren",
+        "Ballaststoffe"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ballaststoffe stecken etwa in Vollkorn, Gemüse und Hülsenfrüchten. Sie sättigen gut."
+    },
+    {
+      "id": "core.bodymind.m242",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was bezeichnet der medizinische Begriff „Hypertonie“?",
+      "options": [
+        "Fieber",
+        "Bluthochdruck",
+        "Untergewicht",
+        "Unterzucker"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Hypertonie bleibt oft lange unbemerkt. Sie erhöht das Risiko für Herzinfarkt und Schlaganfall."
+    },
+    {
+      "id": "core.bodymind.m243",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_blood_heart",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was versteht man unter einer „Tachykardie“?",
+      "options": [
+        "einen zu schnellen Herzschlag",
+        "eine zu hohe Körpertemperatur",
+        "einen zu niedrigen Blutzucker",
+        "eine zu langsame Atmung"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bei Erwachsenen spricht man in Ruhe ab etwa 100 Schlägen pro Minute davon. Das Gegenteil heißt Bradykardie."
+    },
+    {
+      "id": "core.bodymind.m244",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Ein starker Mangel an welchem Vitamin führt bei Kindern zu Rachitis?",
+      "options": [
+        "Vitamin D",
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin K"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bei Rachitis werden die Knochen nicht richtig mineralisiert. Babys bekommen deshalb vorbeugend Vitamin D."
+    },
+    {
+      "id": "core.bodymind.m245",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_skin_hair",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die nicht ansteckende Hautkrankheit mit geröteten, silbrig schuppenden Stellen?",
+      "options": [
+        "Krätze",
+        "Gürtelrose",
+        "Schuppenflechte",
+        "Fußpilz"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bei der Schuppenflechte (Psoriasis) erneuert sich die Haut viel zu schnell. Das Immunsystem ist daran beteiligt."
+    },
+    {
+      "id": "core.bodymind.m246",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_skin_hair",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Drüsen der Haut sorgen dafür, dass Haut und Haare gefettet werden?",
+      "options": [
+        "Speicheldrüsen",
+        "Schweißdrüsen",
+        "Talgdrüsen",
+        "Tränendrüsen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Talg hält Haut und Haare geschmeidig. Verstopfte Talgdrüsen spielen bei Akne eine Rolle."
+    },
+    {
+      "id": "core.bodymind.m247",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_sleep",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Licht welcher Farbe hemmt am Abend die Bildung des Schlafhormons am stärksten?",
+      "options": [
+        "Orange",
+        "Gelb",
+        "Rot",
+        "Blau"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Blaues Licht signalisiert der inneren Uhr „Tag“. Manche Bildschirme bieten deshalb einen Nachtmodus."
+    },
+    {
+      "id": "core.bodymind.m248",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_curious",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Warum kann ein Bein nach langem Sitzen in ungünstiger Haltung „einschlafen“?",
+      "options": [
+        "Das Blut wird im Bein zu dick",
+        "Nerven und Gefäße werden abgedrückt",
+        "Die Knochen kühlen stark aus",
+        "Die Muskeln verbrauchen ihre Fettreserven"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Durch den Druck leiten die Nerven Signale gestört weiter. Löst sich der Druck, kribbelt es kurz."
+    },
+    {
+      "id": "core.bodymind.m249",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_organs",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ist bei einer „Appendizitis“ entzündet?",
+      "options": [
+        "die Magenschleimhaut",
+        "der Wurmfortsatz",
+        "die Bauchspeicheldrüse",
+        "das Bauchfell"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Umgangssprachlich heißt das Blinddarmentzündung. Entzündet ist aber nur der Anhang des Blinddarms."
+    },
+    {
+      "id": "core.bodymind.m250",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_classics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Lernform, bei der Verhalten durch Belohnung oder Bestrafung häufiger oder seltener wird?",
+      "options": [
+        "operante Konditionierung",
+        "klassische Konditionierung",
+        "Habituation",
+        "Prägung"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die operante Konditionierung wurde besonders von B. F. Skinner erforscht. Belohntes Verhalten tritt häufiger auf."
+    },
+    {
+      "id": "core.bodymind.m251",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_classics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt Sigmund Freud die Instanz der Psyche, aus der die Triebe kommen?",
+      "options": [
+        "das Selbst",
+        "das Es",
+        "das Über-Ich",
+        "das Ich"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Freud unterschied Es, Ich und Über-Ich. Das Über-Ich steht für verinnerlichte Regeln und Gewissen."
+    },
+    {
+      "id": "core.bodymind.m252",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_classics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Jemandem rutscht beim Reden ungewollt heraus, was er wirklich denkt. Nach wem ist so ein Versprecher benannt?",
+      "options": [
+        "Sigmund Freud",
+        "Iwan Pawlow",
+        "Carl Gustav Jung",
+        "Jean Piaget"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Freud sah in solchen Fehlleistungen unbewusste Gedanken am Werk. Heute erklärt man viele Versprecher rein sprachlich."
+    },
+    {
+      "id": "core.bodymind.m253",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Angst vor Situationen wie weiten Plätzen oder Menschenmengen, aus denen man schwer entkommt?",
+      "options": [
+        "Klaustrophobie",
+        "Aviophobie",
+        "Agoraphobie",
+        "Akrophobie"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "In der Fachsprache heißt die Agoraphobie auch Platzangst, im Alltag meint man damit aber meist die Angst in engen Räumen. „Agora“ nannten die Griechen den Marktplatz."
+    },
+    {
+      "id": "core.bodymind.m254",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man die Therapie, bei der man sich angeleitet genau den angstauslösenden Situationen stellt?",
+      "options": [
+        "Kneipp-Therapie",
+        "Entspannende Hypnosetherapie",
+        "Expositionstherapie",
+        "Elektrotherapie"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Expositions- oder Konfrontationstherapie ist Teil der Verhaltenstherapie. Sie hilft bei Phobien oft sehr gut."
+    },
+    {
+      "id": "core.bodymind.m255",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_brain",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Fachperson hat Medizin studiert und behandelt psychische Erkrankungen auch mit Medikamenten?",
+      "options": [
+        "Psychiaterin",
+        "Sprachtherapeutin",
+        "Pädagogin",
+        "Psychologin"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Psychiatrie ist ein Fachgebiet der Medizin. Psychologie ist dagegen ein eigenes Studienfach."
+    },
+    {
+      "id": "core.bodymind.m256",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_brain",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welchem Hirnlappen liegt das primäre Sehzentrum?",
+      "options": [
+        "Scheitellappen",
+        "Seitlicher Schläfenlappen",
+        "Stirnlappen",
+        "Hinterhauptslappen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Das Sehzentrum liegt ganz hinten im Kopf. Deshalb kann ein Schlag dorthin „Sternchen“ auslösen."
+    },
+    {
+      "id": "core.bodymind.m257",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_brain",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Teil des Gehirns steuert lebenswichtige Funktionen wie Atmung und Kreislauf?",
+      "options": [
+        "Großhirnrinde",
+        "Balken",
+        "Hirnstamm",
+        "Hippocampus"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Hirnstamm verbindet das Gehirn mit dem Rückenmark. Dort sitzen auch wichtige Reflexzentren."
+    },
+    {
+      "id": "core.bodymind.m258",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_brain",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißen die körpereigenen Stoffe, die ähnlich wie Morphin Schmerzen dämpfen?",
+      "options": [
+        "Antikörper",
+        "Histamine",
+        "Endorphine",
+        "Enzyme"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Name ist aus „endogen“ und „Morphin“ zusammengesetzt. Sie werden etwa bei Stress oder Verletzungen ausgeschüttet."
+    },
+    {
+      "id": "core.bodymind.m259",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_brain",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißen Nervenzellen, die beim eigenen Handeln und auch beim bloßen Zusehen aktiv sind?",
+      "options": [
+        "Gliazellen",
+        "Motoneurone",
+        "Stäbchenzellen",
+        "Spiegelneurone"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Spiegelneurone wurden zuerst bei Affen entdeckt. Welche Rolle sie beim Menschen spielen, wird noch diskutiert."
+    },
+    {
+      "id": "core.bodymind.m260",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_brain",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Bei welcher Erkrankung kommt es zu Anfällen, weil Nervenzellen übermäßig und gleichzeitig feuern?",
+      "options": [
+        "Demenz",
+        "Epilepsie",
+        "Migräne",
+        "Narkolepsie"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Eine Epilepsie kann sehr unterschiedlich aussehen, nicht jeder Anfall führt zu Krämpfen. Medikamente helfen vielen Betroffenen."
+    },
+    {
+      "id": "core.bodymind.m261",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_biases",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man es, wenn allein die Erwartung von Nebenwirkungen tatsächlich Beschwerden auslöst?",
+      "options": [
+        "Lotus-Effekt",
+        "Nocebo-Effekt",
+        "Halo-Effekt",
+        "Rebound-Effekt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Nocebo-Effekt ist das negative Gegenstück zum Placebo-Effekt. Lateinisch „nocebo“ heißt „ich werde schaden“."
+    },
+    {
+      "id": "core.bodymind.m262",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_biases",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man den unangenehmen Spannungszustand, wenn das eigene Handeln den Überzeugungen widerspricht?",
+      "options": [
+        "soziale Phobie",
+        "emotionale Intelligenz",
+        "selektive Amnesie",
+        "kognitive Dissonanz"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Leon Festinger prägte den Begriff 1957. Oft passt man dann die Meinung an das Verhalten an."
+    },
+    {
+      "id": "core.bodymind.m263",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_biases",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Gute Note: „Ich bin klug.“ Schlechte Note: „Die Klausur war unfair.“ Wie heißt dieses Denkmuster?",
+      "options": [
+        "Versunkene-Kosten-Falle",
+        "sich selbst erfüllende Prophezeiung",
+        "Verfügbarkeitsheuristik",
+        "selbstwertdienliche Verzerrung"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Erfolge schreibt man sich selbst zu, Misserfolge den Umständen. Das schützt das Selbstwertgefühl."
+    },
+    {
+      "id": "core.bodymind.m264",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_social",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man selbstloses Handeln, das anderen nützt, ohne eine Gegenleistung zu erwarten?",
+      "options": [
+        "Opportunismus",
+        "Narzissmus",
+        "Altruismus",
+        "Egoismus"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Wort stammt vom lateinischen „alter“ (der andere). Der Philosoph Auguste Comte prägte den Begriff."
+    },
+    {
+      "id": "core.bodymind.m265",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_emotions",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man die seelische Widerstandskraft, mit der Menschen Krisen gut überstehen?",
+      "options": [
+        "Resilienz",
+        "Reaktanz",
+        "Toleranz",
+        "Abstinenz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Resilienz lässt sich in Teilen stärken. Stabile Beziehungen gelten als wichtiger Schutzfaktor."
+    },
+    {
+      "id": "core.bodymind.m266",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_classics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Die antike Lehre kennt vier Temperamente: Sanguiniker, Choleriker, Phlegmatiker und …?",
+      "options": [
+        "Hypochonder",
+        "Melancholiker",
+        "Romantiker",
+        "Fanatiker"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Lehre führte die Typen auf Körpersäfte zurück. Wissenschaftlich ist diese Erklärung überholt."
+    },
+    {
+      "id": "core.bodymind.m267",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_classics",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Richtung der Psychologie wollte nur beobachtbares Verhalten untersuchen, nicht das Innenleben?",
+      "options": [
+        "Gestaltpsychologie",
+        "Psychoanalyse",
+        "Humanistische Psychologie",
+        "Behaviorismus"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "John B. Watson rief den Behaviorismus 1913 programmatisch aus. Der Name kommt vom englischen „behavior“."
+    },
+    {
+      "id": "core.bodymind.m268",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_perception",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Das Ticken einer Uhr bemerkt man nach einer Weile nicht mehr. Wie nennt man diese Gewöhnung an Reize?",
+      "options": [
+        "Synästhesie",
+        "Habituation",
+        "Pareidolie",
+        "Sensibilisierung"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Bei der Habituation lässt die Reaktion auf gleichbleibende, unwichtige Reize nach. So bleibt Aufmerksamkeit für Neues frei."
+    },
+    {
+      "id": "core.bodymind.m269",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_perception",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man Reize, die unterhalb der bewussten Wahrnehmungsschwelle liegen?",
+      "options": [
+        "subtropisch",
+        "subliminal",
+        "subversiv",
+        "subkutan"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Wort kommt vom lateinischen „limen“ (Schwelle). Die angeblich große Macht solcher Werbung ist stark übertrieben worden."
+    },
+    {
+      "id": "core.bodymind.m270",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_development",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher britische Psychiater gilt als Begründer der Bindungstheorie?",
+      "options": [
+        "Jean Piaget",
+        "Erik Erikson",
+        "Carl Rogers",
+        "John Bowlby"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bowlby betonte die Bedeutung früher, verlässlicher Bezugspersonen. Mary Ainsworth baute seine Theorie mit aus."
+    },
+    {
+      "id": "core.bodymind.m271",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_memory",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Neu Gelerntes stört die Erinnerung an ähnlichen, älteren Stoff. Wie nennt die Psychologie das?",
+      "options": [
+        "Interferenz",
+        "Priming",
+        "Konsolidierung",
+        "Chunking"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Interferenz ist eine wichtige Ursache des Vergessens. Sie kann auch umgekehrt von Altem auf Neues wirken."
+    },
+    {
+      "id": "core.bodymind.m272",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_sleep_dreams",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wann sind die REM-Phasen einer normalen Nacht am längsten?",
+      "options": [
+        "gegen Morgen",
+        "direkt nach dem Einschlafen",
+        "in der ersten Stunde",
+        "kurz vor Mitternacht"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zu Beginn der Nacht überwiegt der Tiefschlaf. Die REM-Phasen werden zum Morgen hin länger."
+    },
+    {
+      "id": "core.bodymind.m273",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "mind_development",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt das rasche, kaum umkehrbare Lernen in einer frühen sensiblen Phase, etwa bei Küken?",
+      "options": [
+        "Reifung",
+        "Mutation",
+        "Prägung",
+        "Metamorphose"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bei der Prägung zählt ein enges Zeitfenster. Konrad Lorenz machte das Phänomen bekannt."
+    },
+    {
+      "id": "core.bodymind.h101",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "body_organs",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Hormon wird vor allem vom Fettgewebe gebildet und signalisiert dem Gehirn, wie voll die Energiespeicher sind?",
+      "options": [
+        "Leptin",
+        "Renin",
+        "Calcitonin",
+        "Gastrin"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Leptin dämpft den Appetit. Es wurde 1994 entdeckt, sein Name kommt vom griechischen Wort für „dünn“."
+    },
+    {
+      "id": "core.bodymind.h102",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "body_digestion",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welches Hormon, das vor allem der leere Magen ausschüttet, regt den Hunger an?",
+      "options": [
+        "Ghrelin",
+        "Oxytocin",
+        "Prolaktin",
+        "Sekretin"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ghrelin steigt vor Mahlzeiten an und fällt nach dem Essen. Es fördert auch die Ausschüttung von Wachstumshormon."
+    },
+    {
+      "id": "core.bodymind.h103",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_brain",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welche Hirnstruktur gilt als zentrale innere Uhr des Menschen?",
+      "options": [
+        "Schwarze Substanz im Mittelhirn",
+        "Suprachiasmatischer Kern",
+        "Olivenkern",
+        "Roter Kern"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der suprachiasmatische Kern liegt im Hypothalamus über der Sehnervenkreuzung. Er erhält Lichtsignale direkt von der Netzhaut."
+    },
+    {
+      "id": "core.bodymind.h104",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "body_organs",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Hirnnerv zieht vom Kopf bis in den Bauchraum und ist der wichtigste Nerv des Parasympathikus?",
+      "options": [
+        "Fazialisnerv",
+        "Hypoglossusnerv",
+        "Vagusnerv",
+        "Trigeminusnerv"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Vagus bremst unter anderem den Herzschlag und fördert die Verdauung. Sein Name bedeutet „der Umherschweifende“."
+    },
+    {
+      "id": "core.bodymind.h105",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "body_skeleton",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Handwurzelknochen bricht bei einem Sturz auf die ausgestreckte Hand am häufigsten?",
+      "options": [
+        "Erbsenbein",
+        "Mondbein",
+        "Kahnbein",
+        "Kopfbein"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ein Kahnbeinbruch wird leicht übersehen. Wegen der spärlichen Durchblutung heilt er oft langsam."
+    },
+    {
+      "id": "core.bodymind.h106",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_brain",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wo wird der größte Teil des Hirnwassers (Liquor) gebildet?",
+      "options": [
+        "In der Großhirnrinde",
+        "In den Lymphknoten",
+        "In der Hirnanhangdrüse",
+        "In den Hirnkammern"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Spezielle Adergeflechte in den Hirnkammern bilden den Liquor. Das Gehirn schwimmt darin und ist so vor Stößen geschützt."
+    },
+    {
+      "id": "core.bodymind.h107",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "body_organs",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie heißen die ortsfesten Fresszellen der Leber?",
+      "options": [
+        "Schwann-Zellen",
+        "Langerhans-Zellen",
+        "Leydig-Zellen",
+        "Kupffer-Zellen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Kupffer-Zellen kleiden die kleinen Blutgefäße der Leber aus. Sie fangen Bakterien und gealterte Blutzellen ab."
+    },
+    {
+      "id": "core.bodymind.h108",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "body_senses",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "An welcher Stelle der Hörschnecke werden vor allem die tiefsten Töne wahrgenommen?",
+      "options": [
+        "Am ovalen Fenster",
+        "An der Spitze",
+        "Am Trommelfell",
+        "In den Bogengängen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Hohe Töne regen die Schnecke nahe dem Eingang an, tiefe nahe der Spitze. Georg von Békésy erhielt für die Erforschung dieser Wanderwellen den Nobelpreis."
+    },
+    {
+      "id": "core.bodymind.h109",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_memory",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Unerledigte oder unterbrochene Aufgaben bleiben oft besser im Gedächtnis als abgeschlossene. Nach wem ist dieser Effekt benannt?",
+      "options": [
+        "Mary Whiton Calkins",
+        "Melanie Klein",
+        "Bljuma Zeigarnik",
+        "Anna Freud"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Zeigarnik-Effekt wurde in den 1920er-Jahren in Berlin untersucht. Spätere Studien fanden ihn allerdings nicht immer."
+    },
+    {
+      "id": "core.bodymind.h110",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_memory",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In einer Wortliste steht ein einziges Wort in auffälliger Farbe und wird besser behalten. Wie heißt dieser Effekt?",
+      "options": [
+        "Flynn-Effekt",
+        "Von-Restorff-Effekt",
+        "Rosenthal-Effekt",
+        "Ringelmann-Effekt"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Was aus der Reihe fällt, bleibt besser haften. Hedwig von Restorff beschrieb das 1933."
+    },
+    {
+      "id": "core.bodymind.h111",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_perception",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Beim Capgras-Syndrom ist jemand überzeugt, dass …?",
+      "options": [
+        "Fremde verkleidete Bekannte sind",
+        "ein eigenes Bein in Wahrheit jemand anderem gehört",
+        "Angehörige durch Doppelgänger ersetzt wurden",
+        "man selbst gar nicht mehr am Leben ist"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Betroffene erkennen das Gesicht, halten die Person aber für eine Kopie. Das Syndrom ist nach dem französischen Psychiater Joseph Capgras benannt."
+    },
+    {
+      "id": "core.bodymind.h112",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_perception",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Geistig klare Menschen mit stark eingeschränktem Sehvermögen sehen plötzlich lebhafte Figuren oder Muster. Wie heißt dieses Syndrom?",
+      "options": [
+        "Charles-Bonnet-Syndrom",
+        "Korsakow-Syndrom",
+        "Asperger-Syndrom",
+        "Gilles-de-la-Tourette-Syndrom"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Betroffenen wissen meist, dass die Bilder nicht echt sind. Charles Bonnet beschrieb das Phänomen im 18. Jahrhundert bei seinem Großvater."
+    },
+    {
+      "id": "core.bodymind.h113",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_perception",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "In der Dämmerung wirken rote Blüten viel dunkler als blaue, obwohl sie bei Tag ähnlich hell erschienen. Wie heißt das?",
+      "options": [
+        "Purkinje-Effekt",
+        "Doppler-Effekt",
+        "Zeeman-Effekt",
+        "McCollough-Effekt"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Bei wenig Licht übernehmen die Stäbchen, die für Rot kaum empfindlich sind. Benannt ist der Effekt nach dem Physiologen Purkinje."
+    },
+    {
+      "id": "core.bodymind.h114",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_perception",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Starrt man lange auf einen Punkt, können blasse Flecken am Rand des Blickfelds verschwinden. Wie heißt das?",
+      "options": [
+        "Pulfrich-Effekt",
+        "Troxler-Effekt",
+        "Phi-Phänomen",
+        "Ponzo-Täuschung"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Unveränderte Reize blendet das Sehsystem nach und nach aus. Der Arzt Ignaz Troxler beschrieb den Effekt 1804."
+    },
+    {
+      "id": "core.bodymind.h115",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_social",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer jemandem einen Gefallen getan hat, mag diese Person danach oft lieber. Nach wem ist dieser Effekt benannt?",
+      "options": [
+        "Thomas Jefferson",
+        "Abraham Lincoln",
+        "George Washington",
+        "Benjamin Franklin"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Franklin schilderte, wie er sich von einem Gegner ein seltenes Buch lieh und ihn so für sich gewann. Erklärt wird der Effekt oft mit kognitiver Dissonanz."
+    },
+    {
+      "id": "core.bodymind.h116",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_classics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Kindern, die gern malten, wurde 1973 in einer Studie vorab eine Auszeichnung dafür versprochen. Was zeigte sich später?",
+      "options": [
+        "Sie malten in der Freizeit weniger",
+        "Sie malten in der Freizeit viel mehr",
+        "Sie wollten nur noch gemeinsam malen",
+        "Sie zeichneten deutlich sorgfältiger"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Eine erwartete Belohnung kann die Freude an der Sache selbst schmälern. Man spricht vom Korrumpierungseffekt."
+    },
+    {
+      "id": "core.bodymind.h117",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_social",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wie wirkte in Elliot Aronsons Versuch von 1966 eine sehr kompetente Person, nachdem sie Kaffee verschüttet hatte?",
+      "options": [
+        "sympathischer",
+        "unehrlich",
+        "völlig unfähig",
+        "unverändert"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Kleine Patzer können fähige Menschen nahbarer machen. Bei durchschnittlich wirkenden Personen zeigte sich das nicht."
+    },
+    {
+      "id": "core.bodymind.h118",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_brain",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Manche Menschen mit geschädigter Sehrinde verneinen, etwas zu sehen, zeigen aber überzufällig oft richtig auf Objekte. Wie heißt das?",
+      "options": [
+        "Blindsehen",
+        "Nachtblindheit",
+        "Farbenblindheit",
+        "Tunnelblick"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Beim Blindsehen verarbeiten andere Hirnbahnen visuelle Signale ohne bewusstes Erleben. Erforscht hat das unter anderem Lawrence Weiskrantz."
+    },
+    {
+      "id": "core.bodymind.h119",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_classics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Auf welcher Insel erforschte Wolfgang Köhler, wie Schimpansen Kisten stapeln, um an Bananen zu kommen?",
+      "options": [
+        "Sansibar",
+        "Sumatra",
+        "Teneriffa",
+        "Madagaskar"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Köhler leitete dort ab 1913 eine Forschungsstation. Er deutete die plötzlichen Lösungen als Lernen durch Einsicht."
+    },
+    {
+      "id": "core.bodymind.h120",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_classics",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Ratten liefen ohne Belohnung durch ein Labyrinth und fanden später rasch zum Futter. Welcher Forscher schloss daraus auf „kognitive Landkarten“?",
+      "options": [
+        "Edward Thorndike",
+        "Edward Tolman",
+        "John B. Watson",
+        "Clark Hull"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Ratten hatten offenbar nebenbei gelernt, ohne es sofort zu zeigen. Das nennt man latentes Lernen."
+    },
+    {
+      "id": "core.bodymind.h121",
+      "difficulty": "hard",
+      "category": "bodymind",
+      "subcategory": "mind_biases",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "„Wem Schlimmes passiert, der wird es schon verdient haben.“ Welche von Melvin Lerner erforschte Annahme steckt dahinter?",
+      "options": [
+        "Illusion der Transparenz",
+        "Effekt des falschen Konsenses",
+        "Glaube an die eigene Unsterblichkeit",
+        "Glaube an eine gerechte Welt"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Glaube an eine gerechte Welt gibt ein Gefühl von Sicherheit. Er kann aber dazu führen, Opfern die Schuld zu geben."
+    },
+    {
+      "id": "core.bodymind.m274",
+      "difficulty": "medium",
+      "category": "bodymind",
+      "subcategory": "body_health",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche ärztliche Fachrichtung ist für Hautkrankheiten zuständig?",
+      "options": [
+        "Orthopädie",
+        "Dermatologie",
+        "Urologie",
+        "Neurologie"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Wort kommt vom griechischen „derma“ für Haut. In Deutschland gehören auch Geschlechtskrankheiten zu dem Fach."
     }
   ]
 }

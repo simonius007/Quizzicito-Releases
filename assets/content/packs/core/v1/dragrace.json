@@ -53,7 +53,7 @@
       "options": [
         "Die zwei schwächsten Queens playbacken um den Verbleib",
         "Alle Queens singen live im Chor",
-        "Die Siegerin der Woche wählt einen Song aus",
+        "Die Siegerin der Woche wählt den Song für ihr Solo im Finale",
         "Die Jury singt für die Kandidatinnen"
       ],
       "answer": {
@@ -68,17 +68,17 @@
       "subcategory": "catchphrases",
       "type": "single_choice",
       "timeLimitSec": 20,
-      "prompt": "Wie endet RuPauls Startsatz „Gentlemen, start your engines, and may the best …“?",
+      "prompt": "Wie endete RuPauls Startsatz in den ersten zwölf Staffeln: „Gentlemen, start your engines, and may the best …“?",
       "options": [
-        "„… queen win!“",
-        "„… drag win!“",
+        "„… racer win!“",
+        "„… star win!“",
         "„… girl win!“",
         "„… woman win!“"
       ],
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "„… and may the best woman win!“ – der Satz spielt wie der Showtitel auf Autorennen an."
+      "explanation": "„… and may the best woman win!“ – seit Staffel 13 heißt es „… best drag queen win!“. Der Satz spielt wie der Showtitel auf Autorennen an."
     },
     {
       "id": "core.dragrace.e05",
@@ -90,7 +90,7 @@
       "prompt": "Was fragt RuPaul am Ende jeder Folge nach „If you can't love yourself, how in the hell you gonna love somebody else?“",
       "options": [
         "„Can I get an amen?“",
-        "„Are you ready?“",
+        "„Can you feel the love?“",
         "„Who's the queen?“",
         "„Shall we dance?“"
       ],
@@ -110,7 +110,7 @@
       "options": [
         "Snatch Game",
         "Reading Challenge",
-        "Ball Challenge",
+        "Makeover Challenge",
         "Rusical"
       ],
       "answer": {
@@ -128,7 +128,7 @@
       "prompt": "Was müssen die Queens im „Snatch Game“ tun?",
       "options": [
         "Ein Kleid aus Fundstücken nähen",
-        "Einen Song selbst schreiben",
+        "Einen eigenen Song schreiben und live vortragen",
         "Prominente als Comedy-Figur imitieren",
         "Eine Choreografie auswendig lernen"
       ],
@@ -244,7 +244,7 @@
         "Michelle Visage",
         "Merle Ginsberg",
         "Lady Gaga",
-        "Courtney Act"
+        "Jennifer Coolidge"
       ],
       "answer": {
         "correctIndex": 0
@@ -374,8 +374,8 @@
       "timeLimitSec": 20,
       "prompt": "Was ist ein „Death Drop“?",
       "options": [
-        "Ein spektakulärer Fall rückwärts auf den Boden, ein Bein angewinkelt",
-        "Das Ausscheiden in der ersten Folge",
+        "Ein dramatischer Fall rückwärts auf den Boden",
+        "Das Ausscheiden gleich in der allerersten Folge",
         "Ein plötzlicher Perückenwechsel",
         "Ein besonders tiefer Ausschnitt"
       ],
@@ -434,7 +434,7 @@
         "„Halleloo!“",
         "„Purse first!“",
         "„Hello, hello, hello!“",
-        "„Hieeee!“"
+        "„Miss Vanjie … Miss Vanjie!“"
       ],
       "answer": {
         "correctIndex": 2
@@ -508,8 +508,8 @@
       "prompt": "Was bedeutet „Reading“ in der Drag-Sprache?",
       "options": [
         "Laut aus einem Buch vorlesen",
-        "Eine Choreografie analysieren",
-        "Jemanden mit witzigen Worten treffsicher auf die Schippe nehmen",
+        "Die Choreografie der Konkurrenz genau analysieren",
+        "Jemanden witzig und treffsicher verspotten",
         "Die Songtexte auswendig lernen"
       ],
       "answer": {
@@ -581,7 +581,7 @@
         "Kim Chi",
         "Bob the Drag Queen",
         "Naomi Smalls",
-        "Chi Chi DeVayne"
+        "Cynthia Lee Fontaine"
       ],
       "answer": {
         "correctIndex": 1
@@ -597,7 +597,7 @@
       "timeLimitSec": 20,
       "prompt": "Durch welche Makeover-Show wurde Juror Carson Kressley bekannt?",
       "options": [
-        "Project Runway",
+        "Extreme Makeover: Weight Loss Edition",
         "Germany's Next Topmodel",
         "Queer Eye for the Straight Guy",
         "America's Next Top Model"
@@ -655,8 +655,8 @@
       "prompt": "In „All Stars“ tritt die beste Queen der Woche teils gegen eine „Lip Sync Assassin“ an. Wer ist das?",
       "options": [
         "Ein Jurymitglied in Drag",
-        "Die Queen mit den meisten Fan-Stimmen",
-        "Eine bekannte frühere Kandidatin, die nicht im Wettbewerb steht",
+        "Die Queen mit den meisten Fan-Stimmen der vorigen Staffel",
+        "Eine frühere Kandidatin, die außer Konkurrenz antritt",
         "Ein Mitglied der Pit Crew"
       ],
       "answer": {
@@ -674,7 +674,7 @@
       "prompt": "Was ist ein „Reveal“ bei einem Lip Sync?",
       "options": [
         "Das Verkünden der Siegerin durch RuPaul",
-        "Ein überraschend enthülltes zweites Outfit unter dem ersten",
+        "Ein plötzlich enthüllter zweiter Look",
         "Das Abnehmen der Perücke am Ende der Folge",
         "Die Bekanntgabe des Songs"
       ],
@@ -996,7 +996,7 @@
       "timeLimitSec": 25,
       "prompt": "Was war das Besondere an „All Stars 7“ (2022)?",
       "options": [
-        "Nur Queens aus Kanada traten an",
+        "Nur Queens aus Kanada und Großbritannien traten an",
         "Es gab keine Jury",
         "Es traten ausschließlich frühere Siegerinnen an",
         "Die Show lief live"
@@ -1265,7 +1265,7 @@
         "„Your Song“",
         "„I'm Still Standing“",
         "„Don't Go Breaking My Heart“",
-        "„Rocket Man“"
+        "„Sorry Seems to Be the Hardest Word“"
       ],
       "answer": {
         "correctIndex": 2
@@ -1300,7 +1300,7 @@
       "timeLimitSec": 25,
       "prompt": "In welcher Emmy-Kategorie hat RuPaul mehrfach gewonnen?",
       "options": [
-        "Bester Hauptdarsteller in einer Comedyserie",
+        "Bester Nebendarsteller in einer Comedy- oder Musicalserie",
         "Beste Moderation einer Reality- oder Wettbewerbsshow",
         "Beste Filmmusik",
         "Bestes Drehbuch"
@@ -1472,7 +1472,7 @@
       "prompt": "Was ist ein „Lip Sync Lalaparuza Smackdown“?",
       "options": [
         "Ein Lip Sync, bei dem die Jury mitmacht",
-        "Ein Lip-Sync-Turnier, in dem Queens Runde für Runde paarweise gegeneinander antreten",
+        "Ein Turnier mit mehreren Lip-Sync-Duellen",
         "Ein Lip Sync ohne Musik",
         "Ein Lip Sync, bei dem das Publikum den Song wählt"
       ],
@@ -1559,17 +1559,17 @@
       "subcategory": "iconic_moments",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Welche Queen verabschiedete sich in der ersten Folge von Staffel 10 mit dem Kultsatz „Miss Vanjie … Miss Vanjie … Miss … Vanjie“?",
+      "prompt": "Womit verabschiedete sich Vanessa Mateo in der ersten Folge von Staffel 10 und wurde damit zum Meme?",
       "options": [
-        "Kalorie Karbdashian Williams",
-        "Vanessa Vanjie Mateo",
-        "Dusty Ray Bottoms",
-        "Mayhem Miller"
+        "Mit einem Spagat vor der Jury",
+        "Mit dreimal „Miss Vanjie“",
+        "Mit einem Wurf ihrer Perücke",
+        "Mit einem Lied für RuPaul"
       ],
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Der rückwärts gesprochene Abgang ging viral. In Staffel 11 kehrte Vanessa Vanjie Mateo zurück."
+      "explanation": "Vanessa Vanjie Mateo ging dabei rückwärts von der Bühne. In Staffel 11 kehrte sie zurück."
     },
     {
       "id": "core.dragrace.h05",
@@ -1846,7 +1846,7 @@
       "timeLimitSec": 30,
       "prompt": "Wer gewann 2024 „All Stars 9“, in der die Queens für wohltätige Zwecke antraten?",
       "options": [
-        "Plastique Tiara",
+        "Victoria „Porkchop“ Parker",
         "Roxxxy Andrews",
         "Vanessa Vanjie Mateo",
         "Angeria Paris VanMicheals"
@@ -1873,7 +1873,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Blu Hydrangea aus Nordirland siegte. Mo Heart gewann dann 2024 die zweite Staffel."
+      "explanation": "Blu Hydrangea aus Nordirland siegte. Die zweite Staffel gewann 2024 Tia Kofi."
     },
     {
       "id": "core.dragrace.h21",
@@ -2055,7 +2055,7 @@
       "timeLimitSec": 30,
       "prompt": "Welche Ballerina war die erste Kanadierin in der US-Hauptstaffel und wurde später Jurorin bei „Canada's Drag Race“?",
       "options": [
-        "Priyanka",
+        "Jaida Essence Hall",
         "Jimbo",
         "Brooke Lynn Hytes",
         "Lady Camden"
@@ -2143,7 +2143,7 @@
         "Bottom Lounge",
         "Sashay Suite",
         "Shantay Salon",
-        "Porkchop Parlor"
+        "Porkchop Loading Dock"
       ],
       "answer": {
         "correctIndex": 3
@@ -2257,7 +2257,7 @@
         "Sie sind leibliche Geschwister",
         "Sie gehören zur selben Drag-Familie",
         "Die Produktion vergibt die Namen",
-        "Sie kommen aus derselben Stadt"
+        "Sie stammen alle aus derselben Kleinstadt"
       ],
       "answer": {
         "correctIndex": 1
@@ -2294,7 +2294,7 @@
       "options": [
         "Ein schneller Kostümwechsel",
         "Ein kreischender Jubelschrei",
-        "Ein spezieller Schminkpinsel",
+        "Ein spezieller Pinsel zum Verblenden von Lidschatten",
         "Ein lockeres Treffen zum Plaudern und Tratschen"
       ],
       "answer": {
@@ -2314,7 +2314,7 @@
         "Ihr Make-up ist perfekt geschminkt",
         "Sie ist erschöpft",
         "Sie hat sich verletzt",
-        "Sie hat sich abgeschminkt"
+        "Sie hat sich bereits komplett abgeschminkt"
       ],
       "answer": {
         "correctIndex": 0
@@ -2349,7 +2349,7 @@
       "timeLimitSec": 20,
       "prompt": "Was bedeutet „I'm gagging!“ im Drag-Slang?",
       "options": [
-        "Mir ist schlecht",
+        "Mir ist von der Hitze im Studio richtig schlecht",
         "Ich muss gleich lachen",
         "Ich bin völlig hingerissen und sprachlos",
         "Ich habe Lampenfieber"
@@ -2370,7 +2370,7 @@
       "options": [
         "Er macht sich lächerlich",
         "Er gibt eine Party aus",
-        "Er verliert einen Wettbewerb",
+        "Er verliert knapp einen Wettbewerb",
         "Er erzählt den neuesten Klatsch"
       ],
       "answer": {
@@ -2387,9 +2387,9 @@
       "timeLimitSec": 20,
       "prompt": "Was bedeutet es, wenn man etwas „clockt“ (to clock)?",
       "options": [
-        "Man bemerkt etwas, das eigentlich verborgen bleiben sollte",
+        "Man bemerkt etwas, das verborgen bleiben sollte",
         "Man stoppt die Zeit",
-        "Man lobt jemanden überschwänglich",
+        "Man lobt jemanden vor allen anderen überschwänglich",
         "Man schickt jemanden nach Hause"
       ],
       "answer": {
@@ -2409,7 +2409,7 @@
         "Als Kritik: Es ist geschmacklos",
         "Als großes Kompliment: Es ist umwerfend",
         "Es ist zu warm für die Bühne",
-        "Es wurde schon einmal getragen"
+        "Es wurde in der Show schon einmal getragen"
       ],
       "answer": {
         "correctIndex": 1
@@ -2426,7 +2426,7 @@
       "prompt": "Was ist eine „Pageant Queen“?",
       "options": [
         "Eine Queen, die nur Comedy macht",
-        "Eine Queen, die nur online auftritt",
+        "Eine Queen, die ausschließlich in Online-Videos auftritt",
         "Eine Queen aus der Welt der Drag-Schönheitswettbewerbe",
         "Die Siegerin einer Drag-Race-Staffel"
       ],
@@ -2483,9 +2483,9 @@
       "prompt": "Was ist eine „Lace Front“?",
       "options": [
         "Ein Korsett mit Spitzenbesatz",
-        "Eine Perücke mit feinem Spitzenansatz für einen natürlichen Haaransatz",
+        "Eine Perücke mit feinem Spitzenansatz",
         "Ein Kleid mit Schleppe",
-        "Ein Paar besonders hoher Stiefel"
+        "Ein Paar Overknee-Stiefel mit Spitzenbesatz"
       ],
       "answer": {
         "correctIndex": 1
@@ -2522,7 +2522,7 @@
       "options": [
         "Damit sie nicht ausfallen",
         "Damit falsche Wimpern besser halten",
-        "Damit sie im Scheinwerferlicht glänzen",
+        "Damit sie im Scheinwerferlicht geheimnisvoll schimmern",
         "Um sie flach zu verdecken und höher neu aufzumalen"
       ],
       "answer": {
@@ -2542,7 +2542,7 @@
         "Er hat es grandios gemeistert",
         "Er hat es ruiniert",
         "Er hat es verschlafen",
-        "Er hat es abgeschrieben"
+        "Er hat es von jemand anderem abgekupfert"
       ],
       "answer": {
         "correctIndex": 0
@@ -2637,7 +2637,7 @@
         "Die Siegerin der Woche",
         "Das Thema, zu dem die Looks passen müssen",
         "Der Song für den Lip Sync",
-        "Die Höhe des Preisgelds"
+        "Die Höhe des Preisgelds für die Wochensiegerin"
       ],
       "answer": {
         "correctIndex": 1
@@ -2693,7 +2693,7 @@
       "options": [
         "Für ihren verschwommenen Weichzeichner-Look",
         "Weil sie nur in Schwarz-Weiß lief",
-        "Weil RuPaul nicht moderierte",
+        "Weil RuPaul sie noch gar nicht selbst moderierte",
         "Weil sie nur drei Folgen hatte"
       ],
       "answer": {
@@ -2731,8 +2731,8 @@
       "options": [
         "Mit einem Partner einen Walzer tanzen",
         "Auf einem Ball als Kellnerin arbeiten",
-        "Mehrere Looks zu vorgegebenen Kategorien zeigen, einen davon selbst genäht",
-        "Einen Ball für die Jury organisieren"
+        "Mehrere Looks nach Vorgabe zeigen, einen selbst genäht",
+        "Einen festlichen Ball für Jury und Gäste selbst organisieren"
       ],
       "answer": {
         "correctIndex": 2
@@ -2749,9 +2749,9 @@
       "prompt": "Was ist ein „Rusical“?",
       "options": [
         "Eine Doku über RuPauls Leben",
-        "Ein Duett mit RuPaul",
+        "Ein Duett einer Queen mit RuPaul im Staffelfinale",
         "Ein Talentwettbewerb für Musikinstrumente",
-        "Eine Musical-Challenge, bei der die Queens singen und tanzen"
+        "Eine Musical-Challenge mit Gesang und Tanz"
       ],
       "answer": {
         "correctIndex": 3
@@ -2845,7 +2845,7 @@
       "options": [
         "Mit Handpuppen, die die Konkurrentinnen darstellen",
         "Mit Marionetten von RuPaul",
-        "Mit Pappaufstellern der Jury",
+        "Mit lebensgroßen Pappaufstellern aller Jurymitglieder",
         "Mit Barbie-Puppen in Mini-Outfits"
       ],
       "answer": {
@@ -2921,7 +2921,7 @@
       "options": [
         "Ihr erster Spruch beim Betreten des Werk Rooms",
         "Ihre Reihenfolge beim Laufsteg",
-        "Ihr Abschiedssatz auf dem Spiegel",
+        "Ihr Abschiedsspruch auf dem Spiegel nach dem Ausscheiden",
         "Ihr Bewerbungsvideo"
       ],
       "answer": {
@@ -2960,7 +2960,7 @@
         "„Queen of the Universe“",
         "„Miss Drag America“",
         "„America's Next Drag Superstar“",
-        "„America's Drag Icon“"
+        "„America's Most Fabulous Drag Queen“"
       ],
       "answer": {
         "correctIndex": 2
@@ -2974,7 +2974,7 @@
       "subcategory": "show_elements",
       "type": "single_choice",
       "timeLimitSec": 20,
-      "prompt": "Wie hoch war das Preisgeld der Siegerin über viele Staffeln hinweg, etwa von Staffel 4 bis 14?",
+      "prompt": "Wie hoch war das Preisgeld der Siegerin über viele Staffeln hinweg, etwa von Staffel 4 bis 13?",
       "options": [
         "10.000 US-Dollar",
         "50.000 US-Dollar",
@@ -2984,7 +2984,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "In Staffel 1 gab es noch 20.000 US-Dollar. Ab Staffel 15 wurde das Preisgeld auf 200.000 US-Dollar verdoppelt (Stand: 2025)."
+      "explanation": "In Staffel 1 gab es noch 20.000 US-Dollar. Staffel 14 brachte 150.000, Staffel 15 dann 200.000 US-Dollar."
     },
     {
       "id": "core.dragrace.e81",
@@ -3017,7 +3017,7 @@
         "„The time is now, ladies.“",
         "„Two queens stand before me.“",
         "„Let the music play.“",
-        "„Ladies, prepare to battle.“"
+        "„Ladies, get ready for the battle.“"
       ],
       "answer": {
         "correctIndex": 1
@@ -3226,12 +3226,12 @@
         "Violet Chachki",
         "Ginger Minj",
         "Pearl",
-        "Katya"
+        "Kennedy Davenport"
       ],
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Violet Chachki fiel durch extrem geschnürte Taillen auf. Sie wurde 2018 sogar zur Met Gala eingeladen."
+      "explanation": "Violet Chachki fiel durch extrem geschnürte Taillen auf. 2019 war sie sogar Gast der Met Gala."
     },
     {
       "id": "core.dragrace.e94",
@@ -3335,7 +3335,7 @@
       "subcategory": "international",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "In welchem Land startete 2018 der erste offizielle internationale Ableger der „Drag Race“-Reihe?",
+      "prompt": "In welchem dieser Länder startete 2018 ein eigener Ableger von „Drag Race“?",
       "options": [
         "Thailand",
         "Großbritannien",
@@ -3345,7 +3345,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "„Drag Race Thailand“ wurde von Art Arya und Pangina Heals moderiert. Der britische Ableger folgte erst 2019."
+      "explanation": "„Drag Race Thailand“ wurde von Art Arya und Pangina Heals moderiert. Der britische Ableger folgte 2019."
     },
     {
       "id": "core.dragrace.h41",
@@ -3905,7 +3905,7 @@
       "subcategory": "challenges",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Über welche Sängerin ging die „Unauthorized Rusical“ in Staffel 10?",
+      "prompt": "Über welche Sängerin ging das „Unauthorized Rusical“ in Staffel 10?",
       "options": [
         "Madonna",
         "Dolly Parton",
@@ -4217,9 +4217,9 @@
         "Jujubee"
       ],
       "answer": {
-        "correctIndex": 1
+        "correctIndex": 0
       },
-      "explanation": "Alyssa Edwards ist für ihre Wortschöpfungen und Gesten berühmt. Dieser Satz wurde zu einem ihrer Markenzeichen."
+      "explanation": "Latrice Royale nennt den Satz ihre „Five Gs“: Good God, Get a Grip, Girl. In Staffel 4 wurde sie Miss Congeniality."
     },
     {
       "id": "core.dragrace.m94",
@@ -4249,7 +4249,7 @@
       "timeLimitSec": 20,
       "prompt": "Was ist der „Runway“, der gegen Ende jeder Folge von „RuPaul's Drag Race“ gezeigt wird?",
       "options": [
-        "Der Laufsteg-Auftritt, bei dem die Queens einen Look zum Thema der Woche präsentieren",
+        "Der Laufsteg mit Looks zum Thema der Woche",
         "Das Gruppeninterview der Queens nach der Jurywertung",
         "Die Probe für den nächsten Lip Sync",
         "Der Moment, in dem RuPaul die nächste Aufgabe verkündet"
@@ -4269,7 +4269,7 @@
       "prompt": "Warum spielten im Theater zu Shakespeares Zeit Männer die Frauenrollen – eine oft genannte Wurzel der Drag-Kunst?",
       "options": [
         "Frauenrollen galten als zu schwierig für Schauspielerinnen",
-        "Frauen durften in England nicht öffentlich auf der Bühne auftreten",
+        "Frauen durften damals nicht auf die Bühne",
         "Männerstimmen trugen in den großen Theatern besser",
         "Die Kostüme waren für Frauen zu schwer"
       ],
@@ -4534,7 +4534,7 @@
       "timeLimitSec": 25,
       "prompt": "Was war in Staffel 14 die „Golden Chocolate Bar“?",
       "options": [
-        "Ein Gegenstand, der seine Besitzerin einmal vor dem Ausscheiden retten konnte",
+        "Ein Riegel, der einmal vor dem Rauswurf retten konnte",
         "Ein Bonus von 10.000 US-Dollar für die beste Queen der Woche",
         "Das Recht, den Song für den nächsten Lip Sync auszuwählen",
         "Eine Rückkehrkarte für eine ausgeschiedene Queen"
@@ -4580,7 +4580,7 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Pandora Nox aus Berlin wurde die erste deutsche Drag-Race-Siegerin. Moderiert wurde die Staffel von Barbie Breakout."
+      "explanation": "Pandora Nox aus Wien gewann als erste Cis-Frau eine Drag-Race-Staffel. Moderiert wurde die Staffel von Barbie Breakout."
     },
     {
       "id": "core.dragrace.m112",
@@ -4656,7 +4656,7 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Courtney Act wechselte im Haus zwischen Drag und Alltagslook und gewann die Staffel im Januar 2018."
+      "explanation": "Courtney Act wechselte im Haus zwischen Drag und Alltagslook und gewann die Staffel Anfang Februar 2018."
     },
     {
       "id": "core.dragrace.m116",
@@ -4732,7 +4732,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "RuPaul hatte in der Kinoparodie einen Gastauftritt als Vertrauenslehrerin Miss Cummings."
+      "explanation": "RuPaul hatte in der Kinoparodie einen Gastauftritt als Vertrauenslehrerin Mrs. Cummings."
     }
   ]
 }

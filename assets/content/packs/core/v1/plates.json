@@ -439,7 +439,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "E steht für „España“, also Spanien. Estland hat EST, Ägypten ET und Ecuador EC."
+      "explanation": "E steht für „España“, also Spanien. Estland hat EST, Ägypten EG und Ecuador EC."
     },
     {
       "id": "core.plates.e24",
@@ -624,12 +624,12 @@
         "Niederlande",
         "Neuseeland",
         "Norwegen",
-        "Nigeria"
+        "Namibia"
       ],
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "N steht für Norwegen („Norge“). Die Niederlande haben NL, Neuseeland NZ und Nigeria WAN."
+      "explanation": "N steht für Norwegen („Norge“). Die Niederlande haben NL, Neuseeland NZ und Namibia NAM."
     },
     {
       "id": "core.plates.e34",
@@ -705,7 +705,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "HGW steht für „Hansestadt Greifswald“ (heute Altkennzeichen im Kreis Vorpommern-Greifswald). Hagenow und Güstrow tragen LUP bzw. LRO, Wolgast VG."
+      "explanation": "HGW steht für „Hansestadt Greifswald“. Hagenow hat HGN, Güstrow GÜ und Wolgast WLG."
     },
     {
       "id": "core.plates.m04",
@@ -1085,7 +1085,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "EST steht für Estland („Eesti“). Äthiopien hat ETH, Ecuador EC und Ägypten ET."
+      "explanation": "EST steht für Estland („Eesti“). Äthiopien hat ETH, Ecuador EC und Eswatini SD."
     },
     {
       "id": "core.plates.m24",
@@ -1294,7 +1294,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "GAP ist der Landkreis Garmisch-Partenkirchen mit der Zugspitze. Orte wie Gappenheim oder Gars am Perlsee sind frei erfunden."
+      "explanation": "GAP ist der Landkreis Garmisch-Partenkirchen mit der Zugspitze. Gardelegen hat GA, Gaildorf gehört zu Schwäbisch Hall (SHA) und Gars am Inn zu Mühldorf (MÜ)."
     },
     {
       "id": "core.plates.h02",
@@ -1571,10 +1571,10 @@
       "timeLimitSec": 30,
       "prompt": "Welche Fahrzeuge erkennt man daran, dass ihr Kennzeichen statt mit einem Ortskürzel mit einer „0“ beginnt?",
       "options": [
-        "Polizeifahrzeug",
-        "Taxi",
+        "Fahrzeuge des Technischen Hilfswerks",
+        "Taxis",
         "Mietwagen",
-        "Fahrzeug einer diplomatischen Vertretung"
+        "Fahrzeuge von Botschaften"
       ],
       "answer": {
         "correctIndex": 3
@@ -1892,17 +1892,17 @@
       "subcategory": "intl_country",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Welches Land hat das internationale Kennzeichen „WAN“?",
+      "prompt": "Welches Land hat das internationale Kennzeichen „WAL“?",
       "options": [
         "Gambia",
-        "Nigeria",
+        "Äquatorialguinea",
         "Sierra Leone",
         "Ghana"
       ],
       "answer": {
-        "correctIndex": 1
+        "correctIndex": 2
       },
-      "explanation": "WAN steht für „West Africa Nigeria“ – ein Überbleibsel der britischen Kolonialzeit, wie WAG (Gambia) und WAL (Sierra Leone)."
+      "explanation": "WAL steht für „West Africa Leone“ – ein Überbleibsel der britischen Kolonialzeit, wie WAG für Gambia."
     },
     {
       "id": "core.plates.e35",
@@ -2219,7 +2219,7 @@
       "options": [
         "Die HU-Plakette",
         "Die Umweltplakette",
-        "Die Stempelplakette der Zulassungsstelle",
+        "Die Stempelplakette",
         "Die Versicherungsplakette"
       ],
       "answer": {
@@ -2282,7 +2282,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "OS steht für Osnabrück. Oldenburg hat OL, Osterode OHA und Oschatz gehört zum Kreis Nordsachsen (TO)."
+      "explanation": "OS steht für Osnabrück. Oldenburg hat OL, Osterode OHA und Oschatz gehört zum Kreis Nordsachsen (TDO)."
     },
     {
       "id": "core.plates.m37",
@@ -2561,8 +2561,8 @@
       "options": [
         "Der Bundeswehr",
         "Dem Land Baden-Württemberg",
-        "Der Wasserstraßen- und Schifffahrtsverwaltung des Bundes",
-        "Dem Bundeswirtschaftsministerium"
+        "Der Wasserstraßenverwaltung des Bundes",
+        "Dem Bundesministerium für Wirtschaft und Energie"
       ],
       "answer": {
         "correctIndex": 2
@@ -2657,7 +2657,7 @@
         "Saalfeld-Rudolstadt",
         "Schleswig",
         "Selfkant",
-        "Schlüchtern"
+        "Schmalkalden-Meiningen"
       ],
       "answer": {
         "correctIndex": 0
@@ -2814,7 +2814,7 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Q steht für Katar („Qatar“). Kuwait hat KWT, Kasachstan KZ und Kirgisistan KS."
+      "explanation": "Q steht für Katar („Qatar“). Kuwait hat KWT, Kasachstan KZ und Kirgisistan KG."
     },
     {
       "id": "core.plates.h48",
@@ -2823,7 +2823,7 @@
       "subcategory": "de_rules",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Wie viele Zeichen (Buchstaben und Ziffern) darf ein deutsches Kennzeichen höchstens haben – ohne H oder E am Ende?",
+      "prompt": "Wie viele Zeichen (Buchstaben und Ziffern) darf ein normales deutsches Kennzeichen höchstens haben?",
       "options": [
         "7",
         "10",
@@ -2833,7 +2833,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Ortskürzel, Buchstaben und Ziffern dürfen zusammen höchstens 8 Zeichen lang sein. Ein H- oder E-Zusatz kommt noch hinzu."
+      "explanation": "Ortskürzel, Buchstaben und Ziffern dürfen zusammen höchstens 8 Zeichen lang sein. Bei H- und E-Kennzeichen sind vor dem Zusatz weniger Zeichen erlaubt."
     },
     {
       "id": "core.plates.h49",
@@ -3393,7 +3393,7 @@
       "subcategory": "intl_country",
       "type": "single_choice",
       "timeLimitSec": 20,
-      "prompt": "Welches Land hat das internationale Kennzeichen „ET“?",
+      "prompt": "Welches Land hat das internationale Kennzeichen „EG“?",
       "options": [
         "Äthiopien",
         "Ägypten",
@@ -3403,7 +3403,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "ET steht für Ägypten (Égypte). Äthiopien hat ETH, Estland EST und Eritrea ER."
+      "explanation": "EG steht für Ägypten (englisch Egypt), bis 2024 war es ET. Äthiopien hat ETH, Estland EST und Eritrea ER."
     },
     {
       "id": "core.plates.e81",
@@ -3471,7 +3471,7 @@
       "timeLimitSec": 20,
       "prompt": "Welche Behörde teilt einem Auto in Deutschland sein Kennzeichen zu?",
       "options": [
-        "Das Finanzamt",
+        "Das Amtsgericht am Wohnort",
         "Die Kfz-Zulassungsstelle",
         "Der TÜV",
         "Die Polizei"
@@ -3569,7 +3569,7 @@
         "Für das Bundesland",
         "Für den Fahrzeughersteller",
         "Für das Baujahr",
-        "Für den Zulassungsbezirk (Stadt oder Kreis)"
+        "Für den Zulassungsbezirk"
       ],
       "answer": {
         "correctIndex": 3
@@ -3757,7 +3757,7 @@
       "prompt": "Was zeigt die Zahl am rechten Rand eines französischen Kennzeichens?",
       "options": [
         "Das Zulassungsjahr",
-        "Die Zahl der Vorbesitzer",
+        "Die Zahl der bisherigen Vorbesitzer",
         "Die Nummer eines Départements",
         "Den Hubraum"
       ],
@@ -3992,7 +3992,7 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "VS steht für den Schwarzwald-Baar-Kreis mit Sitz in Villingen-Schwenningen. Viersen hat VIE, Vechta VEC und Völklingen SB."
+      "explanation": "VS steht für den Schwarzwald-Baar-Kreis mit Sitz in Villingen-Schwenningen. Viersen hat VIE, Vechta VEC und Völklingen VK."
     },
     {
       "id": "core.plates.m62",
@@ -4514,7 +4514,7 @@
       "subcategory": "de_city",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „FFO“?",
+      "prompt": "Für welchen Ort/Kreis steht das Kennzeichen „FF“?",
       "options": [
         "Frankfurt am Main",
         "Frankfurt (Oder)",
@@ -4524,7 +4524,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "„FFO“ steht für Frankfurt an der Oder in Brandenburg. Frankfurt am Main hat das Einbuchstaben-Kürzel „F“, Fürstenfeldbruck „FFB“."
+      "explanation": "„FF“ steht für Frankfurt (Oder) in Brandenburg. Frankfurt am Main hat das Einbuchstaben-Kürzel „F“, Fürstenfeldbruck „FFB“."
     },
     {
       "id": "core.plates.m97",
@@ -4638,7 +4638,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "„AZ“ steht für Aserbaidschan (englisch Azerbaijan). Armenien fährt mit „ARM“, Algerien mit „DZ“ und Afghanistan mit „AFG“."
+      "explanation": "„AZ“ steht für Aserbaidschan (englisch Azerbaijan). Armenien fährt mit „AM“, Algerien mit „DZ“ und Afghanistan mit „AFG“."
     },
     {
       "id": "core.plates.m103",

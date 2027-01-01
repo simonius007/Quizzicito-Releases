@@ -99,7 +99,7 @@
       "subcategory": "particles",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Welches dieser Teilchen ist elektrisch neutral?",
+      "prompt": "Welches dieser Teilchen trägt keine elektrische Ladung?",
       "options": ["Proton", "Elektron", "Neutron", "Positron"],
       "answer": { "correctIndex": 2 },
       "explanation": "Das Neutron trägt keine Ladung – daher der Name."

@@ -33,14 +33,14 @@
       "prompt": "In welchem Gebirge wurde 1991 die Gletschermumie „Ötzi“ gefunden?",
       "options": [
         "In den Pyrenäen",
-        "In den Ötztaler Alpen",
+        "In den Alpen",
         "In den Karpaten",
         "Im Schwarzwald"
       ],
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Ötzi starb vor gut 5300 Jahren, vermutlich durch einen Pfeilschuss. Das Eis konservierte seine Kleidung und Ausrüstung bemerkenswert gut."
+      "explanation": "Der Name kommt vom Fundgebiet, den Ötztaler Alpen. Ötzi starb vor gut 5.300 Jahren, vermutlich durch einen Pfeilschuss. Das Eis konservierte seine Kleidung und Ausrüstung bemerkenswert gut."
     },
     {
       "id": "core.history.e003",
@@ -125,11 +125,11 @@
       "subcategory": "enlightenment_revolutions",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Welche Maßeinheit wurde in den 1790er-Jahren in Frankreich als neues, einheitliches System eingeführt?",
+      "prompt": "Welche Längeneinheit wurde in den 1790er-Jahren in Frankreich eingeführt, um die regional verschiedenen Maße abzulösen?",
       "options": [
         "Der Zoll",
         "Die Elle",
-        "Das Meter",
+        "Der Meter",
         "Die Meile"
       ],
       "answer": {
@@ -363,7 +363,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Nach den Friedensgebeten in der Nikolaikirche zogen immer mehr Menschen durch die Stadt. Am 9. Oktober 1989 demonstrierten dort rund 70 000 Menschen, ohne dass die Staatsmacht eingriff."
+      "explanation": "Nach den Friedensgebeten in der Nikolaikirche zogen immer mehr Menschen durch die Stadt. Am 9. Oktober 1989 demonstrierten dort rund 70.000 Menschen, ohne dass die Staatsmacht eingriff."
     },
     {
       "id": "core.history.e020",
@@ -3687,7 +3687,7 @@
       "subcategory": "germany_after_1945",
       "type": "single_choice",
       "timeLimitSec": 20,
-      "prompt": "Welchen Namen hatte der Inlandsgeheimdienst der DDR im Volksmund?",
+      "prompt": "Wie hieß die Geheimpolizei der DDR im Volksmund?",
       "options": [
         "Stasi",
         "KGB",
@@ -3974,7 +3974,7 @@
       "timeLimitSec": 25,
       "prompt": "Was macht die um 9600 v. Chr. begonnene Anlage Göbekli Tepe in der Südosttürkei so besonders?",
       "options": [
-        "Hethitische Hauptstadt",
+        "Hauptstadt des Hethiterreichs mit Königspalast",
         "Sumerischer Tempelturm",
         "Monumentalbau von Jägern und Sammlern",
         "Phönizische Hafenstadt"
@@ -4337,7 +4337,7 @@
       "options": [
         "Mani",
         "Mose",
-        "Abraham",
+        "Siddhartha Gautama",
         "Zarathustra"
       ],
       "answer": {
@@ -4409,7 +4409,7 @@
       "subcategory": "ancient_greece",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Welcher Göttin war der Parthenon auf der Athener Akropolis geweiht?",
+      "prompt": "Welcher Göttin war der Parthenon geweiht?",
       "options": [
         "Athene",
         "Hera",
@@ -4419,7 +4419,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Der Tempel entstand im 5. Jahrhundert v. Chr. unter Perikles. Im Inneren stand eine rund 12 Meter hohe Statue der Göttin aus Gold und Elfenbein."
+      "explanation": "Der Tempel auf der Akropolis entstand im 5. Jahrhundert v. Chr. unter Perikles. Im Inneren stand eine rund 12 Meter hohe Statue der Göttin aus Gold und Elfenbein."
     },
     {
       "id": "core.history.m025",
@@ -4430,7 +4430,7 @@
       "timeLimitSec": 25,
       "prompt": "Welche Dichtung gilt als eines der ältesten erhaltenen literarischen Werke der Menschheit?",
       "options": [
-        "Die Ilias",
+        "Die Aeneis des Vergil",
         "Das Gilgamesch-Epos",
         "Das Mahabharata",
         "Der Rigveda"
@@ -4675,7 +4675,7 @@
         "Diokletian",
         "Konstantin der Große",
         "Nero",
-        "Trajan"
+        "Julian der Abtrünnige"
       ],
       "answer": {
         "correctIndex": 1
@@ -4756,7 +4756,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Seit Beginn des 10. Jahrhunderts hatten ungarische Reiterheere wiederholt Süddeutschland geplündert. Danach ließen sie sich im Karpatenbecken nieder, und Ungarn wurde ein christliches Königreich."
+      "explanation": "Seit Beginn des 10. Jahrhunderts hatten ungarische Reiterheere wiederholt Süddeutschland geplündert. Danach endeten die Raubzüge, und Ungarn wurde um das Jahr 1000 ein christliches Königreich."
     },
     {
       "id": "core.history.m043",
@@ -4864,7 +4864,7 @@
       "options": [
         "Jerusalem",
         "Akkon",
-        "Damiette",
+        "Antiochia am Orontes",
         "Konstantinopel"
       ],
       "answer": {
@@ -5110,7 +5110,7 @@
       "prompt": "Welcher Grundsatz bestimmte nach dem Augsburger Religionsfrieden von 1555 die Konfession der Untertanen im Reich?",
       "options": [
         "Cuius regio, eius religio",
-        "Sola scriptura",
+        "Extra ecclesiam nulla salus",
         "Ad fontes",
         "Memento mori"
       ],
@@ -5223,7 +5223,7 @@
       "timeLimitSec": 25,
       "prompt": "Welcher schwedische König fiel 1632 in der Schlacht bei Lützen?",
       "options": [
-        "Karl XII.",
+        "Karl IX. von Schweden",
         "Christian IV.",
         "Gustav II. Adolf",
         "Karl X. Gustav"
@@ -5269,7 +5269,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Seine Heere finanzierten sich vor allem über Kontributionen aus den besetzten Gebieten. 1634 wurde er auf kaiserlichen Verdacht des Verrats in Eger ermordet."
+      "explanation": "Seine Heere finanzierten sich vor allem über Kontributionen aus den besetzten Gebieten. 1634 wurde er unter Verratsverdacht mit Billigung des Kaisers in Eger ermordet."
     },
     {
       "id": "core.history.m070",
@@ -5449,7 +5449,7 @@
       "subcategory": "renaissance_discovery",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Nach wem ist der Name „Amerika“ benannt?",
+      "prompt": "Nach wem ist der Kontinent Amerika benannt?",
       "options": [
         "Giovanni da Verrazzano",
         "Christoph Kolumbus",
@@ -5812,7 +5812,7 @@
       "timeLimitSec": 25,
       "prompt": "Wessen Expedition gelang zwischen 1519 und 1522 erstmals die Umsegelung der Erde?",
       "options": [
-        "Vasco da Gamas",
+        "Pedro Álvares Cabrals",
         "Ferdinand Magellans",
         "James Cooks",
         "Francis Drakes"
@@ -5908,7 +5908,7 @@
       "prompt": "Welches Land schaffte 1888 als letztes Land Amerikas die Sklaverei ab?",
       "options": [
         "USA",
-        "Kuba",
+        "Argentinien",
         "Brasilien",
         "Haiti"
       ],
@@ -6000,7 +6000,7 @@
       "subcategory": "enlightenment_revolutions",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Welchen Ehemann stürzte Katharina II. 1762 in einem Staatsstreich und wurde selbst Zarin?",
+      "prompt": "Welchen Zaren, ihren eigenen Ehemann, stürzte Katharina II. 1762 in einem Staatsstreich?",
       "options": [
         "Iwan VI.",
         "Paul I.",
@@ -6048,7 +6048,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Die Ausbeutung von Kautschuk und Elfenbein unter Zwang und Gewalt forderte unter der Bevölkerung viele Opfer. Internationale Proteste zwangen Belgien 1908, die Kolonie dem Staat zu übertragen."
+      "explanation": "Die Ausbeutung von Kautschuk und Elfenbein unter Zwang und Gewalt forderte unter der Bevölkerung viele Opfer. Internationale Proteste zwangen den König 1908, den Kongo an den belgischen Staat abzutreten."
     },
     {
       "id": "core.history.m111",
@@ -6420,7 +6420,7 @@
       "timeLimitSec": 25,
       "prompt": "Welches Gebiet musste die Tschechoslowakei 1938 laut Münchner Abkommen an das Deutsche Reich abtreten?",
       "options": [
-        "Memelland",
+        "Elsass-Lothringen",
         "Danzig",
         "Sudetenland",
         "Saargebiet"
@@ -6542,7 +6542,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Der erste Atomtest „Trinity“ fand im Juli 1945 in der Wüste von New Mexico statt. Einstein hatte 1939 nur einen Warnbrief an Roosevelt mitunterzeichnet."
+      "explanation": "Der erste Atomtest „Trinity“ fand im Juli 1945 in der Wüste von New Mexico statt. Einstein hatte 1939 lediglich einen von Leó Szilárd verfassten Warnbrief an Roosevelt unterzeichnet."
     },
     {
       "id": "core.history.m137",
@@ -6656,7 +6656,7 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Zwei Angriffe nordvietnamesischer Boote auf US-Zerstörer ermächtigten den Kongress zum Einsatz von Militär. Der zweite Angriff hat vermutlich nie stattgefunden."
+      "explanation": "Nach zwei gemeldeten Angriffen nordvietnamesischer Boote auf US-Zerstörer ermächtigte der Kongress Präsident Johnson zum Einsatz von Militär. Der zweite Angriff hat vermutlich nie stattgefunden."
     },
     {
       "id": "core.history.m143",
@@ -6751,7 +6751,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Die Gründung 1980 war die erste unabhängige Gewerkschaft im Ostblock. Wałęsa erhielt 1983 den Friedensnobelpreis und wurde 1990 polnischer Präsident."
+      "explanation": "Die 1980 gegründete Solidarność war die erste unabhängige Gewerkschaft im Ostblock. Wałęsa erhielt 1983 den Friedensnobelpreis und wurde 1990 polnischer Präsident."
     },
     {
       "id": "core.history.m148",
@@ -7088,7 +7088,7 @@
         "Emser Depesche",
         "Potsdamer Depesche",
         "Zimmermann-Depesche",
-        "Kruger-Depesche"
+        "Krüger-Depesche"
       ],
       "answer": {
         "correctIndex": 0
@@ -7334,7 +7334,7 @@
       "options": [
         "Sankt Petersburg",
         "Moskau",
-        "Kiew",
+        "Petropawlowsk-Kamtschatski",
         "Nowgorod"
       ],
       "answer": {
@@ -7487,7 +7487,7 @@
         "Theologe und Pfarrer",
         "Offizier",
         "Jurist",
-        "Arzt"
+        "Diplomat im Auswärtigen Amt"
       ],
       "answer": {
         "correctIndex": 0
@@ -7544,7 +7544,7 @@
         "Steuern ohne Mitsprache",
         "Die Sklaverei",
         "Die Wehrpflicht",
-        "Hohe Brotpreise"
+        "Die hohen Preise für Brot und Mehl"
       ],
       "answer": {
         "correctIndex": 0
@@ -7580,7 +7580,7 @@
       "prompt": "Welcher Aufklärer schrieb das Werk „Der Gesellschaftsvertrag“ (1762)?",
       "options": [
         "Montesquieu",
-        "Voltaire",
+        "Claude Adrien Helvétius",
         "Jean-Jacques Rousseau",
         "Denis Diderot"
       ],
@@ -7655,7 +7655,7 @@
       "timeLimitSec": 25,
       "prompt": "Wohin führte Alexander von Humboldt 1799 bis 1804 seine berühmte Forschungsreise?",
       "options": [
-        "Nach Sibirien",
+        "Nach Australien und Neuseeland",
         "Nach Zentralafrika",
         "Nach Mittel- und Südamerika",
         "In die Südsee"
@@ -7739,7 +7739,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Napoleon nahm dem anwesenden Papst die Krone aus der Hand und krönte sich selbst. Danach krönte er seine Frau Joséphine."
+      "explanation": "Napoleon krönte sich in Anwesenheit des Papstes selbst, das war vorher so abgesprochen. Danach krönte er seine Frau Joséphine."
     },
     {
       "id": "core.history.m200",
@@ -7767,7 +7767,7 @@
       "subcategory": "napoleon",
       "type": "single_choice",
       "timeLimitSec": 25,
-      "prompt": "Welche Hauptstadt erreichte Napoleons Armee 1812 im Russlandfeldzug, fand sie aber weitgehend verlassen und brennend vor?",
+      "prompt": "Welche Stadt erreichte Napoleons Armee 1812 im Russlandfeldzug, fand sie aber weitgehend verlassen und brennend vor?",
       "options": [
         "Sankt Petersburg",
         "Kiew",
@@ -7777,7 +7777,7 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Die Russen hatten die Stadt geräumt, und in ihr brachen große Brände aus. Der anschließende Rückzug im Winter wurde für die Grande Armée zur Katastrophe."
+      "explanation": "Hauptstadt war damals Sankt Petersburg. Die Russen hatten die Stadt geräumt, und in ihr brachen große Brände aus. Der anschließende Rückzug im Winter wurde für die Grande Armée zur Katastrophe."
     },
     {
       "id": "core.history.m202",
@@ -7815,7 +7815,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Die Vertreter der europäischen Mächte wollten ein Gleichgewicht der Kräfte herstellen und die alten Herrscherhäuser wieder einsetzen. Wegen der vielen Feste hieß es spöttisch: „Der Kongress tanzt“."
+      "explanation": "Die Vertreter der europäischen Mächte wollten ein Gleichgewicht der Kräfte herstellen und die alten Herrscherhäuser wieder einsetzen. Wegen der vielen Feste hieß es spöttisch: „Der Kongress tanzt“.",
+      "retired": true
     },
     {
       "id": "core.history.m204",
@@ -8038,7 +8039,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "„Duce“ bedeutet „Führer“ auf Italienisch. Mussolini begründete 1922 nach dem „Marsch auf Rom“ den Faschismus in Europa und regierte bis 1943."
+      "explanation": "„Duce“ bedeutet „Führer“ auf Italienisch. Mussolini gründete 1919 die faschistische Bewegung, kam 1922 nach dem „Marsch auf Rom“ an die Macht und regierte bis 1943."
     },
     {
       "id": "core.history.m216",
@@ -8236,7 +8237,7 @@
       "options": [
         "Roter Platz",
         "Platz des Himmlischen Friedens",
-        "Tahrir-Platz",
+        "Platz vor dem Tor der Höchsten Harmonie",
         "Wenzelsplatz"
       ],
       "answer": {
@@ -8261,7 +8262,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Fleming bemerkte, dass ein Schimmelpilz Bakterien in einer Kulturschale abtötete. Als Medikament nutzbar machten es später Howard Florey und Ernst Chain."
+      "explanation": "Fleming bemerkte, dass ein Schimmelpilz Bakterien in einer Kulturschale abtötete. Als Medikament nutzbar machten es später Howard Florey und Ernst Chain.",
+      "retired": true
     },
     {
       "id": "core.history.m228",
@@ -8389,7 +8391,7 @@
         "In der Frankfurter Paulskirche",
         "Im Berliner Stadtschloss",
         "Auf dem Hambacher Schloss",
-        "Auf der Wartburg"
+        "In der Nikolaikirche zu Leipzig"
       ],
       "answer": {
         "correctIndex": 0
@@ -8502,7 +8504,7 @@
       "options": [
         "Kambyses II.",
         "Kyros II.",
-        "Darius I.",
+        "Artaxerxes III.",
         "Xerxes I."
       ],
       "answer": {
@@ -8728,7 +8730,7 @@
       "timeLimitSec": 30,
       "prompt": "Wer führte 451 das römisch-westgotische Heer gegen Attila auf den Katalaunischen Feldern?",
       "options": [
-        "Stilicho",
+        "Flavius Stilicho",
         "Flavius Aëtius",
         "Odoaker",
         "Belisar"
@@ -8934,7 +8936,7 @@
       "options": [
         "Covadonga",
         "Las Navas de Tolosa",
-        "Guadalete",
+        "San Esteban de Gormaz",
         "Zallaqa"
       ],
       "answer": {
@@ -9028,7 +9030,7 @@
       "prompt": "Wer führte 1571 die Flotte der Heiligen Liga bei Lepanto gegen die Osmanen?",
       "options": [
         "Andrea Doria",
-        "Alexander Farnese",
+        "Emanuel Philibert von Savoyen",
         "Don Juan de Austria",
         "Philipp II."
       ],
@@ -9381,17 +9383,17 @@
       "subcategory": "colonialism",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Welche Handelsgesellschaft verlor nach dem Aufstand von 1857 ihre Herrschaft über Indien an die britische Krone?",
+      "prompt": "Welches Ereignis führte dazu, dass die britische Krone 1858 die Herrschaft in Indien von der East India Company übernahm?",
       "options": [
-        "East India Company",
-        "Hudson’s Bay Company",
-        "Royal African Company",
-        "Levant Company"
+        "Der Sepoy-Aufstand",
+        "Der Erste Opiumkrieg",
+        "Das Massaker von Amritsar",
+        "Der Burenkrieg"
       ],
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Der Aufstand begann bei den indischen Soldaten („Sepoys“) der Kompanie. 1858 übernahm die Krone die Herrschaft, 1877 wurde Victoria zur Kaiserin von Indien proklamiert."
+      "explanation": "Der Aufstand begann 1857 bei den indischen Soldaten („Sepoys“) der Kompanie. 1877 wurde Victoria zur Kaiserin von Indien proklamiert."
     },
     {
       "id": "core.history.h051",
@@ -9421,7 +9423,7 @@
       "timeLimitSec": 30,
       "prompt": "Welcher US-Präsident vermittelte 1905 den Frieden von Portsmouth zwischen Russland und Japan und erhielt dafür den Friedensnobelpreis?",
       "options": [
-        "William H. Taft",
+        "William Howard Taft",
         "Woodrow Wilson",
         "William McKinley",
         "Theodore Roosevelt"
@@ -9714,7 +9716,7 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Es sprach unter anderem Ostpolen und das Baltikum der Sowjetunion zu. Die Sowjetunion bestritt die Existenz des Protokolls bis 1989."
+      "explanation": "Es sprach unter anderem Ostpolen, Estland und Lettland der sowjetischen Einflusszone zu. Die Sowjetunion bestritt die Existenz des Protokolls bis 1989."
     },
     {
       "id": "core.history.h068",
@@ -9784,7 +9786,7 @@
       "options": [
         "Casablanca",
         "Teheran",
-        "Kairo",
+        "Washington, D.C.",
         "Quebec"
       ],
       "answer": {
@@ -9802,7 +9804,7 @@
       "prompt": "Welche polnische Untergrundarmee erhob sich im August 1944 in Warschau gegen die deutsche Besatzung?",
       "options": [
         "Volksarmee",
-        "Heimatarmee (Armia Krajowa)",
+        "Heimatarmee",
         "Anders-Armee",
         "Kościuszko-Division"
       ],
@@ -9841,7 +9843,7 @@
       "options": [
         "Albanien",
         "Rumänien",
-        "Bulgarien",
+        "Tschechoslowakei",
         "Jugoslawien"
       ],
       "answer": {
@@ -9956,7 +9958,7 @@
         "Genf",
         "Reykjavik",
         "Helsinki",
-        "Malta"
+        "Washington"
       ],
       "answer": {
         "correctIndex": 1
@@ -10126,7 +10128,7 @@
       "options": [
         "Villmergerkrieg",
         "Sonderbundskrieg",
-        "Schwabenkrieg",
+        "Toggenburgerkrieg",
         "Bauernkrieg"
       ],
       "answer": {
@@ -10295,8 +10297,8 @@
       "timeLimitSec": 30,
       "prompt": "Welche Neuerung führten die Olympischen Spiele 1936 in Berlin ein?",
       "options": [
-        "Den Fackellauf von Olympia nach Berlin",
-        "Das Siegerpodest",
+        "Den Fackellauf von Olympia",
+        "Die olympische Flagge mit fünf Ringen",
         "Das Olympische Dorf",
         "Die Olympische Hymne"
       ],
@@ -10353,7 +10355,7 @@
       "prompt": "Wer entzifferte 1822 die ägyptischen Hieroglyphen?",
       "options": [
         "Napoleon Bonaparte",
-        "Howard Carter",
+        "Antoine-Isaac Silvestre de Sacy",
         "Jean-François Champollion",
         "Heinrich Schliemann"
       ],
@@ -10483,17 +10485,17 @@
       "subcategory": "americas",
       "type": "single_choice",
       "timeLimitSec": 30,
-      "prompt": "Bei welcher berühmten Schießerei von 1881 in Tombstone, Arizona, stand Wyatt Earp auf der Seite des Gesetzes?",
+      "prompt": "In welcher Westernstadt fand 1881 die Schießerei am O. K. Corral mit Wyatt Earp statt?",
       "options": [
-        "Gunfight at the O.K. Corral",
-        "Schlacht am Alamo",
-        "Massaker von Wounded Knee",
-        "Schlacht von Gettysburg"
+        "Tombstone",
+        "Dodge City",
+        "Deadwood",
+        "Abilene"
       ],
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Der Kampf dauerte nur etwa 30 Sekunden und forderte drei Tote. Er wurde später durch zahlreiche Westernfilme zum Mythos."
+      "explanation": "Tombstone liegt in Arizona. Der Kampf dauerte nur etwa 30 Sekunden und forderte drei Tote. Er wurde später durch zahlreiche Westernfilme zum Mythos."
     },
     {
       "id": "core.history.h109",
@@ -10512,7 +10514,7 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Die Schlacht endete unentschieden. Rund 15 Jahre später schlossen beide Reiche einen Friedensvertrag, den ältesten bekannten der Geschichte; eine Nachbildung hängt im UN-Hauptquartier."
+      "explanation": "Die Schlacht endete unentschieden. Rund 15 Jahre später schlossen beide Reiche einen Friedensvertrag, einen der ältesten im Wortlaut erhaltenen der Geschichte; eine Nachbildung hängt im UN-Hauptquartier."
     },
     {
       "id": "core.history.h110",
@@ -10791,7 +10793,7 @@
       "options": [
         "Breslau",
         "Liegnitz",
-        "Oppeln",
+        "Schweidnitz",
         "Glogau"
       ],
       "answer": {
@@ -10892,7 +10894,7 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Der König hatte den Sitzungssaal sperren lassen, daher wichen die Abgeordneten in ein Ballspielhaus aus. Der „Ballhausschwur“ gilt als Geburtsstunde der Nationalversammlung."
+      "explanation": "Der König hatte den Sitzungssaal sperren lassen, daher wichen die Abgeordneten in ein Ballspielhaus aus. Drei Tage zuvor hatten sie sich zur Nationalversammlung erklärt; der „Ballhausschwur“ gilt als Schlüsselmoment der Revolution."
     },
     {
       "id": "core.history.h130",
@@ -11216,6 +11218,44 @@
         "correctIndex": 3
       },
       "explanation": "Ehrlich sprach von einer „Zauberkugel“, die gezielt den Erreger trifft. Er gilt als Begründer der Chemotherapie."
+    },
+    {
+      "id": "core.history.m238",
+      "difficulty": "medium",
+      "category": "history",
+      "subcategory": "napoleon",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Dynastie stellte von 1613 bis 1917 die russischen Zaren?",
+      "options": [
+        "Rurikiden",
+        "Romanow",
+        "Habsburger",
+        "Jagiellonen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mit der Abdankung von Nikolaus II. endete 1917 die Herrschaft der Familie. Gewählt worden war 1613 der erst 16-jährige Michail Romanow."
+    },
+    {
+      "id": "core.history.m239",
+      "difficulty": "medium",
+      "category": "history",
+      "subcategory": "science_culture",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher Forscher ließ 1885 erstmals einen Menschen gegen Tollwut impfen?",
+      "options": [
+        "Robert Koch",
+        "Louis Pasteur",
+        "Edward Jenner",
+        "Emil von Behring"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der neunjährige Joseph Meister war von einem tollwütigen Hund gebissen worden und überlebte. Später arbeitete er als Hausmeister am Institut Pasteur in Paris."
     }
   ]
 }
