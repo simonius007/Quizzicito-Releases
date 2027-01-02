@@ -5700,9 +5700,9 @@
         "Notenblock"
       ],
       "answer": {
-        "correctIndex": 2
+        "correctIndex": 1
       },
-      "explanation": "Der ähnlich aussehende Werfer würde den Pfeil nur als Gegenstand auswerfen."
+      "explanation": "Der ähnlich aussehende Spender würde den Pfeil nur als Gegenstand auswerfen."
     },
     {
       "id": "core.videogames.m051",

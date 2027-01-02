@@ -1428,7 +1428,7 @@
       "subcategory": "combinatorics",
       "type": "single_choice",
       "timeLimitSec": 120,
-      "prompt": "Auf wie viele Arten kann man 8 gleiche Türme so auf ein Schachbrett (8 × 8) stellen, dass sich keine zwei bedrohen (also nie zwei in derselben Reihe oder Spalte stehen)?",
+      "prompt": "Auf wie viele Arten kann man 8 gleiche Türme so auf ein Schachbrett (8 × 8) stellen, dass sich keine zwei bedrohen?",
       "options": [
         "64",
         "2.520",
@@ -4160,7 +4160,7 @@
       "subcategory": "number_theory",
       "type": "number_input",
       "timeLimitSec": 45,
-      "prompt": "Wie groß ist die Quersumme (Summe aller Ziffern) der Zahl 4567?",
+      "prompt": "Wie groß ist die Quersumme der Zahl 4567?",
       "answer": {
         "value": 22,
         "tolerance": 0
