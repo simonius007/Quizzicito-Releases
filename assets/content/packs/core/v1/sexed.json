@@ -306,7 +306,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Zu viel Seife kann die natürliche Schutzflora stören und zu Reizungen führen."
+      "explanation": "Zu viel Seife kann die natürliche Schutzflora stören und zu Reizungen führen.",
+      "retired": true
     },
     {
       "id": "core.sexed.e017",
@@ -553,7 +554,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Sowohl früher als auch später als die Freunde zu sein, ist meist ganz normal."
+      "explanation": "Sowohl früher als auch später als die Freunde zu sein, ist meist ganz normal.",
+      "retired": true
     },
     {
       "id": "core.sexed.e030",
@@ -762,7 +764,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Auch sanfte Bewegung hilft vielen; bei starken Schmerzen sollte man ärztlichen Rat holen."
+      "explanation": "Auch sanfte Bewegung hilft vielen; bei starken Schmerzen sollte man ärztlichen Rat holen.",
+      "retired": true
     },
     {
       "id": "core.sexed.e041",
@@ -971,7 +974,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Bei intergeschlechtlichen Menschen passen Merkmale wie Chromosomen oder Hormone nicht in das Schema männlich/weiblich. Eine Krankheit ist das nicht."
+      "explanation": "Bei intergeschlechtlichen Menschen passen Merkmale wie Chromosomen oder Hormone nicht in das Schema männlich/weiblich. Eine Krankheit ist das nicht.",
+      "retired": true
     },
     {
       "id": "core.sexed.e052",
@@ -1389,7 +1393,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Auch das Haltbarkeitsdatum auf der Packung zählt, denn das Material altert."
+      "explanation": "Auch das Haltbarkeitsdatum auf der Packung zählt, denn das Material altert.",
+      "retired": true
     },
     {
       "id": "core.sexed.e074",
@@ -1446,7 +1451,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Ein Prüfzeichen wie das CE-Zeichen zeigt außerdem, dass Kondome getestet wurden."
+      "explanation": "Ein Prüfzeichen wie das CE-Zeichen zeigt außerdem, dass Kondome getestet wurden.",
+      "retired": true
     },
     {
       "id": "core.sexed.e077",
@@ -1579,7 +1585,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Offen darüber zu reden hilft, eine Methode zu finden, mit der sich beide wohlfühlen."
+      "explanation": "Offen darüber zu reden hilft, eine Methode zu finden, mit der sich beide wohlfühlen.",
+      "retired": true
     },
     {
       "id": "core.sexed.e084",
@@ -1674,7 +1681,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Gesundheitsämter bieten oft kostenlose und anonyme HIV-Tests und Beratung an."
+      "explanation": "Gesundheitsämter bieten oft kostenlose und anonyme HIV-Tests und Beratung an.",
+      "retired": true
     },
     {
       "id": "core.sexed.e089",
@@ -1750,7 +1758,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Im Alltag besteht keinerlei Ansteckungsgefahr. Ausgrenzung belastet oft mehr als das Virus selbst."
+      "explanation": "Im Alltag besteht keinerlei Ansteckungsgefahr. Ausgrenzung belastet oft mehr als das Virus selbst.",
+      "retired": true
     },
     {
       "id": "core.sexed.e093",
@@ -2244,7 +2253,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Die meisten Knoten sind gutartig, sollten aber ärztlich abgeklärt werden."
+      "explanation": "Die meisten Knoten sind gutartig, sollten aber ärztlich abgeklärt werden.",
+      "retired": true
     },
     {
       "id": "core.sexed.e119",
@@ -2263,7 +2273,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Ein Tampon sollte spätestens nach etwa 8 Stunden gewechselt werden."
+      "explanation": "Ein Tampon sollte spätestens nach etwa 8 Stunden gewechselt werden.",
+      "retired": true
     },
     {
       "id": "core.sexed.e120",
@@ -2282,7 +2293,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Oft steckt eine Blasenentzündung dahinter. Viel trinken hilft, die Keime auszuspülen."
+      "explanation": "Oft steckt eine Blasenentzündung dahinter. Viel trinken hilft, die Keime auszuspülen.",
+      "retired": true
     },
     {
       "id": "core.sexed.e121",
@@ -2358,7 +2370,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Dahinter kann eine Hodendrehung stecken. Dann zählt jede Stunde."
+      "explanation": "Dahinter kann eine Hodendrehung stecken. Dann zählt jede Stunde.",
+      "retired": true
     },
     {
       "id": "core.sexed.e125",
@@ -2567,7 +2580,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Ausgeschieden werden Blut und die aufgebaute Schleimhaut der Gebärmutter."
+      "explanation": "Ausgeschieden werden Blut und die aufgebaute Schleimhaut der Gebärmutter.",
+      "retired": true
     },
     {
       "id": "core.sexed.e136",
@@ -2605,7 +2619,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Die Vielfalt ist normal. Bilder aus Werbung und Internet sind oft bearbeitet."
+      "explanation": "Die Vielfalt ist normal. Bilder aus Werbung und Internet sind oft bearbeitet.",
+      "retired": true
     },
     {
       "id": "core.sexed.e138",
@@ -2681,7 +2696,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Scharfe Kanten können winzige Risse verursachen, die man mit bloßem Auge kaum sieht."
+      "explanation": "Scharfe Kanten können winzige Risse verursachen, die man mit bloßem Auge kaum sieht.",
+      "retired": true
     },
     {
       "id": "core.sexed.e142",
@@ -2719,7 +2735,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Welche Liebe oder welches Geschlecht jemand hat, spielt für Erreger keine Rolle."
+      "explanation": "Welche Liebe oder welches Geschlecht jemand hat, spielt für Erreger keine Rolle.",
+      "retired": true
     },
     {
       "id": "core.sexed.e144",
@@ -2947,7 +2964,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Den abgelegten früheren Namen nennt man oft „Deadname“ – ihn absichtlich zu benutzen verletzt."
+      "explanation": "Den abgelegten früheren Namen nennt man oft „Deadname“ – ihn absichtlich zu benutzen verletzt.",
+      "retired": true
     },
     {
       "id": "core.sexed.e156",
@@ -3004,7 +3022,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Kleidung oder Hobbys legen nicht fest, welches Geschlecht jemand hat."
+      "explanation": "Kleidung oder Hobbys legen nicht fest, welches Geschlecht jemand hat.",
+      "retired": true
     },
     {
       "id": "core.sexed.e159",
@@ -3270,7 +3289,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Zwangsheirat ist seit 2011 ein eigener Straftatbestand."
+      "explanation": "Zwangsheirat ist seit 2011 ein eigener Straftatbestand.",
+      "retired": true
     },
     {
       "id": "core.sexed.e173",
@@ -3289,7 +3309,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Das Allgemeine Gleichbehandlungsgesetz (AGG) von 2006 schützt auch vor Benachteiligung wegen Alter, Religion oder Behinderung."
+      "explanation": "Das Allgemeine Gleichbehandlungsgesetz (AGG) von 2006 schützt auch vor Benachteiligung wegen Alter, Religion oder Behinderung.",
+      "retired": true
     },
     {
       "id": "core.sexed.e174",
@@ -3365,7 +3386,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Eine Zustimmung kann jederzeit zurückgenommen werden, auch mittendrin."
+      "explanation": "Eine Zustimmung kann jederzeit zurückgenommen werden, auch mittendrin.",
+      "retired": true
     },
     {
       "id": "core.sexed.e178",
@@ -3612,7 +3634,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Auch „verschwindende“ Bilder lassen sich per Screenshot oder mit einem zweiten Handy speichern."
+      "explanation": "Auch „verschwindende“ Bilder lassen sich per Screenshot oder mit einem zweiten Handy speichern.",
+      "retired": true
     },
     {
       "id": "core.sexed.e191",
@@ -3631,7 +3654,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Wer solche Bilder weiterleitet, verletzt die Rechte der Person und kann sich strafbar machen."
+      "explanation": "Wer solche Bilder weiterleitet, verletzt die Rechte der Person und kann sich strafbar machen.",
+      "retired": true
     },
     {
       "id": "core.sexed.e192",
@@ -3688,7 +3712,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Diese Erpressungsmasche heißt „Sextortion“; die Polizei rät, Beweise zu sichern."
+      "explanation": "Diese Erpressungsmasche heißt „Sextortion“; die Polizei rät, Beweise zu sichern.",
+      "retired": true
     },
     {
       "id": "core.sexed.e195",
@@ -3745,7 +3770,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Empfänger können Bilder speichern und weitergeben – deshalb lieber vor dem Senden überlegen."
+      "explanation": "Empfänger können Bilder speichern und weitergeben – deshalb lieber vor dem Senden überlegen.",
+      "retired": true
     },
     {
       "id": "core.sexed.e198",
@@ -5455,7 +5481,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "In der Pubertät wird es oft stärker, und dieser Wunsch nach Privatsphäre verdient Respekt."
+      "explanation": "In der Pubertät wird es oft stärker, und dieser Wunsch nach Privatsphäre verdient Respekt.",
+      "retired": true
     },
     {
       "id": "core.sexed.m038",
@@ -5949,7 +5976,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "In Deutschland sind rein angleichende Eingriffe an Kindern seit 2021 weitgehend verboten."
+      "explanation": "In Deutschland sind rein angleichende Eingriffe an Kindern seit 2021 weitgehend verboten.",
+      "retired": true
     },
     {
       "id": "core.sexed.m064",
@@ -7051,7 +7079,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Sonst kann man sich gegenseitig immer wieder anstecken, auch „Ping-Pong-Effekt“ genannt."
+      "explanation": "Sonst kann man sich gegenseitig immer wieder anstecken, auch „Ping-Pong-Effekt“ genannt.",
+      "retired": true
     },
     {
       "id": "core.sexed.m122",
@@ -7545,7 +7574,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Hodenkrebs trifft oft junge Männer und ist meist sehr gut heilbar."
+      "explanation": "Hodenkrebs trifft oft junge Männer und ist meist sehr gut heilbar.",
+      "retired": true
     },
     {
       "id": "core.sexed.m148",
@@ -7868,7 +7898,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Früher wurden ihr zahllose Krankheiten angedichtet, ohne jeden Beleg."
+      "explanation": "Früher wurden ihr zahllose Krankheiten angedichtet, ohne jeden Beleg.",
+      "retired": true
     },
     {
       "id": "core.sexed.m165",
@@ -8267,7 +8298,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Gesprochen wird es oft als kurze Pause, der sogenannte Glottisschlag."
+      "explanation": "Gesprochen wird es oft als kurze Pause, der sogenannte Glottisschlag.",
+      "retired": true
     },
     {
       "id": "core.sexed.m186",
@@ -8780,7 +8812,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Arbeitgeber müssen nach dem Gleichbehandlungsgesetz eine zuständige Stelle benennen."
+      "explanation": "Arbeitgeber müssen nach dem Gleichbehandlungsgesetz eine zuständige Stelle benennen.",
+      "retired": true
     },
     {
       "id": "core.sexed.m213",
@@ -9027,7 +9060,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Vertrauen zeigt sich gerade darin, nicht alles überprüfen zu müssen."
+      "explanation": "Vertrauen zeigt sich gerade darin, nicht alles überprüfen zu müssen.",
+      "retired": true
     },
     {
       "id": "core.sexed.m226",
@@ -9217,7 +9251,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "„Gegensätze ziehen sich an“ ist als Regel schlecht belegt."
+      "explanation": "„Gegensätze ziehen sich an“ ist als Regel schlecht belegt.",
+      "retired": true
     },
     {
       "id": "core.sexed.m236",
@@ -9274,7 +9309,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Das Gesetz spricht vom Missbrauch von Schutzbefohlenen – die Abhängigkeit macht freie Zustimmung fraglich."
+      "explanation": "Das Gesetz spricht vom Missbrauch von Schutzbefohlenen – die Abhängigkeit macht freie Zustimmung fraglich.",
+      "retired": true
     },
     {
       "id": "core.sexed.m239",
@@ -11403,6 +11439,690 @@
         "correctIndex": 2
       },
       "explanation": "Er verglich Liebesstile mit Farben: aus wenigen Grundtönen entstehen Mischungen."
+    },
+    {
+      "id": "core.sexed.e251",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "animals",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bei welchem Tier trägt das Männchen den Nachwuchs aus?",
+      "options": [
+        "Delfin",
+        "Seestern",
+        "Seepferdchen",
+        "Tintenschnecke"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das Weibchen legt seine Eier dafür in eine Bruttasche am Bauch des Männchens."
+    },
+    {
+      "id": "core.sexed.e252",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Buchreihe machte mit Anastasia und dem Milliardär Christian Fesselspiele zum Bestsellerthema?",
+      "options": [
+        "„Twilight“",
+        "„Bridget Jones“",
+        "„Fifty Shades of Grey“",
+        "„After Passion“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Geschichte entstand ursprünglich als Fanfiction zu den Vampirromanen „Twilight“."
+    },
+    {
+      "id": "core.sexed.e253",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man eine Show, bei der sich jemand auf der Bühne zu Musik langsam auszieht?",
+      "options": [
+        "Burnout",
+        "Striptease",
+        "Stepptanz",
+        "Karaoke"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das englische Wort setzt sich aus „ausziehen“ und „reizen“ zusammen."
+    },
+    {
+      "id": "core.sexed.e254",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "animals",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißen die Larven, die aus den Eiern eines Frosches schlüpfen?",
+      "options": [
+        "Engerlinge",
+        "Kaulquappen",
+        "Maden",
+        "Raupen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Sie atmen zunächst mit Kiemen und entwickeln erst später Lungen."
+    },
+    {
+      "id": "core.sexed.e255",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "animals",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Bei welchem Tier wächst das winzig geborene Junge im Beutel der Mutter weiter?",
+      "options": [
+        "Igel",
+        "Känguru",
+        "Reh",
+        "Fischotter"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ein neugeborenes Rotes Riesenkänguru wiegt nur etwa ein Gramm."
+    },
+    {
+      "id": "core.sexed.e256",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "animals",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer legt in einem Bienenvolk normalerweise die Eier?",
+      "options": [
+        "Die Drohnen",
+        "Die Arbeiterinnen",
+        "Die Wächterinnen",
+        "Die Königin"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "An starken Tagen legt sie weit mehr als tausend Eier."
+    },
+    {
+      "id": "core.sexed.e257",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "health",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Farbe haben die berühmten Viagra-Tabletten?",
+      "options": [
+        "Rot",
+        "Gelb",
+        "Grün",
+        "Blau"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Der Wirkstoff wurde ursprünglich gegen Herzbeschwerden erprobt."
+    },
+    {
+      "id": "core.sexed.e258",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "animals",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wozu leuchten Glühwürmchen vor allem in Sommernächten?",
+      "options": [
+        "Zum Wärmen",
+        "Zur Beutesuche",
+        "Zur Partnersuche",
+        "Zum Orientieren"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Trotz ihres Namens sind Glühwürmchen keine Würmer, sondern Käfer."
+    },
+    {
+      "id": "core.sexed.e259",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man jemanden, den es erregt, Schmerzen zugefügt zu bekommen?",
+      "options": [
+        "Optimist",
+        "Voyeur",
+        "Narzisst",
+        "Masochist"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Namensgeber war der österreichische Schriftsteller Leopold von Sacher-Masoch."
+    },
+    {
+      "id": "core.sexed.e260",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "pregnancy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie viele Wochen dauert eine Schwangerschaft ungefähr, ärztlich gerechnet?",
+      "options": [
+        "30",
+        "40",
+        "50",
+        "60"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gezählt wird ab der letzten Periode, also schon rund zwei Wochen vor der Befruchtung."
+    },
+    {
+      "id": "core.sexed.e261",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "pregnancy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Woran erinnert der Bauchnabel eines Menschen?",
+      "options": [
+        "an die Fruchtblase",
+        "an den Blinddarm",
+        "an die Nabelschnur",
+        "an die erste Impfung"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Genau genommen ist der Nabel eine Narbe."
+    },
+    {
+      "id": "core.sexed.e262",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer gründete das Männermagazin „Playboy“?",
+      "options": [
+        "Hugh Hefner",
+        "Larry Flynt",
+        "Helmut Newton",
+        "Karl Lagerfeld"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Auf dem Titel der ersten Ausgabe von 1953 war Marilyn Monroe zu sehen."
+    },
+    {
+      "id": "core.sexed.e263",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "pregnancy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man Zwillinge, die körperlich miteinander verwachsen zur Welt kommen?",
+      "options": [
+        "siamesische Zwillinge",
+        "persische Zwillinge",
+        "indische Zwillinge",
+        "spanische Zwillinge"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der Name geht auf die Brüder Chang und Eng zurück, die 1811 in Siam geboren wurden."
+    },
+    {
+      "id": "core.sexed.e264",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Womit wurde die Unternehmerin Beate Uhse bekannt?",
+      "options": [
+        "Mit Brautmode",
+        "Mit Parfüms",
+        "Mit Erotikshops",
+        "Mit Babynahrung"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Zuvor war sie Pilotin und flog Flugzeuge ein."
+    },
+    {
+      "id": "core.sexed.e265",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "identity",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Für welches Geschlecht steht das Symbol aus einem Kreis mit einem Pfeil?",
+      "options": [
+        "weiblich",
+        "männlich",
+        "divers",
+        "ungeschlechtlich"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Zeichen wird oft als Schild und Speer des Kriegsgottes Mars gedeutet."
+    },
+    {
+      "id": "core.sexed.e266",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt die griechische Göttin der Liebe?",
+      "options": [
+        "Athene",
+        "Persephone",
+        "Hera",
+        "Aphrodite"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Bei den Römern entsprach ihr die Göttin Venus."
+    },
+    {
+      "id": "core.sexed.e267",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man jemanden, der andere heimlich beim Ausziehen beobachtet?",
+      "options": [
+        "Spanner",
+        "Schwindler",
+        "Schnorrer",
+        "Streber"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das vornehmere Wort „Voyeur“ kommt vom französischen Wort für „sehen“."
+    },
+    {
+      "id": "core.sexed.e268",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher englische König war sechsmal verheiratet?",
+      "options": [
+        "Heinrich VIII.",
+        "Richard III.",
+        "Georg III.",
+        "Karl I."
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zwei seiner Ehefrauen ließ er hinrichten, darunter Anne Boleyn."
+    },
+    {
+      "id": "core.sexed.e269",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "An welchem Finger wird der Ehering in Deutschland traditionell getragen?",
+      "options": [
+        "linker Zeigefinger",
+        "rechter Mittelfinger",
+        "linker kleiner Finger",
+        "rechter Ringfinger"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "In vielen anderen Ländern, etwa den USA, steckt er dagegen an der linken Hand."
+    },
+    {
+      "id": "core.sexed.e270",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "pregnancy",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man eine Party, auf der werdende Eltern verkünden, ob es ein Junge oder Mädchen wird?",
+      "options": [
+        "Blind-Date-Party",
+        "Gender-Reveal-Party",
+        "Afterwork-Party",
+        "Speed-Dating-Party"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Trend stammt aus den USA. Verraten wird es meist mit Blau oder Rosa, etwa in einer Torte."
+    },
+    {
+      "id": "core.sexed.e271",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "research",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wer prägte den Begriff „Ödipuskomplex“?",
+      "options": [
+        "Sigmund Freud",
+        "Albert Einstein",
+        "Charles Darwin",
+        "Robert Koch"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Namensgeber ist eine Gestalt der griechischen Sage, die unwissentlich die eigene Mutter heiratet."
+    },
+    {
+      "id": "core.sexed.e272",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man es, wenn jemanden zum Beispiel Füße oder Leder besonders erregen?",
+      "options": [
+        "Phobie",
+        "Trauma",
+        "Fetisch",
+        "Reflex"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Ursprünglich bezeichnete das Wort Gegenstände, denen man Zauberkraft zuschrieb."
+    },
+    {
+      "id": "core.sexed.e273",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Bewegung der 1960er ist für den Spruch „Make love, not war“ bekannt?",
+      "options": [
+        "Punks",
+        "Hippies",
+        "Popper",
+        "Skinheads"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Spruch wurde vor allem beim Protest gegen den Vietnamkrieg bekannt."
+    },
+    {
+      "id": "core.sexed.e274",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "myths",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Meerestier gilt seit Langem als Liebesmittel?",
+      "options": [
+        "Garnele",
+        "Hering",
+        "Auster",
+        "Tintenfisch"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Austern enthalten viel Zink, eine luststeigernde Wirkung ist aber nicht belegt."
+    },
+    {
+      "id": "core.sexed.e275",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welcher Stadt spielt die Serie „Sex and the City“?",
+      "options": [
+        "Los Angeles",
+        "New York",
+        "Chicago",
+        "London"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Vorlage waren die Zeitungskolumnen der Autorin Candace Bushnell."
+    },
+    {
+      "id": "core.sexed.m251",
+      "difficulty": "medium",
+      "category": "sexed",
+      "subcategory": "animals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches dieser Tiere hat im Verhältnis zur Körpergröße den längsten Penis?",
+      "options": [
+        "Seepocke",
+        "Blauwal",
+        "Nashorn",
+        "Elefant"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sie sitzt ihr Leben lang fest und muss deshalb ihre Nachbarn erreichen können."
+    },
+    {
+      "id": "core.sexed.m252",
+      "difficulty": "medium",
+      "category": "sexed",
+      "subcategory": "animals",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man Duftstoffe, mit denen Tiere zum Beispiel Partner anlocken?",
+      "options": [
+        "Pheromone",
+        "Enzyme",
+        "Pigmente",
+        "Antikörper"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Männliche Seidenspinner nehmen den Lockstoff eines Weibchens mit ihren großen Fühlern wahr."
+    },
+    {
+      "id": "core.sexed.m253",
+      "difficulty": "medium",
+      "category": "sexed",
+      "subcategory": "contraception",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Woraus wurden Kondome vor der Erfindung des Gummis unter anderem hergestellt?",
+      "options": [
+        "aus Baumrinde",
+        "aus Bienenwachs",
+        "aus Tierdärmen",
+        "aus Pergament"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Solche Exemplare waren teuer und wurden oft mehrfach benutzt."
+    },
+    {
+      "id": "core.sexed.m254",
+      "difficulty": "medium",
+      "category": "sexed",
+      "subcategory": "myths",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was für ein Tier ist die als Liebesmittel berüchtigte „Spanische Fliege“?",
+      "options": [
+        "eine Wespe",
+        "ein Käfer",
+        "eine Motte",
+        "eine Zikade"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Ihr Wirkstoff Cantharidin ist stark giftig und kann tödlich sein."
+    },
+    {
+      "id": "core.sexed.m255",
+      "difficulty": "medium",
+      "category": "sexed",
+      "subcategory": "myths",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was weiß die Forschung über Keuschheitsgürtel, die Kreuzritter ihren Frauen angelegt haben sollen?",
+      "options": [
+        "Sie sind eine spätere Legende",
+        "Sie waren im Adel Pflicht",
+        "Sie wurden von der Kirche verteilt",
+        "Sie stammten aus dem alten Rom"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Viele Museumsstücke erwiesen sich als Anfertigungen aus viel späterer Zeit."
+    },
+    {
+      "id": "core.sexed.m256",
+      "difficulty": "medium",
+      "category": "sexed",
+      "subcategory": "sti",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Mit welchem giftigen Metall wurde die Syphilis jahrhundertelang behandelt?",
+      "options": [
+        "Blei",
+        "Kupfer",
+        "Quecksilber",
+        "Zinn"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Dazu passt der Spruch: „Eine Nacht mit Venus, ein Leben mit Merkur.“"
+    },
+    {
+      "id": "core.sexed.m257",
+      "difficulty": "medium",
+      "category": "sexed",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "An welchem Tag dürfen nach altem irischem Brauch auch Frauen den Heiratsantrag machen?",
+      "options": [
+        "1. April",
+        "30. April",
+        "31. Dezember",
+        "29. Februar"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Den Tag gibt es nur in Schaltjahren."
+    },
+    {
+      "id": "core.sexed.m258",
+      "difficulty": "medium",
+      "category": "sexed",
+      "subcategory": "anatomy",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie viele Spermien enthält ein Samenerguss typischerweise?",
+      "options": [
+        "Einige Hundert",
+        "Einige Tausend",
+        "Mehrere Milliarden",
+        "Viele Millionen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Nur wenige Hundert davon gelangen überhaupt in die Nähe der Eizelle."
+    },
+    {
+      "id": "core.sexed.m259",
+      "difficulty": "medium",
+      "category": "sexed",
+      "subcategory": "pregnancy",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche Krankheit mit Hautausschlag kann beim Ungeborenen schwere Fehlbildungen verursachen?",
+      "options": [
+        "Röteln",
+        "Scharlach",
+        "Nesselsucht",
+        "Gürtelrose"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Eine Impfung vor der Schwangerschaft schützt zuverlässig davor."
+    },
+    {
+      "id": "core.sexed.m260",
+      "difficulty": "medium",
+      "category": "sexed",
+      "subcategory": "relationships",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "An welcher Kölner Brücke hängen Tausende Liebesschlösser?",
+      "options": [
+        "Deutzer Brücke",
+        "Severinsbrücke",
+        "Hohenzollernbrücke",
+        "Zoobrücke"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Viele Paare werfen nach dem Anbringen den Schlüssel in den Rhein."
+    },
+    {
+      "id": "core.sexed.e276",
+      "difficulty": "easy",
+      "category": "sexed",
+      "subcategory": "identity",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wofür steht das Sternchen in Schreibweisen wie „Lehrer*innen“?",
+      "options": [
+        "alle Geschlechter einschließen",
+        "ein Wort zensieren",
+        "eine Fußnote ankündigen",
+        "die Mehrzahl verdoppeln"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Gesprochen wird es oft als kurze Pause, der sogenannte Glottisschlag."
     }
   ]
 }

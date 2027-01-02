@@ -496,7 +496,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Gewählt wurde allein nach den Antworten, ohne sich vorher gesehen zu haben."
+      "explanation": "Gewählt wurde allein nach den Antworten, ohne sich vorher gesehen zu haben.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e027",
@@ -515,7 +516,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Vom „Herzblatt-Hubschrauber“ sprechen viele noch heute."
+      "explanation": "Vom „Herzblatt-Hubschrauber“ sprechen viele noch heute.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e028",
@@ -724,7 +726,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Produziert wurde die Sendung vom Bayerischen Rundfunk."
+      "explanation": "Produziert wurde die Sendung vom Bayerischen Rundfunk.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e039",
@@ -800,7 +803,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "„Das Supertalent“ startete 2007 und gehört zur weltweiten „Got Talent“-Reihe."
+      "explanation": "„Das Supertalent“ startete 2007 und gehört zur weltweiten „Got Talent“-Reihe.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e043",
@@ -819,7 +823,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Anders als bei Solo-Castings wurde hier eine ganze Gruppe zusammengestellt, samt gemeinsamer Proben."
+      "explanation": "Anders als bei Solo-Castings wurde hier eine ganze Gruppe zusammengestellt, samt gemeinsamer Proben.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e044",
@@ -914,7 +919,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Dafür gibt es ein festes Budget und ein Zeitlimit, während die Konkurrenz zuschaut und lästert."
+      "explanation": "Dafür gibt es ein festes Budget und ein Zeitlimit, während die Konkurrenz zuschaut und lästert.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e049",
@@ -933,7 +939,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Kretschmer saß später auch in der Jury von „Das Supertalent“."
+      "explanation": "Kretschmer saß später auch in der Jury von „Das Supertalent“.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e050",
@@ -952,7 +959,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Nach jedem Abend vergeben die Gäste Punkte von 0 bis 10."
+      "explanation": "Nach jedem Abend vergeben die Gäste Punkte von 0 bis 10.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e051",
@@ -971,7 +979,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Der Sender zeigt auch „Shopping Queen“ und „Goodbye Deutschland“."
+      "explanation": "Der Sender zeigt auch „Shopping Queen“ und „Goodbye Deutschland“.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e052",
@@ -990,7 +999,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Sein Markenzeichen in „Raus aus den Schulden“ war das Flipchart mit Einnahmen und Ausgaben."
+      "explanation": "Sein Markenzeichen in „Raus aus den Schulden“ war das Flipchart mit Einnahmen und Ausgaben.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e053",
@@ -1085,7 +1095,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Die deutsche Version lief ab 1988 und gehörte jahrelang fest zum Sat.1-Programm."
+      "explanation": "Die deutsche Version lief ab 1988 und gehörte jahrelang fest zum Sat.1-Programm.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e058",
@@ -1104,7 +1115,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Hinter der Show stand der Komiker und Regisseur Takeshi Kitano."
+      "explanation": "Hinter der Show stand der Komiker und Regisseur Takeshi Kitano.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e059",
@@ -1123,7 +1135,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Die asiatischen Pfannen werden dafür eigens präpariert."
+      "explanation": "Die asiatischen Pfannen werden dafür eigens präpariert.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e060",
@@ -1142,7 +1155,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Gewann Raab, wanderte das Geld in den Jackpot der nächsten Ausgabe."
+      "explanation": "Gewann Raab, wanderte das Geld in den Jackpot der nächsten Ausgabe.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e061",
@@ -1161,7 +1175,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Berüchtigt waren die Einspielknöpfe auf seinem Pult, die er bei jeder Gelegenheit drückte."
+      "explanation": "Berüchtigt waren die Einspielknöpfe auf seinem Pult, die er bei jeder Gelegenheit drückte.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e062",
@@ -1256,7 +1271,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Am Ende wollten die Übriggebliebenen die Burg erobern, was nur äußerst selten gelang."
+      "explanation": "Am Ende wollten die Übriggebliebenen die Burg erobern, was nur äußerst selten gelang.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e067",
@@ -1313,7 +1329,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Wird er gedrückt, regnet es passend dazu goldenes Konfetti."
+      "explanation": "Wird er gedrückt, regnet es passend dazu goldenes Konfetti.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e070",
@@ -1389,7 +1406,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Zum Ärger der Mitspielenden liegt es oft gleich neben den fetten Gewinnfeldern."
+      "explanation": "Zum Ärger der Mitspielenden liegt es oft gleich neben den fetten Gewinnfeldern.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e074",
@@ -1408,7 +1426,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Er sitzt seit der ersten Staffel 2006 in der Jury und war früher Turniertänzer und Börsenmakler."
+      "explanation": "Er sitzt seit der ersten Staffel 2006 in der Jury und war früher Turniertänzer und Börsenmakler.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e075",
@@ -1484,7 +1503,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Wer unter der Maske steckt, müssen Rateteam und Publikum herausfinden."
+      "explanation": "Wer unter der Maske steckt, müssen Rateteam und Publikum herausfinden.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e079",
@@ -1503,7 +1523,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "In den „Blind Auditions“ sitzen sie zunächst mit dem Rücken zur Bühne."
+      "explanation": "In den „Blind Auditions“ sitzen sie zunächst mit dem Rücken zur Bühne.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e080",
@@ -1560,7 +1581,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "„Rach, der Restauranttester“ war selbst Sternekoch in Hamburg."
+      "explanation": "„Rach, der Restauranttester“ war selbst Sternekoch in Hamburg.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e083",
@@ -1579,7 +1601,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Mit dem Thema füllt er auch als Bühnenkomiker große Hallen."
+      "explanation": "Mit dem Thema füllt er auch als Bühnenkomiker große Hallen.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e084",
@@ -1712,7 +1735,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Der gebürtige Kubaner brachte früher bei GNTM den Models das Laufen bei."
+      "explanation": "Der gebürtige Kubaner brachte früher bei GNTM den Models das Laufen bei.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e091",
@@ -1750,7 +1774,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Meist reden Mutter, Schwester und Freundinnen bei der Auswahl kräftig mit."
+      "explanation": "Meist reden Mutter, Schwester und Freundinnen bei der Auswahl kräftig mit.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e093",
@@ -1769,7 +1794,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Die Clips stammten meist aus privaten Videoaufnahmen."
+      "explanation": "Die Clips stammten meist aus privaten Videoaufnahmen.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e094",
@@ -1788,7 +1814,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Wer danebengreift, landet im Wasser und ist raus."
+      "explanation": "Wer danebengreift, landet im Wasser und ist raus.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e095",
@@ -1807,7 +1834,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Ihr erster Hit „You’re My Heart, You’re My Soul“ wurde 1985 ein Welterfolg."
+      "explanation": "Ihr erster Hit „You’re My Heart, You’re My Soul“ wurde 1985 ein Welterfolg.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e096",
@@ -1826,7 +1854,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Das Vorbild kommt aus Großbritannien und heißt „Strictly Come Dancing“."
+      "explanation": "Das Vorbild kommt aus Großbritannien und heißt „Strictly Come Dancing“.",
+      "retired": true
     },
     {
       "id": "core.trashtv.e097",
@@ -1902,7 +1931,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Oft haben sich Familien seit Jahrzehnten nicht gesehen, die Suche führt rund um die Welt."
+      "explanation": "Oft haben sich Familien seit Jahrzehnten nicht gesehen, die Suche führt rund um die Welt.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m001",
@@ -2643,7 +2673,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Hinter der Stimme steckte die Sprecherin Susanne Müller."
+      "explanation": "Hinter der Stimme steckte die Sprecherin Susanne Müller.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m040",
@@ -2662,7 +2693,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Der Niederländer war damals längst ein Showstar, etwa durch „Am laufenden Band“."
+      "explanation": "Der Niederländer war damals längst ein Showstar, etwa durch „Am laufenden Band“.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m041",
@@ -2681,7 +2713,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Später wurde Pflaume mit „Wer weiß denn sowas?“ zum Dauergast im ARD-Vorabend."
+      "explanation": "Später wurde Pflaume mit „Wer weiß denn sowas?“ zum Dauergast im ARD-Vorabend.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m042",
@@ -2814,7 +2847,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Ihre Debütsingle „Daylight in Your Eyes“ wurde sofort ein Nummer-eins-Hit."
+      "explanation": "Ihre Debütsingle „Daylight in Your Eyes“ wurde sofort ein Nummer-eins-Hit.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m049",
@@ -2833,7 +2867,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Bro’Sis entstand 2001 in der zweiten Staffel und startete mit dem Hit „I Believe“."
+      "explanation": "Bro’Sis entstand 2001 in der zweiten Staffel und startete mit dem Hit „I Believe“.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m050",
@@ -2852,7 +2887,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Kurz danach erschien sein erstes Album, das sich blendend verkaufte."
+      "explanation": "Kurz danach erschien sein erstes Album, das sich blendend verkaufte.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m051",
@@ -2871,7 +2907,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Das Duo setzte sich mit einer Tanz- und Dressurnummer durch."
+      "explanation": "Das Duo setzte sich mit einer Tanz- und Dressurnummer durch.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m052",
@@ -3080,7 +3117,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Zum Einkaufen bleiben außerdem nur vier Stunden, Friseur inklusive."
+      "explanation": "Zum Einkaufen bleiben außerdem nur vier Stunden, Friseur inklusive.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m063",
@@ -3232,7 +3270,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Die beiden teilten sich die Sendung im Wochenrhythmus."
+      "explanation": "Die beiden teilten sich die Sendung im Wochenrhythmus.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m071",
@@ -3270,7 +3309,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Der Niederländer ließ die Kandidaten schätzen, was Waschmaschinen und Reisen kosten."
+      "explanation": "Der Niederländer ließ die Kandidaten schätzen, was Waschmaschinen und Reisen kosten.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m073",
@@ -3289,7 +3329,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Das Format stammt aus den USA und heißt dort „Family Feud“."
+      "explanation": "Das Format stammt aus den USA und heißt dort „Family Feud“.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m074",
@@ -3308,7 +3349,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Der „Hackl Schorsch“ gewann bei Olympia dreimal in Folge Gold im Einsitzer."
+      "explanation": "Der „Hackl Schorsch“ gewann bei Olympia dreimal in Folge Gold im Einsitzer.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m075",
@@ -3327,7 +3369,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Ihr Bruder John de Mol ist der Mann hinter „Big Brother“."
+      "explanation": "Ihr Bruder John de Mol ist der Mann hinter „Big Brother“.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m076",
@@ -3346,7 +3389,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Soost gehörte über mehrere Staffeln auch zur Jury."
+      "explanation": "Soost gehörte über mehrere Staffeln auch zur Jury.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m077",
@@ -3365,7 +3409,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Den Sieg verpasste sie, ihr Debütalbum wurde trotzdem ein Welterfolg."
+      "explanation": "Den Sieg verpasste sie, ihr Debütalbum wurde trotzdem ein Welterfolg.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m078",
@@ -3403,7 +3448,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Wer das falsche Tor wählte, bekam statt eines Gewinns das Stofftier in den Arm gedrückt."
+      "explanation": "Wer das falsche Tor wählte, bekam statt eines Gewinns das Stofftier in den Arm gedrückt.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m080",
@@ -3460,7 +3506,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Die Show macht aus dem bekannten Kinderspiel ein riesiges Studio-Abenteuer."
+      "explanation": "Die Show macht aus dem bekannten Kinderspiel ein riesiges Studio-Abenteuer.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m083",
@@ -3479,7 +3526,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Die Idee geht auf ein Internet-Phänomen zurück, bei dem plötzlich alles angeschnitten wurde."
+      "explanation": "Die Idee geht auf ein Internet-Phänomen zurück, bei dem plötzlich alles angeschnitten wurde.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m084",
@@ -3498,7 +3546,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Die Sendung läuft in Japan seit Jahrzehnten, natürlich mit Kamerateam und Aufpassern in der Nähe."
+      "explanation": "Die Sendung läuft in Japan seit Jahrzehnten, natürlich mit Kamerateam und Aufpassern in der Nähe.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m085",
@@ -3517,7 +3566,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Der „Nationale Brennholzabend“ gehört zum norwegischen „Slow TV“."
+      "explanation": "Der „Nationale Brennholzabend“ gehört zum norwegischen „Slow TV“.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m086",
@@ -3536,7 +3586,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Die Familien und Freunde auf ihren Sofas wurden selbst zu kleinen Berühmtheiten."
+      "explanation": "Die Familien und Freunde auf ihren Sofas wurden selbst zu kleinen Berühmtheiten.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m087",
@@ -3612,7 +3663,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Die oberste Stufe des Turms haben nur sehr wenige Menschen je erreicht."
+      "explanation": "Die oberste Stufe des Turms haben nur sehr wenige Menschen je erreicht.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m091",
@@ -3631,7 +3683,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Das Original „King of Mask Singer“ läuft dort seit 2015."
+      "explanation": "Das Original „King of Mask Singer“ läuft dort seit 2015.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m092",
@@ -3650,7 +3703,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Er verlor beide Kämpfe, beim ersten brach sie ihm 2001 die Nase."
+      "explanation": "Er verlor beide Kämpfe, beim ersten brach sie ihm 2001 die Nase.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m093",
@@ -3669,7 +3723,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Die Bewohner durften das Ergebnis traditionell erst ganz am Schluss sehen."
+      "explanation": "Die Bewohner durften das Ergebnis traditionell erst ganz am Schluss sehen.",
+      "retired": true
     },
     {
       "id": "core.trashtv.m094",
@@ -3802,7 +3857,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Das Restaurant des Sternekochs steht in Dorsten im Ruhrgebiet."
+      "explanation": "Das Restaurant des Sternekochs steht in Dorsten im Ruhrgebiet.",
+      "retired": true
     },
     {
       "id": "core.trashtv.h001",
@@ -4315,7 +4371,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Der Wiener Liedermacher ist auch durch „I Am from Austria“ bekannt."
+      "explanation": "Der Wiener Liedermacher ist auch durch „I Am from Austria“ bekannt.",
+      "retired": true
     },
     {
       "id": "core.trashtv.h028",
@@ -4334,7 +4391,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "Die Single schaffte es an die Chartspitze, doch die Band trennte sich schon im Jahr darauf."
+      "explanation": "Die Single schaffte es an die Chartspitze, doch die Band trennte sich schon im Jahr darauf.",
+      "retired": true
     },
     {
       "id": "core.trashtv.h029",
@@ -4353,7 +4411,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Der damals 18-Jährige überzeugte mit Operngesang."
+      "explanation": "Der damals 18-Jährige überzeugte mit Operngesang.",
+      "retired": true
     },
     {
       "id": "core.trashtv.h030",
@@ -4372,7 +4431,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Er wechselte dabei zwischen einer sehr hohen und einer tiefen Stimme."
+      "explanation": "Er wechselte dabei zwischen einer sehr hohen und einer tiefen Stimme.",
+      "retired": true
     },
     {
       "id": "core.trashtv.h031",
@@ -4429,7 +4489,8 @@
       "answer": {
         "correctIndex": 0
       },
-      "explanation": "Er kommentiert erst nachträglich am Schnittmaterial und sitzt nie mit am Tisch."
+      "explanation": "Er kommentiert erst nachträglich am Schnittmaterial und sitzt nie mit am Tisch.",
+      "retired": true
     },
     {
       "id": "core.trashtv.h034",
@@ -4486,7 +4547,8 @@
       "answer": {
         "correctIndex": 1
       },
-      "explanation": "Die Sendung hieß schlicht wie er, nämlich „Fliege“."
+      "explanation": "Die Sendung hieß schlicht wie er, nämlich „Fliege“.",
+      "retired": true
     },
     {
       "id": "core.trashtv.h037",
@@ -4505,7 +4567,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Zum Finale mussten die Kandidaten einen Tresor knacken."
+      "explanation": "Zum Finale mussten die Kandidaten einen Tresor knacken.",
+      "retired": true
     },
     {
       "id": "core.trashtv.h038",
@@ -4524,7 +4587,8 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Die deutsche Fassung nutzte das japanische Material und legte neue, flapsige Kommentare darüber."
+      "explanation": "Die deutsche Fassung nutzte das japanische Material und legte neue, flapsige Kommentare darüber.",
+      "retired": true
     },
     {
       "id": "core.trashtv.h039",
@@ -4733,7 +4797,8 @@
       "answer": {
         "correctIndex": 3
       },
-      "explanation": "In der Werkstatt glühen die Öfen mit weit über 1.000 Grad."
+      "explanation": "In der Werkstatt glühen die Öfen mit weit über 1.000 Grad.",
+      "retired": true
     },
     {
       "id": "core.trashtv.h050",
@@ -4752,7 +4817,1262 @@
       "answer": {
         "correctIndex": 2
       },
-      "explanation": "Noch im selben Jahr erschien ihr erstes Album „Volume I“."
+      "explanation": "Noch im selben Jahr erschien ihr erstes Album „Volume I“.",
+      "retired": true
+    },
+    {
+      "id": "core.trashtv.e101",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Worin fahren die Kandidatinnen beim „Bachelor“ zum ersten Kennenlernen vor?",
+      "options": [
+        "In einer Limousine",
+        "In einer Kutsche",
+        "In einem Reisebus",
+        "In einem Taxi"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die Show ist ein Ableger der US-Sendung „The Bachelor“, die 2002 startete."
+    },
+    {
+      "id": "core.trashtv.e102",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wo baden die Stars im Dschungelcamp normalerweise?",
+      "options": [
+        "In einem Teich im Camp",
+        "In einem Hotelpool",
+        "In einer Holzsauna",
+        "In einer Duschkabine"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Das deutsche Format startete 2004, die britische Vorlage schon 2002."
+    },
+    {
+      "id": "core.trashtv.e103",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was passiert im Dschungelcamp, wenn bei einer Prüfung nur wenige Sterne erspielt werden?",
+      "options": [
+        "Alle müssen früher ins Bett",
+        "Das Lagerfeuer wird gelöscht",
+        "Die Sendezeit wird verkürzt",
+        "Es gibt weniger zu essen"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Je mehr Sterne, desto üppiger fällt das Abendessen für das Camp aus."
+    },
+    {
+      "id": "core.trashtv.e104",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher kleine, rundliche Komiker moderierte das Dschungelcamp anfangs an der Seite von Sonja Zietlow?",
+      "options": [
+        "Hape Kerkeling",
+        "Dirk Bach",
+        "Oliver Pocher",
+        "Atze Schröder"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "In der „Sesamstraße“ spielte er den Zauberer Pepe."
+    },
+    {
+      "id": "core.trashtv.e105",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Symbol ist das Markenzeichen von „Big Brother“?",
+      "options": [
+        "Ein Ohr",
+        "Eine Hand",
+        "Ein Schlüssel",
+        "Ein Auge"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die erste deutsche Staffel der Show lief im Jahr 2000."
+    },
+    {
+      "id": "core.trashtv.e106",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Farbe hatte der Jogginganzug, mit dem „Cindy aus Marzahn“ berühmt wurde?",
+      "options": [
+        "Gelb",
+        "Grün",
+        "Pink",
+        "Orange"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Hinter der Kunstfigur steckt die Komikerin Ilka Bessin."
+    },
+    {
+      "id": "core.trashtv.e107",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "casting",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Dauerkandidat versuchte es Jahr für Jahr bei „DSDS“ und wurde gerade dadurch Kult?",
+      "options": [
+        "Mark Medlock",
+        "Daniel Küblböck",
+        "Menderes",
+        "Pietro Lombardi"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "2016 setzte er sich im Dschungelcamp die Krone auf."
+    },
+    {
+      "id": "core.trashtv.e108",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man beim „Bachelor“ die besonders romantischen Treffen kurz vor dem Finale?",
+      "options": [
+        "Speeddates",
+        "Blind Dates",
+        "Dreamdates",
+        "Doppeldates"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Bei diesen Treffen bekommt der Bachelor Zeit allein mit jeder der letzten Kandidatinnen."
+    },
+    {
+      "id": "core.trashtv.e109",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt beim „Bachelor“ die Zeremonie, bei der entschieden wird, wer bleiben darf?",
+      "options": [
+        "Abend der Herzen",
+        "Nacht der Rosen",
+        "Stunde der Ringe",
+        "Ball der Tulpen"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Wer dabei leer ausgeht, muss die Show verlassen."
+    },
+    {
+      "id": "core.trashtv.e110",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie heißt bei „Bauer sucht Frau“ die gemeinsame Probezeit auf dem Bauernhof?",
+      "options": [
+        "Erntemonat",
+        "Stalltage",
+        "Landurlaub",
+        "Hofwoche"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Dabei heißt es für den Besuch oft: im Stall und auf dem Feld mit anpacken."
+    },
+    {
+      "id": "core.trashtv.e111",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie melden sich Interessierte bei „Bauer sucht Frau“ klassisch bei einem vorgestellten Landwirt?",
+      "options": [
+        "Mit einem Brief",
+        "Mit einem Fax",
+        "Mit einem Telegramm",
+        "Mit einer Flaschenpost"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Vorgestellt werden die Landwirte vorab in eigenen Folgen."
+    },
+    {
+      "id": "core.trashtv.e112",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie lässt sich der Showtitel „Temptation Island“ auf Deutsch übersetzen?",
+      "options": [
+        "Insel der Verlobung",
+        "Insel der Versöhnung",
+        "Insel der Versuchung",
+        "Insel der Entspannung"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die ursprüngliche Version der Show stammt aus den USA."
+    },
+    {
+      "id": "core.trashtv.e113",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was bekommt man bei „Naked Attraction“ erst nach dem übrigen Körper der Kandidaten zu sehen?",
+      "options": [
+        "Die Füße",
+        "Die Beine",
+        "Den Bauch",
+        "Das Gesicht"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Vorlage der Datingshow stammt aus Großbritannien."
+    },
+    {
+      "id": "core.trashtv.e114",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Womit sorgte der Bauunternehmer Richard Lugner jedes Jahr beim Wiener Opernball für Schlagzeilen?",
+      "options": [
+        "Mit seinem Stargast",
+        "Mit seiner Tanzeinlage",
+        "Mit seinem Feuerwerk",
+        "Mit seiner Festrede"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Zu seinen Gästen zählten Paris Hilton, Pamela Anderson und Kim Kardashian."
+    },
+    {
+      "id": "core.trashtv.e115",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welches Land wanderte der Schlagersänger Michael Wendler aus?",
+      "options": [
+        "Australien",
+        "Thailand",
+        "Südafrika",
+        "USA"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Er zog in den Bundesstaat Florida."
+    },
+    {
+      "id": "core.trashtv.e116",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie nennt man spöttisch Prominente, die nur mäßig bekannt sind?",
+      "options": [
+        "Halbsterne",
+        "Kurzstars",
+        "C-Promis",
+        "Nebenpromis"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Buchstaben bilden eine scherzhafte Rangordnung, an deren Spitze die A-Promis stehen."
+    },
+    {
+      "id": "core.trashtv.e117",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welcher Schlagersänger wurde durch ihre Hochzeit der Schwiegervater von Daniela Katzenberger?",
+      "options": [
+        "Roberto Blanco",
+        "Costa Cordalis",
+        "Jürgen Drews",
+        "Tony Marshall"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Mit „Anita“ landete er 1976 einen großen Hit."
+    },
+    {
+      "id": "core.trashtv.e118",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist mit „Scripted Reality“ gemeint?",
+      "options": [
+        "Liveübertragungen ohne Schnitt",
+        "Interviews mit Wissenschaftlern",
+        "Filme mit versteckter Kamera",
+        "Gespielte Szenen nach Drehbuch"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Häufig stehen dabei Laiendarsteller vor der Kamera."
+    },
+    {
+      "id": "core.trashtv.e119",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche Raubtiere hielt Joe Exotic, der durch eine Netflix-Doku weltberühmt wurde?",
+      "options": [
+        "Wölfe",
+        "Tiger",
+        "Bären",
+        "Krokodile"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Serie wurde im Frühjahr 2020 während der ersten Corona-Lockdowns zum Gesprächsthema."
+    },
+    {
+      "id": "core.trashtv.e120",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Satz warf Donald Trump in „The Apprentice“ die Kandidaten hinaus?",
+      "options": [
+        "„Game over!“",
+        "„Go home!“",
+        "„You’re fired!“",
+        "„Time’s up!“"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Das deutsche Gegenstück „Big Boss“ leitete der Fußballmanager Reiner Calmund."
+    },
+    {
+      "id": "core.trashtv.e121",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was trug Reality-Star Paris Hilton in den 2000ern gern in der Handtasche herum?",
+      "options": [
+        "Einen Chihuahua",
+        "Eine Perserkatze",
+        "Ein Kaninchen",
+        "Einen Papagei"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der bekannteste hieß Tinkerbell, benannt nach der Fee aus „Peter Pan“."
+    },
+    {
+      "id": "core.trashtv.e122",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Was ist die Zahl im Serientitel „Köln 50667“?",
+      "options": [
+        "Eine Telefonvorwahl",
+        "Eine Einwohnerzahl",
+        "Eine Hausnummer",
+        "Eine Postleitzahl"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Serie ist ein Ableger von „Berlin – Tag & Nacht“."
+    },
+    {
+      "id": "core.trashtv.e123",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie wohnen viele Hauptfiguren der Serie „Berlin – Tag & Nacht“?",
+      "options": [
+        "In Wohngemeinschaften",
+        "In Luxushotels",
+        "In Reihenhäusern",
+        "In Wohnwagen"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Nach dem Erfolg der Serie startete mit „Köln 50667“ ein Ableger."
+    },
+    {
+      "id": "core.trashtv.e124",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "In welchem Kleinstaat lebt die TV-Familie Geiss unter anderem?",
+      "options": [
+        "Liechtenstein",
+        "Monaco",
+        "Andorra",
+        "Luxemburg"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Carmen und Robert Geiss stammen beide aus Köln."
+    },
+    {
+      "id": "core.trashtv.e125",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Wie hieß die Sat.1-Talkshow mit Vera Int-Veen?",
+      "options": [
+        "„Vera am Morgen“",
+        "„Vera am Abend“",
+        "„Vera um Vier“",
+        "„Vera am Mittag“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Später wurde Vera Int-Veen auch mit „Schwiegertochter gesucht“ bekannt."
+    },
+    {
+      "id": "core.trashtv.e126",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem US-Sänger, der 2017 auch Dschungelkönig wurde, war Sarah Connor verheiratet?",
+      "options": [
+        "Mark Medlock",
+        "Jay Khan",
+        "Lou Bega",
+        "Marc Terenzi"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Ihre Hochzeit zeigte ProSieben 2005 in der Doku-Soap „Sarah & Marc in Love“."
+    },
+    {
+      "id": "core.trashtv.e127",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welche US-Moderatorin wurde mit ihrer Talkshow weltberühmt und zur Milliardärin?",
+      "options": [
+        "Whoopi Goldberg",
+        "Oprah Winfrey",
+        "Michelle Obama",
+        "Tina Turner"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "„The Oprah Winfrey Show“ lief 25 Jahre lang."
+    },
+    {
+      "id": "core.trashtv.e128",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Mit welchem Rapper war Reality-Star Kim Kardashian verheiratet?",
+      "options": [
+        "Kanye West",
+        "Snoop Dogg",
+        "Jay-Z",
+        "Eminem"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Die beiden haben vier gemeinsame Kinder."
+    },
+    {
+      "id": "core.trashtv.e129",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "quotes",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Unter welchem Namen wurde Verona Pooth in den 1990ern bekannt?",
+      "options": [
+        "Verona Ferres",
+        "Verona Feldbusch",
+        "Verona Feldmann",
+        "Verona Fischer"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Sie moderierte damals unter anderem das Erotikmagazin „Peep!“."
+    },
+    {
+      "id": "core.trashtv.e130",
+      "difficulty": "easy",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 20,
+      "prompt": "Welches Getränk ist am Ballermann berühmt dafür, dass Gruppen es mit langen Strohhalmen aus Eimern trinken?",
+      "options": [
+        "Caipirinha",
+        "Sangria",
+        "Glühwein",
+        "Prosecco"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Der Name kommt vom spanischen Wort für Blut, wegen der roten Farbe."
+    },
+    {
+      "id": "core.trashtv.m101",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann 2020 die erste Staffel von „Promis unter Palmen“?",
+      "options": [
+        "Tobias Wegener",
+        "Bastian Yotta",
+        "Ennesto Monté",
+        "Carina Spack"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Das Finale lief Ende April 2020 in Sat.1."
+    },
+    {
+      "id": "core.trashtv.m102",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher frühere „DSDS“-Kandidat wurde 2013 mit 19 Jahren Dschungelkönig?",
+      "options": [
+        "Luca Hänni",
+        "Joey Heindle",
+        "Mehrzad Marashi",
+        "Menowin Fröhlich"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Er hatte bei „DSDS“ den fünften Platz belegt."
+    },
+    {
+      "id": "core.trashtv.m103",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer wurde 2023 Dschungelkönigin?",
+      "options": [
+        "Jana Pallaske",
+        "Cecilia Asoro",
+        "Djamila Rowe",
+        "Claudia Effenberg"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sie war als Ersatzkandidatin nachgerückt."
+    },
+    {
+      "id": "core.trashtv.m104",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Paar gewann 2019 das „Sommerhaus der Stars“?",
+      "options": [
+        "Elena Miras und Mike Heiter",
+        "Michael und Laura Wendler",
+        "Johannes Haller und Yeliz Koc",
+        "Bert und Conny Wollersheim"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Elena Miras war zuvor durch „Love Island“ bekannt geworden."
+    },
+    {
+      "id": "core.trashtv.m105",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer gewann 2019 „Promi Big Brother“?",
+      "options": [
+        "Sylvia Leifheit",
+        "Lilo von Kiesenwetter",
+        "Theresia Fischer",
+        "Janine Pink"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sie war zuvor als Soap-Darstellerin bekannt."
+    },
+    {
+      "id": "core.trashtv.m106",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Aus welcher Show kannte man Gerda Lewis, bevor sie 2019 Bachelorette wurde?",
+      "options": [
+        "„Germany’s Next Topmodel“",
+        "„Love Island“",
+        "„Big Brother“",
+        "„Temptation Island“"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Ihre Staffel der „Bachelorette“ startete im Juli 2019 bei RTL."
+    },
+    {
+      "id": "core.trashtv.m107",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welche frühere VIVA-Moderatorin führte ab 2017 durch „Naked Attraction“?",
+      "options": [
+        "Johanna Klum",
+        "Gülcan Kamps",
+        "Milka Loff Fernandes",
+        "Sarah Kuttner"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Sie moderierte die ersten drei Staffeln bei RTLZWEI."
+    },
+    {
+      "id": "core.trashtv.m108",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer war 2019 der erste deutsche „Prince Charming“?",
+      "options": [
+        "Kim Tränka",
+        "Lars Tönsfeuerborn",
+        "Alexander Schäfer",
+        "Nicolas Puschmann"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Show lief zunächst beim Streamingdienst TVNOW."
+    },
+    {
+      "id": "core.trashtv.m109",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie nennt man bei „Love Island“ attraktive Neuankömmlinge, die die Paare aufmischen?",
+      "options": [
+        "Sahneschnitte",
+        "Granate",
+        "Rakete",
+        "Joker"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Im englischen Original heißen solche Neuzugänge „Bombshells“."
+    },
+    {
+      "id": "core.trashtv.m110",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt bei „Love Island“ die zweite Villa, in der die Treue auf die Probe gestellt wird?",
+      "options": [
+        "Casa Rosa",
+        "Casa Bella",
+        "Casa Amor",
+        "Casa Loca"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Der Name bedeutet auf Deutsch so viel wie „Haus der Liebe“."
+    },
+    {
+      "id": "core.trashtv.m111",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wo erfahren die Singles bei „Are You the One?“, ob ein einzelnes Paar ein „Perfect Match“ ist?",
+      "options": [
+        "In der Lovebox",
+        "In der Matchbox",
+        "Im Liebeslabor",
+        "Im Orakelraum"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Wie viele Treffer die ganze Gruppe hat, zeigen dagegen die Lichter in der Matching Night."
+    },
+    {
+      "id": "core.trashtv.m112",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die sprechende Assistentin, die in der Netflix-Show „Too Hot to Handle“ über die Regeln wacht?",
+      "options": [
+        "Stella",
+        "Nova",
+        "Mira",
+        "Lana"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Verstöße wie Küssen lassen das gemeinsame Preisgeld schrumpfen."
+    },
+    {
+      "id": "core.trashtv.m113",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer übernahm 2021 bei RTL die Moderation von „Temptation Island“?",
+      "options": [
+        "Laura Wontorra",
+        "Jana Azizi",
+        "Laura Papendick",
+        "Lola Weippert"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Später gab sie die Aufgabe an Janin Ullmann weiter."
+    },
+    {
+      "id": "core.trashtv.m114",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer moderierte viele Jahre lang die RTL-Kuppelshow „Schwiegertochter gesucht“?",
+      "options": [
+        "Vera Int-Veen",
+        "Inka Bause",
+        "Birte Karalus",
+        "Britt Hagedorn"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "2024 kehrte die Show mit Angela Finger-Erben zurück."
+    },
+    {
+      "id": "core.trashtv.m115",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was ist Angelika Kallwass, die in ihrer Sat.1-Nachmittagsshow Konflikte schlichtete, von Beruf?",
+      "options": [
+        "Psychologin",
+        "Richterin",
+        "Anwältin",
+        "Pädagogin"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "„Zwei bei Kallwass“ lief von 2001 bis 2013."
+    },
+    {
+      "id": "core.trashtv.m116",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welchen Beruf übt die Familie Trovato in ihrer RTL-Doku-Soap aus?",
+      "options": [
+        "Bestatter",
+        "Gastwirte",
+        "Detektive",
+        "Schausteller"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Serie lief von 2011 bis 2018."
+    },
+    {
+      "id": "core.trashtv.m117",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Stadt liegen die Benz-Baracken, bekannt aus „Hartz und herzlich“?",
+      "options": [
+        "Rostock",
+        "Mannheim",
+        "Pirmasens",
+        "Duisburg"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die RTLZWEI-Doku begleitet auch Menschen in anderen Städten."
+    },
+    {
+      "id": "core.trashtv.m118",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welcher TV-Richter kehrte 2022 mit „Das Strafgericht“ zu RTL zurück?",
+      "options": [
+        "Christopher Posch",
+        "Alexander Hold",
+        "Stephan Lucas",
+        "Ulrich Wetzel"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die erste Auflage der Sendung mit ihm lief von 2002 bis 2008."
+    },
+    {
+      "id": "core.trashtv.m119",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Welches Amt hatte Jerry Springer inne, bevor er mit seiner Krawall-Talkshow berühmt wurde?",
+      "options": [
+        "Senator",
+        "Gouverneur",
+        "Polizeichef",
+        "Bürgermeister"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Er stand 1977 an der Spitze der Stadt Cincinnati."
+    },
+    {
+      "id": "core.trashtv.m120",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wofür steht das Kürzel „GTL“ bei den Jungs aus „Jersey Shore“?",
+      "options": [
+        "Girls, Talk, Love",
+        "Gym, Tan, Laundry",
+        "Gel, Tattoo, Lifestyle",
+        "Grill, Tequila, Lounge"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Gemeint sind Fitnessstudio, Bräunen und Wäschewaschen."
+    },
+    {
+      "id": "core.trashtv.m121",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "In welcher Gegend spielte 2006 die erste „Real Housewives“-Serie?",
+      "options": [
+        "Beverly Hills",
+        "Atlanta",
+        "Orange County",
+        "New York City"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Aus ihr entstand ein großes Franchise mit Ablegern in vielen Ländern."
+    },
+    {
+      "id": "core.trashtv.m122",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Auf welchem US-Sender startete 2007 „Keeping Up with the Kardashians“?",
+      "options": [
+        "Bravo",
+        "E!",
+        "MTV",
+        "VH1"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Reihe brachte es auf 20 Staffeln."
+    },
+    {
+      "id": "core.trashtv.m123",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "docusoap",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wie heißt die Modemarke, die Carmen und Robert Geiss nach ihrem TV-Erfolg herausbrachten?",
+      "options": [
+        "Roberto Geissini",
+        "Casa Carmen",
+        "Geiss Couture",
+        "Monaco Royal"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Schon vor dem Fernsehen wurde Robert Geiss mit Sportmode reich."
+    },
+    {
+      "id": "core.trashtv.m124",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Was flog in der US-Krawall-Talkshow von Jerry Springer regelmäßig durch die Luft?",
+      "options": [
+        "Torten",
+        "Tomaten",
+        "Teller",
+        "Stühle"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Die Sendung lief in den USA von 1991 bis 2018."
+    },
+    {
+      "id": "core.trashtv.m125",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "jungle",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Wer wurde 2008 Dschungelkönig?",
+      "options": [
+        "Ross Antony",
+        "Julian F. M. Stoeckel",
+        "Eike Immel",
+        "Bata Illic"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Der gebürtige Brite war durch die Band Bro’Sis bekannt geworden."
+    },
+    {
+      "id": "core.trashtv.m126",
+      "difficulty": "medium",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 25,
+      "prompt": "Durch welche US-Show über Schönheitswettbewerbe für Kinder wurde die kleine „Honey Boo Boo“ bekannt?",
+      "options": [
+        "„Dance Moms“",
+        "„Little Miss Sunshine“",
+        "„America’s Next Top Model“",
+        "„Toddlers & Tiaras“"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Danach bekam ihre Familie mit „Here Comes Honey Boo Boo“ eine eigene Reality-Serie."
+    },
+    {
+      "id": "core.trashtv.h051",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann im Jahr 2000 die zweite deutsche Staffel von „Big Brother“?",
+      "options": [
+        "Alida Kurras",
+        "Nadja Almesberger",
+        "Karina Schreiber",
+        "Hanka Rackwitz"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Später kehrte sie als Moderatorin zu „Big Brother“ zurück."
+    },
+    {
+      "id": "core.trashtv.h052",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer moderierte 2014 die erste Staffel von „Adam sucht Eva“ bei RTL?",
+      "options": [
+        "Nazan Eckes",
+        "Nela Lee",
+        "Sonya Kraus",
+        "Nina Moghaddam"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Die Show trug den Untertitel „Gestrandet im Paradies“."
+    },
+    {
+      "id": "core.trashtv.h053",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann 2017 „Promi Big Brother“?",
+      "options": [
+        "Jens Hilbert",
+        "Milo Moiré",
+        "Eloy de Jong",
+        "Steffen von der Beeck"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Er war als Unternehmer in die Show gekommen."
+    },
+    {
+      "id": "core.trashtv.h054",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann 2022 „Promi Big Brother“?",
+      "options": [
+        "Jay Khan",
+        "Sam Dylan",
+        "Jörg Knör",
+        "Rainer Gottwald"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Im Finale stand er unter anderem mit Menderes Bağcı."
+    },
+    {
+      "id": "core.trashtv.h055",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer moderierte 2018 die erste deutsche Staffel von „Bachelor in Paradise“?",
+      "options": [
+        "Oliver Geissen",
+        "Daniel Aminati",
+        "Florian Ambrosius",
+        "Jan Köppen"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Staffel startete im Mai 2018 bei RTL."
+    },
+    {
+      "id": "core.trashtv.h056",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "dating",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer moderierte 2019 bei RTL die deutsche Ausgabe von „Temptation Island“?",
+      "options": [
+        "Nazan Eckes",
+        "Nina Bott",
+        "Frauke Ludowig",
+        "Angela Finger-Erben"
+      ],
+      "answer": {
+        "correctIndex": 3
+      },
+      "explanation": "Sie war auch durch das RTL-Morgenmagazin „Guten Morgen Deutschland“ bekannt."
+    },
+    {
+      "id": "core.trashtv.h057",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "talk_court",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Richter entschied ab 2002 in der RTL-Show „Das Familiengericht“?",
+      "options": [
+        "Guido Neumann",
+        "Alexander Hold",
+        "Frank Engeland",
+        "Ulrich Wetzel"
+      ],
+      "answer": {
+        "correctIndex": 2
+      },
+      "explanation": "Die Parteien wurden von Laiendarstellern gespielt."
+    },
+    {
+      "id": "core.trashtv.h058",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "shows_world",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Der Star der US-Datingshow „Flavor of Love“ wurde mit welcher Hip-Hop-Gruppe berühmt?",
+      "options": [
+        "Wu-Tang Clan",
+        "Public Enemy",
+        "Beastie Boys",
+        "Run-D.M.C."
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Flavor Flav trägt als Markenzeichen eine große Uhr um den Hals."
+    },
+    {
+      "id": "core.trashtv.h059",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Wer gewann 2013 die allererste Staffel von „Promi Big Brother“?",
+      "options": [
+        "Jenny Elvers",
+        "Fancy",
+        "Natalia Osada",
+        "Sarah Joelle Jahnel"
+      ],
+      "answer": {
+        "correctIndex": 0
+      },
+      "explanation": "Sie war 1990 Heidekönigin in Amelinghausen."
+    },
+    {
+      "id": "core.trashtv.h060",
+      "difficulty": "hard",
+      "category": "trashtv",
+      "subcategory": "reality",
+      "type": "single_choice",
+      "timeLimitSec": 30,
+      "prompt": "Welcher Landwirt aus „Bauer sucht Frau“ gewann 2022 mit Antonia Hemmer das „Sommerhaus der Stars“?",
+      "options": [
+        "Uwe Abel",
+        "Patrick Romer",
+        "Gerald Heiser",
+        "Michael Reuter"
+      ],
+      "answer": {
+        "correctIndex": 1
+      },
+      "explanation": "Im Finale setzten sich die beiden gegen Christina Graß und Marco Cerullo durch."
     }
   ]
 }
