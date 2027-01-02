@@ -1,7 +1,7 @@
 # Quizzicito
 
 Quizzicito hat als **Geschenk zum Jahrestag** angefangen. Dann kam noch eine Kategorie dazu, und noch eine,
-und noch eine … Inzwischen ist daraus eine richtige Quiz-App geworden: mit über 11.000 Fragen quer durch alle
+und noch eine … Inzwischen ist daraus eine richtige Quiz-App geworden: mit über 14.000 Fragen quer durch alle
 möglichen Themen, **Duellen gegen deine Freunde**, kostenlos und **ohne Werbung**.
 
 **[🤖 Für Android herunterladen](https://github.com/simonius007/Quizzicito-Releases/releases/latest)** ·
@@ -13,7 +13,7 @@ möglichen Themen, **Duellen gegen deine Freunde**, kostenlos und **ohne Werbung
   <img src="bilder/duell.jpg" width="32%" alt="Gewonnenes Duell mit sechs Spielern und Rangliste">
 </p>
 
-## ⚔️ Neu: Online gegen deine Freunde
+## ⚔️ Online gegen deine Freunde
 
 - **Herausfordern:** Such dir jemanden aus und leg los. Alle bekommen dieselben Fragen, und jeder spielt, wann es
   passt. Ihr habt sieben Tage Zeit.
@@ -40,12 +40,12 @@ Beides klappt auch zwischen Android und iPhone.
 
 ## Was steckt sonst noch drin?
 
-- **25 Kategorien:** Geographie, Geschichte, Biologie, Politik, Videospiele, Logik, Flaggen, Landkarten,
-  Kreuzworträtsel, Typisch deutsch und mehr. Dazu Bonus-Themen wie Pokémon, Marvel, Star Wars, Brooklyn Nine-Nine
-  oder Trash-TV.
+- **30 Kategorien:** Geographie, Geschichte, Biologie, Politik, Videospiele, Logik, Flaggen, Landkarten,
+  Kreuzworträtsel, Typisch deutsch und mehr, ganz neu auch Musik und Englisch. Dazu Bonus-Themen wie Minecraft,
+  Pokémon, Marvel, Star Wars, Fußball oder Trash-TV.
 - **Drei Schwierigkeiten**, von „weiß doch jeder“ bis „woher soll man das wissen?!“
 - **Nicht nur Ankreuzen:** Du schätzt Zahlen, tippst Orte auf der Landkarte an, färbst Flaggen, löst
-  Kreuzworträtsel oder erkennst Akkorde nach Gehör.
+  Kreuzworträtsel, craftest an der Werkbank oder erkennst Akkorde nach Gehör.
 - **Kurze Runden** mit 5 bis 20 Fragen, ideal für zwischendurch. Wer schnell antwortet und mehrere Fragen am Stück
   richtig hat, bekommt Extrapunkte.
 - **Level und Freischaltungen:** Du fängst klein an und schaltest nach und nach Neues frei. Dein Weg zeichnet dabei
@@ -88,3 +88,5 @@ Freunde, Duelle und deine Trefferquoten auf den Server. Die Datenbank liegt in d
 unter *Einstellungen → Datenschutz*.
 
 Viel Spaß beim Rätseln! 🎉
+
+<sub>Zur Kategorie Minecraft: KEIN OFFIZIELLES MINECRAFT-PRODUKT. NICHT VON MOJANG ODER MICROSOFT GENEHMIGT ODER MIT IHNEN VERBUNDEN.</sub>
